@@ -1,0 +1,660 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. द्वितीयोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: द्वितीयोऽध्यायः<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 द्वितीयोऽध्यायः<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>द्वितीयोऽध्यायः</p>
+<p>ततः प्रोवाच भगवानु दिग्वासाः श्रमणोत्तमः ।</p>
+<p>यथावस्थासं विन्यासं द्वादशाङ्गविशारदः ॥१॥</p>
+<p>शिष्योंके उक्त प्रश्नोंके किये जाने पर द्वादशाङ्गके पारगामी दिगम्बर श्रमणोत्तम भगवान भद्रवाहु आगममें जिस प्रकारसे उक्त प्रश्नोंका वर्णन निहित है उसी प्रकारसे अथवा प्रश्नकमसे उत्तर देनेके लिए उद्यत हुए ।।१।।</p>
+<p>भवद्भिर्यद्यहं पृष्टो निमित्तं जिनभाषितम् ।</p>
+<p>समासव्यासतः सर्वं तन्निचोध यथाविधिः ॥२॥</p>
+<p>आप सबने मुझसे यह पूछा कि "शुभाशुभ जाननेके छिए जिनेन्द्र भगवान्ने जिन निमित्तोंका वर्णन किया है, उन्हें बतलाओ ।” अतः मैं संक्षेप और विस्तारसे उन सबका यथा- विधि वर्णन करता हूँ, अवगत करो ॥२॥</p>
+<p>प्रकृतेयोंऽन्यथाभावो विकारः सर्व उच्यते ।</p>
+<p>एवं विकारें विज्ञेयं भयं तत्प्रकृतेः सदा ॥३॥</p>
+<p>प्रकृतिका अन्यथाभाव विकार कहा जाता है। जब कभी तुमको प्रकृतिका विकार दिख- लाई पड़े तो उस परसे ज्ञात करना कि यहाँ पर भय होनेवाला है ॥३॥</p>
+<p>यः प्रकृतेविंपर्यासः प्रायः संचेपत उत्पातः ।</p>
+<p>चितिगगनदिव्यजातो यथोत्तरं गुरुतरं भवति ॥४॥</p>
+<p>प्रकृतिके विपरीत घटना घटित होना उत्पात है। ये उत्पात तीन प्रकारके होते हैं- भौमिक, अन्तरिज्ञ और दिव्य । क्रमशः उत्तरोत्तर ये दुःखदायक तथा कठिन होते हैं ॥४॥</p>
+<p>उल्कानां प्रभवं रूपं प्रमाणं फलमाकृतिः ।</p>
+<p>यथावत संप्रवच्यामि तन्निबोधाय तत्त्वतः ॥५॥</p>
+<p>उल्काओंकी उत्पत्ति, रूप, प्रमाण, फल और आकृतिका यथार्थ वर्णन करता हूँ। आपलोग यथार्थ रूपसे इसे अवगत करें ॥ ॥</p>
+<p>भौतिकानां शरीराणां स्वर्गात् प्रच्यवतामिह ।</p>
+<p>सम्भवश्रान्तरिचे त तज्ज्ञैरुल्केति संज्ञिता ।।६।।</p>
+<p>भौतिक-पृथ्वी, जल, अग्नि, वायु और आकाश इन पाँच भूतोंसे निष्पन्न शरीरोंको धारण किये हुए देव जब स्वर्गसे इस छोकमें आते हैं, तब उनके शरीर आकाशमें विचित्र ज्योति- रूपको धारण करते हैं; इसी ज्योतिका नाम विद्वानोंने उल्का कहा है ॥६॥</p>
+<p>तत्र तारा तथा धिष्ण्यं विद्युचाशनिभिः सह ।</p>
+<p>उल्का विकारा बोद्धव्या "निपतन्ति निमित्ततः ॥७॥</p>
+<p>तारा, धिष्ण्य, विद्यत् और अशनि ये सब उल्काके विकार हैं और ये निमित्त पाकर<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">1</a></sup> ताराणां च प्रमाणं च घिष्ण्यं तदृद्विगुणं भवेत् ।</p>
+<p>विद्यदिशालकुटिला रूपतः चित्रकारिणी ॥=॥</p>
+<p>ताराका जो प्रमाण है उससे लम्बाईमें दना धिषण्य होता है। विद्यत् नाम वालो उल्का वड़ी, कुटिल-टेढ़ी-मेढ़ी और शीघगामिनी होती है ।। -।।</p>
+<p>अशनिश्रकसंस्थाना दीर्घा भवति रूपतः ।</p>
+<p>पौरुषी तु भवेदुल्का प्रपतन्ती विवर्द्धते ॥९॥</p>
+<p>अशनि नामकी उल्का चकाकार होती है। पौरुषी नामकी उल्का स्वभावसे लम्बी होती है तथा गिरते समय बढ़ती जाती है ॥६॥</p>
+<p>चतुर्भागफला तारा धिष्ण्यमर्धफलं भवेत्।</p>
+<p>प्रजिताः पद्मसंस्थाना माङ्गल्या ताश्च पूजिताः ॥१०॥</p>
+<p>तारा नामकी उल्काका फल चतुर्थांश होता है, धिष्ण्य संज्ञक उल्काका फल आधा होता है और जो उल्का कमलाकार होती है, वह पूजने योग्य तथा मंगलकारी होती है ॥१०॥</p>
+<p>पापाः घोरफलं दद्यः शिवाश्चापि शिवं फलम् ।</p>
+<p>व्यामिश्राश्चापि व्यामिश्रं येषां तैः प्रतिपुद्धलाः ॥११॥</p>
+<p>पापरूप उल्काएँ घोर अशभ फल देती हैं तथा शुभरूप उल्काएँ शुभ फल देती हैं। शुभ और अशुभ मिश्रित उल्काएँ मिश्रित उभय रूप फल प्रदान करती हैं। इन पुद्गलोंका ऐसा ही स्वभाव है ॥११॥</p>
+<p>इत्येतावत् समासेन प्रोक्तुमुल्कासुलचणम् ।</p>
+<p>पृथक्त्वेन प्रवच्त्यामि लच्चणं व्यासतः पुनः ॥१२॥</p>
+<p>यहाँ तक उल्काओंके संक्षेपमें छत्तण कहे, अब प्रथक्-प्रथक पुनः विस्तारसे वर्णन करता हँ ॥१२॥</p>
+<p>इति श्रीभद्रवाहुसंहितायामुल्कालक्ष्रणो द्वितीयोऽध्यायः।</p>
+<p>विवेचन-प्रकृतिका विपरीत परिणमन होते ही अनिष्ट घटनाओंके घटनेकी संभावना समभ लेनी चाहिए। जब तक प्रकृति अपने स्वभावरूपमें परिणमन करती है, तब तक अनिष्ट होनेको आशंका नहीं। संहिता अन्थोंमें प्रकृतिको इष्टानिष्ट सूचक निमित्त माना गया है। दिशाएँ, आकाश, आतप, वर्षा, चाँदनी, पेड़-पौधे, पशु-पत्ती, उषा, सन्ध्या आदि सभी निमित्त सूचक हैं। ज्योतिष शास्त्रमें इन सभी निमित्तों द्वारा भावी इष्टानिष्टोंकी विवेचना की गई है। इस द्वितीय अध्यायमें उल्काओंके स्वरूपका विवेचन किया गया है और इनका फलादेश तृतीय अध्यायमें वर्णित है। यद्यपि प्रथम अध्यायके विवेचनमें उल्काओंके स्वरूपका संक्षिप्त और सामान्य परिचय दिया गया है, तो भी यहाँ संचिप्त विवेचन करना अभीष्ट है।</p>
+<p>रातको प्रायः जो तारे टूटकर गिरते हुए जान पड़ते हैं, ये ही उल्काएँ हैं। अधिकांश उल्काएँ हमारे वायुमण्डलमें ही भस्म हो जाती हैं और उनका कोई अंश पृथ्वी तक नहीं आ पाता, परन्तु कुछ उल्काएँ बड़ी होती हैं। जब वे भूमि पर गिरती हैं, तो उनसे प्रचण्ड ज्वाला सी निकलती है और सारी भूमि उस ज्वालासे प्रकाशित हो जाती है। वायुको चीरते हुए भयानक वेगसे उनके चलनेका शब्द कोसों तक सुनाई पड़ता है और पृथ्वीपर गिरनेकी धमक भूकम्प-सी जान पड़ती है। कहा जाता है कि आरम्भमें उल्कापिण्ड एक सामान्य ठण्ढे प्रस्तर- पिण्डके रूपमें रहता है। यदि यह वायुमण्डलमें प्रविष्ट हो जाता है तो घर्षणके कारण उसमें भयंकर ताप और प्रकाश उत्पन्न होता है, जिससे वह जल उठता है और भोषण गतिसे दौड़ता हुआ अन्तमें राख हो जाता है और जब यह वायुमण्डलमें राख नहीं होता, तब पृथ्वी पर गिरकर भयानक दृश्य उत्पन्न कर देता है।</p>
+<p>उल्काओंके गमनका मार्ग नचत्रकत्ताके आधारपर निश्चित किया जाय तो प्रतीत होगा कि बहुतेरी उल्काएँ एक ही बिन्दुसे चलती हैं, पर आरम्भमें अदृश्य रहनेके कारण वे हमें एक बिन्दु से आती हुई नहीं जान पड़तीं। केवल उल्का-फड़ियोंके समान ही उनके एक विन्दुसे चलने का आभास हमें मिलता है। उस विन्दुको जहाँसे उल्काएँ चलती हुई मालूम पड़ती हैं, संपात मूल कहते हैं। आधुनिक ज्योतिष उल्काओंको केतुओंके रोड़े, दुकड़े या अङ्ग मानता है। अनुमान किया जाता है कि केतुओं के मार्गमें असंख्य रोड़े और ढोंके विखर जाते हैं। सूर्य गमन करते- करते जब इन रोड़ोंके निकटसे जाता है तो ये रोड़े टकरा जाते हैं और उल्काके रूपमें भूमिमें पतित हो जाते हैं। उल्काओं की ऊँचाई पृथ्वीसे ४०-०० मीछके लगभग होती है। ज्योतिष- शास्त्रमें इन उल्काओंका बड़ा महत्त्वपूर्ण स्थान है। इनके पतन द्वारा शुभाशुभका परिज्ञान किया जाता है।</p>
+<p>उल्काके ज्योतिषमें पाँच भेद हैं-धिष्ण्या, उल्का, अशनि, विद्युत् और तारा । उल्काका फल १४ दिनोंमें, धिषण्या और अशनिका ४४ दिनोंमें एवं तारा और विद्युत्का छः दिनोंमें फल प्राप्त होता है। अशनिका आकार चकके समान है, यह वड़े शब्दके साथ पृथ्वी फाड़ती हुई मनुष्य, गज, अश्व, मृग, पत्थर, गृह, वृत्त और पशुओंके ऊपर गिरती है। तड़-तड़ शब्द करती हुई विद्युत् अचानक प्राणियोंको त्रास उत्पन्न करती हुई कुटिल और विशाल रूपमें जीवों और ईंधनके ढेर पर गिरती है। पतली छोटी पूँछवाली धिष्ण्या जलते हुए अंगारेके समान चालीस हाथ तक दिखलाई देतो है। इसकी लम्बाई दो हाथकी होती है। तारा ताँबा, कमल, ताररूप और शुक्त होती है, इसकी चौड़ाई एक हाथ और खिंचती हुई-सी आकाशमें तिरछी या आधी उठी हुई गमन करती है। प्रतनुपुच्छा विशाला उल्का गिरते-गिरते बढ़ती है, परन्तु इसकी पूँछ छोटी होती जाती है, इसकी दीर्घता पुरुषके समान होती है, इसके अनेक भेद हैं। कभी यह प्रेत, शास्त्र, सर, करभ, नाका, वन्दर, तीच्ण दंतवाले जीव और मुगके समान आकारवाली हो जाती है। कभी गोह, साँप और धूमरूपवाली हो जाती है। कभी यह दो सिरवाली दिखलाई पड़ती है। यह उल्का पापमय मानी गई है।</p>
+<p>कभी ध्वज, मत्स्य, हाथी, पर्वत, कमल, चन्द्रमा, अश्व, तप्तरज और हंसके समान दिखलायी पड़ती है, यह उल्का शुभकारक पुण्यमयी है। श्रीवत्स, वञ्र, शंख और स्वस्तिक रूपमें प्रकाशित होनेवाली उल्का कल्याणकारी और सुभित्तदायक है। अनेक वर्णवाली उल्काएँ आकाशमें निरन्तर भ्रमण करती रहती हैं।</p>
+<p>जिन उल्काओंके सिरका भाग मकरके समान और पूँछ गायके समान हो, वे उल्काएँ अनिष्ट सूचक तथा मनुष्य जातिके लिए भयप्रद होती हैं। चमक या प्रकाशवाली छोटी-छोटी उल्काएँ-जिनका स्वरूप धिष्ण्याके समान है, किसी महत्त्वपूर्ण घटनाकी सूचना देती हैं। तारके समान लम्बी उल्काएँ, जिनका गमन सम्पात बिन्दुसे भूमण्डल तक एक-सा हो रहा है, बीचमें किसी भी प्रकारका विराम नहीं है, वे व्यक्ति जीवनकी गुप्त और महत्त्वपूर्ण बातोंको प्रकट करती हैं। तार या छड़ीरूपमें रहना उसका व्यक्ति और समाजके जीवनकी शृंखछाकी सचक है । सचीरूपमें पड़नेवाली उल्का देश और राष्ट्रके उत्थानकी सचिका है ।</p>
+<p>इधर-उधर उठी हुई और विश्वंखलित उल्काएँ आन्तरिक उपद्रवकी सुचिका हैं। जब देशमें महान अशान्ति उत्पन्न होती है, उस समय इस प्रकारकी छिट-फुट गिरती पड़ती उल्काएँ दिखलायी पड़ती हैं। उल्काओंका पतन प्रायः प्रतिदिन होता है। पर उनसे इष्टानिष्टकी सचना अवसर-विशेषों पर ही मिलती है।</p>
+<p>उल्काओंका फलादेश उनकी बनावट और रूप-रंगपर निर्भर करता है। यदि उल्का फीकी, केवल तारेकी तरह जान पड़ती है तो उसे छोटी उल्का या टूटता तारा कहते हैं। यदि उल्का इतनी बड़ी हुई कि उसका अंश पृथ्वी तक पहुँच जाय तो उसे उसका प्रस्तर कहते हैं और यदि उल्का बड़ी होनेपर भी आकाश ही में फटकर चूर-चूर हो जाय तो उसे साधारणतः अग्निपिण्ड कहते हैं। छोटी उल्काएँ महत्त्वपूर्ण नहीं होती हैं इनके द्वारा किसी खास घटनाकी सचना नहीं मिलती है। ये केवल दर्शक व्यक्तिके जीवनके लिए ही उपयोगी सूचना देती हैं। बडी-बडी उल्काओंका सम्बन्ध राष्ट्र से है, ये राष्ट्र और देशके लिए उपयोगी सूचवाएँ देती हैं। यद्यपि आधनिक विज्ञान उल्का पतनको मात्र प्रकृतिलीला मानता है, किन्तु प्राचीन ज्योतिषियोंने इनका सम्बन्ध वैयक्तिक, सामाजिक और राष्ट्रीय जीवनके उत्थान-पतनके साथ जोडा है। state when all search and the feature the iging burget in annen minte pite imper and all and the state of an and a more than the state and the state and neren freiten ben bei feine bei eine bei bei bei feine bei feine feine feine feine feine feine feine bei bei bei</p>
+<p>1.0 - 1.50 futurent after juille currenter t</p>
+<p>BYII THE DP HATE AN AND IN THE TOPY Posteries and the second rest fitting the second dependence of the second the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of t</p>
+<p>LITTLE PERSON IN THE PERSON AND ADDRESS OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIP</p>
+<p>Subar analysis in projutat and interphotos from the first of the source to the state of the state of the</p>
+<p>AND A REAL PROPERTY AND A REAL PROPERTY.</p>
+<p>The survey of the second second second</p>
+<p>शकाहियासंच्याना भी जेन्द्रमत्तं संघत हिम्म</p>
+<p>पानुमुज्यांम् स्टाइ रुत्त हिएएंकि सह</p>
+<p>ALL P. PERFORT TOOP TOTAL P. P. P. IN to measurement the second second second second second second second second second second second second second s</p>
+<p>I show the second second second second second second second second</p>
+<p>तृतीयो ऽध्यायः</p>
+<p>नचत्रं यस्य यत्पुंसः पूर्णमुल्का प्रताडयेत् ।</p>
+<p>भयं तस्य भवेद् घोरं यतस्तत कम्पते हतम् ॥१॥</p>
+<p>जिस पुरुषके जन्मनज्ञको अथवा नामनज्ञको उल्का शीघ्रतासे ताडित करे उस पुरुषको घोर भय होता है। यदि जन्मनज्ञको कम्पायमान करे तो उसका घात होता है ॥१॥</p>
+<p>अनेकवर्णनचत्रमुल्का हन्युर्यदा समाः ।</p>
+<p>तस्य देशस्य तावन्ति भयान्युग्राणि निर्दिशेत ॥२॥</p>
+<p>जिस वर्ष जिस देशके नज्ञको अनेक वर्णको उल्का आधात करे तो उस देश या मामको उम्र भय होता है ॥२॥</p>
+<p>वेषां वर्णेन संयुक्तं खुर्यादुल्का प्रवर्तते।</p>
+<p>तेभ्यः सञ्जायते तेषां भयं येषां दिशं पतेत् ॥३॥</p>
+<p>सूर्यसे मिलती हुई उल्का जिस वर्णसे युक्त होकर जिस दिशामें गिरे तो उस दिशामें उस वर्णवालेको वह घोर भय करनेवाली होती है ॥३॥</p>
+<p>नीला पतन्ति या उल्काः सस्यं सर्वं विनाशयेत् ।</p>
+<p>त्रिवर्णा त्रीणि घोराणि भयान्युल्का निवेदयेत ॥४॥</p>
+<p>यदि नोलवर्णकी उल्का गिरे तो वह सर्व प्रकारके धान्योंको नाश करती है अर्थात् उनके नाशकी सूचना देती है और यदि तीन वर्णकी उल्का गिरे तो तीन प्रकारके घोर भयोंको प्रकट करती है ॥ शा</p>
+<p>विकीर्यमाणा कपिला विशेषं वामसंस्थिता ।</p>
+<p>खण्डा अमन्त्यों विकृताः सर्वा उल्काः भयावहा ॥॥॥</p>
+<p>बिखरी हुई कपिछवर्णकी विशेषकर वामभागमें गमन करनेवाली, घूमती हुई, खण्डरूप एवं विकृत उल्काएँ दिखाई दें तो ये सब भय होने की सूचना करती हैं ॥४॥</p>
+<p>उल्काऽशनिश्च धिष्ण्यं च प्रपतन्ति यतो मुखाः ।</p>
+<p>तस्यां दिशि विजानीयात् ततो भयमुपस्थितम् ॥६॥</p>
+<p>उल्का, अशनि और धिष्ण्या जिस दिशामें मुखसे गिरे तो उस दिशामें भयकी उपस्थिति अवगत करनी चाहिए ॥६॥</p>
+<p>सिंह-व्याघ-वराहोष्ट-श्वानद्वीपि - खरोपमाः ।</p>
+<p>शूलपडिशसंस्थाना धनुवाण-गदा मयाः ॥७॥</p>
+<p>पाशवज्रासिसदृशाः परश्वर्धेन्दुसंनिभाः ।</p>
+<p>गोंधा-सर्प-शृङ्गालानां सदृशाः शल्यकस्य च ।।=।।</p>
+<p><em>Scan pages 91–94 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p91-1">
+<p>गिरते हैं ॥७॥</p>
+<p>१. शाखविन्यासं मु० । २. विकारो विज्ञेयः मु० A. । ३. स प्रकृतेरन्यथागमः मु० A. । ४. यह रछोक मुद्रित प्रतिमें नहीं है । ५. यथावस्थं ब० । ६. तन्निवोधत, मु० । ७. ते पतन्ति मु० । १. तारातारा मु॰ । २. तु मु॰ । ३. च्रित्रचारिणी मु॰ । ४. रक्ता पीतास्तु मध्यास्तु श्वेताः स्निग्धास्तु पूजिताः मु० । ५. पापफलं मु० ।&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. प्रथमोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. तृतीयोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

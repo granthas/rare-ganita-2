@@ -1,0 +1,722 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter.html">
+<link rel="prev" href="title-pages-and-contents.html">
+<link rel="next" href="chapter-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>भद्रबाहुसंहिता - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">भद्रबाहुसंहिता<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">भद्रबाहुसंहिता<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>possing filtering and a sile said</p>
+<p>OF TANENAL TRADE THE PROPERTY OF THE PARTY OF THE and the second second</p>
+<p>17-5105</p>
+<p>-सम्पादक- RESIDE STREETS INS नेमिचन्द्र शास्त्री, ज्योतिपाचार्य, साहित्यरत, एम० ए० [ संस्कृत-हिन्दी ]</p>
+<p>प्राध्यापक : संस्कृत-प्राकृत विभाग, हरप्रसाद दास जैन कालेज, आरा भार ती य ज्ञान पीठ, का शी</p>
+<p>माघ, बीर नि० २४८५ प्रथम आवृत्ति</p>
+<p>वि० सं० २०१५ 1900 प्रति</p>
+<p>फरवरी १६५६</p>
+<p>MUNSHI RAM MANOHAR LAL</p>
+<p>Oriental &amp; Foreign Food-Sellers</p>
+<p>P.B. 1165; Nai Sarak. DELH1-6 स्व॰ पुण्यश्लोका माता मूर्तिदेवीकी पवित्र स्मृतिमें तत्सुपुत्र साहू शान्तिप्रसादजी द्वारा</p>
+<p>संस्थापित</p>
+<p>भारतीय ज्ञानपीठ मूर्तिदेवी जैन-ग्रन्थमाला</p>
+<p>स्कृत ग्रन्थाङ्क २५ इस ग्रम्थमालामें प्राकृत, संस्कृत, अपश्रंश, हिन्दी, कन्नड, तामिल आदि प्राचीन भाषाओंमें उपलब्ध</p>
+<p>आगमिक, दार्शनिक, पौराणिक, साहित्यिक और ऐतिहासिक आदि विविध-विषयक जैन</p>
+<p>साहित्यका अनुसन्धानपूर्ण सम्पादन और उसका मूल और यथासम्भव</p>
+<p>अनुवाद आदिके साथ प्रकाशन होगा । जैन भण्डारोंकी सूचियाँ,</p>
+<p>शिलालेख-संग्रह, विशिष्ट विद्वानोंके अध्ययन-ग्रन्थ और</p>
+<p>लोकहितकारी जैन-साहित्य प्रन्थ भी इसी</p>
+<p>ग्रन्थमालामें प्रकाशित होंगे।</p>
+<p>ग्रन्थमाला सम्पादक</p>
+<p>प्रकाशक डॉ. हीरालाल जैन,</p>
+<p>अयोध्याप्रसाद गोयलीय</p>
+<p>एम॰ ए॰, डी॰ लिट्॰</p>
+<p>मन्त्री, भारतीय ज्ञानपीठ डॉ. आदिनाथ नेमिनाथ उपाध्ये.</p>
+<p>दुर्गाकुण्ड रोड, वाराणसी</p>
+<p>एम॰ ए॰, डी॰ लिट॰</p>
+<p>मुद्रकः -- बाबूठाल जैन फागुल्ल, सन्मति मुद्रणालय, दुर्गाकुण्ड रोड, वाराणसी स्थापनाब्द</p>
+<p>विक्रम सं० २०००</p>
+<p>AP सर्वाधिकार सुरद्तित फाल्गुन क CENTRAL</p>
+<p>न फरवरी सन् ११४४ tit fro 2800 LIBRARY. A</p>
+<p>Acc. No.</p>
+<p>Date....</p>
+<p>Call No. ...... · Well स्वर्गीय मूर्तिदेवी, मातेश्वरी साहू शान्तिप्रसाद जैन</p>
+<p>5 3 4 1 And the property of</p>
+<p>SANSKRIT GRANTHA, No. 25</p>
+<p>SAMU SHAMU PERASAD SAM BHADRABAHU SAMHITA</p>
+<p>EHRI MURTI DEVI</p>
+<p>WITH</p>
+<p>WHARATIYA UNAWAPITHA MURTI DEVI</p>
+<p>HINDI TRANSLATION</p>
+<p>28425 a standarda a standarda a standarda</p>
+<p>TETHING THE AND THE CHINE OF</p>
+<p>TO TANK TO LEDG IN THE DESCRIPTION OF THE ORIGINAL TO A</p>
+<p>AVALLATING THE DESTRICT OF STREET, OF STREET, AND STREET, A STREET, A STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET, STREET,</p>
+<p>EDITOR</p>
+<p>Ivotishacharya, Sahity Ratn</p>
+<p>NEMICHANDRA SHASTRY, M. A. (Sanskrit &amp; Hindi) Prof. SANSKRIT AND PRAKRIT SECTION,</p>
+<p>HARPRASAD DAS JAIN COLLEGE ARRA Sa5J Bha/Nem</p>
+<p>Published by</p>
+<p>- William Le BHĀRATĪYA JNĀNAPĪTHA KĀSHĪ</p>
+<p>MAGHA VIRA SAMVAT 2485 First Edition ?</p>
+<p>Price v. s. 2015 1100 Copies</p>
+<p>FEBRUARY 1959</p>
+<p>ID of ANTHARD TIRNENAG</p>
+<p>FOUNDED BY BEFORE AND AND AND AND AND AND AND AND AND AND</p>
+<p>SAHU SHANTI PRASAD JAIN</p>
+<p>IN MEMORY OF HIS LATE BENEVOLENT MOTHER</p>
+<p>SHRI MURTI DEVI</p>
+<p>BHARATIYA JNANAPITHA MURTI DEVI</p>
+<p>JAIN GRANTHAMALA</p>
+<p>ૡૡૢ૾ૡૡૢ૾ૡૡૢ૾ૡૡૢ૾ૡૡૢ૾ૡૡૢ૾ૡૡૢ૾ૡૡૢ૾ૡૡૢ૾ૡૡૢ</p>
+<p>SANSKRIT GRANTHA No. 25 IN THIS GRANTHAMALA CRITICALLY EDITED JAIN AGAMIC PHILOSOPHICAL,</p>
+<p>PAURANIC, LITERARY, HISTORICAL AND OTHER ORIGINAL TEXTS</p>
+<p>AVAILABLE IN PRAKRIT, SANSKRIT, APABHRANSHA, HINDI,</p>
+<p>KANNADA, TAMIL ETC., WILL BE PUBLISHED IN</p>
+<p>THEIR RESPECTIVE LANGUAGES WITH THEIR</p>
+<p>TRANSLATIONS IN MODERN LANGUAGES</p>
+<p>( Ibnill &amp; Huband ) A IM AND TRAME A MUMAPONIA ( Sanshell &amp; Hindi CATALOGUES OF JAIN BHANDARAS, INSCRIPTIONS, STUDIES OF COMPETENT</p>
+<p>SCHOLARS &amp; POPULAR JAIN LITERATURE WILL ALSO BE PUBLISHED</p>
+<p>Publisher</p>
+<p>General Editors</p>
+<p>Ayodhya Prasad Goyaliya Dr. Hiralal Jain, M. A., D. Litt.</p>
+<p>Secy., Bharatiya JnanapithaDurgakund Road, Varanasi Dr. A. N. Upadhye, M. A., D. Litt.</p>
+<p>Founded on</p>
+<p>Vikrama Samvat 2000</p>
+<p>All Rights Reserved Phalguna krishna 9.</p>
+<p>18 Febr. 1944. Vira Sam. 2470</p>
+<p>LEN MEDLY</p>
+<p>LIBRARY,</p>
+<p>Aec. No ....</p>
+<p>Date ..</p>
+<p>All No. 29 Read from minute Rea mander hal, belle on why be a Re. 8-00 जिनके स्नेह-सरिता-सीकर प्रत्येक सम्पर्कीको शीतलता, शान्ति और उल्लास प्रदान</p>
+<p>करनेके लिए पूर्ण सचम हैं; उन</p>
+<p>वीणा - पाणिके वरद पुत्र</p>
+<p>प्रो० श्री राममोहनदासजीके</p>
+<p>करकमलोंमें यह प्रयास</p>
+<p>सादर समर्पित</p>
+<p>Sector Salars</p>
+<p>MARKE BULFASSI PRODUCTION &amp;</p>
+<p>In contrast, which is the second state of the</p>
+<p>SHIR DUTING LINEVE</p>
+<p>No. Contraction</p>
+<p>THEREATTYN, UNDMANDING MURIE SNAL</p>
+<p>SAIN CREANING AN ALL.</p>
+<p>विसके स्तेर समित सामर अनेक समयकोंकोजीवल्या, जालिन बोर दल्लास गरामकायक तिए पूर्ण सचय है, इन</p>
+<p>नीथा - साविके जन्द पुत् and the second</p>
+<p>मित्र की रामधीतनंदानावां है wernight an man</p>
+<p>TANK HERE HERE</p>
+<p>TANYOR INTERNET and the second second second Chief They have the start of the the second second second second second second second second second second second second second second second s and a supervised the second second second</p>
+<p>Spinster Berner and had been super surface. The late Mary Cold States Section and the section of the the local second de la secolaria</p>
+<p>The second reading the second second second second second second second second second second second second second second second second second second second second second second second second second second second second sec</p>
+<p>The support of the second second second second second second second second second second second second second s</p>
+<p>सन्य ज्यात्</p>
+<p>AMART OF OF THE STATE OF THE STATE</p>
+<p>्रि ताम हारि स्वार्थ के स्वर्ण क्या है भारे हैं। feire as the light a wine Non a standing and the stron and an and</p>
+<p>THE PARTY PARTY SHE IN SHE ז זוי ווא יואריטא, לדים מארים אוין</p>
+<p>VIE ROY . 44 1844 1</p>
+<p>गुरुव प्रतिवर्ष प्रतीय केंग्रेज के गुरु</p>
+<p>EPO AP THE</p>
+<p>ग्रन्थ लागत १४३२ ०० कागज २२--- २६, २= पौंड</p>
+<p>२० ०० ब्लाक डिजाइन ६६ रीम २ दिस्ता म शीट</p>
+<p>कवर छपाई</p>
+<p>80 00</p>
+<p>१४४ ०० अन्थ सम्पादन १४६८ ०० छपाई ६१ फार्म</p>
+<p>४०० ०० मेंट आलोचना आदि ४० प्रति 9900 00 जिल्द् बँधाई</p>
+<p>७४ ०० पोस्टेज प्रन्थ भेजने का कवर कागज</p>
+<p>३१४२ ०० कमोशन, विकी व्यवस्था आदि</p>
+<p>मम०२ ०० कुछ जोड़ ११०० प्रतियाँ छुपीं, छागत मूल्य ८) रुपये</p>
+<p>मूल्य =) रुपये</p>
+<p>The serve of In CALLS, THE STATE OF THE STATE</p>
+<p>प्राथमिक</p>
+<p>मनुष्यमें जो सोचने-समझनेकी योग्यता है उसके फलस्वरूप उसे अपने विषयकी चिन्ताने अनादिकालसे सताया है। वर्तमानकी चिन्ताओंके अतिरिक्त उसे इस बातकी भी बड़ी जिज्ञासा रही है कि भविष्यमें उसका क्या होनेवाला है? कलकी बात आज जान लेनेके लिए वह इतना आतुर हआ है कि उसने नाना प्रकारके आधारोंसे भविष्यका अनुसान करनेका प्रयत्न किया है। मनुष्यके रूप रंग, शरीर व अंग-प्रत्यंगकी गठन आदि परसे तो उसके भविष्यका अनुमान करना स्वाभाविक ही है। किन्तु उसकी बाहरी परिस्थितियों, यहाँ तक कि तारों और नचत्रोंकी स्थिति परसे एक एक प्राणीके भविष्यका अनुमान लगाना भी बहुत प्राचीनकालसे प्रचलित पाया जाता है । फलित ज्योतियमें लोगोंका विश्वास सभी देशोंमें रहा है । इसी कारण इस विषयका साहित्य बहत विपुल पाया जाता है । ज्योतिष शास्त्रके ज्ञानके आधारसे अपनी जीविका अर्जन करनेवाले लोगोंकी कभी किसी देशमें कमी नहीं हुई ।</p>
+<p>भारतवर्षका ज्योतिप शास्त्र भी बहत प्राचीन है । संस्कृत और प्राकृतमें इस विषयके अनेक प्रन्थ पाये जाते हैं । उयोतिप शास्त्रके मुख्य भेद हैं गणित और फलित । गणित ज्योतिष विज्ञानात्मक है जिसके द्वारा प्रडोंकी गति और स्थितिका ज्ञान प्राप्तकर काल-गणनामें उसका उपयोग किया जाता है। प्रडोंकी स्थिति व गति परसे जो शुभ अशुभ फलका निरूपण किया जाता है उसे फलित ज्योतिष कहते हैं । इसका आधार लोक-श्रदाके सिवाय और कुछ प्रतीत नहीं होता । तथापि उसकी लोकप्रियतामें कोई सन्देह नहीं । यति, मुनि, साधु-सन्त व विद्वानोंसे बहुधा लोग आशा करते हैं कि वे उनके व उनके वालवच्चोंके भावी जीवन व सुख-दुःखकी बात बतला दें । किन्तु यह तो स्पष्ट ही है कि ये भविष्यवाणियाँ सदैव सत्य नहीं निकलतीं। यों 'हाँ' और 'ना' के बीच प्रत्येक पद्चकी पचास प्रतिशत सम्भावना अवश्यम्भावी है। इस प्रसंगमें यनानके इतिहासकी एक बात याद आती है। उस देशमें 'डेल्फ़ी' नामक देवताके मन्दिरके पुजारीका काम था कि वह लोगोंको बतलावे कि वे अमुक कार्यमें सफल होंगे या नहीं। एक वैज्ञानिक ने उसकी भविष्यवाणीकी प्रामाणिकतामें सन्देह प्रकट किया। भविष्यवक्ताने उनका ध्यान मन्दिरकी उस विपुछ धनराशिकी ओर आकपिंत किया जो वहाँकी सफल भविष्यवाणीके पुरस्कारों द्वारा संचित हुई थी। "यदि समूद-यात्राको जानेवाले व्यापारियोंको बतलाया गया शुभमुहत्तं सच न निकला, तो वे क्यों यह सब भेंट वहाँ छौटकर अर्पित करते ।" भविष्यवक्ताके इस प्रश्नके उत्तरमें वैज्ञानिकने कहा-"यह एक पत्तका इतिहास तो आपका ठीक है। किन्तु क्या आपके पास उन ब्यापारियोंका भी कोई लेखा-जोखा है, जो आपके बतलाये शुभमुहत्तमें यात्राको निकले, किन्तु फिर लौटकर घर न आ सके ?"</p>
+<p>फलित ज्योतिपके मर्मस्थल पर यह बजाधात सहस्रों वर्ष पूर्व हो चुका है । हिन्द, बौद व जैन- शाखोंमें भी साधुओंको ज्योतिष फल कहनेका निषेध किया गया है, जो उसकी सन्देहात्मकताका ही परि- चायक है। तथापि यह कला आज भी जीवित है और कुछ वगोंमें लोकप्रिय भी है।</p>
+<p>फलित ज्योतिषका एक अंग है- 'अष्टांगनिमित्त' । इसमें शरीरके तिल, मसा आदि व्यंजनों, हाथ- पैर आदि अंगों, ध्वनियों व स्वरों, भूमिके रंग रूप, वख-शखादिके छिद्रों, ग्रह नचत्रोंके उदय-अस्त, शंख. चक्र, कलग्र आदि लच्नणों, तथा स्वप्नमें देखी गई वस्तुओं व घटनाओंका विचार कर शुभाशुभरूप भविष्य फल कहा जाता है। एक जैनश्रतिके अनुसार इस निमित्त शास्त्रके महानू ज्ञाता भद्रवाह थे। कोई इन्हें अतकेवली भद्रवाह ही मानता है जिन्होंने इसी ज्ञानके बलसे उत्तर भारतमें आनेवाले द्वादशवर्षीय दुर्भिचकी बात जानकर अपने संघ सहित दचिणकी ओर गमन किया था। कोई इन्हें प्रसिद्ध ज्योतिपाचार्य वराइमिडिरका समकालीन व उनका आता ही कहते हैं । प्रस्तुत भद्रवाह-संहिताका विषय निमित्तशाखका</p>
+<p>भद्रवाहसंहिता प्रतिपादन करना है । यह ग्रन्थ पहले भी छप चुका है, तथा इसके कर्तृत्वके सम्बन्धमें बहुत कुछ विचार भी किया जा चुका है। पं० जुगलकिशोरजी मुख्तारके मतानुसार यह प्रन्थ भद्रवाह अतकेवलीकी रचना न होकर कुछ "इधर उधरके प्रकरणोंका बेहंगा संग्रह" है और उसका रचनाकाल वि० सं० १६५७के पश्चात् का है। किन्तु मुनि जिनविजयजी को इस ग्रन्थकी एक प्रति वि॰ स॰ १४८० के आसपासकी मिली थी, जिसके आधारसे उन्होंने इस प्रन्थको वि॰ सं॰ की ११ वीं, १२ वीं शताब्दीसे भी प्राचीन अनुमान किया है। प्रस्तत संस्करणके सम्पादकका मत है कि इस रचनाका संकलन वि० की आठवीं, नौवीं शताब्दीमें हआ होगा ।</p>
+<p>पं॰ नेमिचन्द्र शाखीने अपने इस प्रस्तुत संस्करणमें पूर्व मुद्रित प्रन्थके अतिरिक्त 'जैन सिद्धान्त भवन आरा' की दो प्राचीन हस्तलिखित प्रतियोंका भी उपयोग किया है। उन्होंने मूलके संस्कृत पद्योंका परा अनुवाद भी किया है व प्रत्येक अध्यायके अन्तमें 'घृहत्संहिता' आदि कोई वीस वाईस अन्य प्रन्थोंके आधारसे विषय विवेचन भी किया है । उन्होंने अपनी ५८ प्रष्टोंकी प्रस्तावनामें विषय व ग्रन्थकी रचना आदि विषयोंपर भी महत्त्वपूर्ण प्रकाश डाला है। इस सफल प्रयासके लिए इम विद्वानू सम्पादकका अभिनम्दन करते हैं और उसके उत्तम रीतिसे प्रकाशनके लिए 'भारतीय ज्ञानपीठ' के संचालकोंको बधाई देते हैं। survey is alle alle alles a she willey frameway ? জননা । গু ফলা দান সালস্য নামর বিদেশে সার সালনা নাম হলাচের হিতি তাও জীন अस्त भी रेक्ट लगीवेट मनोव के जिल्हा के लिए के लगा के लगा के लगा के लगा के लगा के लगा के लगा के उपाध्ये ार्थिक प्रवेश केल माम्यावितक संग्रह केला । त्यांक दिय महत्व केल प्रति के प्रति के प्रति के प्रति मार्थित सम्पादक anterente fins a fire à al 5 fire total prin trate filie per s pregner. יידר בואר עייר איר אור אייר ו ואי אייר אור אייר אור אייר אור אייר אור אייר אור אייר אור אייר אור אייר איי t ft formererten verstenen mennen in ber beite eine fehre beite beiten beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite beite b formitten bereich winter finn ber und fin fin ber beiten bereiche annen finning ber millen bie feine mille unter ficht wurde fie feine geben bie eine abil er nicht eine befeine enter africation material erferete for e africation aver afteret en t in for melle tree frinter filmenerfit von taller in tast platen une ferfieren ven per pie fier fe fu gemail je pro vertierer enje terterfeiten filgiten einerergene fietsour an and the first from form of fining a first here in the second second in the second in the for all weathing a fair the second second and from the second of the second of the second of the second of ten ber ber ber ber ber ber ber ber ber ber erten aber bei erten en ange bertenen wereit af mit ift men fe te feren eine beiten mittetite is remembered fores for al terr take fill takes as all a state of the</p>
+<p>1.5 fin pulate lifte and the fightlie is the top on flow of some the state and the set of the state of the state when a state state and the set the state and be and shirt a will spirit to any second for any second first, no would set and the main presenting and start a stranger of angel and the start of the start of the start of the start of the start nie ben i feinigen inne mitte ferner meller un proger i fund an i fe tete eine ein illinover service warm service and the first states a terms in marke thesing presenting with the pit and the pit of a start of the section of the section of the section of the section of the section of the section of the section of the section of the section of the section of the section of the sec ungenantel must considerate anna a f far in mile cons a different constitution</p>
+<p>D. Termer</p>
+<p>1974</p>
+<p>प्रस्तावना</p>
+<p>अत्यन्त प्राचीन कालसे ही आकाशमण्डल मानवके लिए कौतूहलका विषय बना हुआ है। सुर्य और चन्द्रमासे परिचित हो जानेके पश्चात् ताराओंके सम्बन्धमें मानवको जिज्ञासा उत्पन्न हुई और उसने प्रह एवं उपप्रहोंके वास्तविक स्वरूपको अवगत किया । जैन परम्परा बतलाती है कि आजसे लाखों वर्ष पूर्वं कर्मभूमिके प्रारम्भमें प्रथम कुलकर प्रतिश्रतिके समयमें, जब मनुष्योंको सर्वं प्रथम सूर्य और चन्द्रमा दिखलायी पड़े तो वे इनसे सशंकित हुए और अपनी उत्कण्ठा शान्त करनेके लिए उक्त प्रतिश्चति नामक कुलकर मनुके पास गये । उक्त मनुने ही सौर जगत् सम्वन्धी सारी जानकारी बतलायी और ये ही सौर- जगत्की ज्ञातव्य वातें ज्योतिप शाखके नामसे प्रसिद्ध हुई । आगमिक परम्परा अनवच्छिन्न. रूपसे अनादि होने पर भी इस युगमें ज्योषितशास्त्रकी नींवका इतिहास यहींसे आरम्भ होता है। मूलभूत सौर जगतके सिद्धान्तोंके आधार पर गणित और फलित उपोतिषका विकास प्रतिश्रुति मनुके सहस्रों वर्षके बाद हुआ तथा ग्रह-नचत्रोंकी स्थितिके आधार पर भावी फलाफलोंका निरूपण भी उसी समयसे होने लगा । कतिपय भारतीय पुरातस्वविदोंकी यह मान्यता है कि गणित उयोतिपकी अपेचा फलित उयोतिपका विकास पहले हुआ है; क्योंकि आदि मानवको अपने कायोंकी सफलताके लिए समय शुद्धिकी आवश्यकता होती थी। इसका सबसे बड़ा प्रभाव यही है कि ऋक्, यजुप और साम उयोतिपमें नचत्र और तिथि-शुद्धिका ही निरूपण मिलता है। प्रह-गणितकी चर्चा सर्व प्रथम स्पर्यसिद्धान्त और पञ्चसिद्धान्तिकामें सिलती है। वेदाङ ज्योतिप प्रमुख रूपसे समय-शुद्धिका ही विधान करता है।</p>
+<p>ज्योतिषके तीन भेद हैं---सिद्धान्त, संहिता और होरा। सिद्धान्तके भी तीन भेद किये गये हैं--- सिदान्त, तन्त्र और करण । जिन अन्थोंमें सुष्टयादिसे इष्ट दिन पर्यन्त अहर्गण बनाकर ग्रहगणितकी प्रक्रिया निरूपित की गयी है, वे तन्त्र अन्थ और जिनमें कल्पित इप्ट वर्षका युग मानकर उस युगके भीतर ही किसी अभीष्ट दिनका अहर्गण लाकर ग्रहानयनको प्रक्रिया निरूपित की जाय, उन्हें करण ग्रन्थ कहते हैं।</p>
+<p>संहिता प्रन्योंमें भूशोधन, दिक्शोधन, शल्योद्धार, मेलापक, आयासानयन, गृहोपकरण, इष्टिका- द्वार, गेहारम्भ, गृहप्रवेश, जलाशयनिर्माण, मांगलिक कार्योंके मुहूर्च, उल्कापात, वृष्टि, प्रहोंके उदयास्तका फल, प्रहचारका फल, शकुन-विचार, कृषि सम्बन्धी विभिन्न समस्याएँ, निमित्त पूर्व प्रहण फल आदि बातोंका विचार किया जाता है।</p>
+<p>होराका दूसरा नाम जातक भी है। इसकी उत्पत्ति अहोरात्र शब्दसे है। आदि शब्द 'अ' और अन्तिम शब्द 'त्र' का लोप कर देनेसे होरा शब्द वनता है । जन्मकालीन प्रहोंकी स्थितिके अनुसार व्यक्तिके छिए फलाफलका निरूपण किया जाता है। इसमें जातककी उत्पत्तिके समयके नचत्र, तिथि, योग, करण आदिका फल विस्तारके, साथ बताया गया है । प्रह एवं राशियोंके वर्ण, स्वभाव, गुण, आकार, प्रकार आदि वातोंका प्रतिपादन बड़ी सफलता-पूर्वक किया गया है। जन्मकुण्डलीका फलादेश कहना तो इस शाखका मुख्य उद्देश्य दै तथा इस शाखमें यह भी बताया गया है कि आकाशस्थ राशि और प्रडॉके विम्वॉमें स्वाभाविक शुभ और अशुभपना विद्यमान है, किन्तु उनमें परस्पर साहचर्यादि तात्कालिक सम्बन्धसे फल विशेष शुभाशुभ रूपमें परिणत हो जाता है, जिसका प्रभाव पृथ्वी स्थित प्राणियों पर भी पूर्ण रूपसे पडता है। इस शाखमें देह, दब्य, पराक्रम, सुख, सुत, शत्रु, कलत्र, सत्यु, भाग्य, राज्यपद, लाभ और व्यय इन बारह भावोंका वर्णन रहता है । जन्म-नचत्र और जन्म-लग्न परसे फलादेशका वर्णन होराशास्त्रमें पाया जाता है।</p>
+<p>संहिता ग्रन्थोंका विकास</p>
+<p>संहिताग्रन्थोंका विकास जीवनके व्यावहारिक क्षेत्रमें ज्योतिपविषयक तत्वोंको स्थान प्रदान करने के लिए ही हुआ है। कृषिकी उन्नति एवं प्रगति ही संहिताप्रन्थोंका प्रधान प्रतिपाद्य विषय है। वेदोंमें भी फलित ज्योतिपके अनेक सिद्धान्त आये हैं। कृषिके सम्बन्धमें नाना प्रकारकी जानकारी और विभिन्न प्रकारके निमित्तोंका वर्णन अथवे वेदमें आया है। जय-पराजय विषयक निमित्त तथा विभिन्न प्रकारके शकन भी इस प्रन्थमें वर्णित हैं। ऋग्वेदके ऋतु, अयन, वर्ष, दिन, संवर्त्सर आदि भी संहिताओंके मूछ- भूत सिद्धान्तोंमें परिगणित हैं। संस्कृत साहित्यके उत्पत्तिकालीन साहित्यमें भी संहिताओंके तत्त्व उपलब्ध होते हैं। यद्यपि यह सत्य है कि वराहमिहिरके प्रवैवर्ती संहिता प्रन्थोंका अभाव है, पर इनके द्वारा उहिसित मय, शक्ति, जावशर्मा, मणित्थ, विष्णुगुप्त, देवस्वामी, सिद्धसेन और सत्याचार्य जैसे अनेक उयोतिविंदोंके प्रन्थ वर्तमान थे, यह सहजमें जाना जा सकता है। संहिताप्रन्थोंमें निमित्त, वास्तुशाख, मुहत्तेशास्त्र, अरिष्ट एवं शकुन आदिका वर्णन रहता है। जोवनोपयोगी प्रायः सभी व्यावहारिक विषय संहिताके अन्तर्गत आ जाते हैं।</p>
+<p>ब्यापक रूपसे संहिता शाख के बीजसूत्र अधर्ववेदके अतिरिक्त आश्वलायन गृह्यसूत्र, पारस्कर गृहा- सूत्र, हिरण्यकेशांसूत्र, आपस्तम्व गृह्यसूत्र, सांख्यायन गृह्यसूत्र, पाणिनीय व्याकरण, मनुस्मृति, याज्ञवल्त्य- स्मृति, महाभारत, कौटिल्य अर्थशास्त्र, स्वप्नवासवदत्त नाटक एवं हर्यंचरित प्रसृति प्रन्थोंमें विद्यमान है । आरवळायन गृबस्त्रमं-- “श्रावण्यां पौर्णमास्यां श्रावणकर्माणि” ‘सीमन्तोन्नयनं यदा पृष्यनक्षत्रेण चन्द्रमा युक्तः स्यात्”। इन वाक्योंमें मुहूर्चके साथ विभिन्न संस्कारोंकी समय शुद्धि एवं विविध विधानों / का विवेचन किया गया है। इस ग्रन्थमें ३,७-८ में जंगली कवूतरोंका घरमें घोंसला बनाना अशुभ कहा गया है। यह शक्तन प्रक्रिया संहिता प्रन्योंका प्राण है। पारस्कर गृह्यसूत्रमें--"जिपु त्रिपु उत्तरा- दिषु स्वातौ सुगशिरसि रोहिण्यां ।” इत्यादि सुत्रमें उत्तराफाल्गुनी, इस्त, चित्रा, उत्तराषाड़ा, अवण, धनिष्ठा, उत्तराभाद्रपद, रेवती और अश्विनी नचत्रको विवाह नचत्र कहा है। इतना ही नहीं इस सुन- प्रस्थमें आकाशका वर्ण एवं कई ताराओंकी विभिन्न आकृतियां और उनके फल भी लिखे गये हैं। यह प्रकार संहिता विषयसे अति सम्बद्ध है। सांख्यायन गृह्यसूत्र (४-१०) के अनुसार मधुमक्खीका घरमें छत्ता लगाना तथा कीओंका आधी रातमें बोलना अशुभ कहा है। बौधायन सूत्रमें--"मीन मेषयोर्मेषवृषभयोर्वसन्तः” इस प्रकारका उल्लेख मिलता है । सूर्य संक्रान्तिके आधारपर ऋतुओंकी कल्प- नाएँ हो चुकी थीं तथा कृषिके ऊपर इन ऋतुओंका कैसा प्रभाव पड़ता है इसका भी विचार आरम्भ हो गया था।</p>
+<p>निरुक्तमें दिन, रात, शुक्छपन्न, कृष्णपत्त, उत्तरायण, दन्तिणायन आदिकी ब्युत्पत्तिमात्र शाब्दिक ही नहीं है, बहिक परिभाषात्मक है। ये परिभाषाएँ ही आगे संहिता प्रन्थोंमें स्पष्ट हुई है। पाणिनिने अपनी अष्टाध्यायांमें संवरतर, हायन, चैत्रादिमास, दिवस विभागात्मक सुहूर्त्त शब्द, पुष्य, अवग, विशाखा आदिकी ब्युरपत्तियाँ दी हैं । 'वाताय कपिछा विद्युत्' उदाहरण द्वारा निमित्तशास्त्रके प्रधान विषय 'विद्युत् निमित्त' पर प्रकाश डाला है तथा कपिला विद्युत्को वायु चलनेका सूचक कहा है। पाणिनिने 'विभाषा ग्रहः'-- ३। ९। ९४३ में ग्रह शब्दका भी उल्लेख किया है । उत्तरकालीन पाणिनि तन्त्रके विवेचकों ने उक्त सुत्रके प्रहशब्दको नवप्रहका चोतक अनुमान किया है। अष्टाध्यायीमें पतिध्नी रेखाका भी जिक आया है, अतः इस ग्रन्थमें संहिता शाखके अनेक बीजसुत्र विद्यमान हैं।</p>
+<p>मनुस्मृतिमें सिद्धान्त प्रन्थोंके समान युग और कल्पमानका वर्णन मिलता है। तीसरे अध्यायके दव श्लोकमें आया है कि कपिल भूरेवर्णवाली, अधिक या कम अंगोंवाली, अधिक रोमवाली या सर्वधा निल्लोंम कम्याके साथ विवाह नहीं करना चाहिए । इस कथनसे लचण और व्यंजन दोनों ही निमित्तोंका</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0006.jpg" alt="Page 6 of the scan: a picture, a plate or a page with little text." loading="lazy" width="716" height="1130">
+<figcaption><strong>Scan page 6.</strong> Page 6 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0007.jpg" alt="Page 7 of the scan: a picture, a plate or a page with little text." loading="lazy" width="724" height="1128">
+<figcaption><strong>Scan page 7.</strong> Page 7 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 4–17 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="title-pages-and-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Title Pages and Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Title Pages and Contents
+</div>
+</div>
+</a>
+<a href="chapter-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: प्रस्तावना">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+प्रस्तावना
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

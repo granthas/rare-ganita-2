@@ -1,0 +1,998 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-337833-text/chapter-9.html">
+<link rel="prev" href="chapter-8.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. চতুর্থ অধ্যায়। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jyotish Pravakar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+জ্যোতিষ-প্রভাকর।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+উৎসগপত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+মকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+িদ্বিতীয় সংস্করণের বিজ্ঞাপন।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+স্থাচপত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রথমোহধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. তৃতীয় অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-9.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 চতুর্থ অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. পঞ্চম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ষষ্ঠ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সপ্তম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. অষ্টম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. নবম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. দশ্য অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. একাদশ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. দ্বাদশ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ত্রযোদশ অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 চতুর্থ অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: চতুর্থ অধ্যায়।<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 চতুর্থ অধ্যায়।<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>চতুর্থ অধ্যায়।</p>
+<p>প্রথম পরিচ্ছেদ।</p>
+<p>ষড়্বর্গ-প্রকরণ।</p>
+<p>ক্ষেত্ৰং হোৱাথ দ্ৰেকাণো নবাংশো দ্বাদশাংশকঃ ম</p>
+<p>विः भार भकम यु वर्गाखानि आखा कनअना ॥)</p>
+<p>ক্ষেত্র, হোরা, দ্রেক্কাণ, নবাংশ, দ্বাদশাংশ ও ত্রিংশাংশ. প্রত্যেক রাশির এই ছয় প্রকার বিভাগের নাম ষড়বর্গ। ষড়বর্গের ভিন্ন ভিন্ন বিভাগে ভিন্ন তির গ্রহ অবস্থিতি করিয়া ভিন্ন ভিন্ন ফল প্রদান করেন ॥১</p>
+<p>গ্রহাণাং ক্ষেত্র-কথনম্।</p>
+<p>কুজ-শুক্র-বুধেন্দর্ক-সৌম-শুক্রাবনীভূবাম্।</p>
+<p>জীবার্কি-ভান্যজেজ্যানাং ক্ষেত্রাণি স্থ্যরজাদয়ঃ ॥২</p>
+<p>ক্ষেত্র অর্থে রাশি বা গ্রহগণের স্ব স্থান বা গৃহ বুঝায়। মেষ ও রশ্চিক মঙ্গলের, বৃষ ও তুলা শুক্রের, মিথুন ও কন্তা বুধের, কর্কট চন্দ্রের, সিংহ রবির, ধহ ও মীন বৃহস্পতির এবং মকর ও কুন্ত শনির ক্ষেত্র ॥২</p>
+<p>ক্ষেত্রাধিপ চক্র।</p>
+<p>সিংহ কন্সা তুলা বিছা ধন্নমকর</p>
+<p>মেষ বুষ মিথুন কর্কট</p>
+<p>মীন</p>
+<p>কন্থ ক্ষাগ্ৰ</p>
+<p>হোরাধিপ-কথনম্।</p>
+<p>বিষমক্ষে যু হোরাঃ স্থাঃ প্রথমাশ্চওরোচিষঃ।</p>
+<p>দ্বিতীয়াঃ শশিনো যুগ্যেব্যত্যয়াদগণয়েৎ সদা ॥৩</p>
+<p>গোৱা শব্দে রাশির অর্দ্ধেক অংশকে বুঝায়। হোরা বিভাগকালে রাশি সকল চুই শ্রেণীতে বিভক্ত হয়; সম ও বিষম। বিষম রাশির প্রথম হোরা অর্থাৎ প্রথম অদ্ধাংশ স্থ্যের এবং দ্বিতীয় হোরা অর্থাৎ দ্বিতীয় অর্দ্ধাংশ চন্দ্রের এবং সম রাশির ঠিক উহার বিপরীত অর্থাৎ প্রথম হোরা চন্দ্রের এবং দ্বিতীয় হোৱা সূর্য্যের। এইরপে সমস্ত রাশির হোরাধিপতি নির্ণয় হইয়া থাকে। প্রত্যেক রাশি ৩০ অংশে বিভক্ত, ১ হইতে ১৫ অংশ পর্যান্ত প্রথম হোৱা, ১৬ হইতে ৩০ অংশ পৰ্য্যস্ত দ্বিতীয় হোৱা ॥ ৩</p>
+<p>হোরাধিপ-চক্র।</p>
+<p>মেষ বুষ মিপুন কৰ্কট সিংহ কন্সা ভুলা বিছা</p>
+<p>ধন্থ মকর</p>
+<p>কুন্ত মীন ১ম হোৱাধিপ ২য় হোরাধিপ</p>
+<p>দ্রেক্কাণাধিপ-কথনম্।</p>
+<p>স্ব-পঞ্চনবমানাং যে রাশিনামধিপা গ্রহা:।</p>
+<p>তে দ্রেকাণাধিপা রাশোঁ দ্রেকাণান্ত্রয় এব হি॥৪</p>
+<p>একটা রাশিকে তিন ভাগে বিভক্ত করিলে তাহার এক এক ভাগকে দ্রেকাণ বলে। যে রাশি যে গ্রহের ক্ষেত্র সেই গ্রহ সেই রাশির প্রথম দ্রেকাণের অধিপতি এবং সেই রাশি হইতে যথাক্রমে পঞ্চম ও নবম রাশির অধিপতি গ্রহ যথাক্রমে দ্বিতীয় ও তৃতীয় দ্রেকাণের অধিপতি। যথা;— ডুলারাশির অধিপতি শুক্র, তিনি তুলার প্রথম দ্রেকাণের অধিপতি এবং তুলা হইতে পঞ্চম কুন্তরাশির অধিপতি শনি দ্বিতীয় দ্রেক্কাণের অধিপতি এবং তুলা হইতে নবম, মিথুন রাশির অধিপতি বৃধ তৃতীয় দ্রেকাণের অধিপতি। অক্সাক্স রাশির এইরপ জানিবেন ॥৪</p>
+<p>দেকাণাধিপ-চক্ত।</p>
+<p>বৃষ মিথুন কর্বট সিংহ কন্যা তুলা বিছা ধন্মমকর</p>
+<p>কন্ত মীন অংশ</p>
+<p>মেষ ১ম দ্রেকাণাধিপ ম ২য় দ্রেকাণাধিপ র ৩য় দ্বেকাণাধিপ ব</p>
+<p>নবাংশ-কথনম্।</p>
+<p>চরাণাং স্বত্রিকোণানাং তচ্চারাগ্রা নবাংশকাঃ।</p>
+<p>तांगीनाः अनवाः गां यः म वर्शाखभ-मः ख्वकः ॥৫</p>
+<p>রাশিকে নয়ভাগ করিলে তাহার এক এক ভাগকে নবাংশ বলা যায়। নবাংশ গণনা করিবার বিশেষ নিয়ম এই, যে কোন রাশিই লগ্ন হউক না কেন চররাশি হইতে নবাংশ গণনা আরম্ভ করিতে হয়। চররাশির অধিপতি গ্রহ চররাশির প্রথম নবাংশাধিপতি; কিন্তু স্থির এবং দ্যাত্মক রাশির সেরপ নহে: উহাদের নবাংশ গণনা করিতে হইলে, যে স্থির বা দ্যাত্মক রাশির নবাংশাধিপতি জানিতে হইবে, সেই রাশি হুইতে পঞ্চম কিম্বা নবম রাশির মধ্যে যেটা চররাশি হইবে, সেই রাশির অধীশ্বর প্রথম নব্যুংশের অধিপতি হইবেন, এবং সেই চররাশি হইতেই আবশ্রকীয় স্থির বা দ্যাত্মক রাশির নবাংশ গণনা করিতে হইবে। মেষ, সিংহ, ধন্ত এই তিন রাশির নবাংশ মেষ হুইতে গণনা করিতে হয় অর্থাৎ মেয়, সিংহ কিম্বাধন্ম লগ্ন হুইলে তাহার নবাংশ মেষরাশি হইতে গণনা করিতে হইবে। সেইরপ বুষ, কন্সা ও মকরের, মকর হইতে এবং মিথুন, ভুলা ও কুন্তের ভুলা হইতে এবং কর্কট, বুশ্চিক ও মীনের কর্কট হইতে নবাংশাধিপতি গণনা করিতে হইবে। মেষাধিপতি মঙ্গল প্রথম নবাংশের অধিপতি রুয়াধিপতি শুক্র দ্বিতীয় নবাংশের অধিপতি মিথুনাধিপতি বৃধ তৃতীয় নবাংশের অধিপতি এইরূপে পর পর রাশির অধিপতি পর পর নবাংশের অধিপতি হইবে।</p>
+<p>প্রয়োজন ;--পরাশর জৈমিনি প্রভৃতি মুনিগণ এই নবাংশ হইতে বহুবিধ</p>
+<p>“লগ্নবাংশপতুল্যতন্থুঃ যোগাযোগ ও ফলাফলের অবতারণা করিয়াছেন। স্তাধীৰ্য্যযুত-গ্ৰহতুল্যতন্তুৰ্বা ইত্যাদি।” অৰ্থাৎ লগ্নের নৰাংশাধিপতি গ্ৰহের অথবা সর্ব্বাপেক্ষা বলবান গ্রহের স্বরূপ অনুসারে জাতকের স্বরূপ কল্পনা করিবে এবং প্রশ্নলগ্নের নবাংশাধিপতি গ্রহ হইতে হত, নষ্ট ও চিন্তিত বস্তু নির্দেশ করিবে ॥৫</p>
+<p>নবাংশধিপ-চক্র।</p>
+<p>কর্কট, মীন</p>
+<p>মেষ,সিংহ</p>
+<p>রুষ, কন্সা</p>
+<p>তুলা, কুন্ত</p>
+<p>নবাংশ</p>
+<p>অংশ</p>
+<p>মিথুন</p>
+<p>বশ্চিক</p>
+<p>ধন্ম</p>
+<p>মকর ১ম নবাংশাধিপ</p>
+<p>0510 ২য়</p>
+<p>180 ৩য়</p>
+<p>2010</p>
+<p>19150</p>
+<p>54180 ुर्भ</p>
+<p>2010</p>
+<p>20120</p>
+<p>267</p>
+<p>20180</p>
+<p>দ্রাদশাংশাধিপ-কথনম</p>
+<p>দ্বাদশাংশস্থ গণনাং তত্তৎ ক্ষেত্রাদ্বিনির্দিশেৎ।</p>
+<p>সর্বেষাং মেষ-পূর্ববাণাং সক্ষ ছিাদাশাংশকাঃ ॥৬</p>
+<p>একটা রাশিকে দ্বাদশভাগে বিভক্ত করিলে তাহার এক এক ভাগকে দ্বাদ্বশাংশ কতে। যে রাশির দ্বাদশাংশ নির্ণয় করিতে হইবে, সেই রাশির অধিপতিগ্রহ প্রথম দাদশাংশের অধিপতি এবং তাহার পর পর রাশির অধি- পতি গ্রহ পর পর ছাদশাংশের অর্থাৎ প্রথম দ্বিতীয় ততীয় ইত্যাদি দ্বাদশাংশের অধিপতি হয়। প্রত্যেক ত্রিংশাংশ রাশির দ্বাদশভাগের একভাগ ২ অংশ ৩০ কলা। অতএব প্রত্যেক রাশির ১ম দ্বাদশাংশ ২য় অংশ ৩০ কলা পর্যাস্ত ২য় হাদশাংশ ৫ অংশ পর্যান্ত, তৃতীয়। হাদশাংশ ৭ অংশ ৩০ কলা পর্যান্ত, ৪৫ ৰাদশাংশ ১০ অংশ পৰ্য্যন্ত, ৫ম হাদশাংশ ১২ অংশ ৩০ কলা পৰ্য্যন্ত, ৬ষ্ঠ হাদ- मांश्म ३৫ जश्म अर्धाख, १म मांग्रमांश्म ३१ जश्म ७० कला अर्धाख, .एम मांग्मांश्म २० ज्याम भर्यान्छ, २म म्रांग्म्भारम २२ जारम २० कला भर्यान्छ, २०म म्रांग्म्भारम २० অংশ পর্য্যন্ত, ১১শ দ্বাদশাংশ ২৭ অংশ ৩০ কলা পর্য্যন্ত, এবং ১২শ দ্বাদশাংশ অর্থাৎ শেষ দ্বাদশাংশ ২৭ অংশ ৩০ কলার পর ৩০ অংশ পর্য্যন্ত।</p>
+<p>প্রাঙ্গন, -নিষেক প্রকরণে এই দাদশাংশ হইতে বহুবিধ ফল নির্ণীত হইয়াছে।</p>
+<p>দ্বাদশাংশাধিপ-চক্র।</p>
+<p>বিছা</p>
+<p>भूष</p>
+<p>কিটককট</p>
+<p>मिथुग</p>
+<p>هاديا.</p>
+<p>১ম দ্বাদশাংশাধিপ ম</p>
+<p>16 69</p>
+<p>1×1 ×1 3</p>
+<p>0015</p>
+<p>চ র বু</p>
+<p>২য়</p>
+<p>রু শ</p>
+<p>ৰু চ</p>
+<p>শুম রু</p>
+<p>৩য়</p>
+<p>শ শ বৃ</p>
+<p>9 30</p>
+<p>শাশার্</p>
+<p>ম রু</p>
+<p>শু বু</p>
+<p>2010</p>
+<p>র বু</p>
+<p>শুম রুশ</p>
+<p>ৰু চ</p>
+<p>25/20</p>
+<p>৬ষ্ঠ</p>
+<p>বু শুম রু শ শ রু</p>
+<p>ম শু</p>
+<p>2010</p>
+<p>শুম রু</p>
+<p>চ র বু</p>
+<p>931</p>
+<p>শ রু ম</p>
+<p>শু বু</p>
+<p>39100</p>
+<p>ম রু</p>
+<p>শ শ রুম 🤫</p>
+<p>র বু</p>
+<p>2010</p>
+<p>भ द म छ तू ठ त तू छ म</p>
+<p>22/00</p>
+<p>শ রুম</p>
+<p>১০ম</p>
+<p>শু বু চ র বু শু ম</p>
+<p>20105</p>
+<p>554</p>
+<p>বু শুম র</p>
+<p>29100</p>
+<p>১২শ</p>
+<p>ত ম বু</p>
+<p>ত্রিশাংশাধিপ-কথনম্।</p>
+<p>কুজার্কি-গুরু সৌম্যানাং ভাগাঃ শুক্রস্য চ ক্রমাৎ।</p>
+<p>পঞ্চ-পঞ্চাষ্ট-সপ্তেষু জ্ঞেয়মোজঃস্তরাশিষু।</p>
+<p>ত্রিশাংশা ব্যত্যয়াদেতে যুগ্ম রাশিষু কীর্ত্তিতাঃ॥ ৭</p>
+<p>21-39</p>
+<p>একটী রাশিকে ত্রিশভাগে বিভক্ত করিলে তাহার এক এক ভাগ বা অংশকে ত্রিশাংশ কহে। রাশিদিগের ত্রিংশাংশ বিভাগে বিশেষ এই যে, ওজ বা বিষমরাশির বিভাগ এক প্রকার, যুগ্ম বা সমরাশির অন্ত প্রকার। বিষম রাশির প্রথম পঞ্চম ভাগ মঙ্গলের, তাহার পর পঞ্চভাগ শনির, তাহার পর অষ্ট- ভাগ রহম্পতির, তাহার পর সপ্তভাগ বুধের, তাহার পর পঞ্চভাগ শুক্রের ত্রিংশাংশ হয়, এবং সমরাশির প্রথম পঞ্চভাগ শুক্রের, দ্বিতীয় পঞ্চভাগ বুধের তৎপরে অষ্টভাগ রুহস্পতির, তৎপরে সপ্তভাগ শনির, তৎপরে পঞ্চভাগ মঙ্গলের তিংশাংশ হয়।</p>
+<p>প্রাঞ্চন :--- জন্মকালীন জাতকের রবি যে গ্রহের ত্রিংশাংশে থাকেন. সেই গ্রহের সত্ত্ব, হল:, তম ইত্যাদি গুণাধিকারভেদে জাতকের সেই গুণাধিক্য কল্পনা করিবে এবং পশ্চালিথিত স্ত্রীজাতকে ত্রিংশাংশফল-কথনে স্ত্রীজাতির চরিত্র বিষয়ক বিশেষ ফলাফল জ্ঞাত হওয়া যহিবে।</p>
+<p>ত্রিংশাংশাধিপ-চক্র।</p>
+<p>১ম পঞ্চভাগ ২য় পঞ্চভাগ অষ্টভাগ</p>
+<p>সপ্তভাগ</p>
+<p>পঞ্চতাগ</p>
+<p>বিষম রাশির</p>
+<p>শনি</p>
+<p>রহস্পতি</p>
+<p>মঙ্গল</p>
+<p>বুধ</p>
+<p>ত্রিংশাংশাধিপ</p>
+<p>সম রাশির</p>
+<p>শনি</p>
+<p>রুম্পতি</p>
+<p>TO B</p>
+<p>বুধ</p>
+<p>মঙ্গল</p>
+<p>তিংশাংশাধিপ</p>
+<p>ষডবর্গ-গণনা প্রণালী।</p>
+<p>জাতকের যে রাশিটী জন্ম-লগ, সেই রাশি যে গ্রহের ক্ষেত্র জাতকের সেই গ্রহের ক্ষেত্রে জন্ম হইয়াছে বুঝিতে ছইবে। যাহার বুষ-লগে জন্ম হইয়াছে, তাহার শুক্রের ক্ষেত্রে জন্ম হইয়াছে বুঝিতে হইবে, কারণ শুক্র বুষরাশির অধিপতি। যাহার কন্সালগ্নে জন্ম হই খছে, তাহার বুধের ক্ষেত্রে জন্ম হই- ষাছে বুঝিতে হইবে, কারণ ২ধ কন্সারাশির অধিপতি। এইরপে ক্ষেত্রাধিপতি সহজেই নির্ণীত হইতে পারে। কিন্তু হোরা, দ্রেকাণ, নবাংশে প্রভৃতি অঙ্কপাত দারা কাটিয়া লইতে হইবে। ব্রুষলগ্রের মান ৪.৫১। ২১ ইহাকে ছইভাগ করিলে ২ দণ্ড ২৫ পল ৪০ বিপল ৩০ অন্থপল হইবে। যদি জাতক বুষলগ্নের উদয়কাল হইতে ২ দণ্ড ২০ পল ৩০ বিপল সময়ের মধ্যে জন্মিয়া থাকে, তাহা হইলে তাহার ব্যরাশির প্রথম হোরাতেই জন্ম হইয়াছে বুঝিতে হইবে। যদি বুষলগ্নের ৪ দণ্ড ক'ল হইতে ২ দণ্ড ২৫ পল ৪০ বিপল ৩০ অন্থপল সময়ের পর জাতকের জন্ম হইয়া থাকে, তাহা হইলে জাতক ব্যবের দ্বিতীয় হোরাতে জন্মিয়াছে বুঝিতে হইবে ৷ এরপ বুষলগ্ন-মানকে তিনভাগ করিলে ১ম দণ্ড ৩৭ পল ৭ বিপল হয়, কিন্তু জাতক বুষলগ্লের উদয়কাল হইতে ২দ ২০পল ৩০ বিপল সময়ের মধ্যে জন্মিয়াছে, স্নতরাং বুষলগ্লের দ্বিতীয় হোরায় জাত- কের জন্ম হইয়াছে বুঝিতে হইবে। এইরূপ হোরা দ্রেকাণাদি. নির্ণয়কালে জাতকের লগ্নের আঁরন্ড সময় হইতে ক্রমান্বয়ে হোরামান বা দ্রেকাণানি মান যোগ করিয়া যখন দেখিবেন যে, যুক্ত হোরামান বা দ্রেকাণাদিমান জাত- দণ্ডের সহিত মিলিত হইবে বা তন্মধ্যে অন্তর্নিহিত হইবে, তথন সেই হোরাতে বা দ্রেক্নাণাদিতে জাতকের জন্ম স্থির করিবেন। কিন্তু এইরপে ষড়বর্গ গণনানা করিয়া লগস্ফুট হইতে যড়বর্গ গণনা করিলে অতি সহজ হইবে এবং উহা অতিশন্ন স্থন্ম হইবে। লগস্ফুট হইতে কিরপে ষড়বর্গ নির্ণন্ন করিতে হর, তাহা উদাহরণ দ্বারা বিশেষরূপে বুঝান যাইতেছে। পাঠকবর্গের স্থবিধার্থে পর পৃষ্ঠায় দ্বাদশ রাশির ষড়বর্গমান নির্ণয়ীচক্র দেওয়া গেল।</p>
+<p>0100123001010101010101010101010101010101</p>
+<p>এই চক্র সাহায়ে। পাঠকবর্গ সহজে যে কোন জাতকের ষড়বর্গ নির্ণয় করিতে পারিবেন। লগ্নফুট হইতে কিরপে ষড়বর্গ নির্ণয়</p>
+<p>0012 00145 '0 2012210 58,22 0 A5 0210 2514210</p>
+<p>- 21.0</p>
+<p>|oolovic|ocl4vic| 4/9012|0816012|0816812|20/4812|0018812|02/9812| CI0012|0818812|9012212</p>
+<p>مه اعداد (مها عداد (مها مصاد (صد اعها د (صد : صفاد (د&gt; احفاد (صفاحه اد (د&gt; صفاد (19 هما معاد ( ۵۰ هما د ( ۵۰ هما د (</p>
+<p>वित्रमारमान (oIb159102) • 1 2.82 (o12016b/0125120/012516 0120,28 0125,58 0125) 615105 01818 (o19126 019108</p>
+<p>मीन</p>
+<p>018900181800000000000000000000000000000</p>
+<p>200</p>
+<p>2 4 2</p>
+<p>100 वामण ब्राणित वएवर्गयांन निर्वेशोटक</p>
+<p>Fabl</p>
+<p>4 221 421 21 21 20 02 42 0 02 42 0 02 4 2 0 0 0 0 0 0 0</p>
+<p>8160 2 8 8 8 2 2 2 2 2 2 2 2 3</p>
+<p>्रन</p>
+<p>ক রিতে হয়, ভাহা এই অধ্যায়ের শেষে উদ্ধাহরণ দ্বায়া বিশেষরূপে বুঝান যাইবে।</p>
+<p>160</p>
+<p>तिःह</p>
+<p>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</p>
+<p>244</p>
+<p>मिथ्न</p>
+<p>43620</p>
+<p>3,22 00</p>
+<p>हमिल्ली र लेबान 0120188</p>
+<p>218120</p>
+<p>C 3 3</p>
+<p>PB.4|8</p>
+<p>नवारभाज</p>
+<p>হোৱামান</p>
+<p>দ্রেকাণমান</p>
+<p>लध्रमान</p>
+<p>254</p>
+<p>লগ্নস্ফুট হ'ইতে ষড়বর্গ-নিরূপণ প্রণালী।</p>
+<p>মনে করুন, কোনও একটী বালক ধনুলগ্নের ৯ অংশ ২০ কলা গতে ভূমিষ্ঠ হইয়াছে অর্থাৎ জন্মকালীন উহার লগ্বস্ফুটরাশ্রাদি ৮৷৯৷২০, এক্ষণে কিরপে উক্ত জাতকের ষড়বর্গ নির্ণয় করিতে হইবে. তাহাই দেখান যাইতেছে।</p>
+<p>বালকটি ধমুলগ্নে জন্মগ্রহণ করিয়াছে, ধন্মরাশি বৃহস্পতির ক্ষেত্র, স্নতরাং বালকটা গুরুর ক্ষেত্রে জন্মিয়াছে। প্রত্যেক রাশির ১ হইতে ১৫ অংশ পর্যান্ত প্রথম হোরা-কিন্তু বালকটী ৯ অংশ ২০ কলা গতে ভূমিষ্ঠ হইয়াছে, স্থতরাং ধন্থ লগের প্রথম হোরায় অর্থাৎ রবির হোরায় জন্মগ্রহণ করিয়াছে ( হোরাধিপ চক্র দেখুন) বুঝিতে হইবে। যদি উক্ত জাতকের লগ্নস্থট ১৫ অংশের বেশী ( অর্থাৎ মনে করুন ১৮ অংশ) হইত তাহা হইলে দ্বিতীয় হোরার জন্মগ্রহণ করিয়াছে এইরপ বুঝিতে হইবে। &gt; হইতে ১০ অংশ পর্য্যন্ত প্রথম দ্রেকাগে অর্থাৎ বুহস্পতির দ্রেকাণে জন্মিয়াছে। যদি লগ্নস্ফট ১০ অংশের বেশী হইত, ( অর্থাৎ মনে করুন ১০ অংশ ) হইত, তাহা হইলে দ্বিতীয় দ্রেকাণে ন্ধন্মিয়াছে, এইরূপ বুঝিতে হইত, থেহেতু ১১ হুইতে, ২০ অংশ পর্য্যস্ত দ্বিতীয় দ্ৰেকাণ (দ্ৰেকাণাধিপ চক্ৰ দেখুন)। ৬ অংশ ৪১ কলা হইতে ১০ অংশ পর্ষ ন্ত তৃতীয় নবাংশ ( চক্র দেখুন ) এবং জাতকের লগস্ট ইহার অন্তর্নিহিত হইয়াছে; স্নতরাং জাতক ধন্তুগগ্নের তৃতীয় নবাংশে অর্থাৎ বুধের নবাংশে জন্মগ্রহণ করিয়াছে বুঝা যাইতেছে। যদি উক্ত জাতকের লগ্নস্থুট ১২ অংশ ১০ কলা হইত, তাহা হইলে জাতক ধন্থলগ্নের চতুর্থ নবাংশে জন্মগ্রহণ করিয়াছে এইরপ বুঝিতে .হইত, যেহেতু ১০ অংশের পর ১০ অংশ ২০ কলা পর্য্যস্ত চতুর্থ নবাংশ ( নবাংশাধিপ চক্র দেখুন )। ৭ অংশ ৩০ কলার পর ১০ অংশ পধ্যস্ত চতুর্থ দাদশাংশ এবং উক্ত জাতকের লগ্রস্ফুট উক্ত ৭ অংশ ৩০ কলার বেশী ও ১০ অংশের কম, স্নতরাং জাতকের ধরুলগের চতুর্থ দাদশাংশে অর্থাৎ গুরুর দ্বাদশাংশ জন্মগ্রহণ করিয়াছে (দ্বাদশাংশাধিপ চক্র দেখুন) বুঝিতে হুইবে। অনতঃপর ধন্তুরাশি মেষ হুইতে গণনায় নবম রাশি অর্থাৎ বিষম রাশি: বিষম রাশির ২য় পঞ্চমভাগ জর্থাৎ ৬ হইতে ১০ অংশ পর্য্যস্ত শনির ত্রিশাংশ এবং জাতকের লগ্নস্ফুট (৯ অংশ ২০ কলা) ইহার অন্তনিহিত হইয়াছে, স্নতরাং উক্ত জাতক ধন্মলগ্নে শনির ক্রিংশাংশে জন্মগ্রহণ করিয়াছে বুঝিতে হইবে।</p>
+<p>দ্বিতীয় পরিচ্ছেদ।</p>
+<p>ষডবর্গ-ফল।</p>
+<p>ক্ষেত্র-ফলম।</p>
+<p>দক্ষস্ত্যাগী শুচিঃ শূরঃ মেধাবী গুণনন্মথঃ।</p>
+<p>নানাশাস্ত্রিঃ সমাযুক্তে। রবিক্ষেত্রে প্রজায়তে ॥১</p>
+<p>যদি রবির ক্ষেত্রে কাহারও জন্ম হয়, অর্থাৎ সিংহরাশি জন্মলগ্ন হয়, তবে দেই ব্যক্তি কার্য্যদক্ষ, ত্যাগশীল, শূর, পবিত্র, মেধাবী, মন্মথ সদৃশ গুণসম্পন্ন এবং বহুবিধ শাস্ত্রজ্ঞানে বিভূষিত হয় ॥ ১</p>
+<p>নানাবিভব-সৌখ্যানি যানছত্রমন্বত্রমং।</p>
+<p>বান্ধবৈর্বেষ্টিতো নিত্যং চন্দ্রক্ষেত্রে প্রজায়তে ॥২</p>
+<p>চল্লের ক্ষেত্রে যাহার জন্ম হয়, সেই ব্যক্তি অতুল এখধ্যশালী, উৎকৃষ্ট বাহন ও ছাত্রাদিযুক্ত, অশেষ স্থতোগা এবং সর্বদা বন্ধুবান্ধব দ্বারা বেষ্টিত হইয়া থাকে ॥ ২</p>
+<p>ভৌমক্ষেত্রে নরো জাতঃ ক্রোধনো মন্দচেষ্টকঃ।</p>
+<p>মিথ্যাবাদী প্রবাদী চ স ভবেদ্তমিমণ্ডলঃ ৷৩</p>
+<p>মঙ্গলের ক্ষেত্রে জন্ম হইলে জাতক অতিশয় রাগান্বিত, কুকর্ম্মে চেষ্টান্বিত, মিথ্যাবাদী, কলহপ্রিয় ও ভূমাধিকারী হয় ॥ ৩</p>
+<p>নিত্যোৎসাহী হুষ্টপুষ্ট-গুণবান বলদর্পকঃ।</p>
+<p>দাতা ভোক্তা ভবেদীরো বুধক্ষেত্রে ভবেশ্বরঃ ॥৪</p>
+<p>বৃধের ক্ষেত্রে জন্ম হইলে জাতক নিয়ত উৎসাহান্বিত, স্বষ্টপ্রষ্ঠদেহবিশিষ্ট, গুণবান, দাতা, ভোক্তা, বলদর্পকারী এবং নম্র প্রকৃতি হইয়া থাকে॥ в</p>
+<p>বাগ্মী খাতো জনানন্দী ধনবাংশ্চ মহাগুণী।</p>
+<p>রুক্ষীপ্রমুদিতো নিত্যং গুরুক্ষেত্রে প্রজায়তে ॥१</p>
+<p>রহম্পতির ক্ষেত্রে জ্ঞান্মিলে জাতক বাগ্মী, থাতিযুক্ত, স্ব্বজনানন্দকর, বিত্তবান, গুণবান, এবং সৰ্বদা লক্ষীযুক্ত ও প্রমোদিত হইয়া থাকে ॥ ৫</p>
+<p>वत्रखोवि छवः भूतः म्वार् ठ मना वृत्रेः ।</p>
+<p>নৃপপাত্রং ভবেদ্বীরো যো জাতো ভৃগুক্ষেত্রকে ॥৬</p>
+<p>শুক্রের ক্ষেত্রে জন্ম হইলে জাতক শ্রেষ্ঠাঙ্গনাযুক্ত, ঐশ্বর্যাসম্পন্ন, শূর, পণ্ডিত ষারা সেব্যমান, রাজপাত্র এবং ধীর হইয়া থাকে॥ ৬</p>
+<p>খড়গীপ্রতাপরুচিরঃ ক্রুরকর্ম্মা মদোদ্ধতঃ।</p>
+<p>কুটিলঃ কুনখী চ স্থাচ্ছনিক্ষেত্রে প্রজায়তে॥।</p>
+<p>শনির ক্ষেত্রে জন্ম হইলে জাতক গণ্ডার সদৃশ বলবান্, মনোজ্ঞ,নিষ্ঠুর কার্য্যরত, দান্তিক, কুটিল, কুনথী হইয়া থাকে॥ १</p>
+<p>অথ হোৱা ফলং।</p>
+<p>হোরায়াং সবিতৃঃ কুকর্ম্মনিরতো ধূর্ত্তো বিরূপো খলঃ</p>
+<p>পাপাত্মা মলিনঃ স্থতার্থরহিতঃ ক্রুরো গুণৈর জিঁৱতঃ।</p>
+<p>প্রেষ্যঃ শীঘ্রগতিগ তীরহৃদয়ঃ কামী পরস্ত্রীরতঃ</p>
+<p>দেবব্রান্সাণনিন্দকো২তিমুখরঃ স স্যাদস্য়ী নয়ঃ ॥</p>
+<p>রবির হোরায় জন্ম হইলে জাতক কুকার্য্যরত, শঠ, কুরূপ, থল, পাপাত্মা, মলিন, ধন পুত্র-বর্জ্জিত, ক্রুর, নির্গুণ, ভূত্য ক্ষি প্রগামী, গভীর হাদয়, কামী পরস্ত্রীরত, দেবতা ও ব্রাহ্মণের নিন্দক, অতিশয় মুখর ও অস্থাদ্বিত হয় ॥ ১</p>
+<p>চন্দ্রহোরা-ফলং।</p>
+<p>শাস্তঃ সর্বঞগান্বিতঃ স্থিরমতির্নিত্যং স্থন্থৎ পূজিতঃ</p>
+<p>নানারত্ববরাঙ্গনাত্মজধনৈযু ক্ত স্থবেশঃ শুচিঃ।</p>
+<p>ত্যাগী দেবগুরুদ্বিজার্চ্চনরতঃ পাত্রং ধরিত্রীপতে-</p>
+<p>র্হোরায়াং রজনীকরস্য স্থতন্থু ত্যপ্রিয়ো মানবः ॥২</p>
+<p>চন্দ্রের হোরায় জন্ম হইলে জাতক শাস্তমভাব, সক্ষণ্ডণান্বিত, স্থিরমতি. সর্বদা বন্ধুবান্ধৰ কর্তৃক আদৃত, বহুরত্ন-আত্মজ-ধন ও বরাঙ্গনাযুক্ত, স্থলার বেশভূষান্বিত, পবিত্র ত্যাগশীল, দেবত, গুরু ও ব্রাহ্মণে ভক্তিবান, রাজার পাত্র, স্থগঠনযুক্ত এবং ভূত্য প্রিয় হইবে ॥ ২</p>
+<p>ইতি কোষ্ঠী প্রদীপে হোরাফলং।</p>
+<p>(एक) -ফলং।</p>
+<p>চন্দ্রসা দেকাণ-ফলং।</p>
+<p>দ্রেক্বাণে রজনীকরস্য স্থতনুঃসম্পূর্ণলক্ষ্মীঃ সদা</p>
+<p>শীলাচ্যো বহুভাষণো বিধিরতস্তীর্থাগমঃ স্নেহবান।</p>
+<p>শাস্ত্রজ্ঞঃ কুলভূষণঃ স্থরগণে ভক্তো গুরো বন্ধুষু</p>
+<p>নিত্যং ধর্মারতো বিদেশকুশলো দাতা ভবেনানবঃ ॥১</p>
+<p>চন্দ্রের দ্বেকাণে জন্ম হইলে, জাতক স্থন্দর-গঠন ও নির্ম্মলচরিত্র হইবে। uat म वाकि धनवान, वांक् भट्टे, देवधकार्यात्रज, जीर्थभर्याटेक, (श्रश्वान, माञ्चछ, কলপ্রদীপ. দেবতা গুরুও বরুজনের ভক্ত, সর্ব্বদাধর্মকার্য্যে রত, বিদেশগমনে দক্ষ ও দাতা হইয়া থাকে ৷৷›</p>
+<p>কুজস্য দ্রেকাণ-ফলং।</p>
+<p>দ্রেক্কাণে ক্ষিতিনন্দনস্য মালিন: ক্রুরো বিহীনোধনৈ:।</p>
+<p>পাপাত্মা পিশুনঃ স্তার্থরহিতঃ দ্যান্নিষ্ঠুরো-নির্দ্নয়ঃ।</p>
+<p>দুঃশীলো বহুভাষণঃ ক্ষততনুষ্চাত্মস্তরিঃ ক্রোধনো</p>
+<p>রোগার্ত্তঃ পরসেবকো গুণগণৈ সংত্যজিতো মানবং ২</p>
+<p>মন্তলের দ্রেকাণে জন্ম হইলে মানব মলিন, ক্রুর, নির্ধন, পাপাত্মা খল, পুত্র ও অর্থ বিবর্জিত, ফঠিনহাদয়, নির্দ্ধিয়, হন্চরিত্র, বহুতাষী, ক্ষতবিক্ষত শরীর. আত্মন্তরী, ক্রোধী, রোগার্ত্ত, পরসেবক ও সমন্ত গুণবর্জিত হয়। ২</p>
+<p>রবের্দ্ধের্কাণ-ফলং।</p>
+<p>দ্রেকাণে দিবসেশ্বরত্ত মলিনঃ শুরোহঙ্গনাবলভঃ</p>
+<p>ক্রুরঃ সাহসিকঃ কুকর্শ্মকুশঙ্গো মূর্থো বিরূপ: ক্ষতঃ।</p>
+<p>বহ্বাশী গুরুতল্পগোংল্পতনয়ো দ্যুতক্রিয়ায়াং রতঃ</p>
+<p>পাপাত্মা মুখরঃ খলোহতিরুপণঃ স স্যাদসূয়ী নরঃ॥ ৩</p>
+<p>রবির ডেকাণে জন্ম হইলে, জাতক মলিন, শূর, স্ত্রীবল্লভ, ক্রুর, সাছসিক, कूकर्या कुभन, भूर्थ, विक्रभ, क्षठभंत्री व्र, वह-आभां युक्र, खक्रभन्नेगांभी, खन्न मुखाने যুক্ত, দৃতে ক্রিয়ারত, পাপাত্মা, মুথর, খল, অতিশয় রূপণ ও অন্থান্বিত হয়। ৩</p>
+<p>বুধস্য-দ্রেকাণ-ফলং।</p>
+<p>দ্রেকাণে শশিজস্য বুদ্ধিকুশলঃ ক্ষাপালপূজ্যঃ সদা।</p>
+<p>দীর্ঘায়র্ব্যলবানপত্যবহুলঃ শান্তো যশস্বী শুচিঃ।</p>
+<p>ধর্মজ্ঞানপরঃ প্রমাদরহিতো নিত্যং সতাং বল্লভ:</p>
+<p>শাস্ত্রজ্ঞঃ কুলভূষণো বহুধনো মানী স্থরপো নরঃ ॥ ৪</p>
+<p>বুধের ডেক্কাণে জন্ম হইলে, মানব ধীমান্, রাজপুজা, দীর্ঘায়ু:, বনবান, বহু অপত্যযুক্ত, শাস্ত, যশস্বী, পবিত্র, ধার্ম্মিক, প্রমাদশুক্ত, নিত্য সাধুজনের প্রিয়, শাস্ত্রজ, কুলতিলক, বহুধনযুক্ত, মানী ও স্থরপ হইয়া থাকে ॥ ৪</p>
+<p>গুরোদ্রে কাণ-ফলং।</p>
+<p>দ্রেকাণে ৰচসাম্পতে রতিগুণো দীর্ঘায়ুঃ রত্নান্বিত:।</p>
+<p>সদ্বুদ্ধিঃ প্রিয়ভাষণো গুণনিধিযু ক্তাশ্রয়ো ধান্মিকঃ।</p>
+<p>মোক্ষজ্ঞানপর: রূপাময়তনুঃ শাস্তঃ স্থশীলঃ স্থুচি:</p>
+<p>পত্নাং ভাবরতোহতদারবিরতঃ খ্যাতো যশস্বী নরঃ॥ ৫</p>
+<p>রহস্পতির দ্রেকাণে জন্ম হইলে, জাতক অতিশয় গুণবান, আয়ুমান, রত্না- দ্বিত, বুদ্ধিমান্. প্রিয়ভাষী, আশ্রয়যুক্ত, ধার্শ্মিক, মোক্ষজ্ঞানপরায়ণ, দয়াবান্, শাস্ত, স্থশীল, শুচি, সগলীরত ও পরদারবিরত, বিখ্যাত ও যশখী হইয়া থাকে। ৫</p>
+<p>শুক্রস্থ দেকাণ-ফলং।</p>
+<p>(जकारि एखनलनग उछन्य हो धतिजी भाषिः)</p>
+<p>সর্ববজ্ঞঃ স্বজনাতুরাগকুশলো দাতা সতাং পালকঃ।</p>
+<p>মুক্তারত্ববরাঙ্গনআজধনৈযু কিঃ কুপালুঃ শুচিঃ</p>
+<p>শাস্তঃ সত্যরতোহতিমুক্তহাদয়ো ধর্মানুরক্তো নর: ॥ ৬</p>
+<p>গুকের দ্রেকাণে জন্ম হইলে, মানব স্নঠামদেহবিশিষ্ট, রাজমন্ত্রী, সর্মজ. আত্মীয়ঙ্গনে অহুরক, দাতা ও সাধুজনের প্রতিপালক, মুক্তা, রত্ন, পুত্র ও উত্তম কলত্রযুক্ত, ধনবান, দয়ালু, পবিত্রাত্মা ধীরস্বভাব, সত্যত্রত, সরলহাদয় ও ধর্মামুরক্ত হইয়া থাকে ॥ ৬</p>
+<p>শনেদে ক্লাণ-ফলং।</p>
+<p>দ্রেকাণে রবিনন্দনস্য মলিনঃ ক্রুরো মৃত্তুস্তস্বরঃ</p>
+<p>कुः भीनः कुशनः युर्जार्थत्र हिडः (श्राया) छरेनवर्ष्डिडः ।</p>
+<p>পাপাত্ম গুরুতরগোহতিপিশুনঃ স্যাৎ ক্রোধনো নির্দ্নযো</p>
+<p>রোগার্তো মুখরশ্চ রূপরহিতঃ কামাতুরো মানবঃ ॥ ৭</p>
+<p>শনির দ্রেকাণে জন্ম হইলে, মানব মলিন, ক্রুর, মৃত্ত্বভাব, চৌর, হুংশীল, রুপণ, পুত্র ও অর্থরহিত, ভৃত্য, নিগুণ কলুযাত্মা, গুর্বঙ্গনাগামী, খলস্বভাব, ক্রোধী, নির্দিয়, রোগার্ত্ত, মুখর, বিরূপ ও কামাতুর হয়॥ ৭</p>
+<p>ইতি কোষ্ঠীপ্রদীপে দ্বেকাণফলং।</p>
+<p>দেকানান্দুদারে স্ত্রীপুরুষ-জ্ঞান।</p>
+<p>দ্রেকাণ-বিচার দ্বারা জ্বাতক স্ত্রী কি পুরুষ তাহা জ্বানা যায়। পাঠকবর্গের স্থবিধার্থ পর পষ্ঠার স্ত্রो-পুরুষ-জ্ঞাপক দ্রেকাণ-চক্র দেওয়া গেল। কিন্তু ইহাতে একটু ইতর বিশেষ এই যে, পুরুষক্ষেত্রে ও পুরুষরাশির নবাংশে জাতব্যক্তি পুষ্ণৰ হইতে পারে এবং পুরুষগ্রহের দৃষ্টি থাকিলে স্ত্রী-দ্রেক্বাণে পুরুষ জলিতে পারে এবং স্ত্রী-ক্ষেত্রে স্ত্রীরাশির নবাংশে ও স্ত্রীগ্রহের দৃষ্টি থাকিলে, পুরুষ- দ্রেকাপেও জী জনিতে পারে। লগকে বলবান কোন গ্রহ দেখিলে, সেই গ্রহ পুরুষ হইলে জাতক পুরুষ, ও স্ত্রী হইলে জাতক স্ত্রী হইতে পারে।</p>
+<p>স্ত্রীপুরুষজ্ঞাপক-দ্রেক্কাণ-চক্র।</p>
+<p>श्र</p>
+<p>म्थ्रम</p>
+<p>143</p>
+<p>বিছ</p>
+<p>446</p>
+<p>সংহ ১ম দেকাণ</p>
+<p>ন্ত্রী</p>
+<p>ন্ত্রী</p>
+<p>স্ত্রী</p>
+<p>ञ्जौ ২য় দ্রেকাণ</p>
+<p>ন্ত্রী</p>
+<p>ন্ত্রী</p>
+<p>ञ्ची</p>
+<p>ন্ত্রী</p>
+<p>স্ত্রী</p>
+<p>স্ত্রী ৩ম্ব দ্রেকাণ</p>
+<p>নবাংশ-ফলং</p>
+<p>রবেন বাংশ-ফলম্।</p>
+<p>অল্লাকুঞ্চিতমুর্দ্ধজ্ঞঃ সমতন্থগোঁরো গভীরাশয়ঃ</p>
+<p>তেজস্বী স্বরতোপচারকুশলঃ পাপামুরক্তঃ সদা।</p>
+<p>উগ্রঃ সাহসিকোহতিচঞ্চলধনো রক্তাল্লধর্ম্মঃ স্থখী</p>
+<p>ক্রঃ স্থাদরমুর্দ্ধনোহল্লতনয়ো ভানোন বাংশে নর: 1 &gt;</p>
+<p>রবির নবাংশে জন্ম হইলে, জাতক আকুঞ্চিত ও অল্লকেশযুক্ত, শঁরীর সম- ভাবাপন্ন, গৌরবর্ণ, মহদাশয়, তেজস্বী, স্থরতকার্ধ্যে দক্ষ, পাপাতুরস্ত, উগ্র- প্রক্নতি, সাহসিক, অতিশয় চঞ্চল, ধনবান বক্তা, অলধর্মসম্পন্ন, স্থী, ক্রুর এবং ক্ষুদ্রমন্তক ও অৱসন্ততিযুক্ত হয় ॥ &gt;</p>
+<p>Dम या-नेता श्म-कलग्।</p>
+<p>ভবতি বিমলমূর্ত্তিন গতিদীর্ঘো ন খর্বব</p>
+<p>পরিণততত্বলোমা চারুদৃষ্টিঃ স্থবেশঃ।</p>
+<p>বহুধনপরিপূর্ণো ধর্মশীলো গুণজ্ঞঃ</p>
+<p>বিষয়স্থখমুপেতঃ শীতরশ্মেন বাংশে ॥ ২</p>
+<p>চন্দ্রের নবাংশে জন্ম হইলে, মনোহর বপু নাতিহ্নস্ব নাতিদীর্ঘ-আকার পরিমিত সন্মলোমযুক্ত, চারুদৃষ্টি ও স্থলর-কেশযুক্ত, বিপুলধনাধিপ, ধার্ম্মিক, ওপৰান এবং বিষয়স্থতোগী হইয়া থাকে॥ ২</p>
+<p>कुकमा नवाश्म-कलः।</p>
+<p>কেশাগ্রকপিল: স্বুত্তনয়নঃ পৃষ্ঠেন কিঞ্চিনতো</p>
+<p>গৌরাঙ্গ কুনখী এণাঙ্কিতশিরাঃ কামী খলো নিষ্ঠুর।</p>
+<p>ধূর্ত্তঃ জ্রীধনসংগ্রহেষু কুশলঃ প্রায়োংল্লবিত্তঃ স্থ্যী</p>
+<p>ক্রু রঃ শত্রুবিমর্দ্ধনোহতিরূপণঃ স্তাদ্ভূমিজাংশে নরঃ ॥৩</p>
+<p>মঙ্গলের নবাংশে জন্ম হইলে, জাতকের কেশের অগ্রভাগ কপিলবর্ণ, নয়ন স্বন্দর ও গোলাকার পষ্ঠ কিঞ্চিৎ উন্নত অর্থাৎ কুজ, অঙ্গ গৌরবর্ণ, নথ অতি- মন্দ ও মন্তক ব্রণযুক্ত হইয়া থাকে, এবং সে ব্যক্তি কামাতুর, খল, নিষ্ঠুর, ধৃত, জীখনসংগ্রহে যদ্ধবান, প্রায় সামার ধনবান, শক্রদমনকারী, ক্রুর ও সাতিশয় ক্লপণ হয়। ৩</p>
+<p>বুধস্য নবাংশ-ফলং।</p>
+<p>শ্যামশ্চঞ্চললোচনঃ সমতনুর্বিস্তীর্ণবক্ষঃস্থলো</p>
+<p>দীর্ঘ কুঞ্চিতমূর্দ্ধজোহতিদশনশ্রেণীভিরাশোভিতঃ ॥</p>
+<p>শিল্পজ্ঞঃ ক্রয়বিক্রয়েষু কুশলো ধীরো ধনাঢ়াঃ স্থুখী</p>
+<p>দিব্যন্ত্রীবরমাল্যভূষণরতঃ স্যাচ্চন্দ্রজাংশে নরঃ ॥ ৪</p>
+<p>ব্ধের নবাংশে জন্ম হইলে, জাতকের লোচন খঞ্জনের তায় চঞ্চল, দেহ স্থন্দর ও সমভাবাপর, বক্ষ:স্থল বিস্তীর্ণ, কেশ দীর্ঘ ও আকুঞ্চিত, দন্তপংক্তি অতিশয় স্থশোভিত, শিল্পকার্য্যে দক্ষ, ক্রয় বিক্রয়কার্য্যে নিপুণ, ধীয়, ধনাঢ্য, স্থথী, বরমাল্য, ভূষণ দিব্যাঙ্গনায় অমুরক্ত হইয়া থাকে॥ ৪</p>
+<p>গুরোন বাংশ ফলং।</p>
+<p>শ্যামাঙ্গঃ কমলোদর: স্থবদনো নীলোৎপলাভেক্ষণঃ</p>
+<p>প্রাংশুঃ শোভনমূর্দ্ধজোহতিবিমলঃ পাণো স্থরেখান্বিতঃ।</p>
+<p>বন্দীশোহপ্যতিথিপ্রিয়ো বহুগুণ শূরোহঙ্গনাবল্লভঃ</p>
+<p>বিন্তাচ্যো মধুরস্বরঃ স্থরগুরোরংশে ভবেমানব: ॥ ৫</p>
+<p>রহস্পতির নবাংশে জন্ম হইলে মানবের আজ শ্রামবর্ণ, উদর কমলসদৃশ কোমল, বদন 'স্থন্দর, নয়ন নীলোৎপল আভাযুক্ত, দেহ উন্নত ও কেশ শোভা- যুক্ত, হস্ত স্থবিমল ও স্থরেখাযুক্ত হয় এবং সে ব্যক্তি স্ততিপাঠকের অধিনায়ক, অতিথিপ্রিয়, বহুগুণান্বিত, শূর, অঙ্গনাবল্লত, ধনাচ্য ও স্থমধুর স্বরযুক্ত হয়। ৫</p>
+<p>শুক্রদ্য নবাংশ ফলং।</p>
+<p>রক্তাপাঙ্গো ললিতনয়নশ্চারুকেশ: স্বমূর্ত্তিঃ</p>
+<p>কম্বুগ্রীবো ভবতি কণক্ষ্যামবর্ণঃ স্থনাভি: ।</p>
+<p>শুরঃশ্রীলঃ কবিরতিধনো দানশীলো গুণজ্ঞা</p>
+<p>বস্ত্রালঙ্কারতৃষ্টঃ কুন্তুমনিরতো মানবো ভার্গবাংলে। ৬</p>
+<p>শুক্রের নবাংশে জন্মগ্রহণ করিলে নেত্রদ্বয় স্থচারু, অপাঙ্গ রক্তিমাভাযুক্ত কেশ মনোহর গঠন স্থন্দর, গ্রীবা কম্বুসদৃশ, বর্ণ তপ্তকাঞ্চনসদৃশ ও নাভিদেশ স্থন্দর হয় এবং সে ব্যক্তি শুর, শ্রীমান্, কবি, ধনাট্য, দাতা, গুণবান, বস্তা- লঙ্কারে ভৃষ্ট ও কুস্থমপ্রিয় হয় ॥ ৬</p>
+<p>শনেন বাংশ-ফলং ।</p>
+<p>প্রবিরলতমুরোমোরন্রকেশঃ ক্রশান্সো</p>
+<p>ভবতি ললিতনেত্র: কৃষ্ণবর্ণ স্থতন্তুঃ।</p>
+<p>বহুগুণপরিপূর্ণ: পাপশীলোহরধর্ম্ম:</p>
+<p>পরিমিতধনভাগী মানবো ভাম্বজাংশে॥ ৭</p>
+<p>শনির নবাংশে জন্ম হইলে, জাতক বিরললোম, অভ্রবর্ণ অর্থাৎ মেঘসদশ (कण, कुणमतीत्र, जुली नग्रन, कुछार्ग, जुमखानगुक, वद्रख्वांश्विज, नांभकांगा- মুরক্ত, শ্বরধর্মবিশিষ্ট ও পরিমিত ধর্মাধিকারী হয়। १</p>
+<p>ইতি কোষ্ঠীপ্রদীপে নবাংশফলং।</p>
+<p>দাদশাংশ-ফলম্।</p>
+<p>রবেদ্ধ দশাংশ ফলং।</p>
+<p>মলিনশ্চপলঃ ক্রুরং স্বল্লায়ুর্নির্ধ নোহলসং</p>
+<p>কামী নরোহরধর্ম: স্যাদ্রাদশাংশে বিবস্বতঃ॥ &gt;</p>
+<p>হুগ্রে হাদশাংশে জন্মগ্রহণ করিলে মানব মলিন, তুর্বিনীত, ক্র, অল্লায়ু:, ধনহীন, অলস, কামাতুর ও অল্লধর্মাবলম্বী হয়। &gt;</p>
+<p>চন্দ্রদা দ্বাদশাংশ ফলং।</p>
+<p>বন্ধনামাশ্রয়ঃ প্রাক্তো ধনাচ্যঃ প্রিয়দর্শনঃ।</p>
+<p>শিল্পজ্ঞো বহুধর্মঃ স্যাদ্রাদশাংশে বিধোন রঃ ॥ ২</p>
+<p>Dera बांहनांश्य अम्रा अरु कतिल कांठक वस्र गाव कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य कांध्य প্রিয়দর্শন শিল্পবেত্তা ও অতিশয় ধান্মিক হইবে ॥ ২</p>
+<p>কুজস্য দ্বাদশাংশ ফলং।</p>
+<p>পিশুনো মলিনো মুর্থঃ পাপাত্মা স্থরতপ্রিয়ঃ।</p>
+<p>অৱবিতো মহীজন্য দ্বাদশাংশে ভবেন্নরঃ॥ ৩</p>
+<p>মঙ্গলের দ্বাদশাংশে জন্ম হইলে জাতক কপট, মলিন, মূর্থ, পাপাত্মা, অতি- শয় কামুক ও, স্বল্লধনসম্পন্ন হয় ॥ ৩</p>
+<p>বুধস্য দ্বাদশাংশ ফলং।</p>
+<p>বহুবিত্রো মহাভোগী নরঃ সীমস্তিনীরতঃ।</p>
+<p>ধর্ম্মজ্ঞঃ স্বভগো জ্ঞস্য দ্বাদশাংশে ভবেমরঃ 18</p>
+<p>বুধের ছাদ্রশাংশে জন্মগ্রহণ করিলে মানব বহুধনসম্পন্ন, অতিশন্ন ভোগশীল, কান্তারত, ধর্মজ ও সৌভাগ্যশালী হয়॥ 8</p>
+<p>অৱোদ্ধ দিশাংশ ফলং।</p>
+<p>শুচিঃ শান্তার্থসংবক্তা স্থথী দীর্ঘায়ুরীশ্বরঃ।</p>
+<p>ন্তুহুদামাশ্ৰয়: প্ৰাজ্যো দাদশাংশে বৃহস্পতে: ॥ ৫</p>
+<p>রুৎস্পতির দাদশাংশে জন্ম হইলে, জাতক পবিত্রচেতা, শাস্ত্রের অর্থপ্রকাশে সক্ষম, স্থ্থী, দীর্ঘায়ুঃ, প্রভু, স্থস্নদগণের আশ্রায় ও ধীশক্তিসম্পন্ন হইয়া 91ca II @</p>
+<p>শুক্রদ্য দ্বাদশাংশ-ফলং।</p>
+<p>শুরো বহুগুণো ভোগী নৃত্যগীতপ্রিয়: সদা।</p>
+<p>শুচিদ তো ক্ষমী বক্তা দাদশাংশে ভুগোর্নর:॥ ৬</p>
+<p>গুক্রের মাদশাংশে জন্ম হইলে জাতক শুর, বহুগুণযুক্ত, ভোগী, সদা নৃত্য গীতামোদী, পবিত্র, দানশীল, ক্ষমাগুণসম্পন্ন ও বক্তা হয় ॥ ७</p>
+<p>भटनाइ मिम्। १२ मान्स् - कलर ।</p>
+<p>পিশুনো দদেশ ধুর্ত্তঃ কামী পরবধুরতঃ।</p>
+<p>নিধ নো ধর্মহীনশ্চ দ্বাদশাংশে শনেনরঃ ॥ ৭</p>
+<p>শনির মাদশাংশে জন্ম হইলে মানব থলস্বভাব, চঞ্চল, শঠ, কামাতুর, পর কামিনীরত এবং ধন ও ধর্মবিহীন হইয়া থাকে॥ १</p>
+<p>ইতি কোষ্ঠীপ্রদীপে দ্বাদশাংশ ফলং।</p>
+<p>ত্রিংশাংশ ফলং।</p>
+<p>কুজদ্য ত্রিংশাংশ-ফলং।</p>
+<p>ধাতৃবাদী ক্রিয়াযুক্তো ধনদারবিবর্চ্জিতঃ।</p>
+<p>তকরো মলিনো ধৃত্তে। ভোমতিংশাংশসন্তবः॥ ১</p>
+<p>মঙ্গলের ত্রিংশাংশে জন্ম হইলে, ধাতুর গুণবর্ণনে সক্ষম, ক্রিয়ান্বিত, স্ত্রী ও ধনবিহীন, চোর, মলিনাকৃতি ও প্রবঞ্চক হয় ॥ ১</p>
+<p>শনেতিংশাংশ ফলং।</p>
+<p>মলিনঃ কাতরে। ধৃত্ত ঃ সত্যশৌচবিবর্জ্জিতঃ।</p>
+<p>সেবকঃ রুপণো নীচঃ শনেন্ত্রিংশাংশসন্তবঃ ॥ ২</p>
+<p>শনির ত্রিংশাংশে জন্ম হইলে জাতক মলিন, ধুর্ত্ত, কাতর, সত্য ও পবিত্রতা विहोन, मान्यकार्या त्रठ ७ कुर्भन हरा॥ २</p>
+<p>গুরোত্রিংশাংশ-ফলং।</p>
+<p>তীক্ষদোমাতত্বধীমান ভোক্তা দাতা ধনী স্বথী।</p>
+<p>গুণাঢ্যো বিষমাক্ষঃ স্যাদ গুরুত্রিংশাংশসন্তবঃ ॥ ৩</p>
+<p>বৃহস্পতির ত্রিংশাংশে জন্ম হইলে জাতক বরবপু, স্নতীক্ষবুদ্ধিযুক্ত, দান ও ভোজনশীল, ধনবান, স্থখযুক্ত, গুণাচ্য ও অযুগ্মনেত্র হইয়া থাকে 🛛</p>
+<p>तुधमा जिःभाःभ-कलः।</p>
+<p>শুরো ধীরমতিঃ শুদ্ধো বিনীতো নৃপপূজিতঃ।</p>
+<p>দয়ালুঃ সর্ববধর্ম্মজ্ঞো বুধত্রিংশাংশসন্তবঃ ॥ ৪</p>
+<p>ৰুধের তিংশাংশে জন্ম হইলে জাতক শূর, স্থিরচিত্ত, পবিত্রচেতা, নয়, নৃপপুজিত, দরালু ও সকল ধর্মের সারজ্ঞ হয়॥ ৪</p>
+<p>শুক্রদ্য ত্রিংশাংশ-ফলং।</p>
+<p>সর্বশাস্তার্থতবজ্ঞা বন্ধমান্যো দয়ান্বিতঃ।</p>
+<p>कांगो विद्रश्तृक्तिः माछ् कुर्कुविः गाः भमखवः ॥ ৫</p>
+<p>শুক্রের ত্রিংশাংশে জন্ম হইলে, জাতক সক্ষপ্রকার শান্ত্রের অর্থ ও মর্শ্ব বধারণক্ষম, বন্ধুগণের মাননীয়, দয়ালু, কামী ও স্থবুদ্ধিহীন হইয়া থাকে ॥ ৫</p>
+<p>ইতি কোষ্ঠীপ্রদীপে ত্রিংশাংশ ফলং।</p>
+<p>লগ্ন-স্ফুট গণনা করিবার নিয়ম।</p>
+<p>এক্ষণে জন্মকালীন রবিস্ফুটান্নসারে কিরপে লগ্নস্ফুট আনয়ন করিতে হয়, তাহাই উদাহরণ দ্বারা বুঝাইবার চেষ্টা করা যাইতেছে। মনে করুন, কোন একটা বালক ১০১২ সালের অর্থাৎ ১৮২৭ শকের ১৫ই অগ্রহায়ণ শুক্রবারে রাত্রি ৯টা ৫৫ মিনিট ২৬ সেকেণ্ড সময়ে জন্মগ্রহণ করিয়াছে;</p>
+<p>জাতকের কোন লগের কত অংশে জন্ম হইয়াছে ? গুপ্তপ্রেশ উক্ত গঞ্জিকায় ঐ তারিখে লিখিত আছে ইং ঘণ্টা ৫০২২ গতে অন্ত ; স্থতরাং २ घ. ৫৫ मि. २७ जिल्छ इरेटि १ घ. २२ मि. ७४ जिल्छ वीष बिल १ घ. २३ মি. ৪৮ সেকেণ্ড অবশিষ্ঠ থাকে; উহাকে দণ্ডপলাদিতে পরিণত করিলে ১১ দণ্ড ৪ গপল হয় অর্থাৎ রাত্রি ১১ দণ্ড ৪গ পল সময়ে উক্ত বালক জন্মগ্রহণ করিয়াছে। অতএব উক্ত জাতকের স্র্য্যোদরাৎ জন্মদণ্ডাদি ( ইষ্টদণ্ডাদি ) 30132160 1</p>
+<p>উক্ত জাতকের ক্লন্মকালীন রবিস্ফুট-রাশ্র্যাদি ৭১৬। গা ৫২ অর্থাৎ রবি বৃশ্চিকরাশির ১৬ অংশ ৭ কলা ৫২ বিকলা ভুক্ত করিয়া অবস্থিতি করিতেছেন। এক্ষণে উক্ত রবিক্ষুটান্মসারে বৃশ্চিকরাশির যোল ও সতের অংশের কোষ্ঠায় (দ্বারিংশত্যয়নাংশের লগ্নস্ফুট থণ্ডা দেখুন) দণ্ডাদি ৪২।২৯ এবং ৪২।৪১ - আছে। অতএব জানা যাইতেছে যে, ১৬ অংশ হইতে ১৭ অংশে ১২ পল বুদ্ধি। ৬০ কলায় ১ অংশ হয়, অতএব ৬০ কলায় যদি ১২ বুদ্ধি হয়, তবে ৭া৫২ কলাদিতে কত হইবে; এক্ষণে ত্রৈরাশিক নিয়মান্সসারে জানা গেল যে, পলাদি ১।৩৪।৪৮ হইবে; উহা ৪২ দণ্ড ২৯ পলের সহিত যোগ দিয়া ৪২:৩০। ৩৪।৪৮ হইল; উহাই উক্ত জন্মসময়ের রবিরাশীয় দণ্ডপলাদি। উহার সহিত উক্ত জন্মদণ্ডাদি (৩৮।৩২।৫৮) যোগ দিয়া ৮১: ০।৩২।৪৮ হইল; উহা ৬০ এর অধিক হওয়ায় উহা হইতে ৬০ বাদ দিয়া ২১।৩।৩২।৪৮ হইল। এক্ষণে দেখিতে হঠবে যে, উহা দাবিংশতি অয়নাংশের লগস্ফুট-থণ্ডার কোন রাশির কত অংশের কোষ্ঠায় আছে; কর্কটরাশির কুড়ি অংশ হইতে একুশ অংশের কোষ্ঠার অন্তর্গত উক্ত অঞ্চ আছে। অতএব এক্ষণে জানা গেল যে, উক্ত জাতকের কর্কটলগ্রের ২১ অংশে জন্ম হইয়াছে। অতঃপর ২০ অংশের পর ২5 অংশের কত কলা ভুক্ত হইয়াছে, তাহা নিরূপণ করিতে হইলে ২০ অংশের অঙ্ক সংখ্যা ২০/৫৫ হইতে ২১ অংশের অঙ্ক সংখ্যা ২১/৬ আছে; উপরোক্ত অংশজ্ঞাপক অক্ষ ২১/০/০২/৪৮ হইয়াছে; এক্ষণে দেখা যাইতেছে যে, ২০/৫৫ হইতে ২১/৬ এ, ১১ বুদ্ধি; অতএব ১১তে যদি ১ অংশ বা ৬০ কঙ্গা হয়, তবে ২১।০।০২।৪৮ হুইতে ২০/৫৫ বাদ দিয়া বুদ্ধি ৮/০২/৪৮ শে কত কলাদি হুইবে: ত্রৈরাশিক নিয়মে জানা গেল ৪৬ কলা ২২ বিকলা বুদ্ধি হইবে। অতএব এক্ষণে জানা গেল বে. উক্ত জাতকের লগস্ফুটরাশ্র্যাদি এ২০।৪৬।৩২। অতঃপর জন্মকুগুলী চক্রে গ্রহ-সন্মিবেশ করিয়া কিরপে জন্মপত্রিকা লিখিতে হয়, তাহা নিমে লিখিত হইতেছে। পূর্ব্বোক্ত বালকের জন্ম, সন ১০১২ সালের ১৫ই অগ্রহায়ণ রাত্রি দং ১১/৪৭/০ বিপল, উক্ত সময়ামুসারে জন্মপত্রিকা প্রস্তুতপ্রণালী লিখিত । ব্যত্যর্বর</p>
+<p>2 2 र्याग्रंग नगः।</p>
+<p>यटकलः मर्मानवित्रकार्यटकलः (मवज्र्भाग</p>
+<p>তৎসর্বরং ফলমাপ্নোতি স্বকোষ্ঠী-দর্শনে নরঃ॥</p>
+<p>শুভমস্ত জন্ম-শকান্ধা: ১৮২৭ অস্মিন শকে গত মাসাদি: ৭।১৪।৩৮।৩২।৫৮ সন ১০১২ সাল ১৫ই অগ্রহায়ণ শুক্রবার, ইংরেজী ১৯০৫ সাল, ১লা ডিসেম্বর রাত্রি ৯৭: ৫৫ মি: ২৬ সেকেণ্ড রাত্রিজাত দণ্ডাদিঃ ১১/৪৭/০ স্থ্যাদয়াদ<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">1</a></sup><sup id="fnref:p155-2"><a class="footnote-ref" href="#fn:p155-2">2</a></sup><sup id="fnref:p155-3"><a class="footnote-ref" href="#fn:p155-3">3</a></sup><sup id="fnref:p155-4"><a class="footnote-ref" href="#fn:p155-4">4</a></sup></p>
+<p>किनमांनः २७।८८।৫৮</p>
+<p>পূর্ব্বাহঃ</p>
+<p>জাতাহ:</p>
+<p>নিশামানং ৩৩৷১৪৷২</p>
+<p>নিশাৰ্দ্ধম্ ১৬।৩৭।১</p>
+<p>নিশাধাম: ৮০১৮০০০০০</p>
+<p>यांगांकन् 812126126</p>
+<p>মুহুর্ত্ত: ২/৪/৩৭/৩৭</p>
+<p>নিশাদণ্ড: ১াহা ১৮/৪৮</p>
+<p>নক্ষত্রমানং ৩০/১৮/৪৭</p>
+<p>দিবা</p>
+<p>20186125</p>
+<p>নক্ষত্র ভোগ্যমানং ১৮1581৩২ দিবা</p>
+<p>2018 919</p>
+<p>পতাকীচক্রমিদম।</p>
+<p>মিথুন</p>
+<p>রুষ</p>
+<p>মেষ</p>
+<p>৫ ককট</p>
+<p>মীন</p>
+<p>৮ সিংহ</p>
+<p>3 利、(荷</p>
+<p>কুন্থ</p>
+<p>মকর</p>
+<p>২ কন্সা</p>
+<p>&gt; 8 5, ম</p>
+<p>তুলা বুশ্চিক ধন্থ</p>
+<p>তৃতীয়-যামার্দ্ধস্য চতুর্থ-দণ্ডে জাতস্বাৎ শনের্যামার্দ্ধে রবেদ থে জাতন্তেন সহ লগ্নস্থ যোগ-বেধাভাবাৎ পতাকী-রিষ্টিনর্শাস্তি।</p>
+<p>অচিন্ত্যাব্যক্ত-রূপায় নিগু পায় গুণাত্মনে।</p>
+<p>সমস্ত-জগদাধারমূর্ত্তয়ে ব্রহ্মণে নমঃ ॥</p>
+<p>আদিত্যাদিগ্রহাঃ সর্বেব নক্ষত্রাণি চ রাশয়:।</p>
+<p>দীর্ঘমায়ুঃ প্রকুর্ববন্তু যস্তেয়ং জন্মপত্রিকা ॥</p>
+<p>শুভমস্ত শকান্দাঃ ১৮২৭ অস্মিন শকে গতমাসাদিঃ ৭৷১৪৷৩৮৷৩২৷৫৮ ষ্ময়নাংশাদি: ২১।৫।৫৫।৩০ কলের্গতাব্দা: ৫০০৬ কলে: স্থিতাব্দা: ৪২৬৯৯৪ পুন: শকাব্দা: ১৮২৭ এতচ্ছাকীয় সৌরাগ্রহায়ণস্থ পঞ্চনশ-দিবসে, ভগুবাসরে, সিতপক্ষীয় ষষ্ঠ্যান্তিথোঁ, শ্রবণা-নক্ষত্রস্ত তৃতীয়পাদে, ধ্রুবযোগে, বালবকরণে,</p>
+<p>পঞ্চাঙ্গসংশুদ্ধৌ রাত্রি-সপ্তচত্বারিংশৎপলাধিকৈ কাদশদণ্ড-সময়ে, অয় এবং नाः लाख ७७ - कर्कटोक्स, हक्क क्व किवाक ते होता हो। , खताल काल, শনেন বাংশে, জীবস্থ দ্বাদশাংশে, শনেত্রিংশাংশে এবং ষডবর্গ-পরিশোধিতে শনেধামার্দ্ধে হুর্যস্ত দণ্ডে প্রবণা-নক্ষত্রাপ্রিত মকররাশৌ সংস্থিতে শশলাঞ্জনে উচ্চস্থে কুজে, কেন্দ্রস্থে শুক্রে চন্দ্রে চ, কোণস্থে রবৌ লাভস্থে গুরৌ, কেন্দ্র- কোণাধিপয়োচ ন্দ্র-ভৌমগ্রহয়ো: সহাবস্থান-সম্বন্ধাৎ ধনাধিপ-ভাগ্যাধিপয়ো: त्रविकीवश्वरात्राः भन्नम्भन्नः भूर्नपृष्टि-मन्नकांक छाल्मोलांगा यांग, आह्रोलती-माठन গুরোদ্দশায়াং, বিংশোত্তরী-মতেন চন্দ্রস্ত দশায়াং অশেষ-গুণালঙ্কৃত-স্বধর্ম পরায়ণ-শ্রীযুক্ত অমুক মহোদয়স্থ শুভ: প্রথমপুত্র: জাত:। শতপদ-চক্রাত্র- সারেণ থেকারাজকরেণ রাশ্রান্সিতনামা পরমকল্যাণীয় শ্রীমান থেলাতচন্দ্র দে- দাসশু শুভ জন্মপত্রিকেয়ে। দেবগণোষ্যাং, শৃদ্রবর্ণন্চ; দেব দ্বিজাশীর্ব্বাদাবাল- কোংয়ং চিরং জীবিতাদিতি সমাস:। অস্ত লগ্নাৎ কেন্দ্রে স্বগৃহে শুক্রস্তা- বস্থানাৎ সর্ব্বারিষ্ট-ভঙ্গযোগঃ স্থচিতঃ, প্রমাণং যথা ;--- একোখপি কেন্দ্র ভবনে নব- পঞ্চমে বা ভাস্বন্ময়থ বিমলীক্ত দিগ্বিভাগা। নিংশেষ দোষমপন্ধত্য শুভ: প্রস্তৃতম। দীর্ঘায়ুয়ং বিগতরোগভয়ং করোতি। অথ সংক্ষেপেণ দাদশভাব- ফলং লিখ্যতে। অস্ত লগে লগাধিপক্ত পূর্ণদৃষ্টিরন্তি। লগাধিপ চক্ত: কেন্দ্র অবস্থিত: মিত্র-গুরুণা পূর্ণদৃষ্ট:, অত: অস্ত শরীরভাব: শুভ:। ধনভাব: শুভ: তত্র কিঞ্চিৎ হানির্ভবিষ্যতি। ভ্রাতৃভাব: কিঞ্চিৎ বিরুদ্ধ:। বন্ধুভাব: স্থখভাবন্চ অতীব শুভ: অর্থাৎ জাতকোহয়ং স্থথী সম্বন্ধযুক্তো ভবিয্যতি। পুত্রভাব: কিঞ্চিৎ বিরুদ্ধ: । বিদ্যাভাবশ্চ শুভ: কিন্তু বিদ্যোপার্জনে কিঞ্চিৎ বিষ্ণবোগে হপ্যন্তি। শক্রভাব: শুভ:, অর্থাৎ জাতকে হয়ং প্রবলশক্রণা পীড্য- মানোহপি শত্রুবিজয়ী ভবিষ্যতি। পত্নীভাব: মধ্যম:। আয়ুর্ভাব: শুভ: অর্থাৎ জাতকো হয় দীর্ঘায়ূর্ভবিষ্যৃতি। ৬৪ চতু: যষ্ঠীবর্ষোর্দ্ধ দীর্ঘায়ুরুক্ত: । ভাগ্য- ভাব: ধর্মভাবশ্চ শুভ:, কিন্তু ধর্ম্মান্সষ্ঠানে কিঞ্চিৎ বিষ্নযোগাহপ্যস্তি। কর্ম্মভাব প্ৰতীব শুভঃ, স্নাতকোহয়ং কৰ্ম্মিষ্ঠ: বহুসন্মানী লোকসমান্ধে-বিখ্যাতো ভবিয়তি। ষ্ণায়ভাবোহপি অতীব শুভ: অর্থাৎ জাতকোহয়ং স্বোপার্চ্জিত ধনশালী ভবিষ্যতি। ব্যরভাব: শুত: অর্থাৎ জাতকো হয়ং সন্ধায় ধল ভবিষ্যতি।</p>
+<p>যণ্ণাড়ী-চক্রম্।</p>
+<p>জন্মনাড়ী ২২</p>
+<p>সাংঘাতিকনাডী ১০</p>
+<p>কৰ্মনাড়ী ৪</p>
+<p>বিনাশনাড়ী ১৭</p>
+<p>সমুদয়নাড়ী ১২</p>
+<p>মানসনাডী ১৯</p>
+<p>ঈহা দেহার্থহানিঃ স্যাজ্জনাক্ষে চোপতাপিতে।</p>
+<p>কর্মকে কন্মণাং হানিঃ পীডা মনসি মানসে।</p>
+<p>মৃত্তি দ্রবিণ-বন্ধনাং হানিঃ সাংঘাতিকে হতে।</p>
+<p>मन्छत्थ मामुनग्रितक मित्रज्ञार्थ-मःक्राः।</p>
+<p>বৈনাশিকে বিনাশঃ স্যাদ্দেহদ্রবিণ-সম্পদাম।</p>
+<p>ত্রিপাপ-বর্ষনির্ণায়ক-চক্রমিদম্।<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">5</a></sup></p>
+<p>বয়ো বর্ষান্ধা:</p>
+<p>12 66</p>
+<p>কেতু-পতাক্যাং</p>
+<p>261</p>
+<p>কেতৃ-কুণ্ডল্যাং<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">6</a></sup><sup id="fnref:p159-2"><a class="footnote-ref" href="#fn:p159-2">7</a></sup></p>
+<p>সত্যে লগদেশা প্রোক্তা ত্রেতারাং যোগীনী মতা। দ্বাপরে হরগৌরীচ কলৌ নাক্ষত্রিক দশা। ইতি বচনাৎ শুভাশুভ-জ্ঞানার্থং নাক্ষত্রিকী দশা লিখ্যতে।</p>
+<p>জাতত্বাৎ বিংশোত্তরী মতেন চন্দ্রন্থ</p>
+<p>দশায়াং জন্ম. তত্র</p>
+<p>ভাবণানক্ষত্রে তস্ত স্থলদশান্ধা: ১০ তস্ত ভুক্তবর্ষাদি: ৬ ১১/২১ তদ্ভোগ্য-বর্ষাদি: ৩.০.৯ ।</p>
+<p>বিংশোন্তরীদশা-বিভাগঃ।</p>
+<p>বালোচিত-সৌথ্যং বসনভূষণলাভঞ্চ। ज्या-मना</p>
+<p>गरमा किकि९ (महकुहे:। ভোগ্য বর্ষাদি:</p>
+<p>৯ বিছালাভং ব্রণপীড়া ভ্রাতৃপীড়া- এবং বয়:</p>
+<p>• তথিব চ। মঙ্গল-দশা</p>
+<p>» বিন্থালাভং দেহপীড়া বিবাহ: এবং বয়:</p>
+<p>भूषा- রাত্ত- দশা</p>
+<p>লাভং বিদেশগমনঞ্চ।</p>
+<p>&gt; জায়তে মহৎসৌথং ভাগ্যোদয়ং পুত্র- এবং ৰয়: বৃহস্পতি দশা</p>
+<p>• লাভং ধনধান্সাদিসম্পদং।</p>
+<p>৯ বোগং শোকং গুরুজন-বিয়োগঞ্চ পুত্র- এবং বয়:</p>
+<p>পীড়া অর্থহানি:। শনি দশা</p>
+<p>শক্রভয়ং ধনহানি: কঠিনপীড়া জীবন- এবং বয়ঃ</p>
+<p>সংশয়ম্. শান্তিবিধেয়া। বুধ-দশা এবং বয়ঃ অফোত্তরীদশা-বিভাগঃ।</p>
+<p>বালোচিত সোখ্যৎ। গুরু-দশা ভোগ্য বর্ষাদি:</p>
+<p>বস্ত্রালঙ্কার-লাভঞ্চ। এবং বয়: রাহু-দশা</p>
+<p>বিদ্যালাভং দেহপীড়া।</p>
+<p>অতীব শুভদশা। ভাগ্যোদয়ং, এবং বয়:</p>
+<p>বিদ্যালাভং, কার্যোগ্নতিঃ,<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">8</a></sup></p>
+<p><em>Scan pages 134–161 of the <a href="https://archive.org/details/in.ernet.dli.2015.337833">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p155-1">
+<p>[Skt.] </p>
+<p>কর্মা, রাজ্য, ভাগ্য, ধর্মা,</p>
+<p>লাত, আয়</p>
+<p>সম্মান, পিতা, গুরু, উরু</p>
+<p>পূৰ্ব্বাগ্ৰজ</p>
+<p>জন্তবা</p>
+<p>জান্ত</p>
+<p>আয়,</p>
+<p>ব্যয়</p>
+<p>ৰু ৩</p>
+<p>নিধন</p>
+<p>রাজনও</p>
+<p>লিঙ্গ</p>
+<p>নির্বাসন</p>
+<p>শ ২৩</p>
+<p>ন্তহ</p>
+<p>পাদ</p>
+<p>শরীর</p>
+<p>জায়া, বিবাদ,&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-2">
+<p>22</p>
+<p>ম্বভাব</p>
+<p>বাণিজ্য প্রবাস</p>
+<p>জন্ম কুণ্ডলীয়াং</p>
+<p>ম২২</p>
+<p>মন্তক</p>
+<p>[Skt.] 20180</p>
+<p>বস্থি</p>
+<p>[Skt.] P</p>
+<p>ধনরত্বাদি</p>
+<p>শক্র&#160;<a class="footnote-backref" href="#fnref:p155-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-3">
+<p>20</p>
+<p>কুটুম্ব</p>
+<p>রোগ</p>
+<p>ত্রণাদি</p>
+<p>মুথ, নেত্র&#160;<a class="footnote-backref" href="#fnref:p155-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-4">
+<p>8</p>
+<p>339</p>
+<p>কটি</p>
+<p>বন্ধু,স্থথ, বিষ্ঠা</p>
+<p>অমুজ</p>
+<p>পুত্র, বিছা,</p>
+<p>বাহন,সম্পত্তি</p>
+<p>পরাক্রম</p>
+<p>বুদ্ধি, মন্ত্রণা</p>
+<p>ৰান্ত</p>
+<p>উদর. ভক্তি</p>
+<p>হাৰর&#160;<a class="footnote-backref" href="#fnref:p155-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>বয়ো বর্ষাঙ্কা:</p>
+<p>কেতু-পতাক্যাং</p>
+<p>কেতৃ-কুণ্ডল্যাং</p>
+<p>গুৰু কুণ্ডল্যাং</p>
+<p>বয়ো বর্ষাঙ্কা: গুরু-কুণ্ডল্যাং বয়ে৷ বর্ষাঙ্কা: 001 বঁয়ো বর্যাঙ্কা:&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>00 কেতৃ পতাক্যাং কেতৃ-কুওল্যাং গুরু কুণ্ডল্যাং বয়ো বর্ষাঙ্গা:&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-2">
+<p>30 30 00</p>
+<p>381</p>
+<p>পাপাব্দে ধনহানি: স্তাদ্বিণাপে ব্যাধিসংযুত: ।</p>
+<p>ত্রিপাপে মহতী পীড়া গণ্যন্তে ঋক্ষসংযুতে ॥</p>
+<p>অথ অস্ত ক্লেশদায়ক-ত্রিপাপ-বর্ষাণি-- १७ १। ১২। ১৩। ১৫। ১৬ ২২। ২৪। ২৫। ০১। 08180. 9218 0186183162162166160 6019, [Skt.] राषेषु</p>
+<p>পাপদশা যোগে বিশেষকষ্টং ভবিষ্যতি। তথ্ৰ শান্তিবিধেয়া।</p>
+<p>জাত-চক্রমা মন্তকে ১৭:৮/১৯ মুখে ২০/২১/২২ স্কনে ২৩,28 বাহুতে ২৫৷২৬ করতলে ২৭৷১ छामरत्र २,७ [Skt.] নাভিতে ৭ গুহো ৮ জামুতে ৯ : ০ : ১ : ১ : ১ : ১ : ১ : ১ : ১ : ১ : ১ পদতলে ১৩/১৪/১৫/১৬</p>
+<p>শ্রবণানক্ষত্রে উক্ত জাতক জন্মগ্রহণ করিয়াছে, উক্ত নক্ষত্রের সংখ্যা ২২ এবং সেই ২২ এই জাতচক্রে মুথে পতিত হইয়াছে।&#160;<a class="footnote-backref" href="#fnref:p159-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>m-1 m বিবাহঃ, সম্বন্ধলাভ: । শুভাশুভদশা। ধনলাভং, পুত্রপীড়. এবং বয়: প্রণ্যতীর্থাটনং ভবেৎ। ৱবি-দশা ভাগার্দ্ধি:, পুত্রকর্যাদিলাভ:, এবং বয়: বিদেশগমনঞ্চ, মধ্যে দেহপীডা। চন্দ্র দশা ভাগ্যোশ্বতি:, পুণ্যাদিকাধ্য- এবং বয়: লাভঞ্চ, স্ত্রী বিয়োগাশঙ্গা। মঙ্গল-দশা ধনহানি:, শত্রুভরং, মহৎপীড়া, এবং বয়: জীবনসংশয়ং, স্থ্যার্ঘ্যদানঃ রবে- বুধ দশা পু রশ্চরণবিহিতঞ্চ। এবং বয়:&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-8.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. তৃতীয় অধ্যায়।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. তৃতীয় অধ্যায়।
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. পঞ্চম অধ্যায়।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. পঞ্চম অধ্যায়।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

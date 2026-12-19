@@ -1,0 +1,873 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-325802-text/atha-vimbadhikarah.html">
+<link rel="prev" href="atha-triprashnadhikarah.html">
+<link rel="next" href="chhayadhikarah.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. Atha Vimbadhikarah - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-atha-vimbadhikarah" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. Atha Vimbadhikarah
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Benares Sanskrit Series A Collection Of Sanskrit Works (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="benares-sanskrit-series-collection-of-sanskrit-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+BENARES SANSKRIT SERIES; COLLECTION OF SANSKRIT WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="siddhanta-tattva-vivekasya-anukramanika.html" class="md-nav__link">
+<span class="md-ellipsis">
+Siddhanta-tattva-vivekasya Anukramanika
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="siddhanta-tattva-vivekasya-bhumika.html" class="md-nav__link">
+<span class="md-ellipsis">
+Siddhanta-tattva-vivekasya Bhumika
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atha-siddhanta-tattva-vivekah.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Atha Siddhanta-tattva-vivekah
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prathamo-adhyayah.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Prathamo Adhyayah
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atha-madhyamadhikarah.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Atha Madhyamadhikarah
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atha-spastadhikarah.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Atha Spastadhikarah
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atha-triprashnadhikarah.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Atha Triprashnadhikarah
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. Atha Vimbadhikarah
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="atha-vimbadhikarah.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. Atha Vimbadhikarah
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-atha-vimbadhikarah" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 Atha Vimbadhikarah
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chhayadhikarah.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chhayadhikarah
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-atha-vimbadhikarah" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 Atha Vimbadhikarah
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-atha-vimbadhikarah">Chapter 6: Atha Vimbadhikarah<a class="headerlink" href="#chapter-6-atha-vimbadhikarah" title="Permanent link">&para;</a></h1>
+<h2 id="61-atha-vimbadhikarah">6.1 Atha Vimbadhikarah<a class="headerlink" href="#61-atha-vimbadhikarah" title="Permanent link">&para;</a></h2>
+<p>अथ विम्बाधिकारः। अविदित्वैव यद्विम्वस्वरूपं गणितं न सत् । स्रक्षं सवासनं विम्बविचारं कथयाम्यतः ॥ १ ॥ ग्रहर्भदेइगोला ये ते तु तद्विम्बगोलकाः । आर्थैस्तद्यासमानं तु प्रोक्तं योजनमण्डलम् ॥ २ ॥ तेजसां गोलकः सूर्यो ग्रहर्क्षाण्यम्बुगोलकाः । मभावन्तो हि दृश्यन्ते सूर्यरक्षिमवदीपिताः ॥ ३ ॥ इत्थं स्वानुभवादार्थैंस्तुर्चार्थज्ञैः किल्लोदितम् । क्षितिजोध्वंगता दृश्याश्चादृश्यास्तद्धः स्थिताः ॥ ४ ॥ गोळेऽष्टमे तारकनीरगोळाः मदोज्ज्वलाः सूर्यकरैर्विलप्रैः । दिने तु ते त्वर्ककरवदुष्टदशा न दृश्याः क्षितिष्ठष्ठगानाम् ॥ ५॥ अथार्करब्म्युद्भवदौष्ट्यनाशात् सर्वप्रदे भानि सहस्ररबनेः । सुदृष्टितः कानि चिदेवमत्र दृश्यानि भूसंस्थनृणां दिनेऽपि ॥६॥</p>
+<p>दश्यानि रात्रौ सुदृशाऽत एव</p>
+<p>चैवं त्वशुक्तं हिमराईमविम्बम् ।</p>
+<p>विना ग्र(१)हाद्यं न कथंचिदत्र</p>
+<p>हृश्यं सुदृष्टेरभिघाततः स्यात् ॥ ७ ॥</p>
+<p>एवं हि दूरान्तरितौ रवीन्दू</p>
+<p>कुजोर्ध्वसंस्थौ दिवसेऽपि तत्र।</p>
+<p>रवेः कुजासलतयेन्दुशुक्र-</p>
+<p>विम्बं नरः पश्यति तद्विर्णम् ॥ ८ ॥ (१) वि॰ श॰-प्रहालं प्रहणाधम्।</p>
+<p>तदल्पटग्दोषवशादथैव</p>
+<p>रवो तु याम्योत्तरहत्तसंस्थे ।</p>
+<p>ताहाग्विधं चापि न पद्यतीत्थं</p>
+<p>हक्तारतम्याद्विषुधौर्वीचिन्त्यम् ॥ ९ ॥</p>
+<p>ऊर्ध्वाधरत्वं परिकल्प्य शङ्को-</p>
+<p>र्वदोन यो दृश्यविधुः सदोर्ध्वः ।</p>
+<p>(१)सर्वोध्र्वगोऽर्कस्तदधोऽस्त्यवश्यं</p>
+<p>व्यासेरितं चेत्थमपि प्रमाणम् ॥ १० ॥</p>
+<p>क्षि(२)तिषभावद्विधुविम्बगोछ-</p>
+<p>च्छाया च या तद्गतदृष्टिचिह्नम् ।</p>
+<p>प्रायस्तदर्कग्रहणेऽस्ति तेन</p>
+<p>तत्रार्करइम्युद्धवदृष्टिदोषः ॥ ११ ॥</p>
+<p>नैवेति शीतद्युतिनीरविम्बं</p>
+<p>नृदर्शनाई सुदर्शति चन्द्रः ।</p>
+<p>रविं पिधत्ते न तथा इशुकौ</p>
+<p>सदैव यस्मान्नरदृष्टिचिह्रम् ॥ १२ ॥</p>
+<p>(१) वि० श०-कथावशात् कर्णवशाद्वा भूकेन्द्रात् सदा दूरवर्त्ती रविः समीपवत्तीं चन्द्रमाः किन्तु श्रीमद्भागवते व्यासेन चन्द्र उपरि रविस्तद्ध इति कथितमसङ्गतमिव ज्योतिर्विदां समा- घत्ते भट्टः । रात्रौ चन्द्रस्य क्षितिजोपरिस्थत्वात् तच्छङ्करूर्ध्वमुखः क्षितितलाद्रवेः क्षितिजाधःस्थतयाऽधोमुख एव रावेशङ्करीति राङ्कवशार्रदरयचन्द्रस्य रवेरुर्ध्वस्थत्वकथनं श्रीमद्भगवतो ब्यास- स्य सप्रमाणमिव।</p>
+<p>(२) वि० श०- क्षितिप्रभा भूमा । तद्वधन्द्रच्छाया सूर्यचन्द्र- विम्बस्पर्शरेखाजनितसूच्या भवितुमईति सूर्यप्रहणावसरे । तत्र स्डयप्रं भूषृष्ठे उपपर्यधो वा भवेत् तद्विचाराद्वलयप्रहणादिस्थि- तिरपि भवति याऽस्यैवाधिकारस्यान्ते भट्टेन प्रदर्शिता ।</p>
+<p>कुपृष्ठगं(१) तज्जलविम्बगोल-</p>
+<p>च्छायाग्रतो बाह्यगतं युतौ हि ।</p>
+<p>मत्यक्षतस्तद्रणितेन दृष्टं</p>
+<p>तयोरतस्तद्धि सुनीरविम्बम् ॥ १३ ॥</p>
+<p>द्रष्टा कथंचिद्रविर्राक्ष्मजात-</p>
+<p>दृग्दोषतः प्रयति नैव तत्र ।</p>
+<p>दर्शेन्दुवत् प्रग्रहणं विनाऽध</p>
+<p>किं-तर्दि(२) सर्वं रविमण्डलं हि ॥ १४ ॥</p>
+<p>स सर्वदा पश्यति समभं तु</p>
+<p>सच्छिद्रता तेन न जायतेऽर्के ।</p>
+<p>एवं कदाचिच्छशिविम्बगोल-</p>
+<p>भाग्राद्धहिःस्थं नरदृष्टिचिह्नम् ॥ १५ ॥</p>
+<p>संदर्शनं तत्र कथं नराणां</p>
+<p>भवेदि सूर्यग्रहणस्य चेत्थम् ।</p>
+<p>नाशङ्कनीयं हि यतो इशुक्र-</p>
+<p>विम्बान्महत् तद्धिमर्श्विम्बम् ॥ १६ ॥</p>
+<p>(१) वि० श०---यस्मान्नरदृष्टिचिह्नमिति पूर्वेणान्वयः । कुप्रष्ठगं युतौ बुधग्रकयोरन्यतरस्य सुर्येण सह योगे तस्यान्यतरस्येव यो ज- लविम्बगोलस्तस्य छाया सूर्यवुधविम्बजा सूर्यभृगुजा वा या सूची तस्या अग्रं शीर्षे तस्माद् बाह्यगतम् । बुधशुककेन्द्रतो भूषृष्ठगढकचिः ह्रपर्यन्तं यदन्तरं तन्मध्य एव विम्बार्धान्तरकेन्द्रान्तरादितो भूभादैर्घ्य- वश्वेदानीयते तदुक्तच्छायादैर्घ्यं यत्त् तस्याल्पत्वाद्भूपृष्ठादुप्यर्येवति । तावता द्यीवविम्बसूच्यां पतितं सूर्यविम्बराकलं सप्रभयेवेति भट्टकथ• ने न प्रौढोपपत्तिरिति।</p>
+<p>(२) वि० इा०-- किन्तु। 196 स्वल्पावधिष्ठं रबिविम्बमिन्दु-</p>
+<p>योगेऽवधिष्टं च महज्ज्ञभृग्वोः । स्वल्यावशेषान्नयनाभिघातो- seपको महान् स्यान्महतोऽत्र नूनम् ॥ १७ ॥ तेनेन्द्रयोगे तरणेः पिधानं</p>
+<p>संदृश्यते नैव तथा इम्रग्वोः । सच्छिद्रवा स्याद्रविमण्डले तत्-</p>
+<p>तेजःमभावाल्पतया कदाचित् ॥ १८ ॥ इग्दौष्ट्यनाबाद्भृगुसौम्यजा सा</p>
+<p>चोत्पातरूपा कथिता मुनीन्द्रेः। इत्थं किलोक्तं वल्लयग्रहेऽस्मित्</p>
+<p>द्यकार्कटक्सूत्रजकेन्द्रयोगे ॥ १९ ॥ तयोः परस्थूलसुसूक्ष्मतायां</p>
+<p>यथाऽक्षिघातो न भवेत् तथैव । जळाद्युपायं विरचय्य सूर्य-</p>
+<p>मशक्यमप्यन्यदृशां सरन्ध्रम् ॥ २० ॥ दृष्ट्राऽधुना सचवनाः सिताम्बु-</p>
+<p>विम्बपतीतिं जनयान्ति लोको । द्रान्तरस्थाम्बुपयं निशायां</p>
+<p>तदुज्ज्वलं पश्यति यत् कुजोर्ध्वम् ॥ २१ ॥ एवं ग्रहा येऽकेत ऊर्ध्वगोछ-</p>
+<p>स्थिताः सदैवार्ककरोज्ज्वल्लास्ते । तःपूर्णावेम्बत्वमतः सदैव</p>
+<p>त्वधः-स्थयोश्चापि सितइयोश्व ॥ २२ ॥</p>
+<p>३१९</p>
+<p>समीपगाऽर्कस्य च कझिकातः</p>
+<p>कक्षा तयोस्तत्र तथाऽर्कतोऽरुपे ।</p>
+<p>विम्बे च तेनोज्ज्वलपूर्णविम्बौ</p>
+<p>सदैवमाहुर्ग्रहगोळविज्ञाः ॥ २३ ॥</p>
+<p>राइयंशकैर्दूरगयोस्तयोश्व</p>
+<p>दृग्विम्बमानं सकछं निशायाम् ।</p>
+<p>समुज्ज्वलं त्वर्ककरैर्विलग्ने-</p>
+<p>ईष्टा सदा पञ्चयति वाऽत्र यस्मात् ॥ २४ ॥</p>
+<p>नैवं विधोस्तत्र भृगुज्ञविम्बान्-</p>
+<p>(१)महत-कछाविम्बमितिस्तथाऽर्कात ।</p>
+<p>कक्षावशाहूरगतश्च तस्य</p>
+<p>रविः समन्तादुभ्रमणं करोति ॥ २५ ॥</p>
+<p>विळग्नरव्यंशभिरत्र शौक्ल्य-</p>
+<p>दृद्धिक्रमेणैव तु पूर्णशौक्ल्यम् ।</p>
+<p>शुक्रज्ञतोऽस्यास्ति महान् विशेषो</p>
+<p>यतोऽनिशं शीतरुचेरिहैवम् ॥ २६ ॥</p>
+<p>यन्नीरविम्बं रविविम्बतश्च</p>
+<p>यथायथाऽल्पं च समीपगं च ।</p>
+<p>तथातथा शौक्ल्यमितिश्च तस्या-</p>
+<p>धिकाऽत्र लग्नार्ककरैरधस्तात् ॥ २७ ॥</p>
+<p>भानोर्विम्वे (२)छिद्रभीत्या (१) वि० श०---महदिह बृहत-इति साधुपाठः । (२) वि. श.-विद्भुग्वोर्विम्बयोस्तैजसत्वं नैव कल्प्यते चेद्वु- धेन शुक्रेण च सह सूर्यस्य बहुधा विम्बयोगे छिद्रमवलोकितं भवेष्- यदकस्माद्मवति अतश्छिद्रभीत्या यैर्जनैस्तैजसत्वं सदा निरू क्तमिति ।</p>
+<p>निरुक्तं विद्भुग्वेयिस्तैजसत्वं सदेह । आर्षैः साकं संविरोधेन तन्त्रे</p>
+<p>तत्पक्षोऽयं मन्मते सुन्दरो न ॥ २८ ॥ यस्मात् कलांशाल्पकांशान्तरेऽको-</p>
+<p>दुक्तों शुक्रज्ञौ कथं दृष्ट्ययोग्यौ । एवं कालांशाधिकाशान्तरेऽपि</p>
+<p>श्रकः सर्यान्नेव संदर्ग्यतेऽहि ॥ २९ ॥ त्वत्वक्षे तत्तैजसःवस्थिरत्वे</p>
+<p>युक्तं स्यात् तद्धेतुना केन तत्र । यद्यूष्णांशोरं शुसंघप्रभावात्</p>
+<p>स्वरुपं तेजो दीपवन्नाशमेति ॥ ३० ॥ यद्योगे यत तेजसत्वं न भग्नं</p>
+<p>तद्धेदे वै स्यात् कथं तत् प्रभन्नम् । एवं भेदे यच भग्नं कथं तन्-</p>
+<p>न स्याद्योगेऽर्काशुजाक्षिप्रघातात् ॥ ३१ ॥ अर्करकिमप्रधातोऽस्ति नेत्रयोथ महान् युतौ । अन्तरे त्वल्पकश्चैवं नृणामनुभवो यतः ॥ ३२ ॥ इत्थं त्वदुक्तिद्वयतर्कतोऽत्र</p>
+<p>दोषस्तवायं तदवस्थ एव । प्रस्क्षसिद्धार्षविरोधतस्तु</p>
+<p>तत्तेजसत्वेऽस्ति नवीनवर्य ॥ ३३ ॥ अथार्काश्चानिमग्नं तत् तैजसं नैव दृइयते । किन्तु सर्वं रवेर्विम्बं दृक्यतेऽत्रेति चेच्छ्रणु ॥ ३४ ॥</p>
+<p>विम्बाधिकारः।</p>
+<p>३२१</p>
+<p>(१)अर्कराइमजद्दग्दोषात् तैजसे याऽस्त्यदृक्यता ।</p>
+<p>युतौ साऽम्बुमये चैव प्रमाणार्षोदितेऽस्तिह ॥ ३५ ॥</p>
+<p>ये च नीरमया गोलास्तेजोगोलाद्विस्वतः ।</p>
+<p>स्वल्पाः स्युः सर्वतद्गोले शौक्रचमर्धाधिकं भवेत् ॥३६॥</p>
+<p>कुपूष्ठस्थेर्नरैगोंछो नेत्राभ्यां दृक्यतेऽत्र यः ।</p>
+<p>तदर्शने महानास्ति विशेषस्तं च संश्वृणु ॥ ३७ ॥</p>
+<p>अधैकनेत्रदृष्ट्या तु गोलो यो दृश्यते बुधैः ।</p>
+<p>(२)तदर्धाल्पं सदा इइयं दृष्टिमुत्रान्तरास्थितम् ॥ ३८ ॥</p>
+<p>नेत्रान्तरसमो व्यासो यस्य गोछस्य तस्य तु ।</p>
+<p>अर्धं संदृश्यते केचिदित्यूचुर्नयनद्वयात् ॥ ३९ ॥</p>
+<p>तत्राप्येकााक्षिजार्धल्पवशेन नयनद्वयात् ।</p>
+<p>नैव प्रयाति गोलार्धं सम्यगित्थं तु मन्मतम् ॥ ४० ॥</p>
+<p>यथायथा दूरगतो गोलस्तस्य तथातथा ।</p>
+<p>हइयते त्वधिको भागः परं(३) त्वर्धोल्पको हि सः ॥४१॥</p>
+<p>एवं तज्निकटत्वे तु ज्ञेयस्तद्वैपरीत्यतः ।</p>
+<p>स्थूलत्वं चाणुविम्बत्वं दृक्यते यच तच्छृणु ॥ ४२ ॥</p>
+<p>(१) वि. श.-अर्कराश्मिजदग्दोषात् सूर्यकिरणजातदृष्टिदोषं प्रा- प्य तैजसे प्रकाशित सूर्यराईमजदृष्टिदोषात् पूर्वं जाज्वव्यमान नभो- विद्यमाने विम्बे याऽदृश्यताऽस्ति भवति सा युतौ योगे सत्यां इह तैजसत्वविचारे प्रमाणार्षोदिते प्रमाणरूपसूर्यसिद्धान्तकथिते Sम्बूमये जलमये विम्बेSस्तु भवत्विति कथनात् कमलाकरभट्टैर्वद्व∙ धा वाक्प्रपञ्चतः कृतेऽपि खण्डने बुधशकयोस्तैजसत्वविषये मन- सोऽसंतोष एव प्रकटितः।</p>
+<p>(२) वि. श.-अर्धाल्पविम्बमवलोक्यत इति भट्टेनैव पूर्व स. प्रमाणमबोधि।</p>
+<p>(३) वि. श.-इयत्तामितान्तरे भट्टमतं युक्तमनन्तदूरे नैवमित्यतो नक्षत्रविम्बे प्रमाणक्वानस्याशक्यत्वाद्भातीति भमिति । (१)नेत्रगोलककेन्द्रोत्थदृष्टिमुत्राणि देहिनाम् । वस्तुग्रहणशक्तानि तदन्तर्विम्बगोलकः ॥ ४३ ॥ दृश्यस्तद्यासमानं तु दृष्टिसूत्रान्तरं किल । यथायथा दुरगतो विम्बगोलस्तथातथा ॥ ४४ ॥ दृष्टिसूत्रान्तरं चाल्पं निकटे त्वधिकं सदा । स्वीयदृग्गे।ऌटत्ते स्यात् तेनाणुस्थूऌाविम्वता ॥ ४५ ॥ दृष्टिसूत्रान्तरे विम्बं दृइयते नेत्रगोलके । सङ्कोचतस्तयोः स्वल्पमसङ्कोचेऽधिकं हातः ॥ ४६ ॥ स्थूळत्वाणुत्वभेदो हि विम्बेऽस्ति त्रिविधः सदा । दृग्द्रासन्नभावेन चैकस्तद्वदुद्वितीयकः ॥ ४७ ॥ खमध्येादयभेदेन ज्योतिर्दृग्दोषतस्तथा । तृतीयश्चेति तज्ज्ञानं सवासनमथोच्यते ॥ ४८ ॥ विम्बीयगोलस्य च प्रष्ठभागं</p>
+<p>स्प्रष्ट्वा च ये दाकिरणाः खगोळे । छग्नास्तदन्तर्गतगोललिप्ता-</p>
+<p>स्ता एव तद्योजनविम्वजाताः ॥ ४९ ॥ योजनात्मकविम्बस्य छिप्तिकाकरणादुबुधैः । स्थूळत्वे निकेटेऽणुत्वं दूरे सम्यक् क्रुतं किल ॥ ५०॥ स्थूऌत्वाणुत्वहेतौ यत् पूर्वाचार्यैः स्वकल्पितम् । उक्तं तन्न मतं मेऽस्ति गोलयुक्तिविरोधतः ॥ ५१ ॥ अथागमोक्तसर्वोध्वेब्रह्माण्डान्तर्गतं तमः । नीछगोछोऽस्ति तन्मध्ये भूमिखेटर्क्षगोछकाः ॥ ५२ ॥ भगोछान्तं तमो यत् तत्समर्थार्ककरैः सदा । नष्टं स्याच तदूर्ध्वं तु तदभावाद्यथास्थितम् ॥ ५३ ॥ (१) वि. श -- इत्यादि भट्टकथनं युक्तियुतमभिनवं चति ।</p>
+<p>323 नीलाम्बरं सर्वजनप्रसिद्धं</p>
+<p>यत तस्य केन्द्रं क्षितिगर्भ एव । भगे।ळपृष्ठोध्वर्गतं सदैव</p>
+<p>संदृइयते भूमिगतैः सुरुत्तम् ॥ ५४ ॥ यत्रानिशं तारकखेचरेन्द्रा-</p>
+<p>श्चैकत्र संस्था इव भान्ति यान्तः । स नीलगोलः किल दर्शनांध</p>
+<p>भखेचराणां विहितोऽम्बरस्थः ॥ ५५ ॥ नीलं विना स्वान्नयनाभिघातो</p>
+<p>नीछं परं दर्शनयोग्यमस्मात् । नृदृष्टिमूत्रान्तरगं च विम्व-</p>
+<p>गोलस्य खण्डं किल विम्बसंज्ञम् ॥ ५६ ॥ नृदृष्टिचिह्नात खगविम्बगोल-</p>
+<p>केन्द्रं तु तद्गर्भजदाष्टिम्रुत्रम् । तद्विम्वगोलस्य च पृष्ठभागे</p>
+<p>स्पृष्टं समन्तात्ररदृष्टिमुत्रम् ॥ ५७ ॥ तन्मार्गटत्तं परिधिस्तु विम्वे</p>
+<p>तद्विस्तृतिं विम्वपितिं वदन्ति । तत्पृष्ठजं दाष्ट्रिजसूत्रमुक्तं</p>
+<p>यतश्च तत्पृष्ठाविलग्नमास्ति ॥ ५८ ॥ तद्भिम्बगोलस्थसुपृष्ठयोगो</p>
+<p>यत्रास्ति तद्विम्बजगोल्लगर्भात् । यदन्तरे तत्खगविग्वगोल-</p>
+<p>व्यासार्धतुल्यं भुजसंज्ञकं स्यात् ॥ ५९ ॥</p>
+<p>सिद्धान्ततत्त्वविवेके- 328</p>
+<p>तत् पृष्ठजं दृष्टिजसूत्रमत्र</p>
+<p>कोटिः श्रुतिर्गर्भजदृष्टिसूत्रम् ।</p>
+<p>दोःकोटियोगाच्छ्रवणक्षितौ तु</p>
+<p>यछम्बमानं द्विगुणं हि विम्बम् ॥ ६० ॥</p>
+<p>तन्निबम्घनं च !</p>
+<p>ओद्याक्ततद्योजनमण्डलार्ध-</p>
+<p>तद्गर्भदक्सुत्रवियोगयोगौ ।</p>
+<p>कार्यों तु तद्घातपदेन चात्र</p>
+<p>निम्नं हि तचोजनमण्डलाधम् ॥ ६१ ॥</p>
+<p>तद्गर्भदकुसूत्रहतं द्विनिघ्नं</p>
+<p>खगाःभिनां (१) योजनाविम्वमानम् ।</p>
+<p>परं त्विदं विम्वजगोळखण्डं</p>
+<p>संदृइयतेऽन्यादृशमम्बरे तत् ॥ ६२ ॥</p>
+<p>दक्सूत्रयेारन्तरगं च तस्या-</p>
+<p>न्तरस्थटग्भेदवशाद्विभेदात</p>
+<p>भगोलकेन्द्रं नरदृष्टिचिह्नं</p>
+<p>प्रकल्प्य कार्यं गणितं सुखार्थम् ॥ ६३ ॥ अध कुगर्भेदक्सुत्रवद्येन स्वकक्षागोले कलात्मकद्यग्विम्बानयनम् ।</p>
+<p>(१) वि. श.-वास्ववदृश्यवृत्तव्यासमानम् । एवं दृश्यवृत्तधराः तलेन खाण्डितो विम्बगोलाधःप्रदेशो हश्यते । स चान्याहशोऽम्बरे नभसि षड्भान्तरस्थयोईष्टिसूत्रयोरन्तर्गतः प्रतीयते । न गोलाकार- इति । तचापि टक्सूत्रान्तर्गतं टइयविम्बमानमन्तरस्थटगुभेदवशात् दृग्विम्बयोरन्तरे मध्ये मध्ये हग्भेदकल्पनया तस्य हक्सुत्रान्त∙ र्गतस्य दृश्यविम्बमानस्य विभेदात् हेतोः सुखार्धं गणितं भूगोलुके न्द्रं नरदृष्टिचिह्नं प्रकल्प्य विधेयमिति ।</p>
+<p>त्रिज्यागुणं योजनमण्डलार्धं</p>
+<p>स्वयोजनाख्यस्फुटकर्णभक्तम् ।</p>
+<p>द्विनिन्नतचापमितं ग्रहाणां</p>
+<p>स्पष्टं कलाद्यं भवतीह विम्बम् ॥ ६४ ॥</p>
+<p>अत्रोपपात्तं श्वणु भूषिगर्भात्</p>
+<p>स्वविम्बगोलस्थितप्रष्ठलग्नम् ।</p>
+<p>सूत्रं नयेत् खेचरगोलदेशे</p>
+<p>चैकं तथा विम्वजगोलकेन्द्रे ॥ ६५ ॥</p>
+<p>अन्यच तद्विम्वजगोलपृष्ठ-</p>
+<p>तत्सूत्रयोगावधि केन्द्रतः स्यातु ।</p>
+<p>तदुव्यामखण्डं भुजरूपमास्ति</p>
+<p>कोटिस्वरूपात किल पृष्ठसूत्रान् ॥ ६६ ॥</p>
+<p>तत्केन्द्रपृष्ठस्थितसूत्रयोर्थद्-</p>
+<p>ग्रहस्य गोले विवरं कलाद्यम् ।</p>
+<p>आद्योक्ततचोजनमण्डलार्थ-</p>
+<p>चापोन्मितं युक्तियुनं सदैव ॥ ६७ ॥</p>
+<p>(१)सार्वभौमकृता कक्षागोल्ठान्तःपरिधौ स्थितम् ।</p>
+<p>यत् खेटविम्बगोलस्य खण्डं विम्वं तदेव हि ॥ ६८ ॥</p>
+<p>स्वीकृतं स्वधिया तत्र तत्सक्तपरिधेर्मितम् ।</p>
+<p>कलाविम्बं च पूर्वोक्तात् सुसूक्ष्यं तदमद्धुवम् ॥ ६९ ॥</p>
+<p>(१) वि० श०--सार्वभौमकृता मुनीश्वरेण कणव्यासार्धवत्त· परिधौ प्रधितविम्बगोलस्य प्रदेशौ यत्र लग्नौ तदन्तर्गतं चापं कलाविम्बं स्वीकृतं तत्र भट्रखण्डनं यथा--तांद्वम्बकक्षावृत्तसंपात- प्रदेशौ भूकेन्द्रात् कर्णान्तरं वर्त्तेने किन्तु भूकेन्द्रदग्वशनापि दृष्टि- स्थानात् विम्बस्पर्शरेखायाः स्पर्शविन्दुपर्यन्तं मानं कर्णाल्पं तावतोक्तसंपातप्रदेशयांईप्रस्मिसंबन्धाभावात् तदसादीति युक्तमेव । तद्विम्बकक्षिकागोलयुतौ नेमिस्तु विम्वजा । कर्णान्तरे कुगर्भात् स्यान्न हि तत्पृष्ठदृष्टिजम् ॥ ७० ॥ मूत्रं येनात्र तद्विम्बं दृष्टियोग्यं यतोऽनिशम् । विना दृक्सूत्रसंबन्धं दर्शनं न कथं चन ॥ ७१ ॥ कुगर्भदृष्टिचिह्नाद्यद्विम्बगोलस्य मध्यगम् । गर्भदृक्सूत्रसंइं तत् कर्णतुल्यं भवेदिह ॥ ७२ ॥ कर्णो भुजस्तु पूर्वोक्तावेम्बयोजनखण्डकम् । अत्र कोटिस्त कर्णाल्पा पृष्ठदृक्सूत्रसंमिता ॥ ७३ ॥ तत्पक्षेऽथ कुगर्भीयदृष्टिचिह्नवज्ञाद्पि । पूष्ठदक्सूत्रसिद्धिर्न कथं दग्योग्यता ततः ॥ ७४ ॥ विम्बीयगोछा रविणा मयोक्ताः</p>
+<p>स्त्रमार्गभेदेऽपि सदैकरूपाः । नीचोचयोरन्तरतश्च ते स्यु-</p>
+<p>स्तद्यासमानं तदपीह चैकम् ॥७५॥ दग्रविमसम्बन्धवशात् तु दष्टं</p>
+<p>न्यूनाधिकत्वं गगनेऽस्ति तेषाम् । नीचोच्चमध्ये बहवः स्फुटाख्याः</p>
+<p>कक्षाश्च तद्योजनाविम्बमेकम् ॥ ७६ ॥ सर्वत्र संस्थं किल तद्वशेन</p>
+<p>कल्ठाश्च तद्वोलभवाः स्वविम्वम् । यस्यात्र कक्षा महती तु तस्य</p>
+<p>खल्पाः कल्रा योजनविम्बजाताः ॥ ७७ ॥ यस्याल्पिका तत्र कलास्तु बह्वचः</p>
+<p>सदैकतद्योजनविम्बमानात् ।</p>
+<p>विम्बाधिकारः।</p>
+<p>279</p>
+<p>स्युस्तद्वशादेव भवेदणुत्वं स्थूलत्व-</p>
+<p>मूर्ध्वाधरसंस्थया तत् ॥ ७८ ॥</p>
+<p>यद्भास्करायेंः सुगमं विहाय</p>
+<p>स्वार्षेविंरोधाद्विहितं प्रयासात् ।</p>
+<p>(१)स्वत्र्यंशद्यद्विश्वयकल्पनाभ्यां</p>
+<p>कछादिभौगादिकाविम्बमानम् ॥ ७९ ॥</p>
+<p>तद्यक्तिशन्यं त्विह तन्मतेऽस्ति</p>
+<p>यतोऽत्र तद्योजनलिप्तिकातः ।</p>
+<p>भिन्नं सदा तत्कछिकादिविम्व</p>
+<p>मेवं रवीन्द्रोश्च न सद्यतोऽत्र ॥८०॥</p>
+<p>यस्यार्धचापं द्रिगुणं न सत् स्यात्</p>
+<p>तच्चावतुल्यं गणितात् कथं चित् ।</p>
+<p>हकुमुत्रयोरन्तरगेऽर्धचापे</p>
+<p>द्विंग्ने न तच्चापांपिदं तदन्तः ॥८१॥</p>
+<p>सूर्येन्दुभूभातनुयोजनानी</p>
+<p>खनेन ता मानाकलास्त्वतश्च ।</p>
+<p>दकुमूयोरत्रन्तरगा न हि स्यु</p>
+<p>स्तद्भन्थरीत्या त्वथ मर्चभामे ॥८२॥</p>
+<p>(१) वि० इा०-श्रीमद्भास्कराचार्येण प्रहगणिते प्रहयुत्यधिका- रे “स्युर्मध्यमास्तनुकळाः क्षितिजादिकानाम्” इत्याद्यस्य घासना- भाष्ये विम्बस्य त्रिभागमितावुपचयापचयौ कर्णाल्पाधिकत्वान् त्रि- ज्यायास्तत्रोपलब्धिः प्रमाणम् । साऽपि यष्टिद्वयाम्रवेधेनेत्वादि प्रतिपादितम् । तत्र तद्युक्तिशून्यमिति कथनं तथा न शोभते यथा “सुर्येन्दुभूभातनुयोजनानि’’–इत्यतो राविचन्द्रविम्बकलासु ‘‘इक्- सत्रयोरन्तगे” इत्यादि ।</p>
+<p>मोक्तं तदप्यत्र न सद्यतश्व</p>
+<p>(१)सूर्येन्द्रमन्दश्रवणादिना याः ।</p>
+<p>(१) वि० श०-सार्वमौमे</p>
+<p>“सूर्येन्दुमन्दश्रवणार्धहानत्रिज्यागुणं योजनविम्बमुक्तम् ।</p>
+<p>भौमादिकानां चलकणंखण्डहीनत्रिभज्यागुणितं विभक्तम् ॥</p>
+<p>मध्यस्वयोजभक्श्रवसाऽऽप्तखण्ड</p>
+<p>चापाब्धिघातकलिका ग्रहावेम्बलिप्ताः''॥</p>
+<p>पतत् सार्धपद्यं शेषवासनायामशुद्धमेव तथोपपत्तिरहितं चा- तोऽत्रैव शुद्धं सवासनमपि । ‘‘तद्ग्रन्थरीत्या त्वथ सार्वभौमे”</p>
+<p>“सुर्येन्द्रभूभेत्यादिप्रकारादेव इति &lt;श्तमइलेकाद्मास्कररीत्या कर्णः । किन्तु स्फ़ुटकलाकर्णो “मन्दश्रुतिर्द्राक् श्रुतिवत्” इत्यादितः स्फुकक = नेत्र राजे प्रबमेव शोधकणोंऽपि मुनीइवरेण स्वीर्छत- स्तथा छते frac{3pi sqrt{3}}{2} = frac{2}{2} योग्रवि × त्रि२ त्रिर२ त्रि- मक &lt;math display="block"&gt;= frac{(dot{q}) pi dot{q} times (pi) (tau pi)}{tau^2 + eta^2} Rightarrow frac{dot{q}}{tau^2 + eta^2} = frac{dot{q}}{tau^2 + eta^2}</p>
+<p>=frac{1}{2}frac{1}{2}frac{1}{2}left(frac{1}{2}-frac{4pi}{2}right)}{frac{1}{2}} भौमाद्यर्थ च कपार्व = योप्रवि (त्रि—रोणि)त्रि मध्यस्वयोजनश्रवस्तु त्रिज्यैवातो लब्धिर्प्र- हस्य कलात्मकविम्बव्यासार्धं किन्तु मुनीइवरेगा ब्रहविम्बकेन्द्रं यत्र कक्षायां तस्मात् विम्वप्रदेशौ यत्र तदवधी केन्द्राद्ये पूर्णज्ये तथा भूकेन्द्रात् तदवधी यौ ग्रहकणौं भूकेन्द्राद्ग्रहविम्बकेन्द्रपर्यन्तं च प्रहकर्ण एव । एवं द्वे त्रिभुजे समदिवाहुके प्रकल्प्य ततस्त्रिज्याग्रेऽपि तत्सजातीयं शाला विग्वकलाद्यानयनं क्रियते तत्र योजनविग्वं क-</p>
+<p>विम्बीयलिप्ताः किल विम्बसक्त-</p>
+<p>कक्षास्थिता नैव कलाश्व ताः स्युः ॥ ८३ ॥ किं त्वन्यछिप्तावामेतेस्तु विम्बं कृत्वाऽथ तद्यसयतः स्वबुद्ध्या । (१)‘‘विम्वस्य छिप्ता युगभागजीवे’’ त्यनेन मानैक्यदलं कृतं तैः ८४ न तत्स्वकक्षाकछिकाप्रमाणात् स्वेषुः सदैवास्ति च तत्प्रमाणात् । ताभ्यां स्वकक्षाकलिकाप्रमाणात् कथं स्थितेरानयनं कृतं तैः॥८५॥</p>
+<p>सदैकरूपविम्वीयव्यासः कक्षाकलावशात् ।</p>
+<p>अन्यथा कल्पयित्वा तं प्रतारितामिदं जगत् ॥ ८६ ॥</p>
+<p>नीचोच्चविम्वीयकुला यथोकाः</p>
+<p>(२)कुभास्कराचैः क्षितिजादिकानाम् ।</p>
+<p>तथा रवीन्द्रोर्न कथं कृताः किं</p>
+<p>रवीन्दुवन्नैव कुजादिकानाम् ॥ ८७ ॥ क्षावृत्तीयतदर्धचापेऽधिकव्यासार्धवृत्तजनिते ज्याचापयोरभेदाध- त्रिज्यांत्रे पूर्वोक्तसमदिबाहुत्रिभुजबाहुद्रयान्तरं पूर्णज्यारूपमतस्तद्- र्धचापं चत्र्गुणं मुनीश्वरसंमतं कलात्मकग्रहविम्बकलामानमिति सर्वम्पपन्नम् ।</p>
+<p>(१) वि०इा०—मुनीश्वरग्रन्थपद्यखण्डम् । विम्बलिप्ताचतुर्धांश- जीवा द्विन्नी पूर्णज्या तदग्र एव विम्वकेन्द्रमिति तदनुकूलमेव। वस्तुतः स्पर्शरेखाजनितक्षेत्रादेव टश्यविम्बकलासाधनमुपेक्ष्य य- विम्बानयनं मुनीश्वरस्य तदेव विकृतं यत् पूर्वमेव भट्टनाखण्डि पुन- स्तद्विक्वनवस्तुजातं गृहीत्वा यत् खण्ड्यते तत् पिष्टपेषणमिव वाग- HEILDING (२) वि० इा०-कौ पृथिव्यां भास्कराद्या भास्करमुनीइवरप्रभृ- तयो नाकाशस्यभास्करवसिष्ठाद्या इति कुल्सिता वा भास्कारा- द्याम्तेरिति । एवं ९०तमइलोकपर्यन्तं मृतमारणे भट्टस्य भटत्वं न शोभते।</p>
+<p>स्फुटस्वकक्षाकालिकाप्रमाणादु-</p>
+<p>टग्योग्यविम्बीयकला यतः स्युः ।</p>
+<p>यत् तार्द्वरुद्धानयनं विना सद्</p>
+<p>युक्तिं न सत् तत् सुदृशोह्यनार्यै: ॥ ८८ ॥</p>
+<p>कुगर्भदक्।चिद्ववशात् तथा (१)तत्-</p>
+<p>स्थितोच्चकर्णः कुजविम्बनिघ्नः ।</p>
+<p>तच्छुक्रविम्बेन हतः फलं स्या-</p>
+<p>द्यदारजे। योजनजातकर्णः ॥ ८९ ॥</p>
+<p>तदा खसंस्थोऽपि सितोत्थविम्ब·</p>
+<p>लिप्ताः समा दृष्टिजसूत्रयुक्तया ।</p>
+<p>स्युस्तास्तदुक्ताद्रणितान्न हीत्थं</p>
+<p>तद्दृध्गित्रोधो बहुधा विदोह्यः ॥ ९० ॥ कुगर्भटक्सूत्रवज्ञात् स्वगोछे टक्सूत्रयोरन्तरपेकपेव । मध्योदयान्तः क्षितिपृष्ठदृष्टिचिह्नाद्विभेदोऽस्ति तदन्तरस्य ॥ ९१ ॥</p>
+<p>अतः कुष्ट्रप्रस्थितदृग्वशेन</p>
+<p>दृश्यं हि विम्बं महद्रपकं च।</p>
+<p>नैवं कुगर्भीयदशा कथं चित्</p>
+<p>तदुदृष्टिदोषात् कथयान्ति चान्ये ॥ ९२ ॥</p>
+<p>यत् पत्यहं स्वक्षितिजात् खमध्यं</p>
+<p>याबद्विभिन्नं किल टक्यविम्बम् ।</p>
+<p>वदामि तस्यानयनस्य युक्तिं</p>
+<p>कुपृष्ठटक्चिद्ववशात् सुमुक्ष्माम् ॥ ९३ ॥</p>
+<p>स्पृष्ट्वा विम्बीयपृष्ठं ये दकराश्चाम्बरं गताः।</p>
+<p>तदन्तरे गोल्लविदा ज्ञेया टाग्विम्बवासना ॥९४॥ (१) वि॰ श०-तत्सितोचकर्ण इति पाठः शोभनः ।</p>
+<p>टकरान्तःस्थितं विम्बगोलखण्डं तदेव हि ।</p>
+<p>दृइयते यत् करान्तःस्थमहदाकाशसंस्थितम् ॥ ९५ ॥ खमध्यमंस्थग्रहाविम्बगोलकेन्द्रेऽथ तद्वोलजपृष्ठभागे । स्ष्टष्ट्रोर्ध्वगा नायनरइमयो ये नीलाम्बरे इत्ततया समन्तात् ॥९६॥</p>
+<p>लग्नाश्च तन्मण्डलसंमितं हि</p>
+<p>नीलाम्बरस्थं खगदग्जविम्बम् ।</p>
+<p>द्यग्रिममध्यस्थितावेम्बगोल्ठ-</p>
+<p>स्वरूपमेव क्षितिगस्य दृश्यम् ॥ ९७ ॥</p>
+<p>नृदृष्टिचिह्नात् खगविम्बगोल-</p>
+<p>केन्द्रान्तरे यत किल दृष्टिमुत्रम् ।</p>
+<p>तद्यत्र तद्वोलजलप्रष्ठलग्रं</p>
+<p>तत्रैव टग्विम्वजकेन्द्रमूह्यम् ॥ ९८ ॥ तत्केन्द्रचिह्नाच्च समान्तरंण सर्वत्र तद्विम्वजनेमिरत्र । नैवं खमध्येतरसंस्थखंटे सम्यग्विशेषं श्रृणु तत्र चातः ॥९९ ॥ यदा नतं खेचरविम्बगे।लकेन्द्रं हि टब्बण्डलगं तदा स्यात् । तद्गोलएष्ठाधरसंस्थदेशं स्पृष्ट्वैन यच्चोर्ध्वगदृष्टिम्नत्रम् ॥ १०० ॥ नीलाम्बरे संपिछितं हि तत्र त्वधःस्थितं विम्बजनेमिचिहम्। इइयं तथोर्ध्वेस्थितपृष्ठभागं स्टुष्ट्वा च यछग्नमिहाम्बरेऽस्ति ॥१०१॥</p>
+<p>हर्यं हि तच्चोध्वगविम्बनेमि-</p>
+<p>चिह्नं न ते द्वे निजपृष्ठकेन्द्रात् ।</p>
+<p>तुल्येऽन्तरे स्तोऽथ तयोस्तु मध्ये</p>
+<p>विम्वेऽन्यकेट्रं सुधिया प्रकल्प्यम् ॥ १०२ ॥ तत्केन्द्रतश्चिह्रयुगाम्तरेण वृत्तं कृतं तत्परिधिक्रमेण। दग्रइमयोऽपीइ युता भवन्ति तेनास्ति तद्वत्तमितं हि विम्वम् १०३ ३३२ रइम्पन्तरे संस्थितदृइयविम्बस्वरूपमेवास्ति महत् तथाऽल्पम् । टग्योग्पनीलाम्बरगोलसंस्थं संदृश्यते भूषिगतैः सुटत्तम् ॥१०४॥</p>
+<p>खनध्यसंस्थेऽल्पतरं सदैव महत्</p>
+<p>तथा स्वक्षितिजस्थिते स्यात् ।</p>
+<p>तदन्तरे दृष्टिवशाद्विचित्रं</p>
+<p>तत्रैकरीत्या गणितं प्रवच्मि ॥ १०७ ॥</p>
+<p>त्रिप्रश्नरीत्या खगविम्बगोल.</p>
+<p>गर्भोद्धवं पृष्ठभवं च तावत् ।</p>
+<p>कार्यं हि टकूमुत्रमिह ग्रहज्ञैः</p>
+<p>सुम्रूक्ष्मविम्बानयनपवीणैः ॥ १०६ ॥</p>
+<p>(१)कुखण्डखेटश्रवणौ तु यस्य</p>
+<p>भुजौ च तस्यास्ति महीममाणम् ।</p>
+<p>स्याद्गर्भटक्सूत्रमिहास्य लम्बो</p>
+<p>गर्भीयलम्बस्त्ववधे च तत्र || १०७ ||</p>
+<p>(१)वि० श०-स्वकक्षास्थविम्बकेन्द्रं भूगर्भपृष्ठाभ्यां सूत्रे विम्ब कर्णगर्भदृक्सूत्रे भूव्यालार्धं चेत्येताच्चेभुजे गर्भटक्सूत्रं भूमिमितरौ भुज्ञै। प्रकरूप्य अवाधालम्बाः साध्याः । अवलम्बे। गर्भीयलम्ब इति। अध भूपृष्ठादेव ये दुग्वृत्तचरातलीये विम्वस्पर्शरेखं ते खस्वस्ति कासन्नद् रत्वात् कमादुर्ध्वाधःपृष्ठसूत्रे । ततो विम्बव्यासार्धं ।</p>
+<p>गर्भ•</p>
+<p>चोर्ध्वपृष्ठसूत्रमिति त्रिभुजमथ गर्भपृष्ठदक्सूत्रे चाधो हक्सूत्रं वर्धिते पूर्वसाधितो लम्बश्चाप्यूर्ध्वाधः पृष्टदक्सुत्रावाधि वर्धि- त एवमत्र गर्भपृष्ठटक्सूत्रान्तरस्य संस्कारार्ध भुजसंज्ञा। एवं भकक्षावधि स्पर्शरेखान्तरमानीय ततस्त्रिज्यांत्र यद्यापमानं तदेव विम्बमानं तद्र्धस्थाने गर्भीयपृष्ठसूत्रं न गच्छति किन्तु तदर्धस्थानं केन्द्रं प्रकल्प यद्वृत्तं तदेव नक्षत्रगोळीयहृरयवृत्तामिति खस्वस्ति- कान्यस्थाने न भवितुमईतीति विज्ञानामप्रतः स्पष्टम् । याऽल्पा तयोस्तद्गुणितं खगस्य</p>
+<p>मोक्तं च तद्योजनमण्डलार्धम् । स्वपृष्ठदक्सूत्रहृतं च छब्धं</p>
+<p>भुजो भवेत् संस्करणाय नूनम् ॥ १०८ ॥ ऋणात्मिका चेदवधाऽल्पिका स्यात्</p>
+<p>तद्गर्भलम्बो भुजयुक्तहीनः । अधःस्थितोध्वास्थितपृष्ठदृष्टि-</p>
+<p>सूत्राच सूत्रं क्षितिगर्भगं स्यात् ॥ १०९ ॥ धनात्मिका चेद्रिपरीतमुक्ताज्</p>
+<p>क्वेयं हि तत्संगुणितं खगस्य । हरूपृष्ठसूत्रं विद्वतं च गर्भ-</p>
+<p>हक्सूत्रकेणात्र फलं द्विधा स्यात् ॥ ११० ॥ अधःस्थितोध्वंस्थितपृष्ठदृष्टि-</p>
+<p>सूत्रे स्वलम्बः किल प्रष्ठजः स्यात् । स्वछम्बवर्गेण विद्यीनितस्य</p>
+<p>भकर्णवर्गस्य पदं हि यत् स्यात् ॥ १११ ॥ तत् स्वस्त्रपृष्ठोत्थफलं मकल्प्य-</p>
+<p>मथात्र गर्भीयविलम्बवर्गम् । भकर्णवर्गात् प्रविशोध्य शेषात्</p>
+<p>पदं युतोनं क्रम्बाश्च कार्यम् ॥ ११२ ॥ धनर्णगाल्पावधया च तन्त्र-</p>
+<p>गर्भीयदक्षुव्रमनेन निघ्नम् । खेटस्य तद्योजनमण्डलार्धं</p>
+<p>तदुगर्भदक्सूत्रहतं च तत् स्यात् ॥ ११३ ॥ પ્રર भगोलजं योजनमण्डलार्ध-</p>
+<p>मधःस्थपृष्ठीयविलम्बकेन । तद्युक्तमूनं तु तद्रध्वजेन</p>
+<p>यत स्याच तद्धश्रवणोत्थक्तत्योः ॥ ११४। वियोगमूळं किळ तत्स्वपृष्ठ-</p>
+<p>फलान्तरं दृष्टिजमन्तरं स्यात् । भगोलतद्योजनमण्डलार्ध-</p>
+<p>तद्वर्गयोर्योगपदं विनिघ्नम् ॥ ११५ ॥ त्रिभज्यया भश्रवणोजूतं तदु-</p>
+<p>दलस्य चापं द्रिगुणं द्विधैवम् । स्वप्रष्ठदक्सूत्रवशात कलाद्यं</p>
+<p>तद्योगतुरुपं कलिकादिविम्बम् ॥ ११६ ॥ नक्षत्रकक्षाश्रितगोलके स्यात्</p>
+<p>संपूर्णचापममितं तु वेद्यम् । तत्पूर्णजीवाद् छसंमितेन</p>
+<p>व्यासार्धमानेन कृतं च टत्तम् ॥११७॥ तद्वत्ततुल्यं किल दृइयविम्ब-</p>
+<p>मध्येऽस्य केन्द्रं सुधिया प्रकल्प्यम् । तत्केन्द्रजं दृष्टिजसूत्रकं यत्</p>
+<p>तद्विम्बगोलस्य च केन्द्रलप्रम् ॥१९८॥ तयैव तद्वर्भजदृष्टिग्रत्र-</p>
+<p>लग्नोकपृष्ठोद्भवकेन्द्रलग्नम् । कथं चिदप्यत्र भवेत् खमध्यादू-</p>
+<p>भित्रस्थले नेति सुधीभिरूत्वम् ॥ ११९ ॥</p>
+<p>३३५</p>
+<p>प्रहस्य यद्योजनमण्डलार्ध</p>
+<p>स्पष्टं च यद्योजनकर्णमानम् ।</p>
+<p>मत्वा तदेवात्र भ(१)जं यथोक्त्वा</p>
+<p>यत् स्याद्धि तद्वा कलिकादिविम्बम् ॥१२०॥</p>
+<p>इत्थं खमध्योदयभेदतस्त</p>
+<p>सांनिध्यदूरास्थितिभेदतश्च ।</p>
+<p>द्दग्विम्बमाद्यानयनात् सुमूक्ष्म-</p>
+<p>मतोऽत्र तद्वौरवमप्यदोषः ॥१२१॥ यथायथा कुष्टुष्ठाच नृणां टक्चिह्नमूर्ध्वंगम् । तथातथाऽधिकं विम्वमम्बरे इक्यते नृभिः॥ १२२ ॥</p>
+<p>पृष्ठोध्र्वेटक्चिह्नामिछासुकेन्द्रान्</p>
+<p>मत्वा कुखण्ड खगदः ष्टिमुत्रे ।</p>
+<p>ज्ञात्वाऽधरोध्र्वे निजदृष्टतुल्या-</p>
+<p>द्धनर्णगाल्पावधयोक्तसिद्धिः ॥ ॥ १२३ ॥ अत्रावधाया अल्पाया ऋणत्वं स्वीकृतं तु यतु । आवाधायोगभूमिज्झै त्वन्यतद्वणिते न तत् ॥ १२४ ॥</p>
+<p>इत्थं च दृष्टा गणितप्रयासं</p>
+<p>स्वरुपान्तरात् तझवहारमिद्ध्ये ।</p>
+<p>क्कजादिनार्धावधिकाल्पविम्व-</p>
+<p>हासक्रमात् तद्रविणाऽन्यथोक्तम् ॥ १२५ ॥ सोन्नतं दिनमध्यर्ध-दिनार्धप्तं फलेन तु । छिन्द्याद्विक्षेषमानानि तान्येषामङ्गुलानि तु ॥ १२६ ॥ (१) वि० श०---भजं भकक्षाजातं योजनात्मकं विम्बार्धं स्पष्ट- ये।जनात्मकं कर्णं भकर्णं मत्वा कलात्मकविम्यमानमुक्तवत् साध्यं वा।</p>
+<p>(१) सम्यक् चापानुपातोऽत्र पूर्वायोक्तेन्द्शोक्तचत् ।</p>
+<p>ष्यानुपातान्नरैरत्र नाशितं स्वल्पवुद्धितः ॥ १२७ ॥</p>
+<p>यथा नााशतं चोत्क्रमज्याविधानादु-</p>
+<p>विधोः शौक्तचमस्तीह लछपमुख्यैः।</p>
+<p>तथा भास्कराद्यैः क्रमज्याविधाना-</p>
+<p>दलं चान्तरं विम्बजं नाक्तितं हि ॥१२८॥</p>
+<p>अभावे त्वभावं तु भावेऽथ भावं</p>
+<p>च दृष्ट्रैव मध्येऽपि ये चानयान्ति ।</p>
+<p>विछोमानुछोमज्ययाऽत्रानुपाता·</p>
+<p>दयोग्येऽपि तेभ्यो महत्व्यो नमोऽस्तु ॥ १२९ ॥</p>
+<p>यदन्यरीत्या कविना स्वबुद्ध्या</p>
+<p>ज्योतिर्विदा श्रीपतिनैवमुक्तम् ।</p>
+<p>"उष्टा महीव्यामदलेन यस्मात</p>
+<p>समुच्छितरित्रष्ठति भूमिष्ठष्ठे ॥ १३० ॥</p>
+<p>नभःस्थभानोर्निकटस्ततस्तं</p>
+<p>सुभास्करं सुक्ष्ममवेक्षतेऽसौ ।</p>
+<p>पिधीयते भानुत्रपुर्मयृषैः</p>
+<p>समन्ततः पङ्कजकाणिकेव ॥ १३१ ॥ तःकेसरैरम्बरमध्यवर्त्तां निर्राक्ष्यते तेन च सूक्ष्ममूर्त्तिः । बसुन्धरागोलनिरुद्धामा दूरस्थितोऽयं सुखदृक्यविम्बः ॥१३२॥</p>
+<p>महीजवृत्तोषगतो विवस्वा-</p>
+<p>नतो महान भाखरुणो विरक्षिः ।”</p>
+<p>(१) वि० श-चापानुपातोऽत्र सम्यगिह न काऽपि युक्तिः। पूर्वाचार्याणां शुक्लसाधनमवलम्ब्य १२०तमइलोकपर्यन्तमाप्रह एव । चस्तुत उक्तमज्यया शुक्लसाधनमेव लल्लस्य वास्तवासन्न- तरमिति सद्यक्तिमप्रदर्श्यैव खण्डनं न समुचितम् ।</p>
+<p>चेदित्थमाद्यानयने सुयुक्ति.</p>
+<p>ज्योंतिर्भवादुदृष्ट्यभिघाततोऽस्ति ॥ १३३ ॥</p>
+<p>तईीन्द्रभान्वोग्रेसनेऽल्पके (१) तत्-</p>
+<p>पक्षे त्वलक्ष्यं कथमस्ति विम्बम् ।</p>
+<p>नृणां पुनर्देक्यविधिस्फुटत्वे</p>
+<p>कृतेऽप्यतस्तन मतं हि रम्यम् ॥ १३४ ॥</p>
+<p>मानैक्पखण्डं विहितं पुराणेः</p>
+<p>स्थित्यर्थमर्कग्रहणे रवीन्द्रोः।</p>
+<p>केन्द्रान्तरं तन्न हि नेमियोगे- sतः सुक्ष्परीत्या तदहं प्रवाच्मि ॥ १३५ ॥</p>
+<p>(२) अथोर्ध्वस्वकक्षाख्यगोले सदैव</p>
+<p>रवेर्विम्बगोलोऽस्ति चैवं विधोश्च।</p>
+<p>अधःस्वीयकक्षारूपगोलेऽस्ति गोलुः</p>
+<p>सदा विम्बजा तद्युतिः स्यात् कथं हि ॥ १३६ ॥</p>
+<p>अते। दृष्टिसूत्रे बुधैः कल्पिता सा</p>
+<p>तयोः सत्रयोरन्तरे चार्कगोछे।</p>
+<p>भवेदुविम्बगोलस्य विस्तारतुल्यं</p>
+<p>रवेर्मण्डलं चन्द्रगोलेऽपि तद्वत् ॥ १३७ ॥</p>
+<p>तयोः सूत्रयोरेव यचान्तरं त.</p>
+<p>द्रवेर्मण्डलं योगसिद्धौ मकल्प्यम् ।</p>
+<p>(१) वि० श०--श्रीपत्यादिपक्षे हृदयविधिम्फुटत्वे कृतेऽपि पुनर्नुणां मध्येऽलक्ष्यं विम्बं कथमस्ति कथं नरैरस्प्रप्रासो नावलो- क्यत इत्बर्धः । चस्तुतोऽल्पप्रासे विम्बप्रकाशाधिक्यान्नावलोक्यते पतावता श्रीपत्यादिकधनरमणीयतायां न काऽप्यनुपपत्तिः ।</p>
+<p>(२) वि० इा०-इत आरभ्य १४४तमइलोकपर्यन्तोऽभिनचे युक्तियुक्तो विचारः।</p>
+<p>तयोः सत्रयोगन्तरं योजनाद्यं</p>
+<p>रवेः कक्षिकायां न तच्छीतरइमेः ॥ १३८ ॥</p>
+<p>तयोर्भण्डले पृष्ठदक्सूत्रके ते</p>
+<p>ज्यकाख्ये प्रसाध्ये विधोः कक्षिकायाम् ।</p>
+<p>अथ स्पर्शकालं विमुक्तौ कुगर्भात्</p>
+<p>कुपृष्ठाच यत् पृष्ठहक्सूत्रमस्मात् ॥ १३९ ॥</p>
+<p>रवेर्विम्बगोलस्य केन्द्रं तु वद्यं</p>
+<p>रवेमण्डलार्धेन सत्रेण तिर्यक् ।</p>
+<p>विधोर्विम्बगोलस्य केन्द्रं तु तद्व-</p>
+<p>द्रवेर्भिन्नदिक्स्यार्धतन्मण्डलेन ॥ १४० ॥</p>
+<p>तदैक्यं तु केन्द्रान्तरं चन्द्रभान्वो-</p>
+<p>र्भवेत पूर्णजीवात्मकं सूत्रमत्र ।</p>
+<p>परं पृष्ठसूत्रं द्वयोरेकमेव</p>
+<p>यदा नेगियोगस्थितं स्यात् तदेत्थम् ॥ १४१ ॥</p>
+<p>यदा विम्बगोलीयपृष्ठाख्यदृष्ट्यु-</p>
+<p>द्धवे भिन्न(१) सूत्रे तदा त्वन्यथैव(२)।</p>
+<p>(१) विदा-भिन्नसूत्रे भिन्नप्रमाणके । एकस्मिन्नेव सूत्र एकस्य बृहद्दन्यस्य लघु पृष्ठदक्सुत्रीमत्वर्थः ।</p>
+<p>(२) वि० श—अत्र पुज्यचरणो विशेषः---</p>
+<p>कुत्रापि टक्चिह्नमिह प्रकल्प्य</p>
+<p>रविग्रहे स्पर्शाविमुक्तिकाले।</p>
+<p>केन्द्रान्तरं मानदहैक्यभिन्नं</p>
+<p>स्याद्व्यर्थमेतत् कमलाकरस्य ॥</p>
+<p>इति पृष्ठाभिप्रायेण त्रिज्यागे। ले कलारमकं मानैक्यखण्डं केन्द्रा- म्तरं स्यादेवेति कमलाकरेणापि झातमेव द्रष्टव्यः शुङ्गोन्नत्यधिकार- स्य २५ तमश्लोकस्थाभिप्रायः।</p>
+<p>विघोः कक्षिकागोऌसंस्थेन्द्रभान्वो-</p>
+<p>र्भवतां च ये मण्डले तद्युतिईि ॥ १४२ ॥</p>
+<p>स्वतो नैव किं(१)तर्हि टक्सूत्रयोगाद्</p>
+<p>भवेदेकगोलेऽपि चोक्तप्रकारात् ।</p>
+<p>स्वपृष्ठाख्यविम्बैक्यचिह्नाच तिर्यक्</p>
+<p>स्वविम्बार्धतुल्यान्तरेण स्वकेन्द्रे ॥ १४३ ॥</p>
+<p>भुजोऽत्रास्ति मानैक्यखण्डं च कोटि-</p>
+<p>स्तयोः पृष्ठटक्मूत्रयोरन्तरं हि ।</p>
+<p>तद्त्यश्चनेरर्धचापं द्विनिध्नं</p>
+<p>रवीन्द्रोर्भवेदन्तरं नेमियोगे ॥ १४४ ॥</p>
+<p>कुगर्भेंकटक्सूत्रतः सार्वभौमे</p>
+<p>यदा मण्डलार्धे समे स्तस्तदानीम् ।</p>
+<p>तयोः पृष्ठसूत्रैक्यतो मानयोगा-</p>
+<p>दळं विम्बकेन्द्रान्तरं पोक्तरीत्या ॥ १४५ ॥</p>
+<p>यदा नैव तुल्ये रवीन्द्रोश्च विम्बे</p>
+<p>तदा विम्बकेन्द्रान्तरोत्थं च सूत्रम् ।</p>
+<p>तयोर्मानयोगार्धतुल्पं न तत्र</p>
+<p>न(२) संगच्छते सार्वभौमोक्तमस्पात् ॥ १४६ ॥ मानैक्यखण्डेन समेऽपि केन्द्रान्तरे तु तत्स्तत्रगनेभिजैक्यम् । तद्क्तकक्षागतनेमिजैक्यं न जायते तद्युतितोऽपि तन्न ॥ १४७ ॥</p>
+<p>यतो हि कक्षागतनेमिजैक्ये</p>
+<p>ग्रस्तं च तद्विम्बकमुक्तयोगः ।</p>
+<p>(१) वि० श०-किन्तु।</p>
+<p>(२) वि० रा०-अत्रापि सार्वभौमे कलात्मककथने न काउप्य- नुपपत्तिरिति धीरैविं वेचनीयम् ।</p>
+<p>कुगर्भदृक्सूत्रवक्षेन(१)मानैक्यखण्डद्र्यनम्।</p>
+<p>र०वि</p>
+<p>ての行っ</p>
+<p>नं० चि०</p>
+<p>そのあ</p>
+<p>नो केन्द्रसूत्रास्थितनेमिजात</p>
+<p>इत्थं च ते द्वे अपि दृष्ठ्ययोग्ये ॥ १४८ ॥ स्वदृग्युतौ दक्तनुनेमिजैक्यं हित्वैव तद्गोळसुपृष्ठयोगात् । यैः स्वीक्ठतं विम्बदळैक्यरूपं केन्द्रान्तरं तन्न हि दर्शनाईम् ॥१४९॥</p>
+<p>चन्द्रकर्ण भकर्णाख्यं रविकर्ण खगस्य च।</p>
+<p>कर्णं च कल्पयित्वाऽर्कखगदर्क् सत्रकादिाभिः ॥ १५०॥ (१) वि० श०-निम्नस्थक्षेत्र प्रयोजनवशाद्रेखा वर्धयितुं शक्यन्ते ।</p>
+<p>चन्द्रगोलेऽपि पूर्वोत्त्तया रवेर्योजनमण्डलम् ।</p>
+<p>प्रष्ठदक्मूत्रकं कृत्वा तयोस्ते त्रिज्यकाहते ॥ १५१ ॥</p>
+<p>चन्द्रकर्णोद्धते कृत्वा विम्बकेन्द्रजसूत्रकम् ।</p>
+<p>साध्यं मानैक्यखण्डं च तदेव परिकल्पयेत ॥ १५२ ॥ दुःसाध्यदृक् मत्रजकरपनां तां त्यक्त्वोदितं श्रीरविणा सुखार्थम् । शीतांशुकक्षागतयोरिनेन्द्रोः केन्द्रान्तरं मानदळैक्यपेव ॥१५३॥</p>
+<p>अत्रोपपत्तिबांधार्थपित्थं मर्च विजानता ।</p>
+<p>गोलं ज्ञात्वा तु विम्बीयां दर्शयेत् क्षेत्रसंस्थितिम् ॥१५४॥ दक्म्त्रयोगे(१)शशितिग्मरइम्पोर्चिम्बीयगोलस्थितकेन्द्रयोहिं। तयोश्च दृक्सूत्रावियोगरूपाद्विम्बान्तरादेव यदिन्दुभाग्रम् ॥१५५॥</p>
+<p>प्रभाधिकाराद्विहितं तदेव</p>
+<p>यददृष्टिचिह्नं किल तद्वश्चेन ।</p>
+<p>चन्द्रस्य विम्बं रविविम्बतुल्यं</p>
+<p>भवेच दृग्योग्यमिहान्यथा न ॥ १५६ ॥</p>
+<p>पूर्णग्रहोऽर्कस्य भवेद्धिमांशोः</p>
+<p>प्रभाग्रदकुसूत्रकयोः समत्वात् ।</p>
+<p>दक्मूत्रमल्पं यदि भाग्रमानादु</p>
+<p>भान्तःस्थितं तन्नरदृष्टिचिह्नम् ॥ १५७ ॥ विम्बाधिकत्वाद्रवितो विधोश्च खस्य ग्रहस्तत्र बुधैर्विचिन्त्यः । भाग्राधिकं दृष्टिजसूत्रकं चेद्राग्राट्वहिस्तन्नरदृष्टिचिह्नम् ॥१५८॥</p>
+<p>तत्रोष्णरक्षेत्रेलयग्रहः स्याः</p>
+<p>दल्पत्वतोऽर्काच्छशिविम्बकस्य ।</p>
+<p>(१) वि० श०-चेंदकस्मिन्नेव हक्सूत्रे रविचम्द्रयोः केन्द्रे स्यातां तदैवयं स्थितिः । इतः परं पूर्णग्रहणादिविचारः कमला. करभट्टेरंव प्रथमं विकाशितः सयुक्तिक इति ।</p>
+<p>नैवान्यथेत्थं किल विम्बसुक्ष्म-</p>
+<p>टकक्षेत्ररीत्या सुधिया विचार्यम् ॥ १५९ ॥ एवं यदा नीचभसंस्थितोऽर्कः स्वोच्चेऽथ तद्राशिग एव चन्द्रः । तदा सदा तद्वल्ण्याक्वतेश्च नूनं बुधन्द्रैः(१)परमत्वमूह्यम् ॥१६०॥</p>
+<p>तदुगर्भटक्चिह्नवज्ञाच पृष्ठ.</p>
+<p>हक् चिह्नरीत्याऽपि परत्वमेव ।</p>
+<p>विचित्रटक्चिह्नवशात कथं चि-</p>
+<p>त्र ज्ञायते विम्बभवं पुरोक्तम् ॥ १६१ ॥</p>
+<p>आसन्नत्वात कुपृष्ठाच मध्ये तीत्राः करा रवेः ।</p>
+<p>दुरस्थत्वातु तदन्यस्मिन् प्रभावोऽल्प इति स्फुटम् ।। १६२ ॥</p>
+<p>अथ ज्योतिर्मयं खेटावेम्वं यददृश्यतेऽल्पकम् ।</p>
+<p>तद्र्टग्दोषात् सदा तस्य न्यूनत्वे त्वधिकं च तत् ॥१६३॥</p>
+<p>इत्थं तृतीयभेदोत्थः सुक्ष्मतत्त्वं विजानता ।</p>
+<p>रविणा नियमो वद्धस्ततस्तदनुगैश्व सः ॥ १६४ ॥</p>
+<p>अथ ग्रहावेम्बवशेन नक्षत्रविम्बज्ञानम् ।</p>
+<p>यद्धं च यत्खेटसमं भगोले</p>
+<p>संदृश्यते योजनखेटाविम्बम् ।</p>
+<p>भकर्णनिघं निजकर्णभक्तं</p>
+<p>तत स्याद्धविम्वं किल योजनाचम् ॥ १६५ ॥</p>
+<p>परंतु यद्यत्र विहाय कर्ण</p>
+<p>कृतं च दक्सूत्रवशादिदं चेत् ।</p>
+<p>ततोऽपि तत् सुक्ष्मतरं च वोध्य-</p>
+<p>मेवं भविम्वे सति खेटविम्बात ॥ १६६ ॥</p>
+<p>(१) वि॰ श०-नाचस्थरवर्विम्ब वृहत्तममुच्चस्थविधोर्विम्ब ल- घुतममतस्तदन्तरं परममिति । अर्धविभागादिमिते तथा द्या-</p>
+<p>दि-२, ३, ४ घ्रमपे तद्विहतं गुणं च। भर्जं च तद्योजनविम्बकं स्यात्</p>
+<p>स्बेष्टं स्वगोलेऽन्यकृतं न सत् तत् ॥ १६७ ॥ खेटेष्वपीत्थं तु मिथः प्रकल्प्यं</p>
+<p>साम्यादिदृष्टौ दिवि योजनाद्यम् । स्वोचेऽपि नचिंऽपि तदेव विम्बं</p>
+<p>चेद्रिम्बकणौं खगजौ यथार्थौ ॥ १६८ ॥ खमध्यस्थयोर्वा तदन्यैकदेश-</p>
+<p>स्थयोः सुक्ष्ममूह्यं त्विदं तत्त्वविद्धिः । तयोर्मध्यभूजान्तरे विम्बसूक्ष्म-</p>
+<p>मभेदादसहभं यतश्वामनन्ति ॥ २६९ ॥ द्रष्टा दृग्द्वयसंस्थैर्यात् पश्यत्रीलाम्बरे ग्रहम् । खचरद्वितयं तत्रावश्यं पश्यति मानवः ॥ १७० ॥ खगद्वयं चैकखगे नरो यत्</p>
+<p>प्रपद्यति स्वीयविलोचनाभ्याम् । संदर्शनात तदि न चैकटष्ट्या</p>
+<p>तद्वासनां युक्तियुतां प्रवाच्मि ॥ १७१ ॥ सत्यन्तरेऽपीइ खगो विलोक्यो</p>
+<p>यस्याश्रयेणैव तदम्बरे च। परस्परं ये ग्रहसक्तहाष्टि-</p>
+<p>द्वयोत्थस्रत्रे च विभिन्नदिक्स्थे ॥ १७२ ॥ छग्ने च यत्राथ तयोर्विभेदाद्</p>
+<p>ग्रहद्वयं पञ्चति तत्र नूनम् ।</p>
+<p>ग्रहोत्थटक्सूत्रखयोगाचिक्ने</p>
+<p>यतोऽस्यवक्यं खचरो नृटक्यः ॥ १७३ ॥</p>
+<p>यदुदृष्टिसूत्रे खचरोऽस्ति दृइयो</p>
+<p>यः खेऽथ तं पश्यति नान्यदृष्ट्या ।</p>
+<p>एवं नरा दग्द्रयसूत्रभेदाद्-</p>
+<p>दिग्वैपरीत्यादवल्लंकयन्ति ॥ १७४ ॥ इति श्रीकमलाकरविरचिते सिद्धान्ततत्त्वविवेके विम्वाधिकारः।</p>
+<p>अथ छायाधिकारः। यैयैभेवेटृकिरणावरोधस्तैस्तैस्तु सूर्यस्य.करावरोधः । भवेदवईयं यदि चान्तरस्थं दगर्कयोस्तत् किल तर्ह्यदयम् ॥ १ ।</p>
+<p>विम्बं रवेस्तत्र नृणां तदर्क-</p>
+<p>कराश्च तद्वन्न लगन्ति यस्मात् ।</p>
+<p>अतः स्वतः सिद्ध इहान्धकारो</p>
+<p>टग्गोचरोऽर्कस्य करावरोधातु ॥ २ ॥</p>
+<p>यावान करावरोधेन व्यक्तो यः करमध्यगः ।</p>
+<p>विस्तारायामतस्तावान् क्वेयो भासंज्ञकोऽत्र सः ॥ ३ ॥</p>
+<p>अर्कतो योऽल्पको गोलस्तच्छायाविस्तृतिर्भुवम् ।</p>
+<p>उत्तरोत्तरमल्पा स्यादधिकस्याधिका स्मृता ॥ ४ ॥</p>
+<p>यथाऽर्काल्पकुगोळस्य छायादैर्घ्यं प्रसाधितम् ।</p>
+<p>तथैव ग्रहविम्बीयगोलभादैर्ध्यमानयेत् ॥ ५ ॥</p>
+<p>ग्रहस्य यद्योजनमण्डलार्धं</p>
+<p>ग्रहार्कविम्बान्तरसूत्रानिघ्नम् ।</p>
+<p><em>Scan pages 310–339 of the <a href="https://archive.org/details/in.ernet.dli.2015.325802">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="atha-triprashnadhikarah.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. Atha Triprashnadhikarah">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. Atha Triprashnadhikarah
+</div>
+</div>
+</a>
+<a href="chhayadhikarah.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. Chhayadhikarah">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. Chhayadhikarah
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

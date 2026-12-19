@@ -1,0 +1,775 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-21.html">
+<link rel="prev" href="chapter-20.html">
+<link rel="next" href="chapter-22.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>18. सप्तदशोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#181" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-21.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-18">Chapter 18: सप्तदशोऽध्यायः<a class="headerlink" href="#chapter-18" title="Permanent link">&para;</a></h1>
+<h2 id="181">18.1 सप्तदशोऽध्यायः<a class="headerlink" href="#181" title="Permanent link">&para;</a></h2>
+<p>सप्तदशोऽध्यायः</p>
+<p>वर्णं गतिं च संस्थानं मार्गमस्तमनोदयौ ।</p>
+<p>वक फलं प्रवक्ष्यामि गौतमस्य निवोधत ॥१॥</p>
+<p>ब्रहस्पतिके वर्ण, गति, आकार, मार्गी, अस्त, उदय, वक्र आदिका फलादेश भगवान गौतम स्वामी द्वारा प्रतिपादित आधार पर निरूपित किया जाता है ॥१॥</p>
+<p>मेचकः कपिलः श्यामः पीतः मण्डल-नीलवान् ।</p>
+<p>रक्तरच धुम्रवर्णश्च न प्रशस्तोऽङ्गिरास्तदा ॥२॥</p>
+<p>बहस्पतिका मेचक, कपिळ-पिङ्गल, श्याम, पीत, नील, रक्त और धूम्र वर्णका मण्डल श्रम नहीं है ॥२॥</p>
+<p>मेचकथेन्मतं सर्वं वसु पाण्डविंनाशयेतु ।</p>
+<p>पीतो व्याधिं भयं शिष्टे प्रुम्राभः सुजते जलम् ॥३॥</p>
+<p>यदि इहस्पतिका मण्डल मेचक वर्णका हो तो मृत्यु, पाण्डु वर्णका हो तो धन-नाश, पीत वर्णका हो तो व्याधि और धूम्र वर्णका होनेपर जलकी वर्षा होती है ।।३॥</p>
+<p>उपसर्पतिमित्रादि पुरतः स्त्री प्रपद्यते ।</p>
+<p>त्रि-चत्वारि च नच्चत्र स्त्रिभिरस्तमनं वजेत् ॥४॥</p>
+<p>जब ब्रहरपति तीन-चार नज्ञत्रोंके बीच गमन करता है या तीन नज्ञ्त्रोंमें अस्तको प्राप्त होता है तो खी-पुत्र और मित्रोदिकी प्राप्ति होती है ॥४॥</p>
+<p>कृत्तिकादि भगान्तश्र मार्गः स्यादुत्तरः स्मृतः ।</p>
+<p>अर्थमादिरपाप्यन्तो मध्यमो मार्ग उच्यते ॥॥॥</p>
+<p>इत्तिकासे पूर्वाफाल्गुनी तक-इत्तिका, रोहिणी, मृगशिर, आर्ट्रा, पुनर्वसु, पुष्य, आइलेपा, नघा और पूर्वाफाल्गुनी इन नौ नक्षत्रोंमें बृहस्पतिका उत्तर मार्ग तथा उत्तराफाल्गुनी, हस्त, चित्रा, स्वाति, विशाखा, अनुराधा, ज्येष्ठा, मूळ और पूर्वाषाढा इन नौ नचत्रोंमें उसका मध्यम मार्ग होता है ॥४॥</p>
+<p>विश्वादिसमयान्तश्च दत्तिणो मार्ग उच्यते ।</p>
+<p>एते बृहस्पतेर्मार्गा नव नचत्रजाखयः ॥६॥</p>
+<p>उत्तराषाढासे भरणी तक-उत्तराषाडा, श्रवण, धनिष्ठा, शतभिषा, पूर्वाभाद्रपद, उत्तरा- भाद्रपद, रेवती, अश्विनी और भरणी इन नौ नत्तत्रोंमें ब्रहस्पतिका दत्तिण मार्ग होता है । इस<sup id="fnref:p329-1"><a class="footnote-ref" href="#fn:p329-1">1</a></sup></p>
+<p>सप्तदशोऽध्यायः</p>
+<p>249</p>
+<p>मूलमुचरतो याति स्वातिं द्विणतो व्रजेत् ।</p>
+<p>नचत्राणि तु शेपाणि समन्ताइचिणोत्तरे ॥७॥</p>
+<p>उत्तरसे मूलको और दत्तिणसे स्वाति नज्जतको प्राप्त करता है तथा दत्तिणोत्तरसे शेप नचत्रोंको प्राप्त करता है ॥७॥</p>
+<p>मूषके तु यदा हस्वो मूलं दत्तिणतो त्रजेत् ।</p>
+<p>दचिणतस्तदा विन्दादनयोर्दचिणे पथि ॥=॥</p>
+<p>जब केतु छघु होकर द्चिणसे मूल नच्चत्रकी ओर जाता है तो बृहस्पति और केतु दोनों ही दत्तिण मार्ग वाले कहे जाते हैं ॥ =॥</p>
+<p>अनावृष्टिहता देशा 'वुभुत्ताज्वरनाशिताः ।</p>
+<p>चक्रारुदा प्रजास्तत्र बध्यन्ते जातंतस्कराः ॥६॥</p>
+<p>इन दोनोंके दत्तिण मार्गमें रहनेसे अनावृष्टि-वर्षाका अभाव होता है, जिससे देश पीड़ित होते हैं, तेज ज्वरसे अनेक व्यक्तियोंकी मृत्यु होती है और प्रजा शासनमें आरूढ़ रहती है और वर्णसंकरोंका वध होता है ॥१॥</p>
+<p>यदा चोत्तरतः स्वातिं दीप्तो अयाति बृहस्पतिः ।</p>
+<p>उत्तरेण तदा विन्दाद् दारुणं भयमादिशेत् ॥१०॥</p>
+<p>जब बहस्पति दोन्न होकर उत्तरकी ओरसे स्वाति नज़त्रको प्राप्त करता है तो उस समय उत्तर देशमें दारुण भय होता है ॥१०॥</p>
+<p>छप्यन्ते च कियाः सर्वा नचत्रे गुरुपीडिते ।</p>
+<p>दस्यवः प्रवला ज्ञेया 'बीजानि न प्ररोहति ॥११॥</p>
+<p>गुरुके द्वारा नज्ञत्रके पीड़ित होने पर सभी कियाओंका लोप होता है, चोरोंकी शक्ति बढती है और बीज उत्पन्न नहीं होता है ॥११॥</p>
+<p>दत्तिणेन तु वक्रेण पश्चमे पश्च मुच्यते।</p>
+<p>उत्तरे पञ्चके पञ्च मार्गे चरति गौतमः ॥१२॥ बृहस्पतिके दत्तिणके पाँच मार्गों में पख्रम मार्ग वक्र गति द्वारा पूर्ण किया जाता है औरउत्तरके पाँच मार्गों में पख्रम मार्ग मार्गी गति द्वारा पूर्ण किया जाता है ॥१२॥</p>
+<p>हस्वे भवति दुर्भित्तं निष्प्रभे व्याधिजं भयम् ।</p>
+<p>विवर्णे पापसंस्थाने मन्दपुष्प-फलं भवेत् ॥१३॥</p>
+<p>गुरु हस्व मार्गमें गमन करने पर दुर्भिच, निष्प्रभमें गमन करने पर व्याधि विवर्ण और पापसंस्थान मार्गमें गमन करने पर अल्प फल और पुष्प उत्पन्न होते हैं ॥१३॥</p>
+<p>प्रतिलोमानलोमो वा पश्च संवत्सरो यदा ।</p>
+<p>नचत्राण्यपसपेण तदा सुजति दुस्समम् ॥१४॥</p>
+<p>ब्रहस्पति अपने पाँच संवत्सरोंमें नज्ञत्रोंका प्रतिलोम और अनुलोम रूपसे गमन करता है 242</p>
+<p>भद्रवाहसंहिता</p>
+<p>सस्य नाशो अनाइष्टि मृत्युस्तीवाश्व व्याधयः।</p>
+<p>शस्त्रकोपोऽग्निमूच्छी च पड्विधं मूर्च्छने भयम् ॥१४॥</p>
+<p>बहस्पतिकी उक्त प्रकारकी स्थितिमें धान्य नाश, अनावृष्टि, तीव्र कोध, रोग, शास्त्रकोप, अग्निकोप एवं मूच्छी आदि भय उत्पन्न होते हैं ॥१४॥</p>
+<p>सप्तार्धं यदि वाऽष्टार्धं पडर्धं निष्त्रभोदितः ।</p>
+<p>पञ्चार्धं चाथवाऽर्धं च यदा संवत्सरं चरेत् ॥१६॥</p>
+<p>सङ्ग्रामा रौरवास्तत्र निर्जलारच बलाहकाः । THE PARTY AND ADDRESS AND ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDRESS ADDR</p>
+<p>श्वेतास्थी प्रथिवी सर्वा आन्ताज्ञुस्नेहवारिभिः ॥१७॥</p>
+<p>जब बृहस्पति संवत्सर, परिवत्सर, इदावत्सर, अनुवत्सर और इद्वत्सर इन पाँच संवत्सरोंमें से संवत्सर नामके वर्षमें विचरण कर रहा हो, तथा साढ़ेतीन नज्ञत्र, चार नज्ञ, तीन नज्ञत्र, ढाई नक्षत्र और आधे नज्ञ पर निष्यभ उदित हो तो संप्राम, निरादर, मेघोंका निर्जल होना, पृथ्वीका श्वेत हडि़्योंसे युक्त होना, जुधा, रोग और कुवायु-तूफानके द्वारा त्रस्त होना आदि फल प्राप्त होते हैं ।।१६-१७।।</p>
+<p>पुष्यो यदि दिनचत्रे सप्रभरचरते समः ।</p>
+<p>षड् भयानि तदा हत्वा विपरीतं सुखं सुजेत् ॥१=॥</p>
+<p>नृपाश्च विषमच्छायाश्चतुर्षु वर्तते हितम् ।</p>
+<p>सुखं प्रजाः प्रमोदन्ते स्वर्गवत् साधुवत्सलाः ॥१९॥</p>
+<p>जब बृहस्पति पुष्यादि दो नचत्रोंमें गमन करता है, तब छः प्रकारके भयोंका विनाश कर सुख उत्पन्न करता है। राजा भी आपसमें प्रेम-भावसे निवास करते हैं, प्रजा सुख और आनन्द प्राप्त करती है तथा पृथ्वी स्वर्गके समान साधुवत्सल हो जाती है ॥१८-१६॥</p>
+<p>विशाखा कृत्तिका चैव मधा रेवतिरेव च।</p>
+<p>TIMPA</p>
+<p>अश्विनी श्रवणश्चैव तथा भाद्रपदा भवेत् ॥२०॥</p>
+<p>रहृद्कानि जानीयात तिष्ययोगसमप्रभे ।</p>
+<p>फाल्गुन्यैव च चित्रा च वैश्वदेवश्र मध्यमः ॥२१॥</p>
+<p>विशाखा, इत्तिका, मधा, रेवती, अश्विनी, अवण, पूर्वाभाद्रपद इन नच्नत्रोंमें गमन करता है तो गुरु-पुष्य योगके समान ही अत्यधिक जलकी वर्षा समझनी चाहिए । पूर्वाफाल्गुनी, चित्रा और उत्तराषाढ़ा इन नच्न्त्रोंमें बृहस्पतिके गमन करने पर मध्यम फल जानना चाहिए ॥२०-२१॥</p>
+<p>ज्येष्ठा मूलं च सौम्यं च जधन्या सोमसम्पदा ।</p>
+<p>कृत्तिका रोहिणी मुत्तिराश्लेषा हृदयं गुरुः ॥२२॥</p>
+<p>आप्यं ब्राह्म' च वैश्वं च नाभिः पुष्य-मघा स्मृताः ।</p>
+<p>एतेषु च विरुद्धेषु ध्रुवस्य फलमादिशेत् ॥२३॥</p>
+<p>१. मन्यु० । २. निरुदाराश्च मेघाश्च स्नेहदुर्बछाः मु० । ३. आन्ता क्षुधारोगैः कुवायुभिः, मु० । ४. यदा मु०।</p>
+<p>सप्तदशोऽध्यायः</p>
+<p>243</p>
+<p>ज्येष्ठा, मूल और पूर्वाषाढ़ा नज्ञत्रोंमें ब्रहस्पति गमन करे तो जघन्य सुख-सम्पत्तिकी प्राप्ति होती है। कृत्तिका तथा रोहिणी, मूर्त्ति और आश्लेपा, बृहस्पतिका हृदय है। पूर्वापाढ़ा, अभिजित्, उत्तराषाढ़ा, पुष्य और मधा उसकी नाभि मानी गयी है। इन नत्त्रजोंमें तथा इनसे विपरीत नचत्रोंमें फलका निरूपण करना चाहिए ॥२२-२३॥</p>
+<p>THE TRUTT</p>
+<p>दिनचत्रस्य चारस्य यत् पूर्वं परिकीर्तितम् ।</p>
+<p>Internet and</p>
+<p>एवमेवं तु जानीयात् षड् भयानि समादिशेत् ॥२४॥</p>
+<p>दो-दो नज्ञोंका गमन जो पहले कहा गया है, उन्हींके अनुसार छः प्रकारके भयोंका परिज्ञान करना चाहिए ॥२४॥</p>
+<p>इमानि यानि बीजानि विशेषेण विचचणः ।</p>
+<p>RETER</p>
+<p>11 2 545</p>
+<p>व्याधयो मुर्तिघातेन हद्रोगो हृदये महत ॥२४॥</p>
+<p>जो बीजभूत नज्जत हैं, उनके द्वारा मनीपियोंको फलादेश ज्ञात करना चाहिए। यदि बृहस्पतिके मूर्त्ति नच्नत्रों-कृत्तिका और रोहिणीका घात हो तो व्याधियाँ-नाना प्रकारकी बीमारियाँ और हृदय नचत्रका घात हो तो हृदय रोग उत्पन्न होते हैं ॥२४॥</p>
+<p>पुष्ये हते हतं पुष्पं फलानि कुसुमानि च। DE PP HIMPINE</p>
+<p>आग्नेया मुपकाः सर्पा दाघश्व शलभाः शुकाः ॥२६॥</p>
+<p>ईतयश्व महाधान्ये जाते च बहुधा स्मृताः ।</p>
+<p>स्वचक्रमीतयश्चैव परचक्रं निरम्बु च ॥२७॥</p>
+<p>पुष्य नचत्रका घात होने पर पुष्प फल और पल्लवोंका विनाश, अग्नि, मूपक-चूहे, 2011 सर्प, जलन, शलभ (टिड्डी), शुक्रका उपद्रव, ईति-महामारी, धान्यघात, स्वशासनमें मित्रता और परशासनमें जलाभाव आदि फल घटित होते हैं ॥२६-२७॥</p>
+<p>अत्यम्बु च विशाखायां सोमे सम्वत्सरे विदुः ।</p>
+<p>शेषं संवत्सरे ज्ञेयं शारदं तत्र नेतरम् ॥२=॥ BERTEN REPERT</p>
+<p>अगहन या सौम्यनामके संवत्सरमें जब विशाखा नक्षत्र पर बृहम्पति गमन करता है, तो अत्यधिक जलकी वर्षा होती है। शेष संवत्सरोंमें केवल पौष संवत्सरमें ही अल्प जलकी वर्षा समझनी चाहिए, अन्य वर्षोंमें नहीं ॥२८॥</p>
+<p>माधमल्पोदकं विन्दात् फाल्गुने दुर्भगाः स्त्रियः ।</p>
+<p>ALC: 153,017</p>
+<p>चैत्रं चित्रं विजानीयात सस्यं तोयं सरीसपाः ॥२६॥</p>
+<p>ब्रहस्पति जिस मासके जिस नच्त्रमें उद्य हो, उस नच्नत्रके अनुसार ही महीनेके नामके समान वर्षका भी नाम होता है । माघ नामके वर्षमें अल्प वर्षा होती है, फाल्गुन नामके वर्षमें खियोंका कुभाग्य बढ़ता है, चैत्र नामके वर्षमें धान्य, जलकी वर्षा विचित्ररूपमें होती है तथा सरीसपोंकी बुद्धि होती है ॥२६॥</p>
+<p>१. हते मु० । to a state of the second state of the second state of</p>
+<p>भद्रवाहसंहिता 248</p>
+<p>ेविशाखा नपभेदश्व प्रवतीयं विनिर्दिशेत ।</p>
+<p>ज्येष्ठा-मुले जलं पश्चाद मित्र-मेदश्व जायते ॥३०॥</p>
+<p>वैशाख नामक वर्षमें राजाओं में मतभेद होता है और जलकी वर्षा अच्छी होती है। ज्येष्ठ नामक वर्षमें-जो कि ज्येष्ठा और मूल नक्षत्रके मासिक होने पर आता है, अच्छी वर्षा, मित्रोंमें मतभेद और धर्मका प्रचार होता है ॥३०॥</p>
+<p>आषाढे तोयसङ्कीण सरीसृपसमाकुलम् ।</p>
+<p>आवणे दंष्ट्रिणऔरा व्यालाश्च प्रबलाः स्मृताः ॥३१॥</p>
+<p>आपाढ नामक वर्षमें जलकी कमी होती है, पर कहीं-कहीं अच्छी वर्षा होती है और सरी सपोंकी वृद्धि होती है। आवण नामक वर्षमें दाँतवाले जन्तु, चौर, सर्प आदि प्रवल होते हैं ॥३१॥</p>
+<p>संवत्सरे भाद्रपदे शखकोपाग्निमच्छेनम् ।</p>
+<p>सरीख पाश्चाश्वयुजे बहुधा वा भयं विदुः ॥३२॥</p>
+<p>भाद्रपद नामक वर्षमें शस्त्रकोप, अग्निभय, मुच्छों, आदि फल होते हैं और आश्विन नामक संवत्सरमें सरीसपोंका अनेक प्रकारका भय होता है ॥३२॥</p>
+<p>कात्तिक संवत्सरमें शकट द्वारा आजीविका करनेवाले, अख-शखोंका निर्माण एवं क्रय- विकय करनेवालोंको कष्ट होता है। ]</p>
+<p>एते संवत्सराश्चोक्ताः पुष्यस्य परतोऽपि वा।</p>
+<p>रोहिण्याद्रीस्तथाश्लेषा हस्तः स्वातिः पुनर्वसः ॥३३॥</p>
+<p>बृहस्पतिके इन वर्षोंका फल कहा गया है; रोहिणोके अभिघातसे प्रजा सभी प्रकारसे दुःखित होती है ॥३३॥</p>
+<p>अभिजिचानुराधा च मूलो वासववारुणाः।</p>
+<p>रेवती भरणी चैव विज्ञेयानि बृहस्पतेः ॥३४॥</p>
+<p>अभिजित्, अनुराधा, मूळ, धनिष्ठा, शतभिषा, रेवती और भरणी ये नक्षत्र बृहस्पतिके हैं अर्थात् इन नचत्रोंमें ब्रहस्पतिके रहनेसे शभ फल होता है ॥३४॥</p>
+<p>कृत्तिकायां गतो नित्यमारोहण-प्रमर्दने ।</p>
+<p>रोहिण्यास्त्वभिघातेन प्रजाः सर्वाः सुदुःखिताः ॥३५॥</p>
+<p>कृत्तिका नक्षत्रमें स्थित बृहस्पति जव आरोहण और प्रमर्दन करता है और रोहिणीमें स्थित होकर अभिघात करता है तो प्रजाको अनेक प्रकारका कष्ट होता है ॥३४॥</p>
+<p>शस्त्रधातस्तथाऽऽद्रीयामाश्लेषायां विषाद् भयम्।</p>
+<p>मन्दहस्तपुनवसोस्तोयं चौराश्च दारुणाः ॥३६॥</p>
+<p>आर्हाके घातित होने पर बृहस्पति शस्त्रघात, आश्लेपामें स्थित होने पर विषादभय तथा हस्त और पुनर्वसुमें घातित होने पर मन्द वर्षा और भीषण चोरभय उत्पन्न करता है ।।३६॥</p>
+<p>१. वैशाखे मु० । २. रोहिण्यास्वभिधातेन प्रजाः सर्वाः सुदुःखिताः मु० ।</p>
+<p>244 वायव्ये वायवो दृष्टा रोगदं वाजिनां भयम् ।</p>
+<p>अनराधानघाते च 'स्रीसिद्धिश्व प्रहीयते ॥३७॥</p>
+<p>स्वाति नचत्रमें स्थित ब्रहस्पतिके घातित होने पर वायक दिशामें रोग उत्पन्न करता है, घोड़ोंको अनेक प्रकारका भय होता है, अनुराधा नज्जतके घातित होने पर मित्रतामें कमी आती है ॥३७॥</p>
+<p>तथा मूलाभिघातेन दुष्यन्ते मण्डलानि च।</p>
+<p>वायव्यस्याभिधातेन पीड्यन्ते धनिनो नराः ॥३८॥</p>
+<p>मूल नक्षत्रके घातित होने पर मण्डल-प्रदेशोंको कष्ट होता है, दोष लगता है और विशाखा नचत्रके अभिघातित होने पर धनिक व्यक्तियोंको पीड़ा होती है ॥३८॥</p>
+<p>वारुणे जलजं तोयं फलं पुष्पं च शुष्यति ।</p>
+<p>अकारासाविकांस्तोयं पीडयेद्वेती हता ॥३६॥</p>
+<p>शतभिषाके अभिघातित होने पर कमल, जल, फल, पुष्प इत्यादि सुख जाते हैं। उत्तरा भाद्रपदके अभिघातित होने पर नाविक और जल-जन्तुओंको पीड़ा तथा जलका अभाव और रेवती नजन्नके अभिघातित होने पर पीड़ा होती है ॥३६॥</p>
+<p>वामं करोति नच्चत्रं यस्य दीप्तो बृहस्पतिः ।</p>
+<p>लब्ध्वाऽपि सोऽर्थ विपुलं न भुझीत कदाचन ॥४०॥</p>
+<p>हिनस्ति बीजं तोयश्च मृत्युदा भरणी यथा।</p>
+<p>अपि हस्तगतं द्रव्यं सर्वथैव चिनश्यति ॥४१॥</p>
+<p>दीप्त बहस्पति जिस व्यक्तिके बाँयीं ओर नज्ञत्रको अभिघातित करता है; वह व्यक्ति विपुछ सम्पत्तिको प्राप्त करके भी उसका भोग नहीं कर सकता है, तथा बीज और जलका विनाश करता है और यमके समान मृत्युप्रद होता है। हाथ पर रखा हुआ धन भी विनाशको प्राप्त होता है ॥४०-४१॥</p>
+<p>प्रदत्तिणं तु नच्त्रं यस्य कुर्यात् बृहस्पतिः ।</p>
+<p>यायिनां विजयं विन्दात नागराणां पराजयम् ॥४२॥</p>
+<p>ब्रहस्पति जिस व्यक्तिके दाहिनी ओर नच्नत्रको अभिघातित करता है, वह व्यक्ति यदि यायी हो तो विजय और नागरिक हो तो पराजय होता है ॥४२॥</p>
+<p>प्रदत्तिणं तु कुर्वीत सोमं यदि बृहस्पतिः ।</p>
+<p>नागराणां जयं विन्दाद् यायिनां च पराजयम् ॥४३॥</p>
+<p>यदि ब्रहस्पति चन्द्रमाकी प्रदृत्तिणा करे तो नागरिकोंका विजय और यायियोंका पराजय होता है ॥४३॥</p>
+<p>उपघातेन चक्रेण मध्यगन्ता बृहस्पतिः ।</p>
+<p>निहन्यादु यदि नच्चत्रं यस्य तस्य पराजयम् ॥४४॥</p>
+<p>१. मैत्री । २. ( ४१) नम्बरका रलोक मुद्रित प्रतिमें नहीं है । २५६</p>
+<p>भद्रवाहसंहिता</p>
+<p>उपघात चक्रके मध्यमें स्थित होकर बृहस्पति जिस व्यक्तिके नच्नत्रका घात करता है, उसीका पराजय होता है ॥४४॥</p>
+<p>बृहस्पतेर्यदा चन्द्रो रूपं सञ्छाद्येत् भृशम् ।</p>
+<p>Sherry Allers</p>
+<p>स्थावराणां वधं कुर्यात् पुररोधं च दारुणम् ॥४४॥ DIDY DIDNEY</p>
+<p>जव ब्रहस्पतिके रूपका चन्द्रमा आच्छादन करे तो स्थावरोंका वध होता है और नगरका भयंकर अवरोध होता है अर्थात नगर घेरेके अन्दर तहता है, जिससे अनेक प्रकारके कष्ट होते हैं ॥४४॥</p>
+<p>स्निग्धप्रसन्नो विमलोऽभिरूपो महाप्रमाणो द्युतिमान् सपीतः ।</p>
+<p>गुरुर्यदा चोचरमार्गचारी तदा प्रशस्तः प्रतिबद्धहन्ता ॥४६॥</p>
+<p>यदि बृहस्पति स्निग्ध, प्रसन्न, निर्मल, सुन्दर, कान्तिमान, पीतवर्ण, पूर्व आकृतिवाला और युवावस्थावाला उत्तर मार्गमें विचरण करता है तो शुभ होता है और प्रतिपक्षियोंका विनाश करता है ॥४६॥</p>
+<p>इति श्रीसकलमुनिजनानन्दमहामुनिभद्रवाहुविरचिते परमनैमित्तिकशास्त्रे बृहस्पतिचारः</p>
+<p>सप्तदशमः परिसमाप्तः ॥१७॥</p>
+<p>विवेचन-मासके अनुसार गुरुके राशि परिवर्तनका फल-यदि कार्त्तिक मासमें गुरु राशि परिवर्तन करे तो गायोंको कष्ट, शस्त-अस्त्रोंका अधिक निर्माण, अग्निभय, साधारण वर्षा, समर्घता, मालिकोंको कष्ट, द्रविड देशवासियोंको शान्ति, सौराष्ट्रके निवासियोंको साधारण कष्ट, उत्तरप्रदेश वासियोंको सुख एवं धान्यकी उत्पत्ति अच्छी होती है। अगहनमें गुरुके राशिपरिवर्तन होनेसे अल्प वर्षा, कृषिकी हानि, परस्परमें युद्ध, आन्तरिक संघर्ष, देशके विकासमें अनेक रकावटें एवं नाना प्रकारके संकट आते हैं। बिहार, बंगाल, आसाम आदि पूर्वीय प्रदेशोंमें वर्षा अच्छी होती है तथा इन प्रदेशांमें कृषि भी अच्छी होती है। उत्तरप्रदेश, पंजाब और सिन्धमें वर्षाकी कमी रहती है, फसल भी अच्छी नहीं होती है। इन प्रदेशोंमें अनेक प्रकारके संघर्ष होते हैं, जनतामें अनेक प्रकारकी पार्टियाँ तैय्यार होती हैं तथा इन प्रदेशोंमें महामारी भी फैछती है। चेचकका प्रकोप उत्तरप्रदेश, मध्यप्रदेश, मध्यभारत और राजस्थानमें होता है। पौष मासमें ब्रहस्पतिके राशि परिवर्तनसे सुभिक्ष, आवश्यकतानुसार अच्छी वर्षा, धर्मकी बृद्धि, क्षेम, आरोग्य और सुखका विकास होता है। भारतवर्षके सभी राज्योंके लिए यह बृहस्पति उत्तम माना जाता है। पहाड़ी प्रदेशोंकी उन्नति और अधिक रूपमें होती है। माघ मासमें गुरुके राशि- परिवर्तनसे सभी प्राणियोंको सुख-शान्ति, सुभिन्न, आरोग्य और समयानुकूछ यथेष्ट वर्षा एवं सभी प्रकारसे कृषिका विकास होता है । उसर भूमिमें भी अनाज उत्पन्न होता है । पशुओंका विकास और उन्नति होती है। फाल्गुनमासमें गुरुके राशि-परिवर्तन होनेसे स्त्रियोंको भय, विधवाओंकी संख्याकी वृद्धि, वर्षाका अभाव अथवा अल्प वर्षा, ईति-भीति, फसलकी कमी एवं हैजेका प्रकोप व्यापकरूपसे होता है। बंगाल, राजस्थान और गुजरातमें अकालकी श्थिति उत्पन्न हो जाती है। चैत्रमें गुरुका राशि-परिवर्तन होनेसे नारियोंको सन्तानकी प्राप्ति, सुभिन्न, उत्तम वर्षा, नाना व्याधियोंकी आशंका एवं संसारमें राजनैतिक परिवर्तन होते हैं। जापान, जर्मन,</p>
+<p>१. प्रतिपत्त मु० ।</p>
+<p>24.0</p>
+<p>सप्तदशोऽध्यायः अमेरिका, इंगलैण्ड, रूस, चीन, श्याम, वर्मा, आस्ट्रेलिया, मलाया आदिमें मनमुटाव होता है, राष्ट्रोंमें भेदनीति कार्य करती है। गुटबन्दीका कार्य आरम्भ हो जानेसे परिवर्तनके चिह्न स्पष्ट दृष्टिगोचर होने लगते हैं । वैशाखमासमें गुरुका राशि-परिवर्तन होनेसे धर्मकी वृद्धि, सुभिज, अच्छो वर्षा, व्यापारिक उन्नति, देशका आर्थिक विकास, दष्ट-गुण्डे-चोर आदिका दमन, सज्जनोंको पुरस्कार एवं खाद्यान्नका भाव सस्ता होता है। घी, गुड़, चीनी आदिका भाव भी सस्ता ही रहता है । उक्त प्रकारके गुरुमें फलोंकी फसलमें कमी आती है । समयानुकूल यथेष्ट वर्षी होती है। जूट, तम्बाकू और लोहेकी उपज अधिक होती है। विदेशोंसे भारतका मैत्री सम्बन्ध बढ़ता है तथा सभी राष्ट्र मैत्री सम्बन्धमें आगे बढ़ना चाहते हैं। ज्येष्ठमासमें गुरुके राशि-परिवर्तन होनेसे धर्मात्माओंको कष्ट, धर्मस्थानों पर विपत्ति, सत्कियाका अभाव, वर्षाकी कमी, धान्यकी उत्पत्तिमें कमी एवं प्रजामें अनेक प्रकार व्याधियाँ उत्पन्न होती हैं। मध्य भारत, मध्य प्रदेश, राजस्थान, हिमाचल प्रदेश और पंजाब राज्यमें सुखा पड़ता है, जिससे इन राज्योंकी प्रजाको अधिक कष्ट उठाना पड़ता है। उक्त मासमें गुरुका राशि-परिवर्तन कलाकारोंके लिए मध्यम और योदाओंके लिए श्रेष्ठ होता है। आषाढ़मासमें बृहस्पतिका राशि-परिवर्तन हो तो राज्यवालोंको क्लेश, मुख्य मन्त्रियोंको शारीरिक कष्ट, ईति-भीति, वर्षाका अवरोध, फसलकी क्षति, नये प्रकारकी क्रान्ति एवं पूर्वोत्तर प्रदेशोंमें उत्तम वर्षा होती है। दक्तिणके प्रदेशोंमें भी उत्तम वर्षा होती है। मळवारमें फसलमें कुछ कमी रह जाती है। गेहूँ, धान, जौ और मकाकी उत्पत्ति सामान्यतया अच्छी होती है। आवणमासमें गुरुका राशि-परिवर्तन होनेसे अच्छी वर्षा, सुभिज्ञ, देशका आर्थिक विकास, फल-फलोंकी वृद्धि, नागरिकोंमें उत्तेजना, क्षेम और आरोग्य फैलता है। भाद्रपद और आश्विनमासमें गुरुके राशि परिवर्तन होनेसे क्षेम, श्री, आयु, आरोग्य एवं धन- धान्यकी वृद्धि होती है। अच्छी वर्षा समयानुकूल होती है। जनताको आर्थिक लाभ होता है तथा सभी मिळकर देशके विकासमें योगदान देते हैं।</p>
+<p>द्वादश राशि स्थित गुरुफल-मेष राशिमें बृहस्पतिके होनेसे चैत्रसंवत्सर कहलाता है। इसमें खूब वर्षा होती है, सुभिन्न होता है। वस्त्र, गुड़, ताँबा, कपास, मूँगा आदि पदार्थ सस्ते होते हैं। घोड़ों को पीड़ा, महाभारी, बाह्यणोंको कष्ट, तीन महीनों तक जनसाधारणको भी कष्ट होता है। भाद्रपद मासमें गेहूँ, चावल, उड़द, घी सस्ते होते हैं, दक्षिण और उत्तरमें खण्डवृष्टि होती है। दत्तिणोत्तर प्रदेशोंमें दुर्भित्त, दो महीनेके पश्चात् वर्षा होती है। कार्त्तिक और मार्गशीर्ष मासमें कपास, अन्न, गुड़ महँगा होता है, घीका भाव सस्ता होता है, जूट, पाटका भाव महँगा होता है। पौष मासमें रसोंका भाव महँगा, अन्नका भाव सस्ता, गुड़-घीका भाव कुछ महँगा होता है। एक वर्षमें यदि बृहस्पति तीन राशियोंका स्पर्श करे तो अत्यन्त अनिष्ट होता है।</p>
+<p>वृपराशिमें गुरुके होनेसे वैशाखमें वर्ष माना जाता है। इस वर्षमें वर्षा अच्छी होतो है, फसल भी उत्तम होती है। गेहूँ, चावल, मूँग, उड़र, तिलके व्यापारमें अधिक लाभ होता है। श्रावण और ज्येष्ठ इन दो महीनोंमें सभी वस्तुएँ लाभप्रद होती हैं। इन दोनों महीनोंमें वस्तुएँ खरीद कर रखनेसे अधिक लाभ होता है। कार्त्तिक, माघ और वैशाखमें घीका भाव तेज होता है। आषाढ, श्रावण और अश्विनमें अच्छी वर्षी होती है, भारोंके महीनेमें वर्षीका अभाव रहता है। रोग उत्पत्ति इस वर्षमें अधिक होती है। पूर्व प्रदेशोंमें मलेरिया, चेचक, निमोनिया, हैजा आदि रोग सामूहिक रूपसे फैलते हैं। पश्चिमके प्रदेशोंमें सुखा होनेसे बुखारका अधिक प्रसार होता है। आषाढ़ मासमें वीजवाले अनाज महंगे और अवशेष सभी अनाज सस्ते होते हैं। गुड़का भाव फाल्गुनसे महंगा होता है और अगले वर्ष तक चला जाता है। घी का भाव घटता- बढ़ता रहता है । चौपायोंको कष्ट अधिक होता है । आवण और भाद्रपद दोनों महीनोंमें पशुओं में महामारी पड़ती है, जिससे मवेशियोंका नाश होता है ।</p>
+<p>भद्रबाहसंहिता 245</p>
+<p>मिधनराशि पर ब्रहस्पतिके आनेसे ज्येष्ठ नामक संवत्सर होता है। इसमें बालकों और घोड़ोंको रोग होता है, वाय-वर्षा होती है। पाप, अत्याचार और अनीतिकी वृद्धि होती है। चोरभय, शस्त्रभय एवं आतंक व्याप्त रहता है । सोना, चाँदीका बाजार एक वर्ष तक अस्थिर रहता है, व्यापारियोंको इन दोनोंके व्यापारमें लाभ होता है। अनाजका भाव वर्षके आरंभमें महँगा, पश्चात सस्ता होता है। जूट, सोंठ, मिर्चा, पीपल, सरसोंका भाव कुछ तेज होता है। कर्क राशि पर गुरुके रहनेसे आपाढाख्य संवत्सर होता है। इस वर्षमें कार्त्तिक और फाल्गुनमें सभी प्रकारके अनाज तेज होते हैं, अल्पवर्षा, दुर्भिच, अशान्ति और रोग फैछते हैं । सोना, चाँदी, रेशम, ताँबा, मूँगा, मोती, माणिक्य, अन्न आदिका भाव कुछ तेज होता है; पर अनाज, गुड़ और घी का भाव अधिक तेज होता है, शीतकालकी संचितकी गयी वस्तुओंको वर्षाकालमें वेचनेसे अधिक लाभ होता है। सिंह राशिका बृहस्पति आवणारकवत्सर होता है। इसमें वर्षा अच्छी होती है, फसल भी उत्तम होती है, घी, दूध और रसोंकी उत्पत्ति अत्यधिक होती है। फल-पुष्पोंकी उपज अच्छी होनेसे विश्वमें शान्ति और सुख दिखलाई पड़ता है । धान्यकी उत्पत्ति अच्छी होती है। नये नेताओंका उत्पत्ति होनेसे देशका नेतृत्व नये व्यक्तियोंके हाथमें जाता है, जिससे देशकी प्रगति ही होती है । व्यापारियोंके लिए यह वर्ष उत्तम होता है । सभी वस्तओंके व्यापारमें लाभ होता है। सिंहके गुरुमें चौपायें महंगे होते हैं। सोना, चाँदी, वी, तेल, गेहँ, चावल भी महंगा ही रहता है। चातुमांसमें वर्षा अच्छी होती है। कार्त्तिक और पौषमें अनाज महँगा होता है, अवशेष महीनोंमें अनाजका भाव सरता रहता है। सोना-चाँदी आदि धातएँ कार्त्तिकसे माघ तक महँगी रहती हैं, अवशेष महीनोंमें कुछ भाव नीचे गिर जाते हैं। यों सोनेके व्यापारियोंके लिए यह वर्ष बहुत अच्छा है । गुड़, चीनीके व्यापारमें घाटा होता है । वैशाख माससे आवणमास तक गड़का भाव कुछ तेज रहता है, अवशेष महीनोंमें समर्घता रहती है। खियोंके लिए यह ब्रहस्पति अच्छा नहीं है, स्त्रीधर्म सम्बन्धी अनेक बीमारियाँ उत्पन्न होती हैं तथा कन्याओंको चेचक अधिक निकलतो हैं। सर्वसाधारणमें आनन्द, उत्साह और हर्षकी लहर दिखलाई पडती है।</p>
+<p>कन्या राशिके गुरुमें भाद्रसंवत्सर होता है। इसमें कार्त्तिकसे वैशाख तक सुभिन्न होता है। इस संवत्सरमें संग्रह किया गया अनाज वैशाखमें दूना लाभ देता है। वर्षा साधारण होती है और फसल भी साधारण ही रहती है। तुला राशिके बृहस्पतिमें आश्विनवर्ष होता है। इसमें घी, तेल सस्ते होते हैं। मार्गशीर्ष और पौषमें धान्यका संग्रह करना उचित है। मार्ग- शीर्षसे छेकर चैत्र तक पाँचो महीनोंमें लाभ होता है। विग्रह-लड़ाई और संघर्ष देशमें होनेका योग अवगत करना चाहिए। रस संग्रह करनेवालोंको अधिक लाभ होता है। वश्चिकराशिका ब्रहस्पति होनेपर कात्तिक संवत्सर होता है । इसमें खण्डवृष्टि, धान्यकी फसल अल्प होती है । घरोंमें परस्पर वैमनस्य आठ महीनों तक होता है। भाद्रपद, आश्विन और कार्त्तिक इन महीनोंमें महँगाई जाती है। सोना, चाँदी, काँसा, ताँबा, तिल, घी, श्रीफल, कपास, नमक, श्वेतवस्त्र मँहगे विकते हैं। देशके विभिन्न प्रदेशों में संघर्ष होते हैं, खियोंको नाना प्रकारके कष्ट होते हैं। धनुराशिके ब्रहस्पतिमें मार्गशीर्ष संवत्सर होता है । इसमें वर्षा अधिक होती है । सोना, चाँदी, अनाज, कपास, लोहा, काँसा आदि सभी पदार्थ सस्ते होते हैं। मार्गशीर्षसे ज्येष्ठ तक घी कुछ महंगा रहता है। चौपायोंको अधिक लाभ होता है, इनका मूल्य अधिक बढ जाता है। मकरके गुरुमें पौषसंवत्सर होता है, इसमें वर्षाभाव और दुर्भित्त होता है । उत्तर और पश्चिममें खण्ड- बृष्टि होती है तथा पूर्व और दक्तिणमें दुर्भिन्न । धान्यका भाव सहंगा रहता है । कुन्भके गुरुमें माघ संवत्सर होता है। इसमें सुभित्त, पर्याप्त वर्षा, धार्मिक प्रचार, धात और अनाज सस्ते होते हैं। माघ-फाल्गनमें पदार्थ सस्ते रहते हैं। वैशाखमें वस्तुओंके भाव कुछ तेज हो जाते हैं।</p>
+<p>सप्तदशोऽध्यायः</p>
+<p>345 मीनके गुरुमें फाल्गुन संवत्सर होता है। इसमें अनेक प्रकारके रोगोंका प्रसार, साधारण वर्षा, सुभित्त, गेहूँ, चीनी, तिल, तैल और गुड़का भाव तेज होता है। पौष मासमें कप्ट होता है। फाल्गून और चैत्रके महीनेमें बीमारियाँ फैलती हैं। दत्तिणभारत और राजस्थानके लिए यह वर्ष मध्यम है। पूर्वके लिए वर्ष उत्तम है, पश्चिमके प्रदेशोंके लिए वर्ष साधारण है।</p>
+<p>बृहस्पतिके वक्री होनेका विचार-मेपराशिका बृहस्पति वक्री होकर मीनराशिका हो जाय तो आषाढ़, आवणमें गाय, महिप, गधे और ऊँट तेज हो जाते हैं। चन्दन, सुगन्धित तेल तथा अन्य सुगन्धित वस्तुएँ महँगी होती हैं। वृपराशिका गुरु पाँच महीने वक्री हो जाय तो गाय-बैळ आदि चौपाएँ, बर्तन आदि तेज होते हैं। सभी प्रकारके धान्यका संग्रह करना उचित है। मवेशोमें अधिक लाभ होता है। मिधुनराशिका गुरु वकी हो तो आठ महीने तक चौपाएँ तेज रहते हैं । सार्गशीर्ष आदि महीनोंमें सुभिन्न, सब लोग स्वस्थ एवं उत्तरप्रदेश और पंजावमें दुष्कालकी स्थिति आती है। कर्कराशिका गुरु यदि वकी हो तो घोर दुर्भिच, गृहयुद्ध, जनतामें संघर्ष, राज्योंकी सीमामें परिवर्तन तथा घी, तैल, चीनी, कपासके व्यापारमें लाभ एवं धान्य- भाव भी महँगा होता है। सिंहराशिके गुरुके वकी होनेसे सुभिन्न, आरोग्य और सब लोगोंमें प्रसन्नता होती है। धान्यके संप्रहमें भी लाभ होता है। कन्याराशिके गुरुके वकी होनेसे अल्पलाभ, सुभिन्न, अधिक वर्षा और प्रजा आमोद-प्रमोदमें लीन रहती है। तुलाराशिके गुरुके वकी होनेसे वर्तन, सुगन्धित वस्तुएँ, कपास आदि पदार्थ महंगे होते हैं। वृश्चिकराशिका गुरु वकी हो तो अन्न और धान्यका संग्रह करना उचित होता है। गेहूँ, चना आदि महंगे होते हैं। धनुराशिका गुरु वकी हो तो सभी प्रकारके अनाज सस्ते होते हैं। मकर राशिके गुरुके वकी होनेसे धान्य सस्ता होता है और आरोग्यताकी वृद्धि होती है। यदि कुम्भराशिका गुरु वकी हो तो सुभिन्न, कल्याण, उचित वर्षा एवं धान्यभाव सम रहता है। वर्षान्तमें वस्तुओंके भाव कुछ महंगे होते हैं। मीनराशिका गुरु वकी हो तो धनक्षय, चोरोंसे भय, प्रशासकोंमें अनवन, धान्य और रस पदार्थ महँगे होते हैं। छवण, कपास, घी और तेलमें चौगुना लाभ होता है। मीनके गुरुका वकी होना धातओंके भावोंमें भी तेजी छाता है तथा सवर्णाटि सभी धातएँ महँगी होती हैं।</p>
+<p>गुरुका नक्तत्र भोग विचार-जब गुरु कुत्तिका, रोहिणी नक्तत्रमें स्थित हो उस समय मध्यम वृष्टि और मध्यम धान्य उपजता है। मृगशिरा और आर्ट्रामें गुरुके रहनेसे यथेष्ट वर्षा, सुभित्त और धन-धान्यकी वृद्धि होती है। पुनर्वसु, पुष्य और आरलेपामें गुरु हो तो अनावृष्टि, घोरभय, दुर्भिच्च, ऌट-पाट, संघर्ष और अनेक प्रकारके रोग होते हैं। मघा और पूर्वाफाल्गुनीमें गुरुके होनेसे सुभिन्न, न्नेम और आरोग्य होते हैं। उत्तराफाल्गुनी और इस्तमें गुरु स्थित हो तो वर्षा अच्छी, जनतोको सुख एवं सर्वत्र चेम-आरोग्य व्याप्त रहता है। चित्रा और स्वाती नज्ञत्रमें गुरु हो तो श्रेष्ठ धान्य, उत्तम वर्षा तथा जनतामें आमोद-प्रमोद होते हैं। विशाखा और अनुराधामें गुरुके होनेसे मध्यम वर्षा होती है और फसल भी मध्यम ही होती है। ज्येष्ठा और मूलमें गुरु हो तो दो महीनेके उपरान्त खण्डवृद्धि होती है। पूर्वापाढ़ा और उत्तरा- षाढामें गुरु हो तो तीन महीनों तक लगातार अच्छी वर्षा, चेम, आरोग्य और पृथ्वी पर सुभिच होता है। अवण, धनिष्ठा, शतभिषा नज्ञमें गुरु हो तो सुभिज्ञके साथ धान्य महंगा होता है। पूर्वाभाद्रपद और उत्तराभाद्रपदमें गुरुका होना अनावृष्टिका सूचक है। रेवती, भरणी और अश्विनी नचत्रमें गुरुके होनेसे सुभित्त, धान्यकी अधिक उत्पत्ति एवं शान्ति रहती है । सग- शिरासे पाँच नचत्रोंमें गुरु धुभ होता है। गुरु तीत्र गति हो और शनि वकी हो तो विश्वमें हाहाकार होने लगता है।</p>
+<p>गुरुके उदयका फलादेश-मेप राशिमें गुरुका उदय हो तो दुर्भिन्न, मरण, संकट, आकस्मिक दुर्घटनाएँ होती हैं । वृषमें उदय होनेसे सुभित्त, मणिन्तन महँगे होते हैं । मिथुनमें उदय होनेसे वेश्याओंको कष्ट, कलाकार और व्यापारियोंको भी पीडा होती है। कर्कमें उदय होनेसे अल्पवृष्टि, मृत्यू एवं धान्यभाव तेज होता है । सिंहमें उदय होनेसे समयानुकूळ यथेष्ट- वर्षा, सुभित्त एवं नदियोंकी बाढ़से जन-साधारणमें कष्ट होता है। कन्याराशिमें गुरुके उदय होनेसे बालकोंको कष्ट, साधारण वर्षा और फसल भी अच्छी होती है। तुलाराशिमें गुरुके उदय होनेसे काश्मीरी चन्दन, फल-पुष्प एवं सुगन्धित पदार्थ महँगे होते हैं। वृश्चिकराशिमें गुरुके उदय होनेसे दुभिन्न, धन-विनाश, पोड़ा, एवं अल्प वर्षा होती है। धनुराशि और मकर- राशिमें गुरुका उदय होनेसे रोग, उत्तम धान्य, अच्छी वर्षा एवं दिजातियोंको कष्ट होता है। कम्भराशिमें गुरुका उदय होनेसे अतिवृष्टि, अनाजका भाव महँगा एवं मीनराशिमें गुरुके उदय होनेसे युद्ध, संघर्ष और अशान्ति होती है। कार्त्तिकमासमें गुरुका उदय होनेसे थोडी वर्षा, रोग, पीड़ा; मार्गशीर्षमें उदय होनेसे सुभित्त, उत्तम वर्षा; पौषमें उदय होनेसे नीरोगता और धान्यकी प्राप्तिः माध-फाल्ग्नमें उदय होनेसे खण्डवृष्टि, चैन्नमें उदय होनेसे विचित्र स्थिति. वैशाख-ज्येष्टमें उदय होनेसे वर्षाका निरोध; आषाढ़में उदय हो तो आपसमें मतभेद, अन्नका भाव तेज; आवणमें उदय हो तो आरोग्य, सुख-शान्ति, वर्षा; भाद्रपद मासमें उदय होनेसे धान्य नाश एवं आश्विनमें उदय होनेसे सभी प्रकारसे सुखकी प्राप्ति होती है।</p>
+<p>गुरुके अस्तका विचार-मेपमें गुरु अस्त हो तो थोड़ी वर्षा; बिहार, बंगाल, आसाममें सुभित्त, राजस्थान, पंजावमें दुष्काल; वृषमें अस्त हो तो दुर्भिक्ष, दत्तिणभारतमें अच्छी फसल. उत्तर भारतमें खण्ड वृष्टि; मिथुनमें अस्त हो तो घृत, तेल, लवण आदि पदार्थं महँगे, महामारीके कारण सामृहिक मृत्यु, अल्प वृष्टि; कर्कमें हो तो सुभिन्न, कुशल, कल्याण, चेम; सिंहमें अस्त हो तो युद्ध, संघर्ष, राजनैतिक उलटफेर, धनका नाश; कन्यामें अस्त हो तो च्रेम, सुभिच्, आरोग्य, तलामें पीड़ा, दिजोंको विशेष कष्ट, धान्य महँगा; वश्चिकमें अस्त हो तो नेत्ररोग, धनहानि, आरोग्य, शस्त्रभय; धनुराशिमें अस्त हो तो भय, आतंक, रोगादि; मकरराशिमें अस्त हो तो उड़द, तिल, मूँग आदि धान्य महंगे; कुम्भमें अस्त हो तो प्रजाको कष्ट, गर्भवती नारियोंको रोग एवं मीन राशिमें अस्त हो तो सुभिन्न, साधारण वर्षा, धान्यका भाव सस्ता होता है। गुरुका कर प्रहोंके साथ अस्त या उदय होना अशुभ होता है। शुभ प्रहोंके साथ अस्त या उदय होनेसे गुरुका शुभ फल प्राप्त होता है। गुरुके साथ शनि और मंगलके रहनेसे प्रायः सभी वस्तुओंकी कमी होती है और भाव भी उनके महँगे होते हैं। जब गुरुके साथ शनिकी हुष्टि गुरुपर रहती है, तब वर्षा कम होती है और फसल भी अल्प परिमाणमें उपजती है।</p>
+<p>CONTRACTOR OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF</p>
+<p>THE DAY OF THE PARTY Daries while party int minister of the second the same for the second of the second the rest of press for several this faith in a press think in a press of the and the company and first all place parts and the or that A bard, she seen while an and the weather of the light of the light of the light of the light of the light of the light of the light of the light of the light of the light of the light of the light of the light of the light of the light of that it say, and, attended it is the month of the particular and and nie niene iftigen auferen in einen mes anen biere mitter nie bieten eine the Distance with the state of the second state of the barren first forthe fin nite of the state of the nite of the time of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the an inter an inter the</p>
+<p>अष्टादशोऽध्यायः</p>
+<p>गतिं प्रवासमुद्यं वर्णं ग्रहसमागमम् ।</p>
+<p>20 191 1</p>
+<p>वुधस्य सम्प्रवच्यामि फलानि च निबोधतः ॥१॥</p>
+<p>बुधके प्रवास—अस्त, उदय, वर्ण, प्रहयोगका वर्णन करता हूँ, उनका फल निम्न प्रकार अवगत करना चाहिए ।।१।।</p>
+<p>सौम्या विमिश्राः संचिप्तास्तीवा घोरास्तथैव च।</p>
+<p>दुर्गावगतयो ज्ञेया बुधस्य च विचच्चणैः ॥२॥</p>
+<p>सौम्या, विमिश्रा, संक्षिप्ता, तीत्रा, घोरा, दुर्गा और पापा ये सात प्रकारकी बुधकी गतियाँ विद्वानोंने वतलाई हैं ॥२॥</p>
+<p>सौम्यां गतिं सम्रत्थाय ेत्रिपचाद् दृश्यते बुधः ।</p>
+<p>विमिश्रायां गतौ पत्ते संचिप्तायां पहूनके ॥३॥</p>
+<p>तीच्णायां दशरात्रेण घोरायां तु पडाहिके ।</p>
+<p>पापिकायां त्रिरात्रेण दुर्गायां सम्यगच्चये ॥४॥</p>
+<p>सौम्यागतिमें बुध तीन पक्ष अर्थात् ४४ दिन तक देखा जाता है, विमिश्रा गतिमें दो पज्ञ अर्थात् तीस दिन, संजिप्ता गतिमें चौबीस दिन, तीच्णा गतिमें दस रात, घोरामें छः दिन, पापा गतिमें तीन रात और दुर्गामें नौ दिन तक बुध दिखलाई पड़ता है। तात्पर्य यह है कि बुधकी सौम्यागति ४५ दिन, विमिश्रा ३० दिन, संचिप्ता २४ दिन, तोच्णा या तीत्रा १० दिन, घोरा ६ दिन, पापा ३ दिन और दुर्गा ६ दिन तक रहती है ॥३-४॥</p>
+<p>सौम्याः विमिश्राः संचिप्ता वुधस्य गतयो हिताः ।</p>
+<p>शेषाः पापाः समाख्याताः विशेषेणोत्तरोत्तराः ॥४॥</p>
+<p>बुधको सौम्या, विमिश्रा और संक्षिप्ता गतियाँ हितकारी हैं, शेष सभी गतियाँ पाप गति कहलाती हैं तथा विशेषरूपसे उत्तरकी गतियाँ पाप हैं ॥॥॥</p>
+<p>नचत्रं शकवाहेन जहाति समचारताम् ।</p>
+<p>एषोऽपि नियताश्वारो भयं कुर्याहतोऽन्यथा ॥६॥</p>
+<p>यदि बुध समानरूपसे गमन करता हुआ शकट वाहकके द्वारा स्वाभाविक गतिसे नज्ञका त्याग करे तो यह बुधका नियतचार कहलाता है, इसके विपरीत गमन करनेसे भय होता है ॥६॥</p>
+<p>नचत्राणि चरेत्पञ्च पुरस्तादुत्थितो बुधः ।</p>
+<p>ततथास्तमितः षष्ठे सप्तमे दृश्यते परः ॥७॥</p>
+<p>सम्मुख उदय होकर बुध पाँच नज्ञत्र प्रमाण गमन करता है, छठवें नज्ञत्र पर अस्त होता है और सातवें पर पुनः दिखलाई पड़ता है ॥७॥</p>
+<p>१. त्रिपक्षे मु० । २. -चारतः मु० ।</p>
+<p><em>Scan pages 329–339 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p329-1">
+<p>प्रकार ब्रहस्पतिके नौ-नौ नत्तत्रोंके तीन मार्ग वतलाये गये हैं ॥६॥</p>
+<p>१. गौतमस्य प्रवच्यामि यथावदनुपूर्वशः मु० । २. पाण्डु स मु० । ३. धूम्राभरच स्जेजलम् मु० । तो दुष्कालकी उत्पत्ति होती है अर्थात् प्रजाको कष्ट होता है ॥१४॥ १. रूच्रज्वरविनाशिताः मु० । २. संकराः मु० । ३. यायाद् मु० । ४. न च बीजं प्ररोहति मु० ।&#160;<a class="footnote-backref" href="#fnref:p329-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-20.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 17. षोडशोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+17. षोडशोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-22.html" class="md-footer__link md-footer__link--next" aria-label="Next: 19. अष्टादशोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

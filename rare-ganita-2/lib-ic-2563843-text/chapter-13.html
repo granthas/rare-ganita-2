@@ -1,0 +1,791 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-13.html">
+<link rel="prev" href="chapter-12.html">
+<link rel="next" href="chapter-14.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. नवमोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-13.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 नवमोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 नवमोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10">Chapter 10: नवमोऽध्यायः<a class="headerlink" href="#chapter-10" title="Permanent link">&para;</a></h1>
+<h2 id="101">10.1 नवमोऽध्यायः<a class="headerlink" href="#101" title="Permanent link">&para;</a></h2>
+<p>१. संक्रमम् मु॰ C. I २. प्वंतः मु॰ I ३. पापजाम् मु॰ I ४ अवातं चैव वातं च पातनश्च विसर्जनः मु० A. D. I ५ धारापहारणेमेसे मु० A. I ६. तियरोो मु० B. I ७. मध्यम- मु० C. I =. वारणे मु॰ A. I ह. सुवृष्टिस्तु तदा मता मु॰ I</p>
+<p>भद्रवाहसंहिता</p>
+<p>वाप्यानि सर्ववीजानिं जायन्ते निरुपद्रवम् ।</p>
+<p>श द्राणामपंघाताय सोऽत्र लोके परत्र च ॥=॥</p>
+<p>उक्त प्रकारके वायमें बोये गये सम्पूर्ण बीज उत्तम रीतिसे उत्पन्न होते हैं। परन्तु शुद्रोंके लिए यह वाय इस लोक और परलोकमें उपघातका कारण है ॥=॥</p>
+<p>दिवसार्थं यदा वाति पूर्वमासौं तु सोदकौं।</p>
+<p>चत्रभागेण मासस्त शेषं ज्ञेयं यथाक्रमम् ॥६॥</p>
+<p>यदि आपाडी पूर्णिमाके आधे दिन-दोपहर तक पूर्व दिशाका वायु चले तो पहले दो महीने अच्छी वर्षाके समझने चाहिए और चौथाई दिन-एक प्रहर भर वह वायु चले तो एक महीना अच्छी वर्षा ज्ञात करना चाहिए। इसी क्रमसे वायु और वर्षाका हिसाव जानना चाहिए ॥१॥</p>
+<p>पूर्वार्धदिवसौ ज्ञेयौँ पूर्वमासौँ तु सोदकौँ।</p>
+<p>पश्चिमे पश्चिमौ मासौ जेयौ द्वावपि सोदकौ ॥१०॥</p>
+<p>यहाँ इतना विशेष और जानना चाहिए कि उस दिन यदि पूर्वार्धमें पूर्ववायु चले तो पहले दो महीने और उत्तरार्धमें वायु चले तो पिछले दो महीने अच्छी वर्षाके समझने चाहिए॥ १०॥</p>
+<p>हित्वा पूर्वं तु दिवसं मध्याह्रे यदि वाति चेत्।</p>
+<p>वायुर्मध्यममासात्त तदा देवो न वर्षति ॥११॥</p>
+<p>यदि दिनके पूर्व भागको छोड़कर मध्याहमें उस दिन वायु चले तो मध्यम माससे मेघ नहीं बरसेगा, ऐसा जानना चाहिए ॥११॥</p>
+<p>आषाढ़ीपूर्णिमायां तु दत्तिणो मारुतो यदिं।</p>
+<p>न तदा वापयेत किञ्चित त्रसन्तत्र च पीडयेत ॥१२॥</p>
+<p>आपाढ़ी पूर्णिमाको यदि दक्षिण दिशाका वायु चले तो उस समय बोनेका कार्य नहीं करना चाहिए। यह वाय ब्राह्मण और चत्रियको पीड़ाकारक होता है ॥१२॥</p>
+<p>धनधान्यं ने' विक्रेयं "बलवन्तं च संश्रयेत्।</p>
+<p>दुर्भित्तं मरणं व्याधिस्नासं" मासं प्रवर्तते ॥१३॥</p>
+<p>उक्त प्रकारको वायु चलने पर धन-धान्यका विक्रय नहीं करना चाहिए एवं वलवान प्रशासकका आश्रय प्रहण करना चाहिए; क्योंकि एक मासमें ही दुर्भिच, मरण, व्याधि और त्रास उपस्थित होने लगता है ॥१३॥</p>
+<p>1. सर्वजीवानि मु॰ B. 1 २. निरुपद्वः मु. C. 1 ३. -मासे मु॰ A. व्यासं मू॰ C. 1 8. सोदकं मु॰ C. I 4. शेषी मु॰ A. शेषी मु॰ B. D. I ६. जेयो मु॰ A. ज्ञेयी मु॰ B. D. I ७. इेयो मु॰ C. I द. -मासो मु॰ C. I ह. सौध्वो मु॰ C. I १०. पूर्वाह प्रहरे यत्र पश्चिमेन च वाति चेत् मु॰ C. 1 ११. यदा मु॰ 1 १२. ते मु॰ A. 1 १३. विज्ञेयं मु॰ A. 1 १४. डामरं म॰ C. 1 १५. तस्कराच्च महजयम् मू० ।</p>
+<p>नवमोऽध्यायः</p>
+<p>आपाढीपूर्णिमायां त पश्चिमो यदि मारुतः ।</p>
+<p>मध्यमं वर्षणं सस्यं धान्यार्थो मध्यमस्तथा ॥१४॥</p>
+<p>आषाड़ी पूर्णिमाको यदि पश्चिम वायु चले तो मध्यम प्रकारकी वर्षा होती है। तृण और अन्नका मुल्य भी मध्यम-न अधिक मँहगा और न अधिक सरता रहता है ॥१४॥</p>
+<p>उद्विजन्ति च राजानो वैराणि च प्रकुर्वते।</p>
+<p>"परस्परोपधाताय स्वराष्ट्र परराष्ट्रयोः ॥१४॥</p>
+<p>उक्त प्रकारकी वायुके चलनेसे राजा लोग उद्विग्न हो उठते हैं और अपने तथा दूसरोंके राष्ट्रोंको परस्परमें घात करनेके लिए वैर-भाव धारण करने लगते हैं। तात्पर्य यह है कि आषाढ़ी पूर्णिमाको पश्चिम दिशाकी वायु चले तो देश और राष्ट्रमें उपद्रव होता है। प्रशासन और नेताओंमें मतभेद बढ़ता है ॥१५॥</p>
+<p>आषाढीपूर्णिमायां तु वायुः स्यादुत्तरो यदिः ।</p>
+<p>वापयेत् सर्ववीजानि सस्यं ज्येष्ठं समृद्धचति ॥१६॥</p>
+<p>आपाढ़ी पूर्णिमाको उत्तर दिशाकी वायु चले तो सभी प्रकारके बीजोंको वो देना चाहिए; क्योंकि उक्त प्रकारके वायमें वोये गये वीज बहतायतसे उत्पन्न होते हैं ॥१६॥</p>
+<p>चेमं समित्रमारोग्यं प्रशान्ताः पार्थिवास्तथा।</p>
+<p>बहृदकास्तदा मेघा मही धर्मोत्सवाकुला ॥१७॥</p>
+<p>उक्त प्रकारका वायु क्षेम, कुशल, आरोग्यकी वृद्धिका सूचक है, राजा-प्रशासक परस्परमें शान्ति और प्रेमसे निवास करते हैं, प्रजाके साथ प्रशासकोंका व्यवहार उत्तम होता है। मेघ बहुत जल बरसाते हैं और पृथ्वी धर्मोत्सवॉसे युक्त हो जाती है ॥१७॥</p>
+<p>आषाड़ीपूर्णिमायां तु वायुः स्यात् पूर्वदत्तिणः ।</p>
+<p>ैराजमृत्यु 'विंजानीयचित्रं सस्यं तथा जलम् ।।१८।।</p>
+<p>आपाढी पूर्णिमाको यदि पूर्व और पश्चिमके बीच-अग्निकोणका बायु चले तो प्रशासक अथवा राजाकी मृत्यु होती है। शस्य तथा जलको स्थिति चित्र-विचित्र होती है ॥१८॥</p>
+<p>कचित्रिष्पद्यते सस्यं कचिचापि विपद्यते ।</p>
+<p>धान्याथों मध्यमो ज्ञेयः तदाञ्ग्नेश्व भयं नृणाम् ॥१६॥</p>
+<p>धान्यकी उत्पत्ति कहीं होती है और कहीं उसपर आपत्ति आ जाती है। मनुष्यको धान्य का लाभ मध्यम होता है और अग्निभय बना रहता है ॥११॥</p>
+<p>आषाड़ीपूर्णिमायां तु वायुः स्याद् दत्त्रिणापरः ।</p>
+<p>सस्यानाम्रपधाताय पौराणां तु विद्यद्वे ॥२०॥</p>
+<p>आपाढी पूर्णिमाको यदि दक्तिंग और पश्चिमके बीचकी दिशा-नैऋत्य कोणका वायु चले तो वह धान्यघातक और चोरोंकी वृद्धिकारक होती है ॥२०॥</p>
+<p>१. उहरबुम्ते मु॰ A. B. D. I २-३. तथा राजा मु॰ A. तथा राजो मु॰ B. यथा राजा मु॰</p>
+<p>४. व हि कुर्वते मु॰ C. प्रवर्तते मु॰ D. । ५. परस्परो यथातोय मु॰ A. । ६. यदा मु॰ । ७. वसन्तो मू० A. I म. वेहोरका मु० C. I ह. महा मु० A. D. सदा मु० C. I १०. राज्ञां मु० A I 11. सुखं मु० । 12. भवेत् आ० । 12. सस्यतृय मु० A. ।</p>
+<p>भद्रबाहसंहिता</p>
+<p>भरमपांशुरजस्कीर्णा यदा भवति मेदिनी ।</p>
+<p>सर्वत्यागं तदा कत्वा कर्त्तव्यो धान्यसंग्रहः ॥२१॥</p>
+<p>उस समय पृथ्वी भस्म, धूळि एवं रजकणसे व्याप्त हो जाती है-अनावृष्टिके कारण पृथ्वी धूळि-मिट्टीसे व्याप्त हो जाती है। अतः समस्त वस्तुओंको त्यागकर धान्यका संग्रह करना चाहिए ॥२१॥</p>
+<p>विद्रवन्ति च राष्टाणि चीयन्ते नगराणि च ।</p>
+<p>श्वेतास्थिमें दिनी ज्ञेया मांसशोणितकर्दमा ॥२२॥</p>
+<p>उक्त प्रकारकी वाय चलनेसे रास्तेमें उपद्रव पैदा होते हैं और नगरोंका जय होता है। प्रथ्वी श्वेत हड़ियोंसे भर जाती है और मांस तथा खनकी कीचड़से पृथ्वी भर जाती है ॥२२॥</p>
+<p>आषाहीपूर्णिमायां तु वायुः स्यादुत्तरापरः ।</p>
+<p>मचिका दंशमशका जायन्ते प्रवलास्तदा ॥२३॥ PROVIDE HOLD</p>
+<p>मध्यमं कचिदुत्कृष्टं वर्षं सस्यं च जायते ।</p>
+<p>नूनं च मध्यमं किञ्चिद् धान्यार्थं तत्रं निर्दिशेत् ॥२४॥</p>
+<p>आषाढ़ी पूर्णिमाको यदि वायु उत्तर और पश्चिमके बीचके कोण-वायव्य कोणकी चले तो मक्खी, डांस और मच्छर प्रबल हो उठते हैं। वर्षा और धान्योत्पत्ति कहीं मध्यम और कहीं उत्तम होती है और कुछ धान्योंका मूल्य अथवा लाभ निश्चित रूपसे मध्यम समम्तना चाहिए ॥२३-२४॥</p>
+<p>आषाहीपूर्णिमायां तु वायुः पूर्वोत्तरा यदा ।</p>
+<p>वापयेत् सर्ववीजानि तदा चौरांश्व घातयेत् ॥२४॥</p>
+<p>स्थलेष्वपि च यद्वीजमुप्यते तत् समृद्धचति ।</p>
+<p>चेमं चैव सुभिन्नं च भद्रवाहुवचो यथा ॥२६॥</p>
+<p>बहृदका सस्यवती यज्ञोत्सवसमाकुला ।</p>
+<p>प्रशान्तडिम्भडमरा शुभा भवति मेदिनी ॥२७॥</p>
+<p>आषाढी पूर्णिमाको यदि पूर्व और उत्तर दिशाके बीचका-ईशान कोणका वायु चले तो उससे चोरोंका घात होता है अर्थान् चोरोंका उपद्रव कम होता है । उस समय सभी प्रकारके बीज बोना शभ होता है । स्थलोंपर-कंकरीली, पथरीली जमीनमें भी बोया हुआ बीज उगता तथा समृद्धिको प्राप्त होता है। सर्वत्र क्षेम और सुभित्त होता है, ऐसा भद्रवाह स्वामीका वचन है। साथ ही पृथ्वी बहुजल और धान्यसे सम्पन्न होती है, पूजा-प्रतिष्ठादि महोत्सवोंसे परिपूर्ण होती है और सब बिडम्बनाएँ दूर होकर प्रशान्त वातावरणको लिए मङ्गलमय हो जाती हैं। नगर और देशमें शान्ति व्याप्त हो जाती है ॥२४-२७॥</p>
+<p>१. तदा मु० । २. काण्डम् मु० A. । ३-४. नात्र संशयः मु० C. । इडचौराणां समुपद्वम् मु० C. ।</p>
+<p>नवमोऽध्यायः</p>
+<p>पूर्वो वातः स्मृतः श्रेष्टः तथा चाप्युत्तरो भवेत् । STREET DEPENDENTS CHEMICAL CALLINGS</p>
+<p>THE THE PARTY</p>
+<p>उत्तमस्तु तथेशानो मध्यमस्त्व परोत्तरः ॥२=॥</p>
+<p>अपरस्तु तथा न्यूनः शिष्टों वातः प्रकीर्तितः।</p>
+<p>पापे नच्चत्रकरणे मुहुर्ते च तथा सृशम् ॥२६॥</p>
+<p>पूर्व दिशाका वायु अष्ठ होता है, इसी प्रकार उत्तरका वायु भी अष्ठ कहा जाता है। ईशान दिशाका वायु उत्तम होता है। वायव्यकोण तथा पश्चिमका वायु मध्यम होता है। शेष दत्तिण दिशा, अग्निकोण और नैऋत्यकोणका वायु अधम कहा गया है, उस समय नज्ञ, करण तथा मुहर्त्त यदि अग्रुभ हों तो वायु भी अधिक अधम होता है ॥२८-२८॥</p>
+<p>पूर्ववातं यदा हन्यादुदीणों दचिणोऽनिलः । TRACTOR CART OF</p>
+<p>न तत्र वापयेद् धान्यं कुर्यात् सञ्चयमेव च ॥३०॥</p>
+<p>दुर्भित्तं चाप्यवृष्टिं च शस्तं रोगं जनत्त्यम् ।</p>
+<p>कुरुते सोऽनिलो घोरं आषाढाभ्यन्तरं परम् ॥३१॥</p>
+<p>आपाही पूर्णिमाके दिन पूर्वके चलते हुए वायुको यदि दत्तिणका उठा हुआ वायु परास्त करके नष्ट कर दे तो उस समय धान्य नहीं बोना चाहिए। बल्कि धान्यसंचय करना ज्यादा अच्छा होता है, क्योंकि वह वायु दुर्भित्त, अनावृष्टि, शस्त्रसंचार और जनत्त्वयका कारण होता है ॥३०-३१॥</p>
+<p>पापघाते तु वातानां अष्ठं सर्वत्र चादिशेत् ।</p>
+<p>'श्रेष्ठानपि यदा हन्युः पापाः" पापं तदाऽऽदिशेत ॥३२॥</p>
+<p>श्रेष्ठ बायुओंमें से किसीके द्वारा पापवायुका यदि घात हो तो उसका फल सर्वत्र श्रेष्ठ कहना ही चाहिए और पापवायुएँ श्रेष्ठ वायुओंका घात करें तो उसका फल अशुभ ही जानना चाहिए। तात्पर्य यह है कि जिस प्रकारके वायुको प्रधानता होती है, उसी प्रकारका शुभाशुभ फल होता है ॥३२॥</p>
+<p>यदा तु वाताश्वत्वारो भृशं वान्त्यपसव्यतः ।</p>
+<p>अल्पोदकें शस्ताघातें भयं व्याधि च कुर्वते ॥३३॥</p>
+<p>बदि पूर्व, पश्चिम, दक्तिण और उत्तर के चारों पवन अपसव्य मार्गसे--दाहिनी ओरसे तेजीके साथ चलें तो वे अल्पवर्षा, धान्यनाश और व्याधि उत्पन्न होनेकी सूचना देते हैं-उक्त बातें उस वर्ष घटित होती हैं ॥३३॥</p>
+<p>प्रदत्तिणं यदा वान्ति त एव सुखशीतलाः ।</p>
+<p>चेमं सभिचमारोग्यं 'राज्यवृद्धिजयस्तथा ॥३४॥ CENTR THEFT THE</p>
+<p>१-२. पूर्वोत्तर मु॰ C. 1 ३. उत्तर मु॰ A. B. D. 1 8. परोत्तर मु॰ A. परोत्तरा मु॰ C. 1 4. न्यूनं मु० A., न्यून: मु० B. D. I ६-७. शस्य वाता मु० A. शिष्टतोय मु० C. शिष्टावाता मु० D. 1 =, दक्तिणानलः मु॰ A. दक्तिणोऽनलः मु॰ B. 1 १. -घातेषु मु॰ A. 1 १०. नागानां मु॰ A. 1 11. अष्टः मू० A. D. I 12. अष्टतापि मु० A. I 12-18. पयोत्युपम मु० I 14. अपसर्वतः मु० A. य समन्ततः मु॰ C. 1 १६. अख्पोदम् मु॰ 1 १७. शस्य संघातं मु॰ 1 १म. राज्यवृद्धिर्जयस्तथा मु॰ 1</p>
+<p>वे ही चारों पवन यदि प्रदक्षिणा करते हुए चलते हैं तो सुख एवं शीतलताको प्रदान करनेवाले होते हैं तथा लोगोंको क्षेम, समित्त, आरोग्य, राजवृद्धि और विजयकी सूचना देनेवाळे होते हैं ॥३४॥</p>
+<p>समन्ततो यदा वान्ति परस्परविधातिनः'।</p>
+<p>शर्खं जनचयं रोगं सस्यघातं च कुर्वते ॥३४॥</p>
+<p>चारों पवन यदि सब ओरसे एक दूसरेका परस्पर घात करते हुए चलें तो शस्त्रभय, प्रजानाश, रोग और धान्यघात करनेवाले होते हैं ॥३४॥</p>
+<p>एवं विज्ञाय वातानां संयता भैचवर्तिनः ।</p>
+<p>प्रशस्तान्यत्र पश्यन्तिं वसेयुस्तत्र निश्चितम् ॥३६॥</p>
+<p>इस प्रकार पवनों और उनके शुभाशुभ फलको जानकर भित्तावृत्तिवाले साधुओंको चाहिए कि वे जहाँ बाधारहित प्रशस्त स्थान देखें वहीं निश्चित रूपसे निवास करें ॥३६॥</p>
+<p>आहारस्थितयः सर्वे जङ्गमस्थावरास्तथा ।</p>
+<p>जलसम्भव च सब तस्यापि जनकोऽनिलः ॥३७॥</p>
+<p>जंगम-चल और स्थावर समस्त जीवोंकी स्थिति आहार पर निर्भर है-सबका आधार आहार है और खाद्यपदार्थ जलसे उत्पन्न होते हैं तथा जलकी उत्पत्ति वायु पर निर्भर है ॥३७॥</p>
+<p>सर्वकालं प्रवच्यामि वातानां लच्चणं परमुं।</p>
+<p>आषाढीवत तत् साध्यं यत् पूर्वं सम्प्रकीर्तितम् ।।३८।।</p>
+<p>अब पवनोंका सार्वकालिक उक्त लज्ञण कहूँगा, उसे पूर्वमें कहे हुए आपाड़ी पूर्णिमाके समान सिद्ध करना चाहिए ॥३८॥</p>
+<p>पूर्ववातो यदा तूर्णं सप्ताहं वाति कर्कशः ।</p>
+<p>स्वस्थाने नाभिवर्षेत् महदुत्पद्यते भयम् ॥३६॥</p>
+<p>प्राकारपरिखानाञ्च शस्त्राणां च समन्ततः ।</p>
+<p>TO DO DE DUT</p>
+<p>निवेदयति राष्ट्राणां विनाशं तादशोऽनिलः ॥४०॥</p>
+<p>पूर्व दिशाका पवन यदि कर्कशरूप धारण करके अतिशोध गतिसे चले तो वह स्वस्थानमें वर्षांके न होनेकी सचना देता है और उससे अत्यन्त भय उत्पन्न होता है, उस प्रकारका पवन कोट, खाइयों, शस्त्रों और राष्ट्रोंका सब ओरसे विनाश सूचित करता है ॥३६-४०॥</p>
+<p>सप्तरात्रं दिनार्धं च यः कश्चिद् वाति मारुतः।</p>
+<p>महद्भयं वि विज्ञे यं वर्ष वाऽथ महदु भवेत ॥४१॥</p>
+<p>किसी भी दिशाका वाय यदि साढ़े सात दिन तक लगातार चले तो उसे महान भयका सुचक जानना चाहिए अथवा इस प्रकारका वायु अतिवृष्टिका सुचक होता है ॥४१॥</p>
+<p>१. परिविधानिलः मु० A. I २. सत्वं मु० A. I ३. जनभयं मु० C. I ४. वारमांस्तु मु० C. I प. छच्चणान्वितम् मू० C. I ६. वित्राय मू० C. I ७. निश्चिता मु० C. I म. जनसम्रमं मू० B. I ह. जलद मु०। १०-११. लचणान्वितम् मु० A. B. D.। १२. शस्त्रकोपभयं ततः मू० C.। 13. दिवावधि मु० A. दिवायार्थ मु० B. दिवासार्थ मु० D. I</p>
+<p>पूर्वसन्ध्यां यदा 'वायुरपसव्यं प्रवर्तते ।</p>
+<p>प्रावरोधं करुते यायिनां तु जयावहः ॥४२॥</p>
+<p>यदि वायु अपसव्य मार्गसे पूर्व सन्ध्याको वातान्वित करता है तो वह पुरके अवरोधका- घेरेमें पड़ जानेका सूचक है । इस समय यायियों-आक्रमणकारियोंकी विजय होती है ॥४२॥</p>
+<p>पूर्वसन्ध्यां यदा वायुः सम्प्रवाति प्रदत्तिणः ।</p>
+<p>नागराणां जयं कुर्याद् सुभित्तं यायिविद्रवम् ॥४३॥</p>
+<p>यदि वह बायु प्रदत्तिणा करता हुआ पूर्वसन्ध्याको व्याप्र करे तो उससे नागरिकोंकी विजय होती है, सुभिन्न होता है और चढ़कर आनेवाले आकमणकारियोंको लेनेके देने पड़ जाते हैं अर्थात् उन्हें भागना पड़ता है ॥४३॥</p>
+<p>मध्याह्ने वार्धरात्रे वा तथा वाऽस्तमनोद्ये ।</p>
+<p>वायुस्तूणं यदा वाति तदाः वृष्टिभयं रुजाम् ॥४४॥</p>
+<p>यदि वायु मध्याह्रमें, अर्धरात्रिमें तथा सूर्यके अस्त और उदयके समय शीघ्र गतिसे चले तो अनावृष्टि, भय और रोग उत्पन्न होते हैं ॥४४॥</p>
+<p>यदा राज्ञः प्रयातस्य प्रतिलोमोऽनिलो भवेत् ।</p>
+<p>अपसव्यो समार्गस्थस्तदा सेनावधं विदुः ॥४४॥</p>
+<p>यदि राजाके प्रयाणके समय वायु प्रतिलोम-विपरीत बहे अर्थात् उस दिशाको न चलकर जिधर प्रयाण किया जा रहा है, उससे विपरीत जिधर प्रयाण हो रहा है, चले तो उससे आक- मणकारी की सेनाका वध सममना चाहिए ॥४४॥</p>
+<p>अनुलोमो यदा स्निग्धः सम्प्रवाति प्रदत्तिणः।</p>
+<p>नागराणां जयं क्यांत सुभिद्यं च प्रदीपयेत ॥४६॥</p>
+<p>यदि वायु स्निग्ध हो और प्रदत्तिणा करता हुआ अनुलोमरूपसे बहे-उसी दिशाकी ओर चले जिधर प्रयाण हो रहा है, तो नगरवासियोंकी विजय होती है और सुभिचकी सूचना मिलती है ॥४६॥</p>
+<p>दशाहं द्वादशाहं वा पापवातो यदा भवेत ।</p>
+<p>अनुबन्धं तदा विन्दादु राजमृत्युं जनच्यम् ॥४७॥</p>
+<p>यदि अशुभ बायु दस दिन या बारह दिन तक लगातार चले तो उससे सेनादिकका बन्धन, राजाकी मृत्यु और मनुष्योंका जय होता है, ऐसा समझना चाहिए ॥४अ।</p>
+<p>यदाभ्रवर्जितो वाति वायुस्तुर्णमकालजः ।</p>
+<p>1 1 1 1 1 1 P</p>
+<p>पांश्रभस्मसमाकीर्णः सस्यघातो भयावहः ॥४=॥</p>
+<p>जब मेघरहित अकालमें उत्पात वायु धूलि और भस्मसे भरा हुआ चलता है, तब वह शस्त्रधातक एवं महाभयद्भर होता है ॥४८॥<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">1</a></sup></p>
+<p>भद्रबाहसंहिता</p>
+<p>सविद्यत्सरजो वायरुर्ध्वगो वायभिः सह ।</p>
+<p>ैत्रवाति पत्तिशब्देन करेण स भयावहः ॥४६॥</p>
+<p>यदि बिजली और धूलसे युक्त वायु अन्य वायुओंके साथ ऊर्ध्वगामी हो और क्रपत्तीके समान शब्द करता हुआ चले तो वह भयङ्कर होता है ॥४६॥</p>
+<p>प्रवान्ति सर्वतो वाता यदा तुर्णं मुहुर्मुहुः ।</p>
+<p>यतो यतोऽभिगच्छन्ति तत्र देशं निहन्ति ते ॥४०॥</p>
+<p>यदि पवन सब ओरसे वार-बार शीघ्र गतिसे चले, तो वह जिस देशकी ओर गमन करता है, उस देशको हानि पहुँचाता है ॥५०॥</p>
+<p>अनुलोमो यदाऽनीके सगन्धो वाति मारुतः ।</p>
+<p>अयत्नतस्ततो राजा जयमाप्नोति सर्वदा ॥५१॥</p>
+<p>यदि राजाकी सेनामें सगन्धित अनुलोम-प्रयाणकी दिशामें प्रगतिशील पवन चले तो बिना यत्नके ही राजा सदा विजयको प्राप्त करता है ॥५१॥</p>
+<p>प्रतिलोमो यदाऽनीके दुर्गन्धो वाति मारुतः ।</p>
+<p>THE REAL</p>
+<p>तदा यत्नेन साध्यन्ते वीरकीर्तिसुलब्धयः ॥५२॥</p>
+<p>यदि राजाकी सेनामें दुर्गन्धित प्रतिलोम-प्रयाणकी दिशासे विपरीत दिशामें पवन चले तो उस समय वीर-कोत्तिकी उपलव्धियाँ बड़ी ही प्रयत्नसाध्य होती हैं ॥४२॥</p>
+<p>यदा सपरिधा सन्ध्या पूर्वो वात्यनिलो भृशम् ।</p>
+<p>पूर्वस्मिन्नेव दिग्भागे पश्चिमा बध्यते चमः ॥५३॥</p>
+<p>यदि प्रातः अथवा सायंकालकी सन्ध्या परिघसहित हो-सूर्यको लाँघती हुई मेघोंकी पंक्तिसे युक्त हो-और उस समय पूर्वका वायु अतिवेगसे चलता हो तो पूर्व दिशामें ही पश्चिम दिशाको सेनाका वध होता है ॥४२॥</p>
+<p>यदा सपरिधा सन्ध्या पश्चिमो वाति मारुतः।</p>
+<p>अपरस्मिन् दिशो भागे पूर्वा सा वध्यते चम्रः ॥५४॥</p>
+<p>यदि सन्ध्या सपरिधा-सूर्यकी ठाँघती हुई मेघपंक्तिसे युक्त हो और उस समय पश्चिम पवन चले तो पूर्व दिशामें स्थित सेनाका पश्चिम दिशामें वध होता है ॥५४॥</p>
+<p>यदा सपरिधा सन्ध्या दत्तिणो वाति मारुतः ।</p>
+<p>अपरस्मिनि दिशो भागे उत्तरा वध्यते चमुः ॥४४॥</p>
+<p>यदि सन्थ्या सपरिधा-सूर्यको ठाँघती हुई मेघ पंक्तिसे युक्त हो-और उस समय दत्तिण का वाय चलता हो तो उत्तरकी सेनाका पश्चिम दिशामें वध होता है ॥४४॥</p>
+<p>यदा सपरिधा सन्ध्या उत्तरो वाति मारुतः।</p>
+<p>अपरस्मिन दिशो भागे दत्तिणा वध्यते चम्रः ॥५६॥</p>
+<p>यदि सन्ध्या सपरिधा-सूर्यको लाँवती हुई मेवपंक्तिसे युक्त हो और उस समय उत्तरका पवन चले तो दचिणकी सेनाका उत्तर दिशामें वध होता है ॥४६॥ 3. मुद्रित प्रतिमें रलोकोंका व्यतिक्रम है आधा रलोक पूर्वक रलोकमें है आधा उत्तरके रलोक में । २. आयातरश्च ततो म०।</p>
+<p>प्रशस्तस्त यदा वातः प्रतिलोमोऽनुपद्रवः ।</p>
+<p>तदा यान प्रार्थयेत कामांस्तान प्राप्नोनि नराधिपः ॥५७॥</p>
+<p>जब प्रतिलोम वायु प्रशस्त हो और उस समय कोई उपद्रव दिखाई न पड़ता हो तो राजा जिन कार्योंको चाहता है वे उसे प्राप्त होते हैं-राजाके अभीष्टकी सिद्धि होती है ॥४७॥</p>
+<p>अप्रशस्तो यदा वायुर्नाभिपश्यत्युपद्रवम् ।</p>
+<p>प्रयातस्य नरेन्द्रस्य चमुर्हारयते सदा ॥५८॥</p>
+<p>यदि वाय अप्रशस्त हो और उस समय कोई उपद्रव दिखाई न पड़ें तो युद्धके लिए प्रयाण करनेवाले राजाकी सेना सदा पराजित होती है ॥ प्रना</p>
+<p>तिथीनां करणानां च मुहुर्तानां च ज्योतिपाम् ।</p>
+<p>मारुतो बलवान नेता तस्माद् यत्रैव मारुतः ॥ १६॥</p>
+<p>तिथियों, करणों, मुहूत्तों और प्रह्-नत्तत्रादिकों का बळवान नेता वायु है, अतः जहाँ वायु है, वहीं उनका बल सममता चाहिए ॥४६॥</p>
+<p>वायमानेऽनिले पूर्वे मेघांस्तत्र समादिशेत् ।</p>
+<p>उत्तरे वायमाने तु जलं तत्र समादिशेतु ॥६०॥</p>
+<p>यदि पूर्व दिशामें पवन चले तो उस दिशामें मेघोंका होना कहना चाहिए और यदि उत्तर दिशामें पवन चले तो उस दिशामें जलका होना कहना चाहिए ॥६०॥</p>
+<p>ईशाने वर्षणं ज्ञेयमाग्नेये नैऋतेऽपि च।</p>
+<p>याम्ये च विग्रह ब्र्याद् भद्रबाहुवचो यथा ॥६१॥</p>
+<p>यदि ईशानकोणमें पवन चले तो वर्षाका होना जानना चाहिए और यदि नैऋ त्य तथा द्चिण दिशामें पवन चले तो युद्धका होना कहना चाहिए ऐसा भद्रवाहुस्वामीका वचन है ॥६१॥</p>
+<p>सुगन्धेषु प्रशान्तेषु स्निग्धेषु मार्द्वेषु च।</p>
+<p>वायमानेषु' वातेषु सुभित्तं चेममेव च ॥६२॥</p>
+<p>यदि चलनेवाले पवन सुगन्धित, प्रशान्त, स्निग्ध एवं कोमल हों तो सुभिन्न और क्षेमका होना ही कहना चाहिए ॥६२॥</p>
+<p>महतोऽपि समुद्भुतान् सतडित् साभिगर्जितान् ।</p>
+<p>मेघान्निहनते वायुनैंऋतो दचिणाग्निजः ॥६३॥</p>
+<p>नैऋत्यकोण, अग्निकोण तथा दत्तिण दिशाका पवन उन बड़े मेघोंको भी नष्ट कर देता है-बरसने नहीं देता, जो चमकती विजली और भारी गर्जनासे युक्त हों और ऐसे दिखाई पडते हों कि अभी बरसेंगे ॥६३॥</p>
+<p>सर्वलचणसम्पन्ना मेघा मुख्या जलावहाः ।</p>
+<p>म्रहूर्चादुत्थितो वायुईन्यात् सर्वोऽपि नैऋ्तः ॥६४॥</p>
+<p>सर्व शुभलज्ञणोंसे सम्पन्न जलको धारण करनेवाले जो मुख्य मेघ हैं, उन्हें भी नैऋत्य-<sup id="fnref:p168-1"><a class="footnote-ref" href="#fn:p168-1">2</a></sup></p>
+<p>सर्वथा बलवान् वायुः स्वचके निरमिग्रहः ।</p>
+<p>करणादिभिः संयुक्तो विशेषेण शुभाऽशुभः ॥६४॥</p>
+<p>अभिष्रहसे रहित वायु स्वचक्रमें सर्वथा बलवान होता है और करणादिकसे संयुक्त हो तो विशेष रूपसे शुभाशुभ होता है- शुभ करणादिसे युक्त होनेपर शुभ फलसूचक और अशुभ- करणादिकसे युक्त होने पर अशुभसूचक होता है ॥६४॥</p>
+<p>इति नैर्धन्थे भद्रवाहके नैमित्ते वातलक्षरणं नाम नवमोऽध्यायः ।</p>
+<p>विवेचन-वायुके चलने पर अनेक वातोंका फलादेश निर्भर है। वायु द्वारा यहाँ पर आचार्यने केवल वर्षा, कृषि और सेना, सेनापति, राजा तथा राष्ट्रके शुभाशुभत्वका निरूपण किया है। वायु विश्वके प्राणियोंके पुण्य और पापके उदयसे शुभ और अशुभ रूपमें चलता है। अतः निमित्तों द्वारा वायु जगत्के निवासी प्राणियोंके पुण्य और पापको अभिव्यक्त करता है। जो जानकार व्यक्ति हैं, वे वायुके द्वारा भावी फलको अवगत कर लेते हैं। आपाड़ी प्रतिपदा और पूर्णिमा ये दो तिथियाँ इस प्रकारकी हैं, जिनके द्वारा वर्षा, कृषि, व्यापार, रोग, उपद्रव इत्यादिके सम्बन्धमें जानकारी प्राप्त की जा सकती है। यहाँ पर प्रत्येक फलादेशका कमशः निरूपण किया जाता है।</p>
+<p>वर्षा सम्बन्धी फलादेश-आपाढ़ी प्रतिपदाके दिन सूर्यास्तके समयमें पूर्व दिशामें वायु चले तो आर्रिवन महीनेमें अच्छी वर्षा होती है तथा इस प्रकारके बायूसे अगले महीनेमें भी वर्षाका योग अवगत करना चाहिए । रात्रिके समय जब आकाशमें मेघ छाये हुए हाँ और धीमी-धीमी वर्षा हो रही हो, उस समय पूर्वका वायु चले तो भाद्रपद मासमें अच्छी वर्षाको सूचना समभनी चाहिए। इस तिथिको यदि मेघ प्रातःकालसे ही आकाशमें हों और वर्षा भी हो रही हो, तो पूर्व दिशाका वायु चातुर्मासमें वर्षाका अभाव सूचित करता है। तीव्र धूप दिन भर पड़े और पुर्व दिशाका वायु दिन भर चलता रहे तो चातुर्मासमें अच्छी वर्षाका योग होता है । आषाढी प्रतिपदाका तपना उत्तम माना गया है, इससे चातुर्मासमें उत्तम वर्षा होनेका योग सममना चाहिए। उपर्युक्त तिथिको सुर्योदय कालमें पूर्वीय वायु चले और साथ हो आकाशमें मेघ हों पर वर्षा न होती हो तो आवण महीनेमें उत्तम वर्षाकी सूचना समझनी चाहिए। उक्त तिथिको दत्तिण और पश्चिम दिशाका वायु चले तो वर्षा चातुर्मासमें बहुत कम या उसका बिल्कुल अभाव होता है। पश्चिम दिशाका वायु चलनेसे वर्षाका अभाव नहीं होता, बल्कि श्रावणमें घनघोर वर्षा, भाद्रपदमें अभाव और आश्विनमें अल्प वर्षा होती है। दक्षिण दिशाका वायु वर्षाका अवरोध करता है। उत्तर दिशाका वायु चलनेसे भी वर्षाका अच्छा योग रहता है। आरम्भमें कुछ कमी रहती है, पर अन्त तक समयानुकूछ और आवश्यकतानुसार होती जाती है। आपाढ़ी पूर्णिमाको आघे दिन-दोपहर तक पूर्वीय बायु चलता रहे तो आवण और भाद्रपदमें अच्छी वर्षो होती है, पूरे दिन पूर्वीय पवन चलता रहे तो चातुर्मास पर्यन्त अच्छी वर्षा होती है और एक प्रहर पूर्वीय पवन चले तो केवल श्रावणके महीनेमें अच्छी वर्षा होती है । यदि उक्त तिथिको दोपहरके उपरान्त पूर्वीय पवन चले और आकाशमें बादल भी हों तो भाद्रपद और आहिवन इन दोनों महीनोंमें उत्तम वर्षा होती है। यदि उक्त तिथिको दिनभर सुगन्धित वायू चलता रहे और थोड़ी-थोड़ी वर्षा भी होती रहे तो चातुर्मासमें अच्छी वर्षा होती है। माघ महीनेका भी इस प्रकारका पवन वर्षा होनेकी सूचना देता है। यदि आषाड़ी पूर्णिमाको दत्तिण दिशाका वायु चले तो वर्षाका अभाव सूचित होता है। यह पवन सूर्योदयसे लेकर मध्याहकाल तक चले तो आरम्भमें वर्षाका अभाव और मध्याह्रोत्तर चले तव अन्तिम महीनोंमें वर्षाका अभाव</p>
+<p>नवमोऽध्यायः समझना चाहिए। यदि आवे दिन दत्तिणी पवन और आधे दिन पूर्वीय या उत्तरीय पवन चले तो आरम्भमें वर्षाभाव, अनन्तर उत्तम वर्षा तथा आरम्भमें उत्तम वर्षा, अनन्तर वर्षाभाव अवगत करना चाहिए । वर्षांकी स्थिति पर्वार्ध और उत्तरार्ध पर अवलम्बित समझनी चाहिए । यदि उक्त तिथिको पश्चिमीय पवन चले, आकाशमें विजली तड़के तथा मेघोंकी गर्जना भी हो तो साधारणतः अच्छी वर्षा होती है । इस प्रकारकी स्थिति मध्यम वर्षा होनेकी सूचना देती है । पश्चिमीय पवन यदि सर्योदयसे लेकर दोपहर तक चलता है तो उत्तम वर्षा और दोपहरके उपरान्त चले तो मध्यम वर्षा होती है।</p>
+<p>आवण आदि महीनोंके पवनका फलादेश 'डाक' ने निम्न प्रकार बताया है-</p>
+<p>साँओन पछवा भादव पुरिवा, आसिन वह ईसान ।</p>
+<p>कातिक कन्ता सिकियोने डोले, कहाँ तक रखवह धान ॥</p>
+<p>साँओन पछवा बह दिन चारि, चुल्हीक पाछाँ उपजै सारि।</p>
+<p>बरिसै रिमभिम निशिदिन वारि, कहिगेल वचन डाक परचारि॥</p>
+<p>साँओन पुरिवा भादव पछवा आसिन वह नैऋत। THE PRIME THE</p>
+<p>कातिक कन्ता सिकियोने डोले, उपजे नहिं भरिबीत ॥</p>
+<p>सॉओन परिवा वह रविवार, कोदो मडआक होय बहार । STRATE PROP</p>
+<p>खोजत मेटे नहिं थोडो अहार, कहत वैन यह 'डाक' गोआर ॥</p>
+<p>जो साँओन पुरवैआ बहै, शाली लागु करीन।</p>
+<p>भादव पछवा जों बहे होंहिं सकल नर दीन ॥ ALL AND THE REAL PROPERTY AND A REAL PROPERTY AND A REAL PROPERTY AND A REAL PROPERTY AND A REAL PROPERTY AND A</p>
+<p>सॉओन बह जो बडदहांसा, बीआ काटि करू गैं घासा । TRADE OF THE PARTY OF</p>
+<p>साँओन जों वह पुरवैया, बहद बेचिकें कीनह गैया ॥ मासमें ईशान कोणकी हवा चले तो अच्छी वर्षा होती है तथा फसल भी बहुत उत्तम उत्पन्न होती है। आवणमें यदि चार दिनों तक पश्चिमीय हवा चले तो रात दिन पानी बरसता है तथा अन्नकी उपज भी खूब होती है। यदि आवणमें पूर्वीय, भाद्रपदमें पश्चिमीय और आश्विनमें नैऋत कोणीय हवा चले तो वर्षा नहीं होती है तथा फसलकी उत्पत्ति भी नहीं होती । यदि आवणमें पूर्वीय, भाद्रपदमें पश्चिमीय हवा चले तथा इस महीनेमें रविवारके दिन पूर्वीय हवा चले तो अनाज उत्पन्न नहीं होता और वर्षाकी भी कमी रहती है। आवणमासमें पूर्वीय वायुका चलना अत्यन्त अशुभ सममा जाता है । अतः इस महीनेमें पश्चिमीय हवाके चलनेसे फसल अच्छी उत्पन्न होती है। आवणमासमें यदि प्रतिपदा तिथि रविवारको हो, और उस दिन तेज पूर्वीय हवा चलती हो तो वर्षाका अभाव आश्विनमासमें अवश्य रहता है। प्रतिपदा तिथिका रविवार और मंगलवारको पडना भी शभ नहीं है। इससे वर्षाको कमीकी और फसलकी वरवादीकी सचना मिलती है। भादपदमासमें पश्चिमीय हवाका चलना अशुभ और पूर्वीय. हवाका चलना अधिक शुभ माना गया है। यदि आवणी पूर्णिमा शनिवारको हो और इस दिन दचिणीय वाय चलता हो तो वर्षाकी कमी आश्चिनमासमें रहती है। शनिवारके साथ शतभिपा नज्ज भी हो तो और भी अधिक हानिकर होता है। भाद्रपद प्रतिपदाको प्रातःकाल पश्चिमीय हवा चले और यह दिन भर चलती रह जाय, तो खुब वर्षा होती है। आश्विन मासके अतिरिक्त कार्त्तिक मासमें भी जल बरसता है। गेहूँ और धान दोनोंकी फसलके लिए यह उत्तम होता है। भाद्रपद कृष्णा पत्र्वमी शनिवार या मंगलवारको हो और इस दिन पूर्वीय हवा चले तो साधारण वर्षा और साधारण ही फसल तथा दत्तिणोय हवा चले तो फसलके अभावके साथ वर्षाका भी</p>
+<p>भद्रबाहसंहिता अभाव होता है। पख्रमी तिथिको भरणी नज्ञत्र हो और इस दिन दक्षिणो हवा चले तो वर्षाका अभाव रहता है तथा फसल भी अच्छी नहीं होती। पद्धमी तिथिको गुरुवार और अश्विनी नक्षत्र हो तो अच्छी फसल होती है। कृत्तिका नज्ञत्र हो तो साधारणतया वर्षा अच्छी होती है।</p>
+<p>राष्ट्र, नगर सम्बन्धी फलादेश-आषाढी पूर्णिमाको पश्चिमीय वायु जिस प्रदेशमें चलती है, उस प्रदेशमें उपद्रव होता है, अनेक प्रकारके रोग फैलते हैं तथा उस क्षेत्रके प्रशासकोंमें मतभेद होता है। यदि पूर्णिमा शनिवारको हो तो उस प्रदेशके शिल्पी कष्ट पाते हैं, रविवारको हो तो चारों वर्णके व्यक्तियोंके लिए अनिष्टकर होता है। मंगलवारको पूर्णिमा तिथि हो और दिनभर पश्चिमीय वायु चलता रहे तो उस प्रदेशमें चोरोंका उपद्रव बढ़ता है तथा धर्मात्माओंको अनेक प्रकारके कष्ट होते हैं। गुरुवार और शुक्रवारको पूर्णिमा हो और इस दिन सन्ध्या समय तीन घंटे तक पश्चिमीय वायु चलता रहे तो निश्चयतः उस नगर, देश या राष्ट्रका विकास होता है। जनतामें परस्पर प्रेम बढ़ता है, धन-धान्यकी वृद्धि होती है और उस देशका प्रभाव अन्य देशों पर भी पड़ता है। व्यापारिक उन्नति होती है तथा शान्ति और सुखका अनुभव होता है। उक्त तिथिको दक्तिणी वायु चले तो उस क्षेत्रमें अत्यन्त भय, उपद्रव, कलह और महामारीका प्रकोप होता है। आपसी कलहके कारण आन्तरिक भगहे बढ़ते जाते हैं और सुख-शान्ति दूर होती जाती है। मान्य नेताओं में मतभेद बढ़ता है, सैनिक शक्ति ज्ञीण होती है। देशमें नये-नये करोंकी वृद्धि होती है और गुप्त रोगोंकी उत्पत्ति भी होती है। यदि रविवारके दिन अपसव्य मार्गसे दक्षिणीय बायु चले तो घोर उपद्रवोंकी सूचना मिलती है। नगरमें शीतला और हैजेका प्रकोप होता है। जनता अनेक प्रकारका त्रास उठाती है, भयद्भर भूकम्प होनेकी सूचना भी इसी प्रकार के वायुसे सममतनी चाहिए। यदि अर्घरात्रिमें दक्तिणीय वायु शब्द करता हुआ बहे तो इसका फलादेश सम त राष्ट्रके लिए हानिकारक होता है । राष्ट्रको आर्थिक चति उठानी पड़ती है तथा राष्ट्रके सम्मानका भी हास होता है। देशमें किसी महान् व्यक्तिकी मृत्युसे अपूरणीय ज्ञति होती है। यदि यही वायु प्रदक्षिणा करता हुआ अनुलोम गतिसे प्रवाहित हो तो राष्ट्रको साधारण ज्ञति उठानी पड़ती है। स्निग्ध, मन्द, सुगन्ध दक्षिणीय वायु भी अच्छा होता है तथा राष्ट्रमें सुख- शान्ति उत्पन्न कराता है। मंगलवारको दत्तिणीय वायु सायं-सायंका शब्द करता हुआ चले और एक प्रकारकी दुर्गन्धि आती हो तो राष्ट्र और देशके लिए चार महीनों तक अनिष्टसूचक होता है। इस प्रकारके वायुसे राष्ट्रको अनेक प्रकारके संकट सहन करने पड़ते हैं। अनेक स्थानों पर उपद्रव होते हैं, जिससे प्रशासकोंको महती कठिनाइयोंका सामना करना पड़ता है। देशके खनिज पदार्थोंकी उपज कम होती है और वनोंमें अग्नि लग जाती है। जिससे देशका धन नष्ट हो जाता है। शनिवारकी आपाड़ी पूर्णिमाको दक्तिणीय वायु चले तो देशको अनेक प्रकारके कष्ट उठाने पड़ते हैं जिस प्रदेशमें इस प्रकारकी वायु चलता है उस प्रदेशके सौ-सौ कोश चारों ओर अग्नि- प्रकोप होता है। आषाड़ी पूर्णिमाको पूर्वीय वायु चले तो देशमें सुख-शान्ति होती है तथा सभी प्रकारकी शक्ति बढ़ती है। वन, खनिजपदार्थ, कल्ल-कारखाने आदिकी उन्नति होनेका सुत्दर अवसर आता है। सोमवारको यदि पूर्वीय हवा प्रातःकालसे मध्याहकाल तक लगातार चलती रहे और हवामें से सुगन्धि आती हो तो देशका भविष्य उज्जवल होता है। सभी प्रकारसे देशकी समुद्धि होती है। नये-नये नेताओंका नाम होता है, राजनैतिक प्रमुख बढ़ता जाता है, सैनिक शक्तिका भी विकास होता है। यदि थोड़ी वर्षाके साथ उक्त प्रकारकी हवा चले तो देशमें एक वर्ष तक आनन्दोत्सव होते रहते हैं, सभी प्रकारका अभ्युदय बढ़ता है। शिचा, कला-कौशलकी वृद्धि होती है और नैतिकताका विकास नागरिकोंमें पूर्णतया होता है। नेताओंमें प्रेमभाव बढ़ता है जिससे वे देश या राष्ट्रके कर्मोंको बड़े सुन्दर ढंगसे सम्पादित करते हैं । गुरुवारको पूर्वीय</p>
+<p>नवमोऽध्यायः वायु चले तो देशमें विद्याका विकास, नये-नये अन्वेपणके कार्य, विज्ञानकी उन्नति एवं नये-नये प्रकारकी विद्याओंका प्रसार होता है। नगरोंमें सभी प्रकारका अमन चैन रहता है। शुक्रवारको पूर्वीय वायु दिनभर चलता रहे तो शान्ति, सुभिन्न और उन्नतिका सुचक है, इस प्रकारके वायुसे देशकी सर्वाङ्गीण उन्नति होती है।</p>
+<p>व्यापारिक फलादेश-आषाढ़ी पूर्णिमाको प्रातःकाल पूर्वीय हवा, मध्याहरकाल दक्षिणीय हवा, अपराह्नकाल पश्चिमीय हवा और सन्ध्यासमय उत्तरीय हवा चले तो एक महीनेमें स्वर्णके व्यापारमें सवाया लाभ, चाँदीके व्यापारमें डेढ्गुना तथा गुड़के व्यापारमें बहुत लाभ होता है। अन्नका भाव सस्ता होता है तथा कपड़े और सुतके व्यापारमें तीन महीनों तक लाभ होता रहता है । यदि इस दिन प्रातःकालसे सूर्यास्त काल तक दन्तिणीय हवा ही चलती रहे तो सभी वस्तएँ पन्द्रह दिनके बाद ही मँहगी होती हैं और यह मँहगोका बाजार लगभग छः महीने तक चलता है। इस प्रकारके वायुका फल विशेषतः यह है कि अन्नका भाव बहुत मँहगा होता है तथा अन्नकी कमी भी हो जाती है। यदि आघे दिन दत्तिणीय वाय चले, उपरान्त पूर्वीय या उत्तरीय वाय चलने लगे तो व्यापारिक जगत्में विशेष हलचल रहती है तथा वस्तुओंके भाव स्थिर नहीं रहते हैं। सट्टेक़े व्यापारियोंके लिए उक्त प्रकारका निमित्त विशेष लाभ सूचक है। यदि पूर्वार्ध भागमें उक्त तिथिको उत्तरीय वाय चले और उत्तरार्धमें अन्य किसी भी दिशाकी वाय चलने लगे तो जिस प्रदेशमें यह निमित्त देखा गया है, उस प्रदेशके दो-दो सौ कोश तक अनाजका भाव सरता तथा वस्त्रको छोड़ अवरोष सभी वस्पुओंका भाव भी सरता ही रहता है। केवल दो महीने तक वस्त्र तथा श्वेत रंगके पदार्थोंके भाव ऊँचे चढ़ते हैं तथा इन वस्तुओंकी कमी भी रहती है। सोना, चाँदी और अन्य प्रकारकी खनिज धातुओंका मूल्य प्रायः सम रहता है। इस निमित्तके दो महीनेके उपरान्त सोनेके मूल्यमें वृद्धि होती है। यद्यपि कुछ ही दिनोंके पश्चात् पुनः उसका मूल्य गिर जाता है । पशुओंका मूल्य बहुत बढ़ जाता है । गाय, बैछ और घोड़के मूल्यमें पहलेसे लगभग सवाया अन्तर आ जाता है। यदि आषाढ़ी पूर्णिमाकी रातमें ठीक बारह वजेके समय दक्तिणीय वायु चले तो उस प्रदेशमें छः महीनों तक अनाजकी कमी रहती है और अनाजका मूल्य भी बहुत बढ़ जाता है। यदि उक्त तिथिकी मध्यरात्रिमें उत्तरीय हवा चलने लगे तो मशाला, नारियल, सुपाड़ी आदिका भाव ऊँचा उठता है, अनाज सस्ता होता है। सोना, चाँदीका भाव पूर्ववत् ही रहता है। यदि आवण कृष्णा प्रतिपदाको सूर्योदय कालमें पूर्वीय हवा, मध्याह्रमें उत्तरीय, अपराह्रमें पश्चिमीय हवा और सन्ध्याकालमें उत्तरीय हवा चलने लगे तो लगभग एक वर्ष तक अनाज सस्ता रहता है, केवल आश्विन मासमें अनाज महँगा होता है, अवशेष सभी महीनोंमें अनाज सस्ता ही रहता है। सोना, चाँदी और अभ्रकका भाव आश्विनसे माघ तक सस्ता तथा फाल्गुनसे ज्येष्ठ तक मँहगा रहता है। व्यापारियोंको कुछ लाभ ही रहता है। उक्त प्रकारके वायु निमित्तसे व्यापारियोंके लिए शुभ फलादेश ही समभा जाता है। यदि इस दिन सन्ध्याकालमें वर्षाके साथ उत्तरीय हवा चले तो अगले दिनसे ही अनाज मँहगा होने लगता है। उपयोग और विलासकी सभी वस्तुओंके मूलमें वृद्धि हो जाती है, विशेष रूपसे आभूषणोंके मूल्य भी बढ़ जाते हैं। जूट, सन, मूंज आदिका भाव भी वढ़ता है। रेशमकी कीमत पहलेसे डेढ़गुनी हो जाती है। काले रंगकी प्रायः सभी वस्तुओंके भाव सम रहते है। हरे, छाछ और पीछे रंगको वस्तुओंका मूल्य बुद्धिंगत होता है। श्वेतरंगके पदार्थांका मूल्य सम रहता है। यदि उक्त तिथिको ठीक दोपहरके समय पश्चिमीय वायु चले तो सभी वस्तओंका भाव सरता रहता है; फिर भी व्यापारियोंके लिए यह निमित्त अशुभ सूचक नहीं; उन्हें लाभ होता है। यदि आवणी पूर्णिमाको प्रातःकाल वर्षा हो और द्चिणीय वाय भी चले</p>
+<p>भद्रवाहसंहिता तो अगले दिनसे ही सभी वस्तुओंकी मँहगाई समझ लेनी चाहिए। इस प्रकारके निमित्तका प्रधान फलादेश खाद्य पदार्थों के मूल्यमें वृद्धि होना है । खनिज धातुओं के मूल्यमें भी कुछ वृद्धि होती है, पर थोड़े दिनोंके उपरान्त उनका भाव भी नीचे उतर आता है। यदि उक्त तिथिको परे दिन एक ही प्रकारकी हवा चलती रहे तो वस्तुओंके भाव सरते और हवा बदलती रहे तो वस्तुओंके भाव ऊँचे उठते हैं। विशेषतः मध्याह्न और मध्यरात्रिमें जिस प्रकारकी हवा हो, वैसा ही फल समझना चाहिए । पूर्वीय और उत्तरीय हवासे वस्तुएँ सस्ती और पश्चिमीय और दृज्ञि- णीय हवाके चलनेसे वस्तएँ मँहगी होती हैं। I Think was not him to show we are shown in the start of the start of the start of the start of the start of the start of the start of the start of the start of the start of the start of the start of the start of the start The size of the second of the second second the second second second second second second second second second second second second second second second second second second second second second second second second second The state manually into a the second states the state of the state of the men für bin och erspiten verben in en preise bei er fin fichter alle vere farter beiter beiter beiter beiter beiter E this look that we have an prior builder that spin this are . I there THE REAL PROPERTY OF A DESCRIPTION OF A DESCRIPTION OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY O with some and the second of the part second of the state transition I TARA AND AND THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS OF THE ADDRESS there are not the transmission of the part of the second section of the minister in fa aftellt mit fift trei baff breitet fin fierten gin bit ties men nur Light to be seen in the second second state print to be the second second second second second second second se anne an an a star and the set and the set of the set was the set there has been poppedid to a first (Saturd and of the second of these periods Ridert en war einer ber fichtlichte manne vielle waren officielte ein fertigt, frei die Margar sint 1 2 mes one are areas measure at 1 form the set party act enters THE RELEASE OF THE 2 IS A 1 MILL OF SUPPORT FROM THE REAL PROPERTY AND A SUPPORT OF THE REAL PROPERTY AND A SUPPORT OF THE REAL PROPERTY AND A SUPPORT OF THE REAL PROPERTY AND A SUPPORT OF THE REAL PROPERTY AND A SUPPORT O THE PARTY AND AND AND A THE AND A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A D where Weinterstation are seen in this are here. In case toretake after if they and a state of the second second and the last the second in the last second second second second second second annie wiene wiefen bei eine finte mit in eine meine wiefen mit in feren an bei eine eine eine eine eine eine eine the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of t TOPIC COM CREATE AND OF THE OF THE OF THE PARTICIPANT STREET There is a state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the sta and the set of the set of the set of the set of the set of the set to manage and another theready put they are the sets drawn and WHEN THEY AND THE PARTY AND THE PART AND THE PARTY AND THE VIE AND THE COURSE these the post many where your description where a press site where the there he was the site of the of the bear while period of them product most of ter beine minger vers bein fangen fin beine beine beine enter mehre beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine beine bein erin mar were and the set of the set set of the set interest in the set of the set of the set of the set of the find alle son prisely consider announcement fields pip a formit and free</p>
+<p><em>Scan pages 160–173 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p166-1">
+<p>१. रपरसन्ध्या द्रवात् पुरः मु॰ A., परसन्ध्याद्रवात् परम् मु॰ B. परसन्ध्या प्रवास्यते मु॰ D. । २. भयं मु० D. 1 ३. विद्रवाम् मु० A. 1 ४. च मु० 1 ५. रुजा मु० 1 ६. समागैस्य मु० 1 विमागैस्थो मु॰ C. 1 ७. भयं मु॰ A. 1 म. प्रदीपतरच चार्थशब्दश्च तदा चित्रं जयावहः मु॰ C. 1&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-1">
+<p>दिशाका उठा हुआ पूर्व पवन एक मुहूर्त्तमें नष्ट कर देता है ॥६४॥</p>
+<p>1. मुहित प्रतिमें रलोकों की संख्यामें व्यतिक्रम होनेसे पूर्वार्थ रलोक नहीं है।&#160;<a class="footnote-backref" href="#fnref:p168-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-12.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. अष्टमोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-14.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. दशमोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. दशमोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

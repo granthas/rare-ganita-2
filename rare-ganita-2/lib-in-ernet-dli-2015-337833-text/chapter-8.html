@@ -1,0 +1,1370 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-337833-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. তৃতীয় অধ্যায়। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. তৃতীয় অধ্যায়।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jyotish Pravakar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+জ্যোতিষ-প্রভাকর।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+উৎসগপত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+মকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+িদ্বিতীয় সংস্করণের বিজ্ঞাপন।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+স্থাচপত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রথমোহধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. তৃতীয় অধ্যায়।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. তৃতীয় অধ্যায়।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 তৃতীয় অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. পঞ্চম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ষষ্ঠ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সপ্তম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. অষ্টম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. নবম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. দশ্য অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. একাদশ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. দ্বাদশ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ত্রযোদশ অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 তৃতীয় অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: তৃতীয় অধ্যায়।<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 তৃতীয় অধ্যায়।<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>তৃতীয় অধ্যায়।</p>
+<p>রিষ্ঠী-প্রকরণ।</p>
+<p>0. 100A011</p>
+<p>তত্রাদৌ গণ্ডযোগ-রিষ্ঠিমাহ। যবনাচাৰ্য্য</p>
+<p>অশ্বিনী-মথ-মূলানাং তিস্তো গণ্ডান্তনাড়িকাঃ।</p>
+<p>वाडााः (भोरकात्रान्तानाः अर्देश्व यतनां कछः॥</p>
+<p>তথাচ প্রাচীন-সংগ্রহে</p>
+<p>অশ্বিনী-মঘ-মূলানাং ত্রিবেদ-নব-নাড়িকাঃ।</p>
+<p>রেবতী-সর্প শক্রান্তে মাস-রুদ্র-রসস্তথা। ২</p>
+<p>অতঃপর এই অধ্যায়ে জাতরিষ্টি অর্থাৎ ফাড়া নিরূপিত হইতেছে</p>
+<p>রিষ্টি বছপ্রকার ;---গণ্ডযোগ রিষ্টি, নাসদগ্ধা রিষ্টি নক্ষত্র ও বারযোগ রিষ্টি পতাকী রিষ্টি, লগ রিষ্টি ও গ্রহগণের যোগজরিষ্টি ইত্যাদি। আদৌ গওরিষ্টি যথা;- ধবনাচার্য্য বলেন-অশ্বিনী, সথা ও মূল্যনক্ষত্তের প্রথম তিনদণ্ড এবং রেবতী অস্বেষা ও জ্যেষ্ঠার শেষ পাঁচদণ্ড গণ্ডনামে অভিহিত হইরাছে। উক্ত ছরটা নক্ষত্তের ঐ গণ্ডদণ্ডে জন্ম হইলে বালক গণ্ডে জন্মিয়াছে বুঝিতে হইবে॥ ১॥</p>
+<p>কোন কোন মতে অশ্বিনীর প্রথম তিনদণ্ড, মঘার প্রথম চারিদণ্ড ও মূলার প্রথম নয়দণ্ড এবং রেবতীর শেষ দ্বাদশ দণ্ড অঞ্চেষার শেষ একাদশ দণ্ড ও জোষ্ঠার শেষ ছয়দণ্ড গণ্ডকাল। এই মত অম্মদেশে প্রচলিত নাই। উপরোক্ত ষবনাচার্য্যের মতেই গণ্ডযোগ নিরূপিত হইয়া থাকে॥ ২॥</p>
+<p>ত্রিবিধ-গগুকথনং গণ্ডযোগে জন্ম-ফলঞ্চ।</p>
+<p>মূলেন্দ্রয়োদি বা গণ্ডো নিশায়াং পিতৃ-সর্পয়োঃ।</p>
+<p>সন্ধ্যাদ্বয়ে তথা জ্ঞেয়ো রেবতী-তুরগক্ষ য়োঃ ॥ ৩</p>
+<p>সন্ধ্যারাত্রি-দিবাভাগে গগুযোগোন্তবঃ শিশুঃ।</p>
+<p>আত্মানং মাতরং তাতং বিনিহস্তি যথাক্রমম্। ৪</p>
+<p>ত্তিবিধগণ্ড: ও গণ্ডযোগে জন্মফল যথা :--- দিবাজনান্থলে, যদি মূলার আদি তিন দণ্ডে বা জ্যেষ্ঠার শেষ পাঁচ দণ্ডে জন্ম হয়, তবে পিতৃ- গণ্ডে জন্মিয়াছে বুঝিতে হইবে। রাত্রিজন্মস্থলে, যদি মঘার আদি তিন দক্ষে বা আলেষার শেষ পাঁচ দণ্ডে জন্ম হয়, তবে মাতৃগণ্ডে এবং উভন্ন সন্ধ্যায় জন্ম- স্থলে অখিনীর আদি তিন দণ্ডে বা রেবতীর শেষ পাঁচ দণ্ডে জন্ম হইলে শিশু স্ব-গণ্ডে জন্মিয়াছে বুঝিতে হইবে। পিতৃগণ্ডে পিতার, মাতৃগণ্ডে মাতার ও ন্দ গণ্ডে জন্মিলে শিশুর বিনাশ হইয়া থাকে। ৩।৪</p>
+<p>গগুরিষ্ঠিকাল-কথনম।</p>
+<p>অশিগাং দশমাংসাংশ্চ গণ্ডকালস্থ সম্ভব: ।</p>
+<p>সাৰ্দ্ধবৰ্ষদ্বয়ং পোষ্ণে মঘায়াং চতুৱককম ॥</p>
+<p>অহিতে বর্ষমেকন্তু জ্যেষ্ঠায়াং সার্দ্ধমন্দকম।</p>
+<p>মুলায়াং বর্ষষটকঞ্চ রিষ্ঠিকালং বিনির্দ্দিশেৎ ॥ ৬</p>
+<p>গগুরিষ্ঠির ফলকাল যথা ;---অখিনী নক্ষত্রের গণ্ডে জান্নলে দশ মাসে ও রেবতীর গণ্ডে আড়াই বর্ষে জাত শিশুর; মঘার গণ্ডে চারি বর্ষে ও অশ্লেষার গণ্ডে এক বর্ষে মাতার; জ্যেষ্ঠার গণ্ডে দেড় বর্ষে ও মূলার গণ্ডে জন্মিলে ছয় বর্ষে পিতার রিষ্টিকাল নির্দ্ধেশ করিবে॥ ৫।৬</p>
+<p>অথ গণ্ডযোগ-ভঙ্গকথনম ।</p>
+<p>দিবাগণ্ডে নিশাজাতো নিশাগণ্ডেইথবা দেবা। ৭</p>
+<p>নোভয়োর্গগুদোষ: স্থারাচলোহন্তি পর্বতম্।</p>
+<p>দিবাজাতা তু যা কন্থা রাত্রিজাতশ্চ যঃ পুমান্। অগ্রচচ।</p>
+<p>নোভয়োর্গগুদোষঃ স্যানাচলোহন্তি পর্বতম ॥ ৮</p>
+<p>きーシ</p>
+<p>গওযোগের ভঙ্গযোগ যথা ;--- রাত্রিজন্ম হলে যদি মূলার আদি তিন দণ্ডে বা জ্যেষ্ঠার শেষ পাঁচ দণ্ডে জন্ম হয়, তবে গণ্ডদোষ হয় না। দিবা ভন্ম হলে যদি মঘার আদি তিন দণ্ডে ব। অংশবার শেষ পাঁচ দণ্ডে জন্ম হয়, এবং সন্ধ্যাজন্ম হলে, যদি মূলা ও মঘার আদি তিন দণ্ডে অথবা জ্যেষ্ঠা ও অস্ত্রেষার শেষ পাঁচ দণ্ডে জন্ম হয়, তাহাতেও গণ্ডদোষ হয় না। ‘‘সৎকৃতা মুক্তাবলী" গ্রন্থে উক্ত হইয়াছে যে, যদি কন্তার দিবাভাগে এবং পুত্রের রাত্রি কালে জন্ম হয়, তবে সেই কন্তার পিতৃগণ্ড ও সেই পুত্রের মাতৃগণ্ড লোষ হুইবে না। অতএব এক্ষণে জানা যাইতেছে যে, দিবা ও সন্ধ্যাজাত শিশুর এবং রাত্রি ও সন্ধ্যাজাত কন্সারই গণ্ডদোষ বিচার্য্য; শিশু মাতৃগণ্ডে জন্মিলে মাতার এবং কন্তা পিতৃগণ্ডে জন্মিলে পিতার কোন দোষ হইবে না॥ १।৮</p>
+<p>গণ্ডদোষে প্রতিবিধানম্।</p>
+<p>সর্বেষাং গণ্ডজাতানাং পরিত্যাগোবিধীয়তে।</p>
+<p>তাতেনাদর্শনং বাপি যাবৎ ষাগ্রাসিকং ভবেৎ ॥</p>
+<p>যদি জীবতি গণ্ডান্তে বহুগজতুরগো নৃপতির্ভবেৎ ॥ ৯</p>
+<p>গণ্ডদোষের প্রতিবিধান যথা ; -- গণ্ডযোগে জাত, পুত্র ও কন্তাকে পরিত্যাগ করাই বিধেয়। অথবা গণ্ডেজাত পুত্রকে ছয়মাস পর্য্যস্ত পিতা দেখিবেন না-গণ্ডেজাত শিশু যদি দৈবযোগে জীবিত থাকে, তবে সেই বালক রাজতুল্য এশ্বর্য্যশালী হয়॥ ৯</p>
+<p>গণ্ডদোষশান্তি-কথনম্।</p>
+<p>কুস্কুমং চন্দনং কুন্ঠং গোরোচনমথাপিবা।</p>
+<p>দ্বতেনৈবান্বিতাং কৃত্বা চতুর্ভিঃ কলসৈবু ধঃ 🛚</p>
+<p>সহস্রাক্ষেণ মন্ত্রেণ বালকং স্নাপয়েত্ততঃ ॥ ১০</p>
+<p>পিতৃযুক্তং দিবাজাতং মাতৃযুক্তঞ্চ রাত্রিজম্ ॥</p>
+<p>স্নাপয়েৎ পিতৃমাতৃভ্যাং সন্ধয়োরুভয়োরপি॥ ১১</p>
+<p>কাংস্যপাত্রং দ্বুতিঃ পূর্ণং গণ্ডদোষোপশাস্তয়ে।</p>
+<p>দছাদ্ধেন্থুং স্থবর্ণঞ্চ গ্রহাংশ্চপি প্রপূজয়েৎ ॥ ১২</p>
+<p>গণ্ডদোষের শান্তি যথা :-- কুক্ষুম, চন্দন, কুট ও গোরোচনা এই করেকটা দ্রব্য ন্বত মিশ্রিত করিয়। জলপূর্ণ চারিটা কলসাতে নিক্ষেপ করিবে, পরে চারি জন ব্রাহ্মণ সহস্রাক্ষ ইত্যাদি মন্ত্র পাঠ করিয়া উক্ত কলসীস্ত জলে গণ্ডেজাত শিশুকে লান করাইবেন। পিতৃগণ্ডে জন্মিলে পিতার সহিত, মাতৃ গণ্ডে জন্মিলে মাতার সহিত এবং সন্ধ্যাগণ্ডে অর্থাৎ স্থ গণ্ডে জন্মিলে পিতা মাতা উভয়ের সহিত বালককে স্নান করাইতে হয়। স্বতপূর্ণ কাংস্য পাত্র, সবৎসা গাভী ও ৮০ রতি স্থবর্ণ দান এবং নবগ্রহের পূজা করিলে গগুদোষ শাস্তি SCICCIOC I BO</p>
+<p>নক্ষত্রলগ্রবিশেষে-পিতৃগওকথনম্।</p>
+<p>পূর্ববাষাঢ়ে ধন্থল গ্নে জাতঃ পিতৃবিনাশকঃ।</p>
+<p>পুষ্যে কর্কটকে লগ্নে পিতৃমৃত্যুকরো ভবেৎ ॥ ১৩</p>
+<p>নক্ষত্র ও লগ্ন বিশেষে পিতৃগণ্ডযথা :--প্র্রাষাঢ়া</p>
+<p>নক্ষত্রে ধযুল গ্নে আর পুষ্যানক্ষত্রে ও কর্কটলগ্নে জন্ম হইলে জাতকের পিতৃ বিনাশ इत्र ॥ &gt; 0</p>
+<p>নক্ষত্রপাদবিশেযে-পিতৃমাতৃগণ্ডকথনম্।</p>
+<p>উত্তরফল্কনীতারা-প্রথমে চরণে যদি।</p>
+<p>তিয়ানক্ষত্র-মধ্যস্ত-পাদযোরততযোরপি ৷ ১৪</p>
+<p>পাদে তৃতীয়ে চিত্রায়াঃ পূর্বার্দ্ধে যমভস্য চ।</p>
+<p>তৃতীয়াংশেহর্কতারায়শ্চতুর্থাংশোহস্তভস্য চ।</p>
+<p>জাঁতস্ত্র পিতরং হস্তি জাতা চেৎ মাতরং তথা। ১৫</p>
+<p>নক্ষত্রপাদ বিশেষে পিতৃমাতৃ গণ্ড যথা ;—উত্তরক্ষ্ণনীর</p>
+<p>প্রথম পাদে, পুষ্যার দ্বিতীয় ও তৃতীয় পাদে, চিত্রার তৃতীয় পাদে ভরণীর প্রথম ও দিতীয় পাদে, হস্তার তৃতীয় পাদে এবং রেবতীর চতুর্থ পাদে যদি পুত্র-জন্ম হয়, তবে পিতার, আর কন্সা জন্ম হইলে মাতার মৃত্যু হয়। যদি রিষ্টিভঙ্গ, যোগের বলবন্তা থাকে এবং ভাবাধিপতিগ্ৰহ ও ভাবস্থান শুভ থাকে, তবে এই সকল যোগ ভঙ্গ হয়। স্থধীগণ বহুপ্রকারে ফল মীমাংসাপুর্বক ফল নির্দ্দেশ कतिर्वन ॥ 28120</p>
+<p>গগুদোষকালনিরপণম</p>
+<p>ষোডশাব্দাস্তবঙ্গাতো মঘাতো চাষ্টবৎসরা:।</p>
+<p>একান্দঃ শত্রুতারায়াং চত্বারস্থাষ্ট্রসুলয়োঃ ॥ ১৬</p>
+<p>সার্পে বর্ষদ্বযুঞ্চিব রেবত্যামেকবৎসর: ।</p>
+<p>দ্বো মার্দো চোত্তরাদোষ: পুষ্যক্ষে তু ত্রিমাসকং ॥ ১৭</p>
+<p>নবমে মাসি পিতরং পূর্ববাষাঢ়োন্ডবং হরেৎ ॥</p>
+<p>হস্তকে যদি জাতস্ত পিতরং দ্বাদশাব্দকে ॥ ১৮</p>
+<p>গগুরিষ্ঠির কাল নিরূপণ ;---অখিনী নক্ষত্রের গগুকাল ২৬ বৎসর, মদার ৮ বৎসর, জ্যেষ্ঠার ১ বৎসর, চিত্রা ও মূলার ৪ বৎসর, অশ্লেষার ২ বৎসর, রেবতীর ১ বৎসর, উত্তরফন্তুনীর ছই মাস, পুষ্যার ৩ মাস, পূর্বাবাঢ়ার &gt; भाम এवः श्रुानकाखित गंखकाल &gt;२ वर्मत ॥ &gt;७-&gt;४</p>
+<p>গণ্ডদোষোপবাদমাহ।</p>
+<p>বৈশাখে আবণে মাঘে ফান্তুন্তাং ব্যোমসন্তবম্।</p>
+<p>আষাঢ পুখ্য সোম্যেষু জ্যৈষ্ঠেমাসি চ মানুষম্ ॥ ১৯</p>
+<p>অশ্বযুক চৈত্রকার্ত্তিক্যাং ভাদ্রেষু বিলসন্তবম্।</p>
+<p>মন্ত্র্যে মৃত্যুর্গগুদোষঃ পাতালে নান্ডি পুন্ধরে॥ ২০</p>
+<p>ভগবান্ গাগি।</p>
+<p>গগুদোষের অপবাদ যথা ;—ভগবান্ গার্গি বলেন, বৈশাখ, প্রাবণ, মান্ব ও ফান্তন এই চারি মাসে স্বর্গে; আবাঢ়, পৌষ, অগ্রহায়ণ ও জ্যৈত মাসে মন্ত্র্যে এবং আধিন, চৈত্র, কার্ত্তিক ও ভাদ্রমানে পাতালে গগুদোষ হয়।</p>
+<p>গণ্ড দোষের ফল মৃত্যু, অতএব উক্ত যে চারিমাসে মর্ত্যে গগুদোষ হয়, সেই সেই মানে গণ্ডে জন্মিলে গণ্ডদোষ বিচাধ্য। আর যে যে মানে স্বর্গে ও পাতালে গগুদোষ কথিত হইয়াছে. সেই সেই মাসে জাতশিশু গণ্ডে জন্মিলেও গণ্ড দোষ হয় না॥ ১৯৷২০</p>
+<p>नकत-वात-राशानिद्धि।</p>
+<p>व्यर्कश्मनीविश्वं विद्या ভोग्न हाखत्रकहानी।</p>
+<p>শ্রবণা বুধবারে চ গুরো শতভিষা যদি॥ ২১</p>
+<p>স্বাতী ভগুস্থতেচৈব রেবতা চ শনিবারে।</p>
+<p>এতেষ, ক্ষেয় যো জাতো জীবনং তস্য দ্বর্লু তং॥ ২</p>
+<p>নক্ষত্র ও বারযোগে রিষ্ঠি ;-- খদি রবিবারে অশ্বিনী, সোমবারে চিত্রা, মঙ্গলবারে উত্তরফন্তুনা, বুধবারে শ্রবণা, বুহস্পতিবারে শতভিষা, শুক্র- বারে স্বাতী ও শনিবারে রেবতীনক্ষত্র হয়, তবে এই সকল নক্ষত্রে জন্ম হুইলে जीवन जःশंत्र । २२.२२</p>
+<p>মূলানক্ষত্রোৎপন্নবিশেষ-গণ্ডকালম্।</p>
+<p>মুলাগ্রপাদে পিতরং নিহন্তাদ দিতীয়কে মাতরমাশুহন্তি।</p>
+<p>তৃতীয়কে বিত্তবিনাশকঃ স্যাচ্চতুর্থপাদে সমুপৈতি সোখ্যম ॥ ২৩</p>
+<p>অথ পতাকীরিষ্টিঃ; তত্রাদৌ বেধনির্ণয়ঃ। •</p>
+<p>উদ্ধরেখাত্রয়:লেখাং তির্যারেখাত্রয়ন্তা।</p>
+<p>বেধস্তির্যাক ক্রমাজ্ঞেয়ো দ্বাভ্যাং দ্বাভ্যাং পরস্পারম্ ॥</p>
+<p>কর্কেমীন ধন্ত্র্ভ্যাঞ্চ হরে: কীট ঘটেন চ।</p>
+<p>ল্লিয়াস্তোলি মৃগাভ্যাঞ্চ ঘটে মানেন কন্সয়া।</p>
+<p>বৃশ্চিকে কলসে চৈব পঞ্চাস্যে বেধসন্ত : ।</p>
+<p>ধন্যযো মগকর্কিভ্যাং মকরে ধন্যুয়। জ্রিয়া॥</p>
+<p>ঘটদ্য কটিসিংহাভ্যাং মিলনং কথিতং বুধৈ:।</p>
+<p>মীনে কৰ্ন্ধিতুলাভ্যাঞ্চ মীন-স্ত্রী-ধনুষা অজে।</p>
+<p>বুষভে বুশ্চিকে সিংহে তথা কুন্তধরেহপি চ।</p>
+<p>মিথুন মকরে কর্কো তুলায়াং বেধনির্ণয়ঃ ॥</p>
+<p>অত:পর পতাকীরিষ্টি বিচারের নিয়ম ।লখিত হইতেছে। পতাকাযুক্ত চক্রে জাতকের জন্মলগ্নে জন্মদণ্ড-পতির যোগ বা বেধ হইলে যে রিষ্টি হয়. তাহাকেই পতাকী-রিষ্টি কহে। সর্ব্বপ্রকার যোগজ রিষ্টি অপেক্ষা পতাকী- রিষ্টি অতি প্রবল রিষ্টি। কেন্দ্র ও কোণস্থ বলবান শুভগ্রহ যোগজ-রিষ্টি দোষের নাশক হয়েন, কিন্তু তাহাতে নিয়তপতাকীরিষ্টি দোষের সমতা হয় না। শিশু ভূমিষ্ঠ হইলে তাহার যোগজ শিশুরিষ্টি বা পতাকীরিষ্টি আছে কি না, তাহা বিশেষ বিচারে সর্ব্বাগ্রে নিরূপণ করিয়া, পশ্চাৎ ভাগ্য ফলাফল বিচার করিবে। যেহেত প্রবন্গ রিষ্টি থাকিলে শিশুগণ গিষ্টি নির্দ্দিষ্টকালে প্রায়ই মানবলীলা সংবরণ করিয়া থাকে। বৈত্তকুলতিলক প্রজ্ঞাপতি দাস নামক প্রাচীন পণ্ডিত, বরাহাচার্য্যরুত স্থত্র সাহায্যে এবং নিদান-সন্মত পঞ্চ- স্বরা নামকগ্রন্থে পতাকীরিষ্টির যে বিশদ বিচার করিয়াছেন, আমরা তৎসমুদর অবগত হইয়া উক্ত পতাকীরিষ্টি-বিচারের নিয়ম মীমাংসা সহ নিম্নে বিবৃত করিলাম।</p>
+<p>পতাকীচক্রে-বেধনির্ণয় ; — পূর্ব্ব পশ্চিমে লম্বা পতাকাযুক্ত তিনটা রেখা অঙ্কিত করিয়া, – তত্বপরি উত্তর দক্ষিণে তিনটী রেখা বিষ্ণাস করিলে ছয়টা রেথাদার। – উহা দাদশ ভাগে বিভক্ত হইবে। এ দাদশ রেখা দাদশ- রাশিশ্বরূপ কল্পনা করিয়া উপরিস্থিত প্রথম রেথা হইতে বামাবর্ত্তে মেধাদি দ্বান্ধশরাশি গণন। করিতে হয়। হুই হুই রাশির পরস্পর বক্রভাবে দ্বান্দশরাশির যেরপে বেধ হয়, সেইরপে তির্য্যকৃ রেখা অঙ্কিত করিয়া অর্থাৎ মীন ও ধহুর সহিত কর্কটের, বুশ্চিক ও কুন্তের সহিত সিংহের, তুলা ও মকরের সহিত কন্সার মীন ও কন্তার সহিত তুলার, কুন্ত ও সিংহের সহিত হশ্চিকের, মকর ও কর্কটের সহিত ধহুর, ২৬ ও কন্তার সহিত মকরের, বুশ্চিক ও সিংহের সহিত কুন্তের কর্কট 👒 তুলার সহিত মীনের; মীন, কন্সা ও ধহুর সহিত মেধের, রুষ্চিক সিংহ ও কুন্তের সহিত বৃষের, এবং মকর, কন্স। ও তুলার সহিত মিথুনের বেধ নির্ণয় করিয়া পতাকী-চক্র অস্কিত করিতে হয়।</p>
+<p>পতাকীচক্রেঅস্কবিন্যাস-ক্রমমাহ।</p>
+<p>দক্ষস্থোদগতো রেখাতো বামং মেষাগ্ররাশয়: ।</p>
+<p>দিক্কাল নখ-বাণাষ্ট দঙ্ নখাঃ সময়ো দিশঃ।</p>
+<p>মনবো রামবেদাশ্চ মেষাছাষ্টোত্রং শতম ৷</p>
+<p>পতাকীচক্রে অস্কবিন্যাস-ক্রম যথা :---উক্ত নিয়মে পতাকীচক্র প্রস্তুত করিয়া মেষ হইতে মান পর্য্যস্ত বামাবর্ত্তে যথাক্রমে, দ্বাদশরাশিতে ১০, ৬, ২০, ৫, ৮, ২, ২০, ৬. ১০, ১৪, ৩, ও ৪ দ্বাদশটী এই অক্ষ বিস্তাস করিবে, এই সমন্ত অদ্ধের সমষ্টি ১০৮।</p>
+<p>পতাকীচক্রে জাতকস্থ শুভাশুভ নিরূপণম।</p>
+<p>বালস্থ জন্মকালীন গ্রহলগ্নমজাদিযু।</p>
+<p>বিন্যাস্য চিন্তয়েৎ প্রাক্তঃ শুভাশুভফলস্ততঃ।</p>
+<p>বালস্য জন্মাত্রেণ জন্মরিষ্টিং বিচিন্তয়েৎ।</p>
+<p>নবনেত্রাণি বর্ষাণি যাবদগচ্চন্তি জন্মতঃ।</p>
+<p>তাবদরিষ্টিং বিধাতৰ্যমায়ূর্দ্দায়ং ন চিন্তয়েৎ ॥</p>
+<p>ইতি পঞ্চম্বরায়াম।</p>
+<p>চতর্বিংশতি বর্ষাণি যাবদল্গচ্ছন্তি জন্মতঃ।</p>
+<p>জন্মরিষ্টন্ত তাবৎ স্যাদাযুদ্দায়ং ন চিন্তয়েৎ॥</p>
+<p>ইতি পরাশর-সংহিতায়াম ॥</p>
+<p>পতাকীচক্রে রিষ্টিবিচার ;—জাতকের জন্মলগ ও জন্মকুণ্ডলীস্থিত গ্রহগণ যে রাশিতে থাকেন, তাহা পতাকীচক্রে বথাবথ স্থানে স্থাপন করিয়া, বেধ অন্নসারে শুভাশ্তত ফল নিরূপণ করিতে হয়। দিবা বা রাত্রিতে যে দণ্ডে জন্ম হইবে, সেই দণ্ডের অধিপতি গ্রহের সহিত যদি লগ্রের বেধ বা যোগ ণাকে, তবেই বুঝিতে হইবে, জাতবালকের পতাকীরিষ্টি হইয়াছে। পতাকীরিষ্টি, দণ্ডাধিপতি গ্রহের শুভাশুভ বেধত্রর স্থানে শুভাশুভ গ্রহের বেধও দণ্ডপতির ক্রমবেধ অন্মুসারে বহু প্রকারে পরিণত হইয়া থাকে। কিরুপ পতা- কীতে মৃত্যু এবং কিরপ পতাকীতে কঠিন পীড়াবা সামান্ত পীড়া হইবে, তাহা বিশদরপে নিমে বিরত হইতেছে । পরাশর-সংহিতায় উক্ত হইয়াছে যে, বর্ষ পর্যান্ত রিষ্টির কাল, কিন্তু পঞ্চস্বরা গ্রন্থকার ৩৯ বর্ষ পর্যান্ত রিষ্টির কাল নির্দ্ধেশ করিয়াছেন। জাতকের প্রবল পতাকারিষ্টি থাকিলে তাহার আর আয়ুদ্ধায় ( স্ফুটায়: ) গণনার আবশ্যক হয় না॥</p>
+<p>চতুষ্টয় পতাকাঁবেধ কথনমু।</p>
+<p>লগ্নে বা দক্ষিণে বামে সম্মথে গ্রহসংস্থিতে।</p>
+<p>দণ্ডে রিষ্টং শিশোজ্ঞে য়ং দিনং মাসঞ্চ হায়নম।</p>
+<p>পতাকীবেধ চারিপ্রকার যথা :--প্রথম লগবেধ, দ্বিতীয় দক্ষিণ- বেধ, তৃতীর বামবেধ ও চতুর্থ সন্মুথবেধ। দণ্ডাধিপতিগ্রহ লগ্নে থাকিলে লগ্ন- বেষ, লগ্নের দক্ষিণ ভাগস্থ বেধক রাশিতে দণ্ডাধিপতি থাকিলে দক্ষিণবেষ, ( যেমন কন্সারাশিস্থ গ্রহে মেষলগ্লের দক্ষিণ বেধ হয়; ) লগ্লের বামভাগস্ত বেধক রাশিতে দণ্ডাধিপতিগ্রহ থাকিলে বামবেধ; ( যেমন কুন্তরাশিস্তগ্রহে রুষলগ্লের বানবেধ হয়) এবং লগ্লের সমুথভাগন্থ বেধক রাশিতে দণ্ডাধিপতি গ্রহ থাকিলে ( যেমন তুলারাশিস্তগ্রহে মিথুন লগ্নের ) সম্মুথে বেধ হয়। মেষাদি দাদশটা লগ্নই, উক্ত প্রকারে বেধ চতুষ্টয় স্থানাস্থিত দণ্ডাধিপতি গ্রহ ও শুভা- শুভ গ্রহ দারা বিদ্ধ হইয়া থাকে। দণ্ডাধিপতিগ্রহ শুভ হউন বা অশুভ হউন লগ্নের বেষ চতুষ্টয় স্থানের অন্সতম স্থানে থাকিলে, প্রথম বুঝিতে হইবে যে. পতাকীরিষ্টি হইয়াছে। তৎপরে দণ্ডাধিপতি গ্রহের শুভাশুভত্ত অমুসারে এবং বেধ চতুষ্টয় স্থানে অন্ত শুভাশুভগ্রহের বেধ অন্নসারে, নিয়ত পতাকীরিষ্টি নিরপণপূর্ব্বক দণ্ডাধিপতি গ্রহের বলাবলভেদে, দিনে বা মাসে অথবা বর্ষে রিষ্টির কাল নির্দ্দেশ করিতে হয়॥</p>
+<p>নিয়ত-পতাকীরিষ্টিঃ।</p>
+<p>অশুভে দণ্ডসংযোগে সর্ববত্র শুভবর্জ্জিতে।</p>
+<p>বালস্য মরণং শীঘ্রং পাপৈর্যদি সমন্বিতম্ 🛚</p>
+<p>অশুভো দণ্ডনাথঃ স্যাদবেধস্চেত্তন লভ্যতে।</p>
+<p>মরণং তত্র বক্তব্যং চেৎ পাপেন সমন্বিতম্ ॥</p>
+<p>নিয়ত পতাকী-রিষ্ঠি :---অশুভ দণ্ডাধিপতি-গ্রহের সহিত যদি লগ্নের যোগ বা বেধ হয় এবং বেধচতুষ্টয় স্থানে শুভগ্রহের বেধ না হইয়া কেবল পাপগ্রহেরই বেধ হয়, তবে তাহাকে নিয়ত-পতাকীরিষ্টি কহে. নিয়ত-পতাকী- রিষ্টি হইলে জাতবালকের শীঘ্র অর্থাৎ নির্দিষ্ঠ দিনেই মৃত্যু হইয়া থাকে। আত্ম অশ্বত দণ্ডাধিপতি-গ্রহের সহিত যদি লগের যোগ বা বেধ হয় এবং বেধচভুষ্টরের অন্ততম স্থানে যদি পাপগ্ৰহের বেধ থাকে, তবে নির্দ্দিষ্ট মাসে বা বর্ষে জাতবালকের মৃত্যু হয়।</p>
+<p>অনিয়ত-পতাকীরিষ্টিঃ।</p>
+<p>অশুভগ্রহদণ্ডে তু সর্ববত্র পাপবর্জ্জিতে।</p>
+<p>বালস্য কুশলং তত্র শুভৈর্যদি সমন্বিতম্॥</p>
+<p>শুভে চ দণ্ডসংযোগে সর্বত্র পাপবর্জিতে।</p>
+<p>বালস্য কুশলং সর্ববং শুভৈর্যদি সমন্বিতম্ ॥</p>
+<p>পাপস্য দণ্ডমাত্রে তু তদ্যোগ-বেধরজ্জিতে ॥</p>
+<p>বালস্য কুশলং তত্র শুভৈর্যদি সমন্বিতম ॥</p>
+<p>অনিয়ত-পতাকীরিষ্ঠি ;-- অশুভ দণ্ডাধিপতির সহিত যদি লগ্নের বেধ হর এবং বেধচতুষ্টমন্থানে পাপগ্রহের বেধ না হইয়া কেবল শুভগ্রহেরই বেধ হর, তবে তাহাতে জাতকের মৃত্যু হয় না; কিন্তু নির্দিষ্ঠকালে কঠিন পীড়া হইয়া থাকে। আর শুভ দণ্ডাধিপতির সহিত যদি লগ্নের বেধ হয় এবং বেধ চত্ত হয় স্থানস্থ পাপগ্রহের সহিত্ত বেধ থাকে, তবে তাহাতেও মৃত্যু বা কঠিন পীড়া এবং বেংচভুষ্টরের অন্সতম স্থানে পাপগ্রহের বেধ থাকিলে স্বর পীড়া করনা করিতে । শুভদগুধিপতির সহিত যদি লগের বেধ হয় এবং বেধচতুষ্টয় স্থানে পাপ- গ্রহের বেধ না থাকিয়া, কেবল শুভগ্রহেরই বেধ হয়, তবে তাহাতে বালকের পৌড়াদি হয় না, পরস্তু শুভ হয়। আর পাপদণ্ডাধিগতির সহিত যদি লগ্নের যোগ বা বেধ না থাকে এবং শুভগ্রহের যোগ বা বেধ হয়, তবে তাহাতে শুভই হই গা থাকে।</p>
+<p>লগ্নারাশৌ-পাপযোগ-বেধফলম।</p>
+<p>রাহ্বকেত্বর্কসোরারে: পাপৈর্ব্বিদ্ধো যুতোহশুভঃ।</p>
+<p>তদলৈযুতবিদন্ত লগ-রাশিः শুভপ্রদঃ॥</p>
+<p>ইতি সংকৃত্য মুক্তাবলী</p>
+<p>বেধচতুষ্টয় স্থানে পাপগ্রহের যোগবেধ-ফল যথা;--- রাছ, কেতু, রবি, শনি ও মঙ্গল এই পাঁচটী পাপগ্রহের অন্যতমের সহিত পতাকী- চক্রে যদি লগের যোগ বা বেধ হয়, তাহাতে বালকের পীড়াদি অশুভ এবং চন্দ্র. বুধ, রহস্পতি ও শুক্র এই চারিটী শুভগ্রহের অন্যতমের সহিত যদি লগের যোগ বা বেধ হয়, তবে শুভ কল্পনা করিবে। পতাকীচক্রে জন্মলগ্ন, জন্মরাশি ও সমন্ত গ্রহ যথাযথ স্থানে সন্নিবেশ করিয়া দেখিতে হইবে যে, লগে ও চল্রে কোন গ্রহের সহিত যোগ বা বেধ হইয়াছে কি না ; যনি পাপগ্ৰহের সহিত যোগ বা বেধ হয়. তবে পীডাদি অশুভ এবং শুভগ্রহের যোগ বেধে শুভ কল্পনা করিবে। লগ ও চন্দ্র উভয়ই যদি পাপযুক্ত বা পাপবিদ্ধ হয়, তবে অধিক পীড়া এবং বহু পাপগ্রহ- যুক্ত বা বিদ্ধ হইলে অত্যধিক পীড়া কল্পনা করিবে। শুভাশুভ যোগ-বেধে মিল্রফল এবং পীড়া ভোগকালের ন্যনাতিরেক কল্পনা করিবে।</p>
+<p>পতাকীরিষ্ঠির ক্রমবেধ যথা ;—পূর্ব্বে উক্ত হইয়াছে বেধস্থান চারিটা অর্থাৎ লগ্ন, দক্ষিণ, বাম ও সন্মুখ। প্রত্যেক যামার্দ্ধের দণ্ডাধিপতি চারিটা অর্থাৎ প্রথম, দ্বিতীয়, তৃতীয় ও চতুর্থ। দণ্ডাধিপতি ও বেধস্থানের যথাক্রম আনিতে হইলে, প্রথম দণ্ডপতি লগে, দ্বিতীয় দণ্ডপতি দক্ষিণে, তৃতীয় দণ্ডপতি বামে ও চতুর্থ দণ্ডপতি সন্মুথে থাকিলে যে বেধ হয়, তাহাকে ক্রমবেধ পতাকী কছে। নিয়ত-পতাকীরিষ্টি স্থলে ক্রমবেধ হইলে, তাহা নিতান্তই বিরুদ্ধ যোগে পরিণত হয়। সেই স্থলে শাস্ত্যাদি কার্য্য দ্বারাও শুভফলের আশা করা যায় না।</p>
+<p>পতাকীরিষ্টি মীমাংসা :-- যেমন অশুভ দণ্ডপতির সহিত লগ্নের যোগ বা বেধ হইলে পতাকীবেধ হয়, তদ্রপ শুভ দণ্ডপতির ও যোগবেধে পতাকীবেধ হইয়া থাকে। তবে বিশেষ এই, শুভ দণ্ডপতির যোগবেধ হইয়াছে অথচ অন্য পাপগ্রহেরও যোগবেধ হইতেছে, এরপ ন্থলেই শুভ দণ্ডপতির ষোগবেধে পতাকীরিষ্টি হইবে। কিন্তু অশুভ দণ্ডপতি ও অন্ত পাপগ্রহ যোগ- বেধে যেরপ সাজ্যাতিক পতাকী হইবে, শুভ দণ্ডপতি ও অন্ত পাপগ্রহযোগ- বেধে তদ্রপ সাজ্যাতিক রিষ্টি হইবে না; অর্থাৎ এইরপ স্থলে যদি রিষ্টিভঙ্গ যোগের বলবতা থাকে ও অন্য শুভগ্রহের যোগ-বেধাদি থাকে, তবে তাহাতে কঠিন পীড়াভোগ হয় বটে, কিন্তু মৃত্যু হয় না।</p>
+<p>পতাকীরিষ্টিকাল-নির্মপণম।</p>
+<p>একাঙ্কান্দি গৃহাঙ্কাচ্চ ত্রি-গৃহাঙ্কাচ্চ-কুত্রচিৎ।</p>
+<p>পাপদণ্ডে ভবেদ্রিপ্নি: পতাকী-বিপ্লিসংজ্ঞকে ॥</p>
+<p>একোনবিংশতি কর্কে সিংহে সপ্তদশংস্মৃতঃ।</p>
+<p>ষট্ত্রিংশকঞ্চ কন্তায়াং ধটে ষড়্বিংশকন্তথা ॥</p>
+<p>রশ্চিকে সিংহবজ জ্ঞেয়ং নবযুগাং ধন্মর্দ্ধরে।</p>
+<p>ষড়্বিংশং মকরে জ্রেয়ং কুন্তে সপ্তদশৈব তু॥</p>
+<p>যথা ধনুস্তথা মীনে মেষে চৈব তু ষোড়শঃ।</p>
+<p>র্ষে সপ্তদশঃ প্রোক্তা যুগ্মেহঙ্ক-হরলোচনে ॥</p>
+<p>विजयाक्कां कियः সংখ্যা किन-प्रांमाक निर्भाय ।</p>
+<p>পতাকী-বেধসংজ্ঞোহযমায়ুদ্দায়ং যথাক্রমম ॥</p>
+<p>পতাকীরিষ্টির কাল নিরূপণ ;--কথিত</p>
+<p>নিয়মে</p>
+<p>জাতশিশুর পতাকীরিষ্টি হইলে, তাহার লগরাশির বেধক স্থানের এক গৃহাঙ্ক, দ্বিগৃহাঙ্ক ও ত্রিগৃহাঙ্ক এবং সেই সেই অঙ্কের পরস্পর যোগে যাহা হয়, সেই সমস্ত অঙ্ক নির্দ্ধিষ্ট দিন, মাস ও বর্ষ নিরপিত কালে, পতাকীরিষ্টির কাল নির্দ্ধিষ্ট করিবে। নিমে দাদশরাশির ত্রিগৃহাঙ্কের যোগাস্ক লিখিত হইল যথা,--- কর্কটের ১৯, সিংহের ১৭, কন্তার ৩৬, তুলার ২৬, বৃশ্চিকের ১৭, ধহুর ২৯, भकरतत २७, कुछित &gt;१, भीत्नत २२, भिषत &gt;७, तृर्वत &gt;१, ववः भिथुत्नत्र ৩৯। এই সমস্ত যোগান্ধ দ্বারা পতাক্যায়ু: নিরূপণ করিতে হয়</p>
+<p>পতাকীরিষ্টৌ বর্ষ মাসাদি-নিরূপণম্।</p>
+<p>সবলে চ গ্রহে পাপে দিনমাত্রং বিধীয়তে।</p>
+<p>মধ্যবলে তথামাসং বর্ষঞ্জিবাবলে তথা ৷</p>
+<p>বলান্বিতে শুভেবাপি বর্ষং বিছাদ যথা তথা।</p>
+<p>মধ্যবলে তথা মাসং ক্ষীণে মৃত্যুস্তথা দিনে ॥</p>
+<p>পাপগ্রহযুতে লগ্নে দুষ্টে বা শত্রু-ঋক্ষগে।</p>
+<p>তদা দিনং ভবেত্তস্য মরণঞ্চ স্থনিশ্চিতম্ ॥</p>
+<p>শুভদুষ্টে শুভযুতে শুভস্থানস্থিতে২পি বা।</p>
+<p>তদা বৰ্ষং বিজানীয়াৎ স্বামিনা দৃশ্যতে যদি ॥</p>
+<p>অশুভে দণ্ডসংযোগে ক্ষীণে পাপযুতে যদি।</p>
+<p>শুভগ্রহাঃ প্রপশ্যন্তি তদাবর্ষ নিয়োজয়েৎ ॥</p>
+<p>বর্গোন্তমে স্নৃত্বঙ্গ বা কেন্দ্রে বা গুরুশুক্রয়ো:।</p>
+<p>তথাপি প্রবলে পাপে বর্ষভাগো ন লভাতে ॥</p>
+<p>পতাকীরিষ্টির বর্ষ-মাদাদি কাল নিরূপণ ;—খদি অশুভ দণ্ড পতি পূর্ণবলী হয়েন, তবে নির্দ্ধিষ্ট অঙ্ক সংখ্যায় অন্ততম দিনে, মধ্যবলী হইলে মাসে এবং হীনবলী হইলে বর্ষে রিষ্টিকাল নির্দ্দেশ করিবে। আর যদি শুভ দণ্ডপতি পূর্ণবলী হয়েন, তবে নির্দ্দিষ্ট অঙ্ক সংখ্যার অন্ততম বর্ষে মধ্যবলী इंग्रेल भारम जवः जीनवली इंग्रेल फ्रिन विष्टिकांल निर्फल कविरव।</p>
+<p>যদি পপাগ্রহযোগবেধে পতাকীরিষ্টি হয়, আর লগে অন্ত পাপগ্রহের যোগ বা দৃষ্টি থাকে এবং লগ্নপতি শত্রুগৃহগত হয়েন, তবে নিদ্দিষ্ঠ দিন সংখ্যায় রিষ্টিকাল নির্দ্ধেশ করিবে। যদি লগ্নে শুভগ্রহের যোগ ও দুষ্টি থাকে, অথবা লগপতি শুভস্থানস্থিত হয়েন, কিংবা যদি লগপতি লগকে দেখেন এরপ স্তল পতাকীরিষ্টি হইলে বর্ষ সংখ্যায় রিষ্টিকাল নির্দেশ করিবে। যদি চর্ববল দণ্ডাধি- পতির সহিত লগ্নের যোগবেধ হয় ও তাহাতে অন্ত পাপগ্রহের যোগ থাকে, এরপ স্থলে যদি বহু শুভগ্রহ লগকে দেখেন, তবে বর্ষসংখ্যায় রিষ্টির কাল নির্দেশ করিবে। যদি বর্গোত্তম বা স্নৃতুঙ্গাংশে লগ্ন হয়, অথবা বৃহস্পতি ও শুক্র কেন্দ্রে থাকেন, এরপ স্থলেও যদি বলবান পাপ দণ্ডপতির সহিত লগ্নের যোগ বা বেধ হয়, তবে তাহাতে (বৰ্ষে ব্লিষ্টি হটবে না) নিৰ্দ্দিষ্ট দিন সংখ্যায় রিষ্টিকাও নির্দেশ করিবে।</p>
+<p>যামার্দ্ধদণ্ড-নিরপণম । দিবামানদষ্টলরুং বেলামানং প্রকীর্ত্তিতম। তন্ত্র্র্যাংশো ভবেদ্দণ্ডো রাত্রিমানার্ত্তথৈব চ॥ বারেশদের্দ্ধযামেযু রাত্র্যহ্লোঃ পঞ্চষট্ক্রমাৎ। অধিপাঃ স্বগ্র হাস্তত্র যথার্কাহে ভবস্তি তে ৷ রবীজ্যেন্দু-ভগু-ক্ষাজ শনি-জ্ঞ-রবয়ো নিশি। রবি-শুক্র জ্ঞ রাত্রীশ শনীজ্য-কুজ-ভাস্করাঃ। দিনেতৃহাঃ পরম্বেং তত্রাধ্যক্ষাশ্চতুগ্র হাঃ ॥<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">1</a></sup></p>
+<p>দিনমানকে ৮ ভাগে বিভক্ত করিতে থাহা হয়, তাহাকে যামাদ্ধ কহে এবং প্রত্যেক যামার্দ্ধকে ৪ ভাগ করিলে যাহা হয়, তাহাকে দণ্ড কহে। রাত্রিমানের যামার্দ্ধ ও দণ্ড নিরপণের নিয়মও উক্ত প্রকার।</p>
+<p>যামাদ্ধাধিপ যথা : — যে বারের যামাদ্ধাধিপতি নিরপণ করিতে হইবে, সেই বারাধিপতি গ্রহই প্রথম যামার্দ্ধের অধিপতি হইবেন:</p>
+<p>দিবা ও রাত্রি উভয় স্থলেই এই নিয়ম। পরে রাত্রিতে প্রথম যামাদ্ধাধিপগ্রহ হইতে বার গণনা ক্রমে যে বার পঞ্চম হইবে, সেই বারাধিপতি গ্রহই দ্বিতীয় যামার্দ্ধাধিপ এখং দ্বিতীয় যামার্দ্ধাধিপ হইতে পঞ্চম বারাধিপতি, তৃতীয় যামার্দ্ধের অধিপতি হইবেন। এইরপ রাত্রিতে পাঁচ পাঁচ বাদ এবং দিবাভাগে বারাধিপতি গ্রহ হইতে ছয় ছয় বাদ দিয়া প্রত্যেক বারেই ৮টী থামার্দ্ধের অধিপতি নিরূপিত করিতে হয়। প্রত্যেকবারে বারাধিপতি গ্রহই প্রথম ও অষ্টম যামার্দ্ধের অধিপতি হইবেন। উদাহরণ যথা,--রবিধারে রাত্রিতে প্রথম যামার্দ্ধের অধিপতি त्रवि, २ त्र त्र्र्ञ्भेडि, २ त्र हक्त, 8 र्थ खब्ह, ৫ म मझन, ७ ई मनि, मक्षम वृध ७ कहेम যামার্দ্ধের অধিপতি রবি। রবিবার দিবাতে ১ম রবি, ২য় শুক্র, ৩য় বুধ, ৪র্থ চক্র, ৫ম শনি, ৬ষ্ঠ রহম্পতি, ৭ম মঙ্গল ও অষ্ঠম থামার্দ্ধের অধিপতি রবি। এই রপ নিয়মে অন্তান্য বাবেও অধিপতি নিরপণ করিতে হয়। প্রত্যেক যামার্কে যথানিয়মে যে চারিটী গ্রহ অধিপতি হইয়া থাকেন, তাহাকে দণ্ডাধিপতি কহে।</p>
+<p>রাত্রিদণ্ডাধিপ-কথনম্।</p>
+<p>যন্তাদ্ধ যামস্ত দৈয়ব প্রাগ্দ ও: সর্বতঃ স্মৃতঃ ।</p>
+<p>ষট্ ষট্ পরীত্য রাত্রো তু ত্রয়ো দণ্ডাধিপা যথা ॥</p>
+<p>রাত্রি-দণ্ডাধিপ নিরূপণ ;--রাত্রিতে যে গ্রহ যে যামার্দ্ধের অধিপতি হইবেন, সেই গ্রহই সেই যামার্দ্ধের প্রথম দণ্ডের অধিগতি। আরু সেই গ্রহ হইতে ছয় গণনায় দ্বিতীয় দণ্ডপতি, দ্বিতীয় দণ্ডপতি হইতে ছয় গণনায় তৃতীয় দণ্ডপতি এবং তৃতীয় দণ্ডপতি হইতে ছয় গণনায় চতুর্থ দণ্ডপতি নিরূপণ করিতে হয়।</p>
+<p>দিবাদণ্ডাধিপ-কথনম।</p>
+<p>यामार्फाधिश-সংখ্যাতো দ্বিতীয়ন্ত তদর্দ্ধতঃ.</p>
+<p>তদাদ্ধ তি তৃতীয়ং স্থান্তদ্ব ণিত তুরীয়কং ॥</p>
+<p>অঙ্কাভাবে তু রাহু: স্যাতদক্ষো বস্থ-সংখ্যক:।</p>
+<p>ভগ্নাঙ্কमा পরিত্যাগাদ্দিব। দণ্ডাধিপা যথা॥ ·</p>
+<p>দিবা দণ্ডাধিপ নিরূপণ :--দিবাতে যে গ্রহ বামার্দাধিপতি হইবেন, সেই গ্রহই প্রথম দণ্ডপতি হয়েন। প্রথম দণ্ডাধিপগ্রহের অঙ্কসংখ্যার আর্দ্ধক দারা দিতীয় দণ্ডপতি, দিতীয় দণ্ডপতির অঞ্চল্যার অর্দ্ধেক দ্বারা ততীয় দণ্ডপতি এবং তৃতীয় দণ্ডপতির অঞ্চসংখ্যার দারা ৪র্থ দণ্ডপতি নিরূপণ করিবে। যেন্তলে দণ্ডাধিপ গ্রহাক্ষের অর্দ্ধেকে অক্ষাভাব হুইবে ( অর্থাৎ যে দণ্ডের অধিপতি রবি হইবেন) সেই স্থলে, রাহু পরদণ্ডপতি হইবেন, রাছর অঙ্কসংখ্যা ৮। আর যে হলে দণ্ডাধিপ গ্রহাঙ্কের অর্দ্ধেক, দেড় আড়াই, সাঁড়ে তিন ইত্যাদি ভগাস্ক হইবে, সেই স্থলে ভগাস্ক পরিত্যাগ করিয়া পর দণ্ডাধিপতি নিরূপণ করিবে। সহজে দণ্ডাধিপতি নির্ণয়ের স্কুবিধার জন্য দিবা ও রাত্রি যামার্কের দণ্ডাধিপনির্ণয়-চক্র দেওয়া গেল। ‘‘রুহৎসংহিতায়’’ উক্ত হইয়াছে যে, রাহুগ্রহ পৃথিবীর ছায়া, এজন্য রাত্রিতে রাহুর দণ্ডাধিপতিত্ব নাই। কেতৃগ্রহ রাহুর পুচ্ছভাগ, এই হেতু দিবা বা রাত্রিতে কেতুর দণ্ডাধি- পতিত্ব নাই।</p>
+<p>সন্দেহ দণ্ড-নির্ণয়ঃ।</p>
+<p>যদি জন্ম সময়ের অল্প ইতর বিশেষ থাকে, তাহা হইলে লগের ন্তায় দণ্ডাধি- পতিরও ব্যত্যের হইতে পারে। এরপ স্থলে পাঠকবর্গ খনার এই বচনটি ব্যবহার করিবেন—‘‘যে নক্ষত্রে প্রসবে নাড়ী, তারে দিয়ে তারে পুরি। দিবদে অষ্ট নিশিতে সাত, জন্মদণ্ড জানিবে তাত’’। অর্থাৎ যে নক্ষত্রে জন্ম হইবে, অশ্বিনী হইতে গণনা করিয়া সেই নক্ষত্রের অঙ্গ যাহা হইবে, তাহাকে তদ্ধারা গুণ করিবে ; গুণ করিয়া দিনে জন্ম হইলে, সেই গুণফলকে আট দিয়া ভাগ করিবে ও রাত্তিতে জন্ম হইলে সাত দিয়া ভাগ করিবে। অবশিষ্ট অঙ্ক ১ হইলে রবি দণ্ডাধিপতি হইবে; ২ হইলে চন্দ্র, ৩ হইলে মঙ্গল, ৪ হইলে বুধ ইত্যাদি- রূপে দণ্ডাধিপতি হইবে। যদি ভাগশেষ না থাকে, তাহা হইলে দিবা জন্ম- ন্থলে দণ্ডাধিপতি রাছ হইবে ও রাত্রি জন্মন্থলে শনি হইবে। উপদেশ এই যে. এইরপে যে দণ্ডাধিপতি পাওয়া গেল, তাহার একটির তারতম্য হটতে প্রারে। যথা;-- যদি খনার বচনাত্মসারে মঙ্গল আইসে, তাহা হইলে দণ্ডাধিপতি বুধও হুইতে পারে, অথবা চন্দ্রও হুইতে পারে। যদি গণিতাগত দণ্ডাধিপতি এই তিনটীর অর্থাৎ থনার বচনারুসারে প্রাপ্ত তিনটীর কোনটী হয়, তাহা হইলেই ঠিক হইয়াছে বুঝিতে হইবে ; নতুবা জন্ম সময়ের ব্যত্যয় আছে জানিতে হইবে। কেহ এরপ মনে না করেন যে, খনার বচনারুযায়ী যাহা পাওয়া যাইবে, তাহাই ঠিক ও তাহার উপরেই অধিক আস্থা স্থাপন করিতে হইবে।</p>
+<p>বাস্তবিক থনার वहनों ठिंक बछीकांम् र ‘हक्त यथां, लग्न उथां’ टेठाां कि वहत्न अक्टू तर्श।</p>
+<p>গণিত হুইতে সমস্ত করিয়া লইতে হুইবে। সন্দেহ স্থলে থনার বচনের সহিত মিলাইয়া লইতে হইবে, এই মাত্র। এই প্রমাণ কতদর ফলপ্রদ দেখিবার জন্য আমরা অনেক পরীক্ষা করিয়াছি। তাহাতে দেখা গিয়াছে যে, অবশ্য ইহা সর্ব্বত্র ঠিক ফলপ্রদ হয় না। তথাপি অধিকাংশ স্থলে যে ইহা বেশ ফলবান হয়, সে বিষয়ে সন্দেহ নাই। ইহা দারা অনেক সময় আমরা লগের স্থিতিকালের মধ্যে কোন দণ্ডে জন্ম, তাহা স্থির করিতে পারি। অতএব পাঠকবর্গ, সন্দেহস্তলে খনার এই<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">2</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">3</a></sup><sup id="fnref:p97-3"><a class="footnote-ref" href="#fn:p97-3">4</a></sup></p>
+<p>রবেদ ও ফলম।</p>
+<p>স্র্যাস্য নিজবেলায়ং যস্য জন্ম মহীতলে।</p>
+<p>বংশক্ষয়ং করোত্যেব নিত্যং হন্তি পিতৃর্ধনম্ ॥১</p>
+<p>চন্দ্রস্থ দণ্ডফলম। সোমস্য নিজবেলায়াং চিরায়ঃ শ্লেমণঃ স্বধীঃ। স্তমতিঃ কীৰ্ত্তিমান জাতঃ সত্যধর্ম-ধনাধিপঃ ॥২</p>
+<p>কুজস্থ দণ্ডফলম্।</p>
+<p>ভূমিপুত্রস্য বেলায়াং যস্য জন্ম মহীতলে।</p>
+<p>রণাতিসারপীড়াভিঃ সততং পীড়িতো নরঃ ॥৩</p>
+<p>বুধস্য দণ্ডফলম্।</p>
+<p>সোমাত্মজস্য বেলায়াং যো জাতো হি নহীতলে।</p>
+<p>দীর্ঘায়ুঃ স্থকবিঃ শান্তঃ স ভবেদ্ধনবান স্থধী। ॥ ৪</p>
+<p>গুরোদ গু-ফলম্। গুরোদ ওে নরে। জাতো মেধাবী দান্তিকস্তথা। বহুপুত্রঃ প্রিয়ালাপি যাজ্ঞিকঃ কুলনন্দনঃ ॥৫</p>
+<p>শুক্রদ্য দণ্ডফলম। ভূগোদ থে নরো জাতো মেধাবী পিতৃবৎসলঃ। পুত্রবান্ রাজপাত্রশ্চ নৃত্যগীত-প্রিয়স্তথা ॥৬</p>
+<p>শনেদ গু ফলম্। শনেদ ণ্ডে নরো জাতঃ স্বল্লায়ুঃ পিতৃহিংস্রকঃ। স ভবেদ্দু:খভাগী চ দাসত্ব: লভতে ধ্রুবম্ ॥ ৭</p>
+<p>রাহোদ ও ফলম্। বিধুন্তুদস্য বেলায়াং চৌরো ভবতি নিশ্চিত্তম । পিতৃ-বিত্তাপহারী চ গোত্রনাশং করোতি সঃ 🛚 ৮</p>
+<p>পতাকীবেধাপবাদঃ।</p>
+<p>বারাধিপস্য দণ্ডে তু যদি বেধোহপি জায়তে।</p>
+<p>বালস্য কুশলং তত্র ইত্যুক্তং ব্রহ্মযামলে ॥৯</p>
+<p>পতাকীবেধের অপবাদ যথ। ;— যে বারে জন্ম হইবে, সেই বারাধিপতিগ্রহ দণ্ডপতি হইয়া, যদি লগ্নে বা লগ্নের বেধস্থানে থাকেন, তবে তাহাতে পতাকীরিষ্টিজনিত দোষ হইবে না ।&gt;</p>
+<p>পতাকাবেধনির্ণয়ী চক্র।</p>
+<p>কর্কট সিংহ কন্সা তুলা বিছা</p>
+<p>ধন্ম</p>
+<p>মকর</p>
+<p>কুন্ত</p>
+<p>মীন</p>
+<p>কর্কট সিংহ কন্সা তুলা</p>
+<p>বিছা</p>
+<p>ধন্ম</p>
+<p>মকর</p>
+<p>মীন লগ্নবেধ</p>
+<p>কন্ত</p>
+<p>বিছা তুলা</p>
+<p>মীন দক্ষিণ</p>
+<p>কন্সা সিংহ কর্কট</p>
+<p>কৃন্থ</p>
+<p>মকর</p>
+<p>ধন্থ</p>
+<p>মান</p>
+<p>কন্সা সম্মুথ</p>
+<p>বিছা</p>
+<p>তুলা</p>
+<p>কুন্ত মকর</p>
+<p>সিংহ</p>
+<p>কৰ্কট</p>
+<p>ধন্ম</p>
+<p>সিংহ কৰ্কট বাম</p>
+<p>মীন</p>
+<p>কন্সা</p>
+<p>ধন্ম</p>
+<p>বিছা</p>
+<p>কুন্ত</p>
+<p>তুলা</p>
+<p>মকর বেধাশ্ব সমা যামাদ্ধাধিপতি ও দণ্ডাধিপতি নির্ণয় প্রণালী।</p>
+<p>উদাহরণ।</p>
+<p>সন ১৩১২ সালের ১৭ই আখিন মঙ্গলবার দিবা ১১টা ৫৯ মি, ৩১ সেকেণ্ড সময়ে অর্থাৎ দিবা ১৫ দণ্ড ১০ পল সময়ে যে বালকটী জন্মগ্রহণ করিয়াছে, (২নং কোষ্ঠী দেখন) সেই বালকটির কাহার যামার্দ্ধে ও কাহার দণ্ডে জন্ম হইয়াছে দেখা যাউক।</p>
+<p>উক্ত ১৭ই আখিনের দিনমান ২৯বি ৩২:২৭ পলকে আটভাগ করিলে ৩৮. ৪১প. ৩০বি, ২২২ অমুপল হয়, অতএব উহাই উক্ত তারিখের দিবার প্রত্যেক ষামাৰ্দ্ধমান। এ যামাৰ্দ্ধমানকে ৪ভাগ করিলে প্রত্যেক ভাগ এক এক দণ্ডের মান হইবে। যথা;---</p>
+<p>अन, 8&gt;9, ००ति, २२३ अकुशन</p>
+<p>----- = ৫৫প, ২৩বি, ২০ অ -ইতাগদি।</p>
+<p>অতএব ৫৫প, ২০বি, ২০অ উক্ত দিবসের প্রত্যেক দণ্ডমান।</p>
+<p>এইরপে অগ্রে প্রত্যেক দিন বা রাত্রির যামার্দ্ধ ও দণ্ডমান স্থির করিয়া লইতে হইবে।</p>
+<p>প্রথম যামার্দ্রমান।</p>
+<p>00/25/00/22/00</p>
+<p>( চারি দিয়া গুণ করিলে )।</p>
+<p>১৪।৪৬।১৩।৩০ = চতুর্থ যামাদ্ধমান।</p>
+<p>অতএব দেখা যাইতেছে যে, ইহার মধ্যে জাতকের জন্ম হয় নাই, ইহাতে আর এক যামার্দ্ধমান ১৮, ৪১প, ৩০বি, ২২জ, ইত্যাদি যোগ করিলে ১৮।২৭। ৪৬/৫২।৩০ দণ্ডাদি হয়। অতএব স্পষ্ট দেখা ষাইতেছে যে, বালকটীর পঞ্চম বামান্দ্রি জন্ম হইয়াছে। যেহেতু বালকটা ১৫ দণ্ড ১০ পল সময়ে জন্মিয়াছে।</p>
+<p>মঙ্গলবার দিবার পঞ্চম যামার্দ্ধের অধিপতি চন্দ্র ( যামার্দ্ধাধিপ চক্র দেখন ) অতএব চন্দ্রের যামার্দ্ধে জাতকের জন্ম হইয়াছে স্থিরীকৃত হইল।</p>
+<p>এক্ষণে দেখা যাউক কাহার দণ্ডে জন্ম হইয়াছে। যে যামার্দ্ধে জন্ম হই- ষাছে, সেই যামার্দ্ধের পূর্ব যামার্দ্ধে উক্ত পঞ্চম যামার্দ্ধের চারিটী দণ্ড ক্রমান্বয়ে যোগ করিয়া দেখিতে হইবে যে, জাতদণ্ডাদি উক্ত কোন দণ্ডের অন্তর্নিহিত হইয়াচে।</p>
+<p>১৪।৪৬।১৩।৩০ = চতুর্থ যামার্চ্ন।</p>
+<p>এস্থলে</p>
+<p>0100:20120- 9191 FOI</p>
+<p>সমষ্টি</p>
+<p>50185:00100</p>
+<p>প্রথম দণ্ড যোগ করিয়া দেখা গেল যে, জাতকের জন্ম ইহার মধ্যে হইয়াছে, স্নতরাং বালকটীর জন্ম প্রথম দণ্ডে হইয়াছে। উহার অধিপতি চন্দ্র অতএব উক্ত বালকটীর চন্দ্রের দণ্ডে জন্ম হইয়াছে ব্রিতে হইবে। আর ১০মিনিট অর্থাৎ ৩২ পল ৩০ বিপল পরে জন্ম হইলে রবির দণ্ডে জন্ম হইত।</p>
+<p>মিথুন বুষ মেষ</p>
+<p>ব্র</p>
+<p>মীন কৰ্কট</p>
+<p>1, (4</p>
+<p>কুন্ত সিংহ</p>
+<p>13, 31 b</p>
+<p>মকর</p>
+<p>3, 9 2</p>
+<p>ম নং</p>
+<p>তুলা বিছা ধন্থ</p>
+<p>এস্থলে দেখা যাইতেছে যে, ধন্মুর সহিত মকর ও কর্কটের বেধ আছে, কিন্তু দণ্ডাধিপতি চন্দ্র ইহাদের মধ্যে কোন রাশিতে নাই ; স্থতরাং পাতকী- রিষ্টি হয় নাই। কিন্তু লগে অন্থ পাপগ্রহের সংযোগ থাকায় জাতকের পীড়া- দায়ক হইয়াছে।</p>
+<p>রিষ্টি-প্রকরণ।</p>
+<p>অথ দ্বাদশলগ্র-বিষ্ঠি-বিচারঃ।</p>
+<p>তনে মেষলগ্ন-বিষ্ঠি।</p>
+<p>মেষলগ্রে যদা জাতো ভৌমশ্চন্দ্র-সমন্বিতঃ।</p>
+<p>ত্যজেন্তানুমুগে সৌরিং গ্রিয়তে বাসরত্রয়ে ॥ ১</p>
+<p>(মৃষ্বলগ্ন-রিষ্টিঃ:--- यদি মেষলগ্নে ( মঙ্গলের ক্ষেত্রে) জন্ম ধ্র এবং চল্লের সহিত মঙ্গল যুক্ত হয়েন, আর সেই সময়ে রবি, মকরস্থ শনিকে যদি পরিত্যাগ করেন, তবে তিন দিবসের মধ্যে জাতশিশুর মৃত্যু হয় ॥ ১ ॥</p>
+<p>রুষলগ্ন-রিষ্টিঃ।</p>
+<p>রুষলগ্নে যদা জাতঃ ষষ্ঠে চ শনি-জীবয়োঃ।</p>
+<p>অষ্টমন্থে যদা ভৌমে ত্রিয়তেহহি চতদ শে ॥ ২</p>
+<p>র্ষলগ্ন-রিষ্ঠিঃ ;-- যদি রষলগে জন্ম হয় এবং লগের ষঠে শনি ও র্হ- স্পৃতি এবং অষ্টমে মঙ্গল থাকেন, তবে চতুর্দ্নশ দিবসে জাতকের মৃত্যু কলনা করিবে ॥ ২ ॥</p>
+<p>মিথুনলগ্ন-রিষ্টিঃ।</p>
+<p>মিথুনে চ যদা জাতঃ সপ্তমে চ দিবাকরঃ।</p>
+<p>কর্কটন্থো যদা সৌরিত্রিয়তেইহিন্ চতুর্দ্দশে॥ ৩</p>
+<p>মिथुनलग्न-तिष्ठि ;--- यमि मिथूनला जन्म व्य धवः लाधन मक्षय त्रवि ७ কর্কটে শনি থাকেন; তবে চতুর্দ্দশ দিবদে জাতকের মৃত্যু কল্পনা করিবে॥ ৩॥</p>
+<p>কর্কটলগ্ন-রিষ্টিঃ।</p>
+<p>কর্কটে চ যদা জাতস্তলায়াং কুন্তগে গুরে।</p>
+<p>দশ্যতে রান্থভৌমাড্যাং ত্রিয়তেহহি চতুর্দ্মশে ॥ 3</p>
+<p>কর্কটলগ্ন-রিষ্ঠি ;--- যদি কর্কটলগ্নে জন্ম হয় এবং তুলা বা কুন্তরাশিস্থ বৃহস্পতি, রাহু ও মঙ্গল কর্তুক দৃষ্ট হয়েন, তবে জাত শিশুর চতুর্দ্ধশ দিনে মৃত্যু কল্পনা করিবে॥ ৪॥</p>
+<p>সিংহলগ্ন-রিষ্টিঃ।</p>
+<p>সিংহলগ্নে যদা জাতঃ সিংহে চন্দ্রো ভবেদ্যদি।</p>
+<p>ত্যব্বেৎ সৌরিং মৃগে ভান্থত্রিয়তে জনকেন চ ॥ १</p>
+<p>मिः इलग्न-तिष्ठि :--- यनि मिः इलाध जन्म इम धवरः माहे लाध हक्त थांकन, আ'র সেই সময়ে রবি যদি মকরস্থ শনিকে পরিত্যাগ করেন, তবে পিতার সহিত জাতশিশুর মৃত্যু হয় ৷ ৫ ৷</p>
+<p>কন্যালগ্ন-রিষ্ঠিঃ।</p>
+<p>কন্সালগ্রে যদা জাতঃ কন্সায়াং শশলাঞ্চনঃ।</p>
+<p>গুরোঃ কেন্দ্রে যদা সৌরিঃ সমাত্রা ডিয়তে শিশুঃ ॥৬</p>
+<p>কন্যালগ্ৰ-বিষ্ঠি:--- যদি কন্সালগ্ৰে জন্ম হয় ও তাহাতে চন্দ্ৰ থাকেন এবং রহস্পতির কেন্দ্রে শনি থাকেন, তবে মাতার সহিত শিশুর মৃত্যু কল্পনা করিবে ॥ ৬ ॥</p>
+<p>তুলালগ্ন-রিষ্টিঃ।</p>
+<p>তুলালগ্নে যদা জাতঃ শুক্রঃ ষষ্ঠে ভবেদ্যদি।</p>
+<p>তন্থগেহে স্থিতে চন্দ্রে ত্রিয়তে বিংশবাসরে॥ ৭</p>
+<p>তুলালগ্নে-রিষ্ঠি ;---যদি তুলালগ্নে জন্ম হয় ও তাহাঁতে চন্দ্র থাকেন এবং ষষ্ঠ স্থানে শুক্র থাকেন, তবে জাতবালকের কু ড়িদিনের মধ্যে মৃত্যু কল্পনা कतिरव ॥ १ ॥</p>
+<p>রশ্চিকলগ্ন-রিষ্টিঃ।</p>
+<p>বৃশ্চিকে চ যদা জাতঃ কর্কটে চন্দ্রসোমজো।</p>
+<p>তনুগেহে স্থিতে মন্দে কুব্জে চ ত্রিয়তে শিশুঃ॥ ৮</p>
+<p>বুশ্চিকলগ্ন-বিষ্ঠি :--- যদি বৃশ্চিকলগ্নে জন্ম হয় ও তাহাতে শনি ও মঙ্গল থাকেন এবং কর্কটে চন্দ্র ও বুধ থাকেন, তবে জাতবালকের জন্মের পর মৃত্যু কল্পনা করিবে ॥ ৮</p>
+<p>ধন্হ লগ্ন-রিষ্টিঃ।</p>
+<p>ধমুল গ্রে যদা জাতো রহস্পতি-সমন্বিতঃ।</p>
+<p>ভৌমগেহে যদা সৌরিয়ত্র্যবিংশতিবাসরে ॥:৯</p>
+<p>ধকুল গ্ন-রিষ্ঠি: --- यদি ধরুর্গ থে জন্ম হয় এবং রহস্পতি লগে থাকেন.ও লগে মেষে অথবা বুশ্চিকে শনি থাকেন, তাহা হইলে বিংশ দিবদ মধ্যে জাতবাল- কের মৃত্যু কল্পনা করিবে॥ ৯</p>
+<p>মকরলগ্ন-রিষ্টিঃ।</p>
+<p>মগলগে যদা জাতো মেষে চন্দ্র-সমন্বিতঃ।</p>
+<p>সিংহে ভান্বর্ভবেদ্বাপি ত্রিয়তে যোডশে দিনে। ১০</p>
+<p>মকরলগ্ন-রিষ্ঠি :--- খদি মকরলগে জন্ম হয় এবং চন্দ্রযুক্ত রবি, মেষ বা সিংহে থাকেন, তবে যোড়শ দিবসে জাতবালকের মৃত্যু কল্পনা कतिरव ॥ &gt;०</p>
+<p>কুন্তলগ্ন-রিষ্টিঃ</p>
+<p>কুন্তলগে যদা জাতঃ কন্তায়াং বা ধটে ভূগো।</p>
+<p>চতুর্থে চন্দ্রমা যস্থ থ্রিয়তে মাতৃঙ্গেন চ ॥ ১১</p>
+<p>কুন্তুলগ্ন-রিষ্ঠি ;--- যদি কুন্তলগ্নে জন্ম হয় আর কন্সা বা তুলারাশিতে শুক্র এবং লগ্নের চতুর্থে চন্দ্র থাকেন, তবে জাত শিশুর মাতৃলের সহিত মৃত্যু কল্পনা করিবে॥ ১১</p>
+<p>মীনলগ্ন-রিষ্টিঃ।</p>
+<p>মীনলগ্রে যদা জাতো মীনে চন্দ্র-সমন্বিত:।</p>
+<p>কীটে শনৈশ্চরো বাপি ত্রিয়তে দ্বাদশে দিনে ॥ ১২</p>
+<p>নিলগ্ন-রিষ্ঠি :--- যদি মীনলগে জন্ম হয় এবং চন্দ্রযুক্ত শান, লগে</p>
+<p>শিচকরাশিতে থাকেন, তবে দ্বাদশ দিবসে জাতশিশুর মৃত্যু কল্পনা অথবা করিবে। থদি বলবান রিষ্টিভঙ্গ-যোগ থাকে, তবে এই সমন্ত লগনিষ্টি সন্থত ফল হইবে না॥ ১২</p>
+<p>অথ শিশুরিষ্টি-কথনম।</p>
+<p>আদ্বাদশাব্দন্তার-যোনিজন্মনামায়ঃ।</p>
+<p>कलो निष्ठ शिङ् न नकारा ।</p>
+<p>মাত্রা চ পিত্রা কৃতপাপকর্ম্মণা।</p>
+<p>বালগ্রহৈর্ণাশমুপৈতি বালকঃ ॥ ১৩</p>
+<p>আদ্যে চতুক্ষে জননীকৃতাঘৈ-</p>
+<p>শ্বধ্যে ত পিত্রাচ্জিত-পাপসজৈঃ।</p>
+<p>বালস্তদন্ত্যাস্ত চতুঃশরৎস্থ</p>
+<p>স্বকীয়দোধৈঃ সমুপৈতি নাশম ॥ ১৪</p>
+<p>ইতি পারিজাত।</p>
+<p>অত:পর শিশুরিষ্টি-নির্ণয় কথিত হইতেছে। “জাতক পারিজাত” গ্রন্থে উক্ত হটগ্নাছে যে. বৰ্ত্তমান কলিকালে জাতবালকের দ্বাদশবর্ষ উত্তীর্ণ না হইলে, তাহার আযুর (জীবিতের) প্রতি স্থিরনিশ্চয় হইতে পারে না। যেহেতু জাত বালক মাতৃক্ত পাপকৰ্মদ্বারা চতুর্থ বর্ষের মধ্যে, পিতৃক্ত পাপকর্মদ্বারা পঞ্চম হইতে অষ্টম বর্ষের মধ্যে এবং নবম হইতে দাদশ বর্ষের মধ্যে, জাতক স্বকীয় দোষ ও বালাগ্রহাদি দোষ হেতুক মৃত্যুমুথে পতিত হয়। ১৩১৪</p>
+<p>ত্রিবিধমিহ শাস্ত্রকরা নিয়তমনিয়তঞ্চ যোগজমান্তঃ।</p>
+<p>যোগসমুখং তাবদ্বকে পশ্চান্তু পরিশেষম্ ॥ ১৫</p>
+<p>ইতি সারংবল্যং</p>
+<p>শাস্ত্রকারগণ, নিয়ত, অনিয়ত ও যোগজ এই তিন প্রকার রিষ্টি নির্দ্ধেশ করিয়াছেন। তন্মধ্য নিমে যোগজ-রিষ্টি কথিত হইতেছে। নিয়ত ও অধনিয়ত বিষ্টি পশ্চাতে কথিত হইবে॥ ১৫</p>
+<p>তত্রাদৌ-রবিরিষ্ঠি।</p>
+<p>गगनत्या निवनकतः शारेशर्ववृष्टिर्नितीकिष्ठः मृणः ।</p>
+<p>মারয়তি ভৌমধামনি শনিভেচ ন সংশয়ো ভবতি ॥১৬</p>
+<p>ইতি পারিজাতে।</p>
+<p>আদে রবি-রিষ্ঠি থথা :--- মেন, রশ্চিক, মকর বা কুন্তন্থ রবি লগের দশমস্ত হইয়া, যদি বহু পাপগ্রহ কর্ত্তক দৃষ্ট হয়েন, তবে জাতশিশুর জন্মের পর মৃত্যু হয় ॥ ১৬</p>
+<p>রবি-চন্দ্র-গ্রহণে রিষ্টিঃ।</p>
+<p>গ্রহণোপগতে চন্দ্রে সক্রুরে লগ্নগে কুজে২ফ্টমগে।</p>
+<p>মাত্রা সার্দ্ধং ভিয়তে চন্দ্রবদর্কে সশস্তেণ ॥১৭</p>
+<p>রবি ও চন্দ্রগ্রহণে রিষ্ঠি ;— যদি চন্দ্রগ্রহণের সময় জন্ম হয় এবং লগে পাপযুক্ত চক্ত ও মঙ্গল অষ্টমে থাকেন, তবে মাতার সহিত শিশুর মৃত্যু</p>
+<p>স্থ্যগ্রহণে উক্তরপ যোগে, মাতার সহিত হয়।</p>
+<p>অস্ত্রাঘাতে</p>
+<p>শিশুর মৃত্য হয় ॥ ১৭</p>
+<p>व्यथ हजु-तिष्टिः।</p>
+<p>ষষ্ঠেইষ্টমে চন্দ্রঃ সন্তো মরণায় পাপ-সংদৃষ্টঃ।</p>
+<p>অষ্টাভি: শুভদৃফো ববৈর্মিশ্রৈস্তদর্জেন ॥১৮</p>
+<p>ষষ্ঠাষ্ট-রিপ ফগশ্চন্দ্র: ক্রু রৈশ্চ সহ-বীক্ষিতঃ।</p>
+<p>জাভন্থ মৃত্যুদঃ সম্ভস্বটবর্ষৈঃ শুভেক্ষিতঃ ॥১৯</p>
+<p>ইতি পরাশর-সং। তবে জাতকের জন্মের পর মৃত্যু হয়। উক্ত চক্র শুভদৃষ্ট হইলে ৮ বর্ষে এবং শুভান্তত গ্রহদৃষ্টে ৪ বর্ষে মৃত্যু হয়।। ১৮।। পরাশর-সংহিতায় উক্ত হইয়াছে যে, লগের ষষ্ঠ, অষ্টম ও দাদশ স্থানস্থিত চন্দ্র, যদি পাপগ্রহ কর্তৃক বুক্ত ও দুষ্ট হারেন, তবে জাতকের সন্ত: মৃত্যু হয় ॥১৯</p>
+<p>চন্দ-রিষ্টিভঙ্গমাহ।</p>
+<p>পক্ষে সিতে ভবতি জন্ম যদি ক্ষপায়াং</p>
+<p>কৃষ্ণে তথা২হনি শুভাশুভদ্য মৃ্টি:</p>
+<p>তং চন্দ্রমা রিপুবিনাশ-গতোহপি</p>
+<p>যত্নাদাপৎস্থ রক্ষতি পিতেব শিশুং ন হন্তি ॥২০</p>
+<p>উক্ত চন্দ্র রিষ্ঠি-ভঙ্গযোগ যথা , – যদি শুরুপক্ষের রাত্রিতে এবং কৃষ্ণপক্ষের দিবাভাগে জন্ম হয়, তবে ষষ্ঠাষ্টমন্থ চন্দ্র, শুভ বা অণ্ডভ গ্রহ-দৃষ্টি হইলেও ব্বাতশিশুর মৃত্যু হয় না॥ २०</p>
+<p>পাপযুক্ত-চন্দ্রিষ্টিঃ।</p>
+<p>স্ত-মদন-নবান্ত্য লগরকে য</p>
+<p>শুভযুতো মরণায় শীতরশিঃ।</p>
+<p>ভৃগুস্থত-শশিপুত্র-দেবপূজ্যৈর্যদি</p>
+<p>বলিভিন যুতোহবলোকিতো বা ॥২১</p>
+<p>ইতি বুহজ্জাতকে ৷</p>
+<p>বায়াফ্ট-সংখ্যাদয়গে শশাক্ষে</p>
+<p>পাপেন যুক্তে শুভদৃষ্ঠি-হীনে।</p>
+<p>কেন্দ্রেয় সোম্যগ্রহ-বর্জ্জিতেযু</p>
+<p>প্রানৈবি যোগং বন্ধতি প্রজাতঃ ॥২২</p>
+<p>পাপযুক্ত চন্দ্রিষ্টি ;-- यদি পাপযুক্ত চন্দ্র, জন্মলগ্ধ অথবা জন্মলগ্ধ হুইতে পঞ্চম, সপ্তম, নবম, দ্বাদণ ও অষ্টম, ইহার অত্যতম স্থানস্থিত হুইয়া, या म ধলবান শুক্র, বুধ বা রহস্পতি কর্তৃক দৃষ্ট না হয়েন, তবে জাতশিশুর স্বব্যু ধ্য ॥২১। জাতক পারিজাতে উক্ত হইয়াছে যে, যদি পাপষ্ক্ত ও ওওদৃষ্টি- বর্তিত চল্ল, লগা, সপ্তম, অষ্টম ও দাদশ ইহার অক্সতম স্থানস্থিত হয়েন, আস্থ ষদ্ধি কেন্দ্রে কোন শুভগ্রহ না থাকেন, তবে জাত শিশুর মৃত্যু হয়॥ ২২</p>
+<p>পাপমধ্যস্থ চন্দ্রবিষ্টিঃ।</p>
+<p>দ্যন-চতুরস্র-সংস্থে পাপদ্বয়-মধ্যগে শশিনি জাতঃ।</p>
+<p>বিলয়: প্রয়াতি নিয়ত: দেবৈরপি রক্ষিতো বাল: ॥২৩</p>
+<p>অন্যচন।</p>
+<p>পাপদ্বয়-মধ্যগতে হোরা-সপ্তাফ্ট-সংস্থিতো চন্দ্রে।</p>
+<p>সৌম্যে সবলৈরনিরীক্ষিতে তদা জাতো ধ্রুবং ভ্রিয়তে ॥২৪</p>
+<p>পাপমধ্যস্থ-চন্দ্রিষ্ঠি :---পাপদ্বর মধ্যগত চন্দ্র, যদি লগের চতুর্থ, সপ্তম, বা অষ্টমস্থ হইয়া, বলবান্ শুভগ্রহ কর্তৃক দৃষ্ট না হয়েন, তবে জাতবালকের মৃত্যু হয় ৷৷ ২৩/২৪</p>
+<p>লগে ক্ষীণচন্দ্রিষ্টিঃ।</p>
+<p>कौरा गगिनि विनाश भारेशः कत्सय मुछा- मरेण्डवा ।</p>
+<p>ভবতি বিপত্তিরবশ্যং যবনাধিপতেম তক্ষৈতৎ ॥২৫</p>
+<p>অন্যচ্চ।</p>
+<p>ক্ষীণ-শরীর শ্চন্দ্রা লগস্থ ক্র রবীক্ষিতঃ কুরুতে।</p>
+<p>স্বর্গ-গমনং হি পুংসাং কুলীর গোইজান্ পরিত্যজ্য ॥২৬</p>
+<p>लाश क्लीनठन्त- त्रिष्ठि ;-- यनि कोनठन लाश थारकन, आंत्र लाश्वत्र ষ্টনে বা কেন্দ্রন্থানে পাপগ্রহগণ থাকেন, তবে জাতকের মৃত্যু হয়। ২৫। যদি পাপদৃষ্ট ক্ষীণচন্দ্র, মেষ, রয় ও কর্কটলগ ভিন্ন, অস্ত লগে থাকেন, তবে জাত- শিশুর মৃত্যু হয় ৷৷২৬</p>
+<p>ত্রিংশাংশ-বিশেষস্থ-চন্দ্রিষ্ঠিঃ।</p>
+<p>মাতলৈন বভিশ্চ রামনযুনৈনে ত্রামিভিঃ সাযুকৈ:।</p>
+<p>একেনাম্বুধিভিন্তিলোচনমিতৈধুঁত্যা চ বিংশন্মিতৈঃ ॥২৭</p>
+<p>ভূনোত্রদ শভিল বৈর্যদি ভবেন্মেষাদি-সংস্থো বিধু:।</p>
+<p>বর্ষৈর্ভাগসমৈঃ করোতি নিধনং কালোয়মত্রোদিতঃ ॥২৮</p>
+<p>ত্রিশাংশরাশির অংশ-বিশেষস্থ চন্দ্ররিষ্ঠি ;—মেষের, অষ্টম, রষের নবম, মিথুনের ত্রয়োবিংশতি (মতাস্তরে চতুর্বিংশতি) কর্কটের দ্বাবিংশতি, দিংহের পঞ্চম, কন্তার প্রথম, তুলার চতুর্থ, বুল্চিকের ত্রযোবিংশতি, ধহুর অষ্টাদশ, মকরের বিংশতি, কুজের একবিংশতি ও মীনের দশম, এই সকল আংশে চন্দ্র থাকিলে, এ সকল অংশ-সংখ্যার বর্ষে শিশুর মৃত্যু হয়। ২৭।২৮</p>
+<p>স্ব-স্থত-গৃহেচন্দ্রেষ্টিঃ।</p>
+<p>্চন্দ্রঃ কুজ-রবিযুক্তঃ স্ব-স্থতস্থানে ন বাপি শুভদুষ্ট:।</p>
+<p>মরণং শিশোঃ প্রযক্ষতি বর্ষে নবমে ন সন্দেহঃ ॥২৯</p>
+<p>দ্বিতীয় ও পঞ্চমস্থ চন্দ্রিষ্ঠি ;-- মঙ্গল ও রবিযুক্ত চন্দ্র, শুভদৃষ্ট না হইয়া যদি লগ্নের দিতীয় বা পঞ্চমন্থানে থাকেন, তবে নবমবর্ষে শিশুর মৃত্যু হয় ॥২৯</p>
+<p>অথতিবিধ-মঙ্গল-রিছি:।</p>
+<p>ভৌমো বিলগ্নে শুভদৈরদৃষ্টঃ ষষ্ঠাষ্টমে বার্কস্থতেন যুক্ত:।</p>
+<p>সছঃ শিশুং হন্তি বদেমুনীন্দ্রঃ স্মরে যমারো ন শুভেক্ষিতো চা০০</p>
+<p>পাপেক্ষিতো যুতো ভৌমো লগ্নগো ন শুভেক্ষিতঃ।</p>
+<p>মৃত্যুদস্ত্বষ্টমস্থোহপি সৌরিণার্কেণ বা যুতঃ ॥৩১ &lt;math display="block"&gt;a &lt; b</p>
+<p>ইতি পরাশর:।</p>
+<p>ত্রিবিধ-মঙ্গল-রিষ্ঠি ;—শুভগ্রহ কর্ত্তক অদৃষ্ট ও পাপদৃষ্ট মঙ্গল, যদি লগে থাকেন, অথবা শনিষুক্ত মঙ্গল, যদি বা অষ্টমে থাকেন, কিন্থা শনিষুক্ত মঙ্গল, শুভদৃষ্ট না হইয়া, যদি সপ্তমে থাকেন, তবে শিশুর মৃত্যু হয়। পরাশর-সংহিতার উক্ত হইয়াছে যে, রবিযুক্ত মঙ্গল অপ্তমে থাকিলে, শিশুর 101 EN 11 00105</p>
+<p>तूध-ब्रिष्टिः ।</p>
+<p>ককট-ধামনি সৌমা: ষষ্ঠাইটমরাশিগো বিলয়ক্ষাঁৎ।</p>
+<p>চন্দ্রণ দৃষ্টিমূর্ত্তিব ন-চতুক্ষেণ শিশুং মারয়তি ॥৩২</p>
+<p>বুধরিষ্ঠি ;--কর্কটরাশিস্থ বুধ, লগ্নের ষষ্ঠ বা অষ্টম স্থানস্থিত হইয়া যদি চন্দ্র কর্ত্তক দৃষ্ট হয়েন, তবে চারি বর্ষে শিশুর মৃত্যু হয়॥</p>
+<p>রহস্পতি-রিষ্টিঃ।</p>
+<p>বৃহস্পতির্ভোমগৃহে২ন্টমস্বঃ সূর্য্যেন্দুভোমার্কজ দৃষ্টমূর্ত্তিঃ।</p>
+<p>অবৈশস্ত্রিভির্ভার্গবদৃষ্টিহীনো লোকান্তরং প্রাপয়তি প্রজাতম্ ॥ ৩</p>
+<p>ব্নহস্পতি-রিষ্ঠি :-- মেষ বা বৃশ্চিকরাশিতে অষ্টমস্থ বৃহস্পতি, যদি রবি, চন্দ্র মঙ্গল ও শনি দৃষ্ট হইয়া, শুক্র দৃষ্ট না হয়েন, তবে জাতশি শুর তিন বর্ষে মৃত্যু হয় ॥৩৩</p>
+<p>শুক্র-রিষ্টিঃ।</p>
+<p>রবি-শশি-ভবনে শুক্রো দাদশ-রিপু-রন্ধ্র গোহশুভৈঃ সর্বৈর্য়।</p>
+<p>দৃষ্টঃ করোতি মরণং ষড়্ভিব ধৈঃ কিমিহ বিচিত্রম্ ॥ ৩৪</p>
+<p>শুক্রেরিষ্ঠি ;-কর্কট বা সিংহ রাশিতে, ষষ্ঠ, অষ্টম বা দাদশস্থ শুক্র, যদি সমন্ত অন্তভগ্রহ কর্তৃক দৃষ্ট হয়েন, তবে ছন্ন বর্ষে শিশুর মৃত্যু হয় ॥৩৪</p>
+<p>শনি-রিছি: ।</p>
+<p>মারয়তি ষোডশাহাচ্ছনৈশ্চর: পাপবীক্ষিতো লগে।</p>
+<p>সংযুক্তো মাসেন বর্ষাচ্ছদ্বস্ত মারয়তি ॥৩৫</p>
+<p>বক্রী শনির্ভোমগৃহে প্রপন্নশ্চিদ্রে২থ বর্ষ্তে২থ চতুষ্টয়ে বা।</p>
+<p>কুজেন সংগ্রাপ্তবলেন দৃষ্টে। বর্ষদ্বয়ং জীবয়তি প্রজাতম্ ॥১৬</p>
+<p>ইতি পারিজাতে</p>
+<p>ভাস্কর হিমকরসহিতঃ শনৈশ্চরো মৃত্যুদঃ প্রসবকালে।</p>
+<p>বৰ্ষং জীবতি জাতস্থিত্যাহুৱ কাশৰ্যাছাঃ ৭৩॥</p>
+<p>ইতি সারাবল্যাং।</p>
+<p>শনি-রিষ্ঠি ;-- যদি পাপযুক্ত ও পাপদৃষ্ট লগ্নস্থ শনি, শুভগ্রহ কর্তৃক<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">5</a></sup></p>
+<p>জাতক পারিজাতে উক্ত ২ইয়াছে যে, মেষ বা বৃশ্চিক রাশিস্থ বক্রী শনি, যদি লগের ষষ্ঠ বা অন্টম অথবা কেন্দ্রস্থানস্থিত হইয়া বলবান •মঙ্গল কর্ত্তক দৃষ্ট হয়েন, তবে হুই বর্ষের পর শিশুর মৃত্যু হয়। ৩৬</p>
+<p>সারাবলীগ্রন্থে উক্ত হইয়াছে যে, জন্মকালে যদি শনিগ্রহ, রবি ও চন্দ্রযুক্ত হয়েন, তবে প্রসবের পর শিশুর মৃত্যু হয়। ব্রন্ধশর্মা প্রভৃতি পণ্ডিতগণ বলেন, উক্ত যোগে এক বর্ষের পর শিশুর মৃত্যু হয়॥ ৩৭</p>
+<p>মাসমধ্যে রাহু-রিষ্টিঃ।</p>
+<p>ক্ষীণং যদা শশাঙ্কং পশ্চেদ্ রাহুঃ সমাগতঃ ক্রুরৈঃ ।</p>
+<p>মাৰয়তি তদা দিবসৈনিব্যাজ্য কতিপয়েৰেৰ ॥ ৩৮</p>
+<p>মাসমধ্যে রাহুরিস্টি :--জন্মকালীন বহু পাপগ্রহযুক্ত রাহ, যদি ক্ষীণচন্দ্রকে দেখেন, তবে এক মাসের মধ্যে শিশুর মৃত্যু হয় ॥ ৩৮</p>
+<p>পঞ্চমবর্ষে রাহু-রিষ্টিঃ।</p>
+<p>দর্শনভাগে সৌম্যাঃ ক্রুরাশ্চাদৃশ্যগাঃ প্রসবকালে।</p>
+<p>রাহুল গ্রোপগতে। যমক্ষয়: নয়তি পঞ্চভিব হৈ: ।৩৯</p>
+<p>পঞ্চমবর্ষে রাহুরিষ্টিঃ;-জন্মসময়ে যদি শুভগ্রহগণ দৃশ্ত-ভচক্রান্ধে এবং অন্তত গ্রহগণ অদৃশ্র ভচক্রার্দ্ধে থাকেন এবং রাছ লগ্নস্থ হয়েন, তবে পঞ্চম- বর্ষে শিশুর মৃত্যু হয়॥ ৩৯</p>
+<p>সপ্রমবর্ষে রাহু-রিষ্টিঃ।</p>
+<p>ঘট-সিংহ-রুশ্চিকোদয় কুদস্থিতিজীবিতং হরতি রাহু:।</p>
+<p>भारेभनिवोक्तामानः मर्श्वमिटिजनिष्ठितः वर्तिः ॥ 50</p>
+<p>সপ্তমবর্ষে রাহুরিস্টি :- বহু পাপগ্রহদৃষ্ট রাহু, যদি কুন্তু, সিংহ বা বৃশ্চিক ইহার অন্ততন লগ্নস্থিত হয়েন, তবে, সপ্তমবর্ষে শিশুর মৃত্যু হয়। ৪০</p>
+<p>দশমবর্ষে রাহু-রিস্টিঃ।</p>
+<p>রাহুশ্চতুষ্টয়স্থো মরণায় নিরাক্ষিতো ভবতি।</p>
+<p>পাপৈৰ বৈৰ্ববদন্তি দশতিঃ ষোড়শতিঃ কেচিদাচাৰ্য্যাঃ ॥ ৪১</p>
+<p>দশমবর্ষে রাহু-রিষ্ঠি :-বহুপাপগ্রহ-দৃষ্টরাছ, যদি কেন্দ্রগত</p>
+<p>হয়েন, তবে দশবর্ষে অথবা যোড়শবর্ষে শিশুর মৃত্যু হয় ॥৪১</p>
+<p>দ্বাদশবর্যে রাহু-রিষ্টিঃ।</p>
+<p>রাতঃ সপ্তমভবনে শশি সৃষ্যনিরীক্ষিতো ন শুভদৃষ্ট:।</p>
+<p>দশভিদ্ব ভিয়াং সহিতোহ দৈনু নিং বিনাশয়তি ॥৪২</p>
+<p>দ্বাদশবর্ষে রাহু-রিষ্ঠি ;-লগের সপ্রমন্থ রাহু, চন্দ্র ও হেখ্য কর্তৃক দৃষ্ট হইয়া, যদি শুভগ্রহকর্তৃক দৃষ্ট না হয়েন, তবে দ্বাদশবর্ষে শিশুর মৃত্যু 53 1 82</p>
+<p>অথ কেতৃ-রিষ্টিঃ।</p>
+<p>কেতুর্যম্মিন্ন ক্ষেইভাদিতস্তম্মিন প্রসয়তে যস্ত।</p>
+<p>রোদ্রে সর্প-মুহুর্ত্তে বা প্রাণেঃ সন্তাজ্যতে চাশুঃ ॥৪৩</p>
+<p>কেতৃ-রিষ্ঠি :--কেতু যে নক্ষত্রে উদিত হয়েন, সেই নক্ষত্রের রৌদ্র মুহূর্ত্তে বা সর্পমূহূর্ত্তে জাতশিশুর মৃত্যু হয় ॥ ৪০-</p>
+<p>অথ বহুবিধ-যোগজ শিশুরিষ্ঠি-কথনম।</p>
+<p>তত্রাদে সদ্য-রিষ্টিঃ।</p>
+<p>পাপান্তিকোণকেন্দ্রে সৌম্যাঃ ষষ্ঠাষ্টমব্যয়গতাশ্চ।</p>
+<p>সূর্ব্যোদয়ে প্রসূত সন্তঃ প্রাণাংস্ত্যজতি জন্তুঃ ॥৪৪</p>
+<p>ইতি রত্নমালায়াম।</p>
+<p>দ্যনগতেঁহকে লগ্নে যমে কুজে বা বিপর্যায়ে বাপি।</p>
+<p>অম্বতথবেদো শুলৈরদৃষ্টে২চিরান্যৃত্য়া।</p>
+<p>হোরা নিধনাস্তগতৈঃ পাপে: क्लीप याय जिल का का</p>
+<p>জাতস্ত ভবতি মরণং সছাঃ কেন্দ্রেয়ু চেন শুভাঃ 18৬</p>
+<p>लशास्त्रान्वम देनथनमःयुक्तांण्ठज स्मोति मुर्यगताः ।</p>
+<p>জাতন্ত বধকৃত: স্তাঃ সতো গুরুণা ন চেদ্রুষ্টা:॥৪৭</p>
+<p>লগে চন্দ্রেহর্কে চ পাপা বলিনন্ত্রিকোণ নিধনেষু।</p>
+<p>সৌম্যৈরযুত-দুষ্টাঃ সভো মরণায় কীর্ত্তিতো যবনৈঃ ॥৪৮</p>
+<p>অতঃপর যোগজ শিশুরিষ্টি কথিত হইতেছে। আদৌ সভোরিষ্টি যথা;--- ষদি দিবাভাগে জন্ম হয়, আর পাপগ্রহগণ কেন্দ্রে বা ত্রিকোণে এবং শুভগ্রহগণ ষষ্ঠ, অষ্টম বা দাদশে থাকেন, তবে জাতশিশুর সগু মৃত্যু হয় ॥ ৪৪ ॥ যদি লগ্নের সপ্তমে রবি ও লগে শনি বা মঙ্গল থাকেন, অথবা যদি লগে রবি ও লগের সপ্তমে শনি বা মঙ্গল থাকেন, কিংবা যদি চন্দ্র, শনি বা মঙ্গলযুক্ত হইয়া শুভদৃষ্ট না হয়েন, তবে জাতশিশুর মৃত্যু হয় ॥ ৪৫ ॥ লগ্ন, অষ্টম ও সপ্তমন্থানে যদি পাপগ্রহ থাকেন, আর ক্ষীণচন্দ্র ব্যয়গত হয়েন এবং কেন্দ্রে শুভগ্রহ না থাকেন, তবে জাতশিশুর সন্থো মৃত্যু হয় ॥ ৪৬॥ চন্দ্র, শনি, রবি ও মঙ্গল এই চারিটী গ্রহ, যদি লগ্ন, নবম, দাদশ ও অষ্টম ইহার অন্যতম স্থানস্থিত হইয়া বুহস্পতি দৃষ্ট না হয়েন, তবে জাতশিশুর মৃত্যু হয় ॥ ৪৭ ॥ যদি লগে চন্দ্র ও রবি থাকেন, আ'র বলবান পাপগ্রহগণ শুভগ্রহকর্ত্তক অযুক্ত ও অদৃষ্ট হইয়া, গ্রিকোণ ও অষ্টমস্থানে থাকেন, তবে জাতশিশুর,সত্যোমৃত্যু হয়॥ ৪৮</p>
+<p>লগে ভাস্করপুত্র স্চ নিধনে চন্দ্রমা স্থিতঃ।</p>
+<p>তৃতীয়স্থো সদা জীবঃ শিশুর্যাতি যমালয়মু ॥৪ &gt;</p>
+<p>লগসংস্থে শনি কুজাবষ্টমস্থে যদা শশা।</p>
+<p>ষষ্ঠাষ্টমে ভবেজ্জীবো জীবনং তস্য চুল্ল ভম ॥৫,</p>
+<p>অফ্টমস্থো যদা পাপাঃ সৌম্যাশ্চ দ্বাদশে স্থিতাঃ।</p>
+<p>তদা মৃত্যুং ব্রজেদেব দেবরাজ সমো যদি ॥৫১</p>
+<p>দাদশস্থে রবিকুজো তন্থুন্থো শশি-স্থ্যজো।</p>
+<p>সৌম্যেন দৃষ্ণতে লগং শিশুর্যাতি যমালয়ং ॥৫১</p>
+<p>চন্দ্রঃ শনিকুজৌ লগ্নে নবমে ভাস্করো যদা।</p>
+<p>জীবলগমনালোকী তস্য জাতস্য কিং ফলম্ ॥৫০</p>
+<p>দ্বাদশস্থো যদা জীবো লগ্নে চ চন্দ্রমা ভবেৎ।</p>
+<p>অষ্টমে মঙ্গল-শনী স গচ্ছতি যমালয়ম ॥ ৫৪</p>
+<p>সম-সপ্তগতঃ পঙ্গদ্ব দিশে চন্দ্রমা ভবেৎ।</p>
+<p>মঙ্গলোহমঙ্গলে যন্ত তন্ত্ৰ মৃত্যুভয়ং ভবেৎ ॥ ৫৫</p>
+<p>সম-সপ্তগতো ভৌমো লগে ভাক্ষর-শীতগু।</p>
+<p>গুরুভু গুর্যদা যন্তে তদা মৃত্যুং সমাদিশেৎ 1 ৫৬</p>
+<p>ইতি পরাশর-সংহিতায়াম্।</p>
+<p>পরাশর-সংহিতায় উক্ত হইয়াছে যে, লগ্নে শনি, অষ্টমে চন্দ্র এবং তৃতীয়ে ( অথবা হাদশে ) বহস্পতি থাকেন, তবে জাতশিশুর মৃত্যু হয়। ৪৯</p>
+<p>যদি শনি ও মঙ্গল লগ্নে থাকেন, আর অষ্ঠমে চন্দ্র এবং যষ্ঠে বা অষ্টমে বৃহস্পতি থাকেন, তবে জাতশিশুর মৃত্যু হয় ॥ ৫০</p>
+<p>যদি অষ্টম স্থানে অথবা লগ্নে, বহু পাপগ্ৰহ ও দ্বাদশে বহু শুভগ্ৰহ থাকেন, তবে জাতশিশুর মৃত্যু হয়। ৫১</p>
+<p>यनि लाधत मानन होत्न उति अ मझल, आंत्र लाध उन्छ अ मनि थोरकन धवर লগে শুভগ্রহের দৃষ্টি না থাকে, তবে জাতশিশুর মৃত্যু হয়। ৫২</p>
+<p>যদি চন্দ্র, শনি ও মঙ্গল লগ্নে, আর নবমে রবি থাকেন, এবং লগ্নে রুহস্পতির দৃষ্টি না থাকে, তবে জাতশিশুর মৃত্যু হয়। ৫৩</p>
+<p>যদি ধাদশে বৃহস্পতি, লগ্নে চন্দ্র এবং অষ্টমে শনি ও মঙ্গল থাকেন, তবে জাতশিশুর মৃত্যু হয় ॥৫৪</p>
+<p>যদি সমরাশিগত শনি লগ্নের সপ্তমে, দ্বাদশে চক্র এবং অষ্টমে মঙ্গল থাকেন, তবে জাতশিশুর মৃত্যু হয় ৷৷৫৫</p>
+<p>যদি সমরাশিগত মঙ্গল লগ্নের সপ্তমে, রবি ও চন্দ্র লগ্নে এবং বৃহস্পতি ও শুক্র ষষ্ঠে থাকেন, তবে জাতশিশুর মৃত্যু হয় ৷৷৫৬</p>
+<p>খনার মতে রবি-রিষ্টি।</p>
+<p>খনা কহে তিন শত বার সপ্তম রবি নাহিক নিস্তার।</p>
+<p>তুলা কর্কট মকর মেযে বালক মরে তিন দিবসে। ৫৭</p>
+<p>2-20</p>
+<p>মেষ, তুলা, কর্কট ও মকর ইহার অন্ততম লগ্নে যদি জন্ম হয় এবং লগের সপ্তম স্থানে রবি থাকেন. তবে তৃতীয় দিবসে শিশুর মৃত্যু হয় ॥৫৭ অথ পিতৃ-মাতৃরিষ্টি-রিষ্টিভঙ্গ-নির্ণয়-জ্ঞানম্।</p>
+<p>পিতৃ-রিষ্টিঃ।</p>
+<p>ভান্নঃ পিতা চ জন্তনাং চান্দ্রো মাতা তথৈব চ</p>
+<p>পাপদৃষ্ট-যুতো ভারুঃ পাপমধ্যগতোহপি বা।</p>
+<p>পিতৃ-রিষ্ঠিং বিজানীয়াচ্ছিশোজ তিস্য নিশ্চিতম ॥ ১</p>
+<p>পিতৃ-মাতৃরিষ্ঠি ;---পিতৃকারক রবি ও মাতৃকারক চন্দ্র, যদি পাপযুক্ত ও পাপদৃষ্ঠ, অথবা পাপমধ্যগত হয়েন, তবে শিশুর পিতার ও মাতার মৃত্যু হয় ॥১</p>
+<p>ভৌমহথ নিধনে চন্দ্রঃ পাপযুক্তো ভবেদ যদি।</p>
+<p>পিতৃঘাতী পরোক্ষে চ মাতা চ ড্রিয়তে ধ্রুবম ॥২</p>
+<p>রন্ধে ২ কে সপ্তমে ভোমে নিধনস্থে চ সূর্য্যজে।</p>
+<p>পিতৃমু ত্যুব দেন্তস্থ শুভৈন যদি দৃশ্যতে ॥ ৩</p>
+<p>সূর্য্যাচ্চ সপ্তনে রাশো শনি ভোমো যদা স্থিতো।</p>
+<p>তদা পিতৃ-বধো জ্ঞেয়স্তয়োম ধ্যেহথবা রবি ॥ ৪</p>
+<p>ইতি জোগতিনি বন্ধে।</p>
+<p>खाां जिनिव रिक डेक रहे शांह य, अप्रेम्ड मकन ७ हज योने भाभयुक रहान. তবে শিশুর অসন্নিধানে পিতার অথবা মাতার মৃত্যু হয়। যদি অপ্তমে রবি ও শনি এবং সপ্তমে মঙ্গল থাকেন ও শুভগ্রহ কতু কি দৃষ্ট না হয়েন, তবে তাহার পিতার মৃত্যু হয়। রবির সপ্তমে যদি শনি ও মঙ্গল থাকেন, অথবা রবি যদি শনি ও মঙ্গলের মধ্যবর্ত্তী হয়েন, তবে পিতার মৃত্যু হয় ॥২–- ৪</p>
+<p>উদয়াদ্দশমে মন্দো নাশয়েদচিরাৎ স্থতম।</p>
+<p>পিতরং ভাস্করো হন্যাৎ মাতরং হিমদিধীতিঃ ॥৫</p>
+<p>লগের দশমন্থানে পাপদৃষ্ট অথবা পাপযুক্ত শনি থাকিলে জাতশিশুর, তজপ রবি থাকিলে পিতার এবং ক্ষীণচন্দ্র থাকিলে মাতার মৃত্যু হয় ॥৫</p>
+<p>लाश (मोतिम एक (छोमः यक्षेष्ठात ह हल्लमाः।</p>
+<p>ইতি চেজ্জন্মকালে স্যাৎ পিতা তস্য ন জীবতি ॥ ৬</p>
+<p>ইতি পরাশর-সংহিতাম।</p>
+<p>যদি লগ্নে শনি, সপ্তমে মঙ্গল এবং ষষ্ঠে চক্র থাকেন, তাংপিতার মৃত্যু হয় ॥৬</p>
+<p>লগ্নে জীবো ধনে মন্দ-রবি-ভোম-বুধাস্তথা।</p>
+<p>বিবাহ-সময়ে তস্য বালস্য ত্রিয়তে পিতা ॥ ৭</p>
+<p>বিবাহ সময়ে পিতার মৃত্যু ;— এদি লগে রহস্পতি এবং ধনস্থানে শনি, রবি, মঙ্গল ও বুধ থাকেন, তবে শিশুর বিবাহ সময়ে তাহার পিতার মৃত্যু হয় ॥१</p>
+<p>ভৌমাংশক-স্থিতে ভানো স্বপুত্রেণ নিরীক্ষিতে।</p>
+<p>প্রাক্ জন্মনো নির্ত্তিঃ স্যান্য ত্যুর্ব্বাপি শিশোঃ পিতৃঃ॥ ৮</p>
+<p>শিশুর জন্মের পূর্ব্বে পিতার মৃত্যু ;—বে কোন রাশিতে মঙ্গ- লের নবাংশে অবস্থিত হইয়া যদি রবি, শনি কর্তৃক পূর্ণদৃষ্ট হয়েন; তবে গর্ভে ষ্ববস্থিতিকালে, অর্থাৎ শিশুর জন্ম হইবার পর্ব্বে তাহার পিতার মৃত্যু হয় ॥৮</p>
+<p>রাহু জীবৌ রিপুক্ষেত্রে লগ্নেবাথ চতুর্থকে।</p>
+<p>ত্রঁয়োবিংশতি মে বর্ষে পুত্রস্তাতং ন পশ্যতি ॥ ৯</p>
+<p>রাহু ও বৃহস্পতি লগ্নস্থ বা লগ্নের চতুর্থস্থ হইয়া যদি শত্রুক্ষেত্রগত হয়েন, তবে ত্রেরবিংশতি বর্ষে শিশুর মৃত্যু হয় ॥৯</p>
+<p>স্থাঃ পাপেন সংযুক্তঃ সূর্য্যো বা পাপ মধ্যগঃ</p>
+<p>সূর্য্যাৎ সপ্তমগঃ পাপস্তদা পিতৃবধো ভবেৎ ॥ ১০</p>
+<p>সপ্তমে ভবনে সূর্য্যঃ কর্দ্মস্থো ভূমিনন্দনঃ।</p>
+<p>রাতবায়ে চ যদৈরে পিতা কষ্টেন জীবতি । ১১</p>
+<p>দশমস্থো যদা ভৌমঃ শত্রুক্ষেত্র-সমান্ত্রিতঃ।</p>
+<p>মিয়তে তস্য জাতস্য পিতা শীঘ্রং ন সংশয়ঃ ॥ ১২</p>
+<p>পাতালে চান্ধরে পাপো দ্বাদশে চ যদা স্থিতঃ।</p>
+<p>পিতরং মাতরং হত্বা দেশাদ্দেশান্তরং ব্রজেৎ ॥ ১৩</p>
+<p>ইতি পঞ্চস্বরায়াম।</p>
+<p>নিধনারি-গতশ্চন্দ্রঃ সৌরি-ভৌমঃযুতো যদি।</p>
+<p>শুক্র-গুর্বেবান চালোকী স পিডা মিয়তে শিশু॥ ১৪</p>
+<p>পঞ্চম্বরা গ্রন্থে উক্ত হই রাছে যে, শনি ও মঙ্গলযুক্ত চন্দ্র, যদি লগের ষষ্ঠে ৰা আষ্টমে থাকেন এবং বুহস্পতি বা শুক্র কর্তৃক দৃষ্ট না হয়েন, তবে পিতার সহিত জাতশিশুর মৃত্যু হয় ॥১৪</p>
+<p>অষ্টমস্থো যদা চন্দ্রো গুরু--রাহু দ্বিতীয়গোঁ।</p>
+<p>সোরি-ভৌমো স্থিতো মিত্রে পিতহা সপ্তবাসরাৎ ॥ ১৫</p>
+<p>যদি লগ্নের অষ্টমে চন্দ্র, রাহু ও রুহস্পতি দ্বিতীয়ে এবং শনি ও মঙ্গল চতুর্থে থাকেন, তবে সাত দিনের মধ্যে পিতার মৃত্যু হয় ॥১৫</p>
+<p>তমোহা যদি পাপেন ত্রয়েনৈবহিবীক্ষিত:।</p>
+<p>শুভৈরযুতদৃষ্টশ্চ পিতৃরপ্যন্তমা দিশেৎ ॥১৬</p>
+<p>যদি রবি, তিনটী পাপগ্রহ কর্ত্তক পূর্ণদৃষ্ট হইয়া, শুভত্রহ কর্তৃক দৃষ্ট ও ষুক্ত না হয়েন, তবে পিতার মৃত্যু হয় ॥२७</p>
+<p>লগাচ্চতুর্থে রবিজো২থ ভৌম:।</p>
+<p>কর্ম্মন্থিতো মাতৃবিয়োগ-চু:খম্।</p>
+<p>দদাতি শীষ্রং খলু সপ্তমেব</p>
+<p>তাতস্য মৃত্যুর্যদিলগ্নসংস্থ: ॥ ১৭</p>
+<p>যদি লগ্নের চতুর্থ শনি এবং দশমে মঙ্গল থাকেন, তবে মাতার মৃত্যু হয়, আৰু লগ্নের সপ্তমে শনি এবং লগ্নে মঙ্গল থাকেন, তবে পিতার মৃত্যু হয় ॥১৭</p>
+<p>লগাফমগতে ভোমে দাদশে পাপ-দিত্রয়ে।</p>
+<p>পিতৃঘাতী ভবেন্নিত্যং শুভৈর্যদি ন দশ্যতে ॥ ১৮</p>
+<p>অষ্টমন্থো যদা ভাতুল গ্লে চ রাহুসংযুতঃ।</p>
+<p>পিজা চ নিয়তে তস্য স্বয়ং বা নিয়তে শিশুঃ ॥ ১৯</p>
+<p>ক্রজন সহিতো ভান্য: শনিনা যদি বীক্ষিতঃ</p>
+<p>শনিনা সংযুতো ভানুঃ কুজেন যদি বীক্ষিতঃ ॥ ২০</p>
+<p>সপ্তাংশৈশ্চ রবৌ মীনে পঞ্চভি: সিংহগে রবৌ।</p>
+<p>দ্বাভ্যাঞ্চৈব কুজে মেষে পিতৃহা সপ্তবাসরাৎ ॥২১</p>
+<p>পঞ্চতির্ভার্গবে দ্বন্দ্বে বহ্নিনা ত্রিয়তে শিশ্বঃ।</p>
+<p>অষ্টাবিংশৈমু গৈ ভৌমে পিতৃহা সপ্তবাসরাৎ ॥ ২</p>
+<p>কশ্বস্থানে স্থিতঃ সৌরী রিপুস্থানে চ চন্দ্রমাঃ।</p>
+<p>কুজে চ সপ্তম স্থানে ত্রিয়তে পিতৃ-সংজ্ঞিতঃ ॥২৩</p>
+<p>অথ মাতৃরিষ্টিঃ।</p>
+<p>দিবা শুক্রো যথা মাতা নিশি মাতা চ চন্দ্রমাঃ ॥ ১</p>
+<p>দিবসে জন্ম হইলে শুক্র এবং রাত্রিতে জন্ম হইলে চন্দ্র, বালকের মাতা হয়, অর্থাৎ এই গ্রন্থ আবহান অন্ধ্যারে মাতার শুভাশুভ বিচার করিতে হয় ॥১</p>
+<p>প্রসবে চ দিবাভাগে শুক্রে বা পাপসংযুতে।</p>
+<p>অথবা পাপদুষ্টে চ মাতা চ ত্রিয়তে ধ্রুবং ॥ ২</p>
+<p>যদি দিবসে জন্ম হয়, আর শুক্রগ্রহ পাপগ্রহের সহিত থাকেন অথবা তৎকর্ত্তক দৃষ্ট হয়েন, তবে জাতকের মাতার মৃত্যু হয় ।।২</p>
+<p>পাগগৃহস্থিতে শুক্রে পাপে বা পাপগেহগে।</p>
+<p>শুভগ্রহা ন পশ্যন্তি মাতা চ মিয়তে ধ্রুবং॥ ৩</p>
+<p>যদি শুক্র পাপগ্রহের আলয়ে অবস্থান করেন, আর পাপগ্রহ পাপগ্রহের আলয়ে অবস্থান করে, এবং শুভগ্রহ কর্তুক দৃষ্ট না হয়, তবে জাতকের মাতার নিশ্চয় বিনাশ হইয়া থাকে।।৩</p>
+<p>প্রসবে রাত্রিসময়ে চন্দ্রঃ পাপগৃহেস্থিতঃ।</p>
+<p>মাতা চ ডিয়তে তত্র যদি পাপেঃ সমন্বিত: ॥ ৪</p>
+<p>যদি রাত্রিকালে জন্ম হয়, এবং পাপগ্রহের গৃহে চন্দ্র থাকিয়া অনেকগুলি পাপগ্রহের সহিত মিলিত হয়, তাহা হইলে তাহার মাতার মৃত্যু হইয়া থাকে ॥৭</p>
+<p>চন্দ্রমা যদি পাপেন ত্রিতয়েন প্রদৃশ্যতে।</p>
+<p>মাতৃনাশো ভবেত্তস্য ষষ্ঠঃ পাপো ভবেদ্যদি। ৫</p>
+<p>যদি চক্ত, তিনটী পাপগ্ৰহ কর্ত্তক পূর্ণদৃষ্ট হয়েন, এবং চক্তের ষষ্ঠ স্থানে পাপগ্রহ থাকে, তবে শিশুর মাতৃহানি হয়।। ৫</p>
+<p>উচ্চন্ডো বাথ নীচন্ডো সপ্তমন্তো যদা রবিঃ।</p>
+<p>পানহীনো ভবেদ্বালোহজা ক্ষীরেণ জীবতি ॥ ৬</p>
+<p>যদি রবি, লগের সপ্তমস্থ হন, তবে জাতশিশু মাতার স্তন্থ হগধ পান করিতে পায় না. ছাগাদির হয়ে তাহার জীবন রক্ষা হয় ॥ ৬</p>
+<p>পাপাৎ সপ্তম রন্ধ হে চন্দ্রে পাপ সমন্বিতে।</p>
+<p>বলিভি পাপকৈদ ষ্টে জাতো ভবতি মাতৃহা।। ৭</p>
+<p>যদি পাপগ্ৰহযুক্ত চন্দ্ৰ, পাপগ্ৰহের সপ্তম বা অষ্টম স্থানে থাকেন, এবং বলবান পাপগ্ৰহ কৰ্ত্তুক দৃষ্ট হয়েন, তবে মাতৃহানি হয় ॥৭</p>
+<p>চন্দ্রাচ্চতুর্থগঃ পাপো রিপুক্ষেত্রে যদা ভবেৎ।</p>
+<p>তদ। মাতৃবধং কুৰ্য্যাৎ কেন্দ্ৰে যদি শুভা ন চেৎ ॥ ৮</p>
+<p>ষদি কেন্দ্রে শুভগ্রহগণ না থাকেন, এবং চন্দ্রের চতুর্থস্থ পাপগ্রহ শত্রুক্ষেত্রগত হয়েন, তবে মাতৃহানি হয় ॥৮</p>
+<p>দ্বাদশে রিপ্রভাবে চ যদা পাপগ্রহো ভবেৎ।</p>
+<p>তদা মাতৃর্তরং বিন্তাচ্চতুর্থে দশমে পিতৃঃ ॥'৯</p>
+<p>পাপগ্রহগণ ষষ্ঠ ও দ্বাদশে থাকিলে, মাতার এবং চতুর্থ ও দশমে থাকিলে, পিতার আশঙ্কা ৷৷ ৯</p>
+<p>লগ্নস্থে চ গুরো সোরে ধনে রাহো তৃতীয়গে।</p>
+<p>ইতি চেজ্জনাকালে স্যান্মাতা তস্য ন জীবতি ॥ ১০</p>
+<p>যদি লগ্নে ব্রহম্পতি, ধনস্থানে শনি এবং তৃতীয়ে রাছ থাকেন, তবে মাতার মৃত্যু হয় ৷৷ ১০</p>
+<p>कौन-हत्नु ि जित्नागरेवः भारेभः त्रोमा-विवर्ष्डिटिः।</p>
+<p>মাতা পরিতাজেদ্বালং যন্যাসাচ্চ ন সংশয়ঃ॥ ১১</p>
+<p>যদি ক্ষীণচন্দ্রে পঞ্চম ও নবন স্থানে শুভগ্রহ না থাকেন এবং কেবল পাপ- গ্রহগণ অবস্থিতি করেন, তবে ছয় মাসের মধ্যে মাতার মৃত্যু হয় ॥ ১&gt;</p>
+<p>লগাচ্চ হুর্থগঃ পাপো যদি স্যাদ্বলবতুরঃ।</p>
+<p>তদা মাতৃবধং কুৰ্য্যাত্তৎ কেন্দ্রে চাপরো যদি॥ ১২</p>
+<p>যদি লগ্নের ( এবং কোন মতে চন্দ্রে ) চতুর্থস্থানে বলবান পাপগ্রহ থাকেন, এবং সেই পাপগ্রহের কেন্দ্রে যদি বলবান পাপগ্রহ থাকেন, তবে মাতার মৃত্যু হয়। ১২</p>
+<p>চন্দ্রাষ্টমগতে ভৌমে শত্রুস্থে ক্রুর-বীক্ষিতে।</p>
+<p>মাতৃস্তস্য ভবেদ্ধানিঃ পিতা চাসীদ্বিদেশগং ॥ ১৩</p>
+<p>যদি চল্লের অষ্ঠমস্থ মঙ্গল, শত্রুক্ষেত্রগত হইয়া পাপদৃষ্ট হয়েন, তবে শিশুর জন্মকালীন, তাহার পিতা বিদেশস্থ হয়েন এবং মাতার মৃত্যু হয়।। ১৩</p>
+<p>শনি-মঙ্গলয়োম ধ্যে যদি তিষ্ঠতি চন্দ্রমাঃ।</p>
+<p>তদা মাতৃবধো জ্ঞেয়ো ভৌমার্কি-সংযুতোহথবা। ১৪ চক্র যদি শনি ও মঙ্গলের মধ্যবর্ত্তী হয়েন, অথবা শনি ও মঙ্গল যুক্ত হয়েন, তথে মাতৃহানি হয় ৷৷১৪</p>
+<p>কেন্দ্র-ত্রিকোণগঃ পাপো মাতৃহা সপ্তবাসরাৎ।</p>
+<p>সপাপাদ ভার্গবাৎ পাপো হিবুকে মাতৃনাশকুৎ ॥ ১৫</p>
+<p>यहि क्लि अ जित्काल भाभग्रहगे थांकन, उत्त मांठ हितरमत मां मांठू- হানি এবং পাপযুক্ত চন্দ্রের চতুর্থে পাপগ্রহ থাকিলে মাতৃহানি হয় 🛙 ১৫</p>
+<p>নিধনারি-গতশ্চন্দ্রা ভৌমশ্চ সপ্তমে স্থিতঃ।</p>
+<p>তস্য মাত্রিনাশঃ স্যাদ যদি পাপেঃ সমন্বিতঃ ॥ ১৬</p>
+<p>ষষ্ঠ বা অষ্টমন্থানে যদি পাপযুক্ত চন্দ্র থাকেন এবং সপ্তমে মঙ্গল অবস্থিতি করেন, তবে মাতার মৃত্যু হয়।। ১৬</p>
+<p>অথ রিষ্ঠিভঙ্গ-যোগকথনম।</p>
+<p>এক এব বলা জীবো লগ্নস্থো রিষ্ঠি-সঞ্চয়ম।</p>
+<p>হন্তিপাপচয়ং ভক্ত্যা প্রণামমিব শূলিনঃ ॥ ১৭</p>
+<p>ইতি পরাশর-সংহিতায়াম্।</p>
+<p>অতঃপর জাতশিশুর যে সমস্ত যোগজ রিষ্টিযোগ কথিত হইল, সেই সমস্ত রিষ্টি যোগের ভঙ্গযোগ কথিত হইতেছে। পরাশর সংহিতার উক্ত হইয়াছে, যেমন প্রগাঢ় ভক্তিভাবে মহাদেবের শরণাগত হইলে, সমস্ত পাপরান্দি নষ্ট হয়, তদ্ধপ বলবান ও উদিত বুহস্পতি লগ্নস্থ হইলে সমন্ত ব্রিষ্টিদোষ নষ্ট হয়।। ১৭</p>
+<p>লগাধিপোহতি বলবান শুভৈরদষ্টঃ</p>
+<p>কেন্দ্রস্থিতিঃ শুভখগৈরবলোক্যমানঃ।</p>
+<p>রিষ্ঠিং বিধুয় বিদধাতিস্থলীর্ঘমায়ুঃ</p>
+<p>সার্দ্ধং গুণৈর্বহুভিরুর্জ্জিতয়া চ লক্ষ্যা ॥ ১৮</p>
+<p>যদি লগ্নাধিপতি পূৰ্ণবলশালী হইয়া, অশুভ গ্ৰহ কৰ্ত্তক অনুষ্ঠ এবং কেন্দ্ৰস্থ শুভগ্রহ কর্ত্তক দৃষ্ট হয়েন, তবে সমস্ত রিষ্টিদোষ নষ্ট হয় এবং জাতশিশু দীর্ঘায়ু:, लम्त्रीतांन ७ खनतांन हरा ॥ २४</p>
+<p>একোহপি কেন্দ্র-ভবনে নব পঞ্চমে বা</p>
+<p>ভাস্বনায়খ-বিমলী কৃত-দিথিভাগ: ।</p>
+<p>নিঃশেষ-দোষমপহাত্য শুভং প্রসূতং।</p>
+<p>দীর্ঘায়ুষং বিগত রোগভয়ং করোতি ॥ ১৯</p>
+<p>চক্স, বুধ, বুহস্পতি ও শুক্র ইহারা অন্সতম শুভগ্রহ, বলবান ও উদিত হইয়া, যদি কেন্দ্র বা ত্রিকোণ স্থানে থাকেন, তবে সমস্ত ব্রিষ্টিদোষ নষ্ট হয় এবং জাতশিশু দীৰ্ষায়ু: ও নীরোগ হইয়া থাকে ॥ ১৯</p>
+<p>সৌমা-ভবনোপযাতাঃ সৌমাংশক-সৌমাদ্রেক্কাণহাঃ।</p>
+<p>গুরু-চন্দ্-কার্য-শশিক্ষাঃ সর্বেরঃ রিষ্টস্থ হন্তারঃ ॥২০</p>
+<p>রুহম্পতি, চন্দ্র, শুক্র ও বুধ ইহার অক্সতম শুভগ্রহ, যদি শুভগ্রহের ক্ষেত্রস্থ হইয়া, শুভগ্ৰহের নৰাংশে ও ডেক্কাণে থাকেন, তবে সমন্ত রিষ্টিদোৰ नहे छत् ॥ २०</p>
+<p>কিং কুর্ববন্তি গ্রহাঃ সর্বের যন্ত কেন্দ্রী বৃহস্পতি:।</p>
+<p>মত্তকুঞ্জর-সজ্ঞাতং নাশয়েৎ কেশরী যথা॥ ২১</p>
+<p>ত্রিষড়েকাদশে ভৌমস্ত্রিষড়েকাদশে শনিঃ।</p>
+<p>ত্রিষড়েকাদশে সূর্য্যঃ সর্ববারিষ্টং নিবারয়েৎ ॥ ২২</p>
+<p>এক এব বিলগ্নে বা কেন্দ্রসংস্থো বলান্বিত: ।</p>
+<p>অরিষ্টং নিখিলং হন্তি পিণাকী ত্রিপুরাং যথা॥ ২৩</p>
+<p>গুরু-ভোমো যদা যুক্তো গুরুদ্টোহথবা কুজ্ঞ।</p>
+<p>হত্বারিষ্টমশেষঞ্চ জনন্থাঃ শুভকুন্তবেৎ ॥ ২৪</p>
+<p>২১ হইতে ২৪ পর্যান্ত শ্লোক গুলির অর্থ, সহজে বোধগম্য হইবে বলিরা উহার অন্ধবাদ করা হইল না।</p>
+<p>वहता हि यपि अछकलमा रयाभाषात्री (नयार करिये ।</p>
+<p>म्र्या जित्कान-ठेल्मी यथां ह या जा न तरक्मा । 🥐</p>
+<p>যেমন যাত্রাকালীন রবির নবম বা পঞ্চমে চন্দ্র থাকিলে, যাত্রার ফল শুভ হয়, তদ্ধপ জাতশিশুর যদি শুভফলপ্রদ বহু সৌভাগ্যযোগ থাকে, তবে मर्कात्रिष्टे नष्टे हरा॥ २०</p>
+<p>2-38</p>
+<p>সৌম্যক্ষেত্র চন্দ্রো হোরা-পতিনা বিলোকিতো হন্তি।</p>
+<p>রিষ্টং ন বীক্ষিতোহনোঃ কুলাঙ্গনা কুলমিবান্যগত। ॥ ২৬</p>
+<p>যেমন কুলনারী, অন্তগতা হইলে কুল নষ্ট হয়, তদ্রপ শুভগ্রহের ক্ষেত্রস্থ চন্দ্র, লগপতি কর্তৃক দৃষ্ট হইলে সর্ব্বারিষ্ট নষ্ট হয়। ২৬</p>
+<p>তৃতীয়ৈকাদশে চৈব নগমে পঞ্চমে ভূগো।</p>
+<p>সম-সংখগতে জীবে জীবেদকশতং নরঃ॥ ২৭</p>
+<p>ষদি তৃতীয়, একাদশ, নবম বা পঞ্চম ইহার অন্ততম স্থানে শুক্র থাকেন এবং সমরাশিগত বৃহস্পতি সপ্তমন্থ হয়েন, তবে জাতশিশু দীর্ঘায়: হয়। ২৭</p>
+<p>उला-लाम ७- मोनञ्च-लग्नेञ्चम्ठ मनिर्यमा ।</p>
+<p>সর্ববরিষ্ট: নিহন্ত্যাশু শেষে জাতো ভবেদ্বাস্তঃ ॥২৮</p>
+<p>ভুলা, ধন্থ ও মীন ইহাদিগের মধ্যে কোন একটা রাশি জন্মলগ্ন হইয়া তাহাতে শনি থাকিলে, সমস্ত রিষ্টিদোষ নষ্ট হয়; কিন্তু অন্সরাশি লগ্ন হইয়া তাহাতে শনি থাকিলে মৃত্যু হয়॥ ২৮</p>
+<p>রাক্তরিষষ্ঠ-লাভে লগাৎ সৌমোনিরীক্ষিতঃ সন্তঃ।</p>
+<p>নাশয়তি সর্ববরিষ্টং মারুত ইব তুল সংঘাতম ॥ ২৯</p>
+<p>যদি লগ্ন হইতে তৃতীয়, ষষ্ঠ কিম্ব! একাদশ রাশিতে শুভগ্রহদৃষ্ট রাছ অবস্থান করে, তাহা হইলে প্রবল বায়ু দারা তুলারাশি যেরপ দূরে নিক্ষিপ্ত হয়, সেইরপ সন্থ সমন্ত রিষ্টিদোষ নষ্ট হইয়া যায়॥ ২৯</p>
+<p>অজ-বুষত-কর্কিলগে রক্ষতি রাহু: সমস্ত রিষ্টিভ্যা:।</p>
+<p>পৃথ্বীপতিঃ প্রসন্নঃ কৃতাপরাধং যথা পুরুষং ॥ ৩০</p>
+<p>মেষ, বুষ কিম্বা কর্কটয়াশিতে রাছ অবস্থান করিলে, অপরাধী ব্যক্তিকে নরপতি প্রসন্ন হইয়া যেরপ রক্ষা করেন, তদ্রপ রাহু সমন্ত রিষ্টি হইতে বালককে রক্ষা করেন ॥ ৪০</p>
+<p>মন্দেন সহিতো রাহুঃ সিংহলগ্রে যদা ভবেৎ।</p>
+<p>তদা জাতো ভবেদ্ভূপ: শিশুরিষ্টন্য কা কথা ॥ ৩১</p>
+<p>শনি ও রাছ মিলিত হইয়া যদি সিংহলগ্নে অবস্থান করে, তাহা হইলে সমন্ত রিষ্টি নষ্ট করে এবং বালক ভূপতিতুল্য হয়। ৩১</p>
+<p>কর্কটস্থো যদা জীবঃ সপ্তমে যদি ভাগ বঃ।</p>
+<p>বুধে চ লগ্ন-সম্প্রাপ্তে শতং জীবতি বালকঃ ॥ ৩২</p>
+<p>যদি কর্কটরাশিতে বুহস্পতি, সপ্তমে শুক্র এবং লগ্নে বুধ অবস্থান করেন, তাহা হইলে বালকের এক শত বৎসর পরমায় হয় ॥ ৩২</p>
+<p>আত্মগেহে স্থিতে পালে পাপে বা পাপক্ষেত্রগে।</p>
+<p>শুভগ্রহাঃ প্রপশ্যন্তি বিষ্ঠিভঙ্গন্তদা ভবেৎ ॥ ৩৩</p>
+<p>শুরু স্বগৃহে এবং পাপগ্রহগণ পাপক্ষেত্রে থাকিয়া শুভগ্রহ কর্তৃক দৃষ্ট হইলে রিষ্টিভঙ্গ হয়॥ ৩৩</p>
+<p>দিবা সর্য্যো নিশি-শশী লগুদ্যৈকাদশে স্থিতঃ !</p>
+<p>কোটিদোষং নিহস্তাশু গর্গস্য বচনং যথা॥ ৩৪</p>
+<p>গর্গ মুনির বচনান্থসারে দিবসে জন্মগ্রহণ করিলে একাদশস্থিত রবি এবং রাত্রিতে জন্মগ্রহণ করিলে একাদশস্থিত চন্দ্র অচিরে কোটী কোটি দোষ নষ্ট করিয়া থাকে॥ ৩৪</p>
+<p>শীর্ষোদয়েয় রাশিয় সবৈর্বগণনাধিবাসিভিঃ সৃতো।</p>
+<p>প্রকৃতি স্থৈন্চারিষ্টং বিলীয়েত দ্বতমিবাগ্নিস্থম, ॥ ৩৫</p>
+<p>জাতকের জন্মকালে গ্রহগণ শীর্ষোদয়-রাশিতে থাকিলে, অনলে স্থতের ক্লার সমন্ত রিষ্টিদোষ নষ্ট হয় ॥ ৩৬</p>
+<p>সুবৈর্গগনভ্রমণৈদ ফশ্চন্দ্র। বিনাশয়তি রিষ্টিং ।৩৬</p>
+<p>চদ্র সমন্ত গ্রহকর্ত্তক দৃষ্ট হইলে রিষ্টিভঙ্গ যোগ হয় ॥৩৬</p>
+<p>সপ্তাফ্রষ্ঠাঃ শশিনঃ সৌম্যা হরন্তি কষ্টফলং।</p>
+<p>পাপৈরতিশ্রচারাঃ কল্যাণ ঘ্রতং যথোন্যাদং ॥৩৭</p>
+<p>চক্ত হুইতে ( অর্থাৎ চক্ত যে রাশিতে থাকিবে সেই রাশি হুইতে ) ষষ্ঠ, সপ্তম ও অষ্টম রাশিতে পাপগ্রহ না থাকে, শুভগ্রহ থাকিলে, কল্যাণ ঘুত যেরপ উন্মাদ বায় নষ্ট করে, সেইরপ চন্দ্র সমুদয় দোষ নষ্ট করেন ॥ ৩१</p>
+<p>ষেচ্চন্থে স্বগৃহে২থব। স্বস্থহদাং বর্গেপি দোম্যেপি বা।</p>
+<p>সম্পূর্ণঃ শুভবীক্ষিতঃ শশধরো বর্গে স্বকীয়েপি বা ॥৩৮</p>
+<p>শত্রণামগলোকনেন রহিতঃ পাপৈরযুক্তেক্ষিতো।</p>
+<p>রিষ্টি হ6 স্থায় ত্বরং দিন শ্রিঃ প্রাণেয়রাশিং যথা ॥৩৯ া যদি পূর্ণচন্দ্র আপনার উচ্চ বা স্বগৃহে অথবা মিত্র বা শুভগ্রহের ষড়বর্গে অথবা নিজের ষড়বর্গে অবস্থিত করিয়া শুভগ্রহ কর্ত্তক দৃষ্ট হয়, এবং পাপগ্রহ- যুক্ত কিম্বা পাপগ্ৰহ অথবা তাৎকালিক শত্ৰুগ্ৰহ কৰ্ত্তুক দৃষ্ট না হয়, তাহা হইলে দিনপতি যেরপ হিমরাশি নষ্ট করেন, উত্তমরপ পূর্ণচন্দ্রও তদ্ধপ অতি কঠিন রিষ্টি সমুদর নষ্ট করেন ॥ ৩৮।৩৯</p>
+<p>শুক্রঃ পঞ্চসহস্রাণি বুধঃ পঞ্চশতানি চ।</p>
+<p>লক্ষমকন্ত দে: যাণাং হত্যাকৈবোদিতে গুরুঃ ॥৪০</p>
+<p>লগ্নে শুক্র থাকিলে পাঁচ হাজার, বুধ থাকিলে পাঁচশত এবং রুহস্পতি স্বাকিলে লক্ষ দোষ নষ্ট করেন ॥ ৪০</p>
+<p>অথ দ্বাদশ-লগফলম্।</p>
+<p>তত্রাদে মেষলগ্ন-ফলম্।</p>
+<p>সারাবঃ। মেষবিলগে জাতঃ প্রচণ্ডকোপো বিদেশগমনরত:।</p>
+<p>লুর: রশে হিরসোথ : শূর: আলিতা তিগায়ী চ।। ৪১</p>
+<p>পিত্তানিলোখরোগৈরতিতপ্ততকু ক্রিয়াপট্র্ভীক:।</p>
+<p>রোযাক্ষো ধর্মারতশ্ব গলোইরমেগ: শরার্থনাশকর: ॥ ৪২</p>
+<p>ভোকা খ্যাত: কুনগী ভ্রাতৃবিহীনন্তথা পিতৃভক্ত:।</p>
+<p>শীঘ্রগতিম দস্থতো বিবিধার্থযুত্ত: স্থশীলশ্চ।। ৪৩</p>
+<p>कूलांग्रा देशे क्यों नांश राजांश अर्जरेन यिनीश क्रिय़श लाजरा ।</p>
+<p>অপরুষ্ট দরাসোথ্যো ধর্ম-সংবদ্ধিতার্থশ্চ ॥৪৪</p>
+<p>আদে) মেয়লগ্রফল থথা;--- মেষলগ্নে জন্ম হইলে, জাতক অতিশয় ক্রোধ- ষুক্ত বিদেশভ্রমণেচ্ছুক, লোভী, রুশশগীর, অল্পবান্ধবযুক্ত, শূর, অম্পষ্টবাদী, বায়ুপিত্তরোগে শরীর উত্তপ্ত, ভীরু, কার্য্যকুশল, রোষক্ষায়িতনেত্র, ধর্ম্মরত, চপল, অল্পমেধাৰী, পরার্থনাশকারী, ভোগনশীল, মন্দনখযুক্ত, সংহাদরহান, পিতৃতক, শাঁষগতিবিশিষ্ট, কুসস্তান ও বহুবিধ অর্থযুক্ত, সচ্চরিত্র, সদ্বংশসন্ততা স্বশীলা স্বন্ধনহিতকারিণী অঙ্গহীনাপত্নীযুক্ত, নীচকর্ম্মে অভ্যুদয়যুক্ত, বন্ধু- বিহীন এবং ধর্মদ্বারা অর্থবুদ্ধিকারক হইবে।। ৪১-৪৫</p>
+<p>রুষলগ্ন-ফলম্।</p>
+<p>জাতকাতঃ। গুণাগ্রণীঃ স্থান্দুবিণেন পূর্ণো ভক্তোগুরুণাং হি রণপ্রিয়ন্চ</p>
+<p>ধীরশ্চ শূর: প্রিয়বাক্ প্রশান্ত: স্তান্মানবো যস্ত হযে বিলগ্নে।। se</p>
+<p>(হারা রঃ। লগে রুষে স্তাৎ স্থতগো যশস্বী স্তাদিষ্টকর্মা বরভূষণেষু।</p>
+<p>লুদ্ধোৎমণানে দয়িতা-প্রিয়ন্চ কন্তাপ্রিয়ো বা পিততোহধিকারী।। ৪৬</p>
+<p>আপীনবক্ষ: স্বজনস্থ মন্দে। ধর্ম্মে নিবৃত্ত: কফবাতৃলশ্চ।</p>
+<p>বণিক্ রুষী দূতে-জলাশয়াথী স্থির: পটু: স্বান্সিতভুদ্ যশস্বী।</p>
+<p>ভাষ্যাং প্রচণ্ডাং বিষমাং কুযোনিং প্রাপ্নোতি রৌদ্রানপি বন্ধবর্গান্।। ৪৭</p>
+<p>বুষলগফল থথা; -- বুষলগে জন্ম হইলে জাতক গুণাগ্রণী, ধনবান, গুরুজন- ভক্ত, রণপ্রিয়, স্থধীর, বলবান, মিষ্টভাষী, প্রশান্ত, সৌভাগ্যশালী, যশস্বী, বেশভ্যাদি পরিচ্ছদপ্রিয়, পানভোজনে লুরু, পিতৃদ্রব্যলাভকারী, বাণিজ্ঞ- वारमात्री, अमखरकः, निठा-छोगःगर्गाजिमात्री, जकन-इःथमाठा, धर्माकर्म्मविमुथ, দ্যতক্রীড়াসক্ত, জলকেলিশীল, ক্রষিকার্য্যে পটু, কফানিলপ্রকৃতি, যোনিচষ্টা প্রচণ্ডা ভার্য্যাযুক্ত, আন্দ্রিতপালক ও উগ্রবন্ধযুক্ত হইয়া থাকে। ১৫-৪৭</p>
+<p>মিথুনলগ্ন-ফলম।</p>
+<p>জাতকাতঃ। ভোগী বদান্তো বহুপুত্রমিত্র: সুগুঢ়মন্ত্র: সধন: স্থশীল:।</p>
+<p>তস্ত স্থিতি: স্তার্পসরিধানে লগ্নে ভবেদ্ যো মিথুনাভিধানে ।। ৪৮</p>
+<p>পারিজাঃ। ভোগী বন্ধুরতো দয়ালুরধিকঃ শ্রীমান গুনী তম্ববিৎ।</p>
+<p>যোগাত্মা স্থজসপ্রিয়ো২তিস্থতগো রোগী চ যুগ্মোদয়ে।। ৪৯</p>
+<p>মিথুনলগের ফল যথা; -- মিথুনলগ্নে জাত মানব ভোগী, বদাত্র, বহুমিত্র ও পুৰুযুক্ত, গুপ্ত মন্ত্রণাশীল, ধন্বান, স্থশীল, রাজদ্বারে প্রতিষ্ঠিত, বন্ধুপ্রিয়, অতি দরালু, শ্রীমান্ এক্ষতত্বজ্ঞ, যোগযুক্ত, স্থজনপ্রিং, স্থতগ ও রোগযুক্ত, হয়। হোরারত্নমতে ;— শাস্ত্রার্থবিৎ নৃত্যগীতজ্ঞ, কামী, শোভনভাগ্য, লোকপূচ্চা, দক্ষ, আলস্থবান, স্থবক্তা ও বিনীত। সর্প, বিষ, পশু ও উদক মিথুনলগ্নজাতের মৃত্যুর নিমিত্ত হয় ।। ১৮-১৯</p>
+<p>কর্কটলগ্ন-ফলম।</p>
+<p>হোহারঃ। কুলীরলগ্নে বিষমস্বভাবো নবৈক্বাদো দ্বিজদেবভক্ত:।</p>
+<p>मांठा उसीम निमग्ना मध्य कर्फा निलांजा 5 कुभूवयुक्तः ॥ ৫.</p>
+<p>ভীক্ন: পরার্থব্যয়কর্ম্মতাগী পুজ্যোহতিধীরো গদযুক চ কামী।</p>
+<p>বিদেশগো হৃষ্টকবন্ধুকঃ স্থাৎ কর্যাপ্রজো বৈ ধনধারুযুক্ত: ।। ৫১</p>
+<p>কর্কটলগের ফল যথা;---কর্কটলগে জন্মগ্রহণ করিলে জাতক নৃতন বাস- ন্থানপ্রিয় অথবা বহুবাসন্থানযুক্ত, দেবধিজভক্ত, দাতা, স্থবুদ্ধি, কফানিল- প্রকৃতি, কুপুত্রযুক্ত, ভীরু, নিজার্থব্যয়দ্বারা পরকার্য্যসাধনকারী, লোকপুজ্ঞা. অতিধীর, রোগমুক্ত, কামী, বিদেশগমনশীল, ছষ্টবন্থু, বহুকন্তাযুক্ত ও ধনধান্তাদি বিভব-যুক্ত হয় ৷৷ ৫০-৫১</p>
+<p>সিংহলগ্ৰ-ফলম্।</p>
+<p>হোরারঃ। লগ্নে হরে। হ:খসহে। নহোজা দৃঢ়াংসবক্ষো নৃপলরমান:।</p>
+<p>ধীরো গভীর: স্থিতিসম্বযুক্ত: প্রিয়ামিষ: স্বর্রচো প্রমোদী ॥ ৫২</p>
+<p>বনাঞ্চিারী বধরুৎ ক্ষুধালুলু কোহরিহা স্বার্থকুটুম্বকার্য্য:</p>
+<p>क्रयां कितित्वांश्वि वक्तमित्वा तात्री विधर्मा कु कमन्न लोकी ।। १०</p>
+<p>সিংহলগের ফল যথা;--সিংহলগে জন্মগ্রহণ করিলে জাতক হু:থসহিষ্ণু, মহা ওজম্বী, দৃঢ়স্বন্ধ, দৃঢ়বক্ষ: রাজদ্বারে প্রতিষ্ঠিত, ধীর, গন্তীর, মহাবলশালী, আমিষপ্রিয়, মিতভাষী, প্রমোদী, বন ও পর্ব্বতচারী, প্রাণীবধরুচি, ক্ষুধালু, লুর শত্রুহন্তা স্বার্থসির্দ্ধির জন্ত কুটুম্বকার্যাকরী, কৃষিকত ধনবান, মিত্রযুপ্ত, ব্যয়শীল, বিধর্ম্মা ও কদরভোজী হয়।। ৫২--৫৩</p>
+<p>কন্যালগ্ন-ফলন্। পারিজাঃ। কন্তালগ্গতব: ক্রিয়াস্থ নিপুণ: শ্রীগান্ স্বধী: পণ্ডিত:।</p>
+<p>মেধাৰী বনিতা-বিলাস-রসিকো বন্ধপ্রিয়: সাত্রিক: ।। ৫৪</p>
+<p>কন্তালগ্রে ফল যথা; - কন্তালগে জন্মগ্রহণ করিলে জাতক কার্ধ্যে স্থনিপুণ, শ্রীমান, স্থবুদ্ধি, মেধাবী, পণ্ডিত, বনিতাবিলাসরসিক (কামকলাভিজ্ঞ) ও বন্ধপ্রিয় হয়।। ৫৪</p>
+<p>তুলালগ্ন-ফলম্। জাতকাতঃ। গুণাধিকত্ব: দ্ববিণোপলর্ক্ষোণিজ্য বর্ম্মণাতি নৈপুণত্বম।</p>
+<p>পদ্মালয়া তরিলয়ে ন লোলা লগং তুলা চেৎ স কুলাবতংস: ।। ৫৫</p>
+<p>তুলালগের ফল যথা;-- যাহার তুলালগে উন্ম হয়, সে ব্যক্তি</p>
+<p>গুণবান. ধনবান, বাণিজ্যকর্মে নিপুণ, কুলভূষণ ও ন্থিরালক্ষীযুক হয়।। ৫৫</p>
+<p>রশ্চিকলগ্ন-ফলম। ব্রদ্ধয়ঃ। লগ্নে২ষ্টমে কোপপরো ন সন্থে। ভবেমার্য্যো নৃপপূজিত ।</p>
+<p>গুণান্বিত: শাস্ত্রক প্রমন্দক: শত্রুগণস্থ নিতাম। ৫৬</p>
+<p>বুন্চিকলগ্নের ফল যথা;--বুন্চিকলগ্রে জন্মগ্রহণ করিলে মানব ক্রোধী, অধৈষ্য, রাজপূজ্য, গুণাম্বিত, শাস্ত্রকথাতুরক্ত ও শত্রুহন্তা হইয়া থাকে। ৫৬</p>
+<p>ধনুলগ্ন-ফলম। জাতকাভঃ। .প্রাজ্ঞ পরিসেবনজ্ঞ: সত্যপ্রতিজ্ঞ: স্থতরাং মনোজ্ঞ:।</p>
+<p>স্বজ্ঞ: কলাজ্ঞশ্চ ধর্মুর্বিধিজ্ঞশ্চেন ধ রুর্যস্ত জরুন্তনো: স্তাৎ । ৫৭ হোরারঃ। পরোপকারী বহুশাস্ত্রবেত্তা ক্রোধী স্থণীঃ সতাধৃতিঃ কুলেষ্ট:।</p>
+<p>কফানিলাত্মা মুখনেত্ররোগী বন্ধপ্রিয়: শিল্পরতশ্চ শূরঃ।। ৫৮</p>
+<p>ধহলগের ফল যথা ; স্ধরুলগে জাত মানব রাজসেবাকুশলী, প্রাজ্ঞ, সত্য- প্রতিজ্ঞ, মনোজ্ঞ, কলাজ্ঞ, পরোপকারী, বহুগাস্ত্রবিৎ ক্রোধী, শোভনবুদ্ধি, সত্যনিষ্ঠ, কুলপ্রিয়, কফানিলপ্রকৃতি, মুগ ও নেত্ররোগী, বন্ধুপ্রিয় শিল্পরত ও শুর হইরা থাকে ॥ ৫৭-৫৮</p>
+<p>মকরলগ্র-ফলম। ব্রদ্ধয়ঃ। মৃগোদয়ে তোষরত: স্থতীব্রো ভীরু:, সদা পুণ্য-নিসেবকল্ট।</p>
+<p>শ্লেম্বানিলাভ্যাং পরিপীড়িতাঙ্গ: স্থদীর্ঘগাত্র পরবঞ্চকশ্চ।। ৫৯</p>
+<p>মকরলগ্নের ফল যথা;---মকরলগ্নে জাত মানব জলকেলিশীল কিমা অধিক জলদেবী, অতীব ভীরু, সদা পুন্যনিদেবক, কফানিলপ্রকৃতি দীর্ঘকায় ও পরবঞ্চ হয়।</p>
+<p>কুন্তুলগ্ন ফলম। মানস্গিঃ। কুন্তলগে নরো জাতশ্চলচ্চিত্তোহতি সৌহদ:।</p>
+<p>পরদাররতদৈচর মুহকার্য্যো মহাস্থথী ॥ ৬০</p>
+<p>কৃত্তলগের ফল যথা;--কৃত্তলগে জন্ম গ্রহণ করিলে জাতক, চঞ্চলচিত্ত, অতিপ্রণয়) বা সন্তাষণে দক্ষ, সদালাপী, পরদাররত, মৃত্রকার্য্য ও মহাস্তর্থী হয়।।৬•</p>
+<p>মীনলগ্ন-ফলম। জাতকাতঃ। দক্ষোৎল-ভক্ষোৎল মনোভবষ্চ সদ্রত্বহেমা চপলো২তিধুর্ত্তঃ।</p>
+<p>স্থারাচ নানা রচনাবিধানে মীনাভিধানে জননে বিলগে। ৬১</p>
+<p>মীনোদয়েংল্পরতিরিষ্টজনান্তুকৃলন্তেজোবল প্রচুর ধান্সধনশ্চ বিদ্বান।। ৬২ হোরারঃ। পানাভিপ্রেপ্র্যুতসব্বমেধা শোচশতাচাররতো বিনীত:।</p>
+<p>গীতাঙ্গনাকাৰ্য্য স্থশিল্পবৃত্ত: কন্সাপ্ৰজ্ঞ: প্ৰত্যন্নকীৰ্ত্তিযুক্ত: ৷৷৬০</p>
+<p>মীনলগ্নের ফল বর্থা; -- মীনলগ্নে জন্মগ্রহণ করিলে জাতক কার্য্যদক্ষ, আর ভোগী, প্রিয়জনহিতকারী, তেজম্বী, বলবান্, বিদ্বান প্রচুরধনধান্তাদিযুক, অল্প স্ত্রীসঙ্গ স্থবর্ণাদি রত্নযুক্ত, চঞ্চল, নানা বাক্যবিক্তাসে অতিধুর্ত্ত, পানাভিলামী. মেধাবী, শুচিতাসম্পন্ন, শাস্ত্রবিহিত-আগাররত, বিনীত, অঙ্গনাকার্য্য, সঙ্গীত ও শিল্পবিদ্যাবিৎ. কন্সাপ্ৰজ, বিশ্বাসী ও কীৰ্ত্তিশালী হয় ৷৷ ৬১– ৬৩</p>
+<p>উপদেশ : – লগফল যে সমস্ত লিখিত হইল, তাহার সমস্তগুলিই যে স্বন্ধরূপে মিলিয়া যাইবে, এরপ নহে। তাহার কারণ মানুব জীবনে কেবলমাত্র লগকল অবলম্বনে সকল বিষয়ের বিচার হইতে পারে না। জন্মরাশিফল, জন্মনক্ষত্রফল, জন্মযোগফল, জন্মতিথিফল, গোরাফল, দ্রেকাণফল, নবাংশফল এবং গ্রহদি গর ৰোগফল, জন্মলগ্নে শুভাশুভগ্রহের যোগদৃষ্টিফল, ইত্যাদি বছবিধফলের সমষ্টি একত্রীভূত হইয়া ফলের প্রভেদ জন্মাইয়া থাকে। কিন্তু আমরা অনেক কোষ্ঠ जिलाइंद्रो (स्थिग्नां हि य, लग्नरुलरे अधिक भिल।</p>
+<p>অথ রাশি-ফলম।</p>
+<p>&gt;। মেষরাশি-ফলম,-</p>
+<p>ভবতি বিমলকেশশচঞ্চলস্ত্যাগশীলো</p>
+<p>রুচির-শুচিবিলাসী বারদূকো তুরস্তঃ।</p>
+<p>ন ভবতি গৃহমেধী ক্রুরেনেত্রোহল্লমেধাধনপতিরিহ দাতা মেষরাশিশ্বরুষ্যঃ ॥</p>
+<p>মেষরাশির ফল যথা :-- যে মানবের মেষরাশি, ( অর্থাৎ যাহার জন্মকালে • চন্দ্র মেষরাশিতে অবস্থিতি করে) সে ব্যক্তি বিমলকেশযুক্ত, চঞ্চল, ত্যাগ- শীল, কান্তিযুক্ত, পবিত্র, বিলাসী, অতিশয় বক্তা, হর্দান্ত, গৃৎস্থাআম-বিরত রোষক্ষায়িতনেত্র, অল্প মেধাবিশিষ্ট, ধনাচ্য এবং দাতা হইয়া থাকে।</p>
+<p>২। রুষরাশি-ফলম ;--</p>
+<p>পৃথুজ্বঘনকপোলঃ স্থুলনেত্রোইল্পভাষী</p>
+<p>শুচিরতিশয়দক্ষো রম্যদেহঃ স্থথী চ।</p>
+<p>বিজগুরুত্বরুক্ত: শ্লেমবাতস্বভাবঃ</p>
+<p>সিতকুটিলকচাগ্রো রোমযুক্তো বৃষাখ্যঃ ॥</p>
+<p>রমরাশির ফল যথা; --- যে ব্যক্তি রুষে চন্দ্র অবস্থানকালে জন্মগ্রহণ করে, তাহার জ্বনদেশ ও গগুদেশ স্থল ও রহৎ গোলাকার চক্ষ, অল্পভাষী, পবিত, কার্য্যদক্ষ, হুন্দর শরীরযুক্ত, স্রখী, দেবতা, ব্রাহ্মণ ও গুরুজনে ভক্তিমান, শ্লেশ্ব- বাত-প্রকৃতি, সঙ্গুচিত ও শুভ্র কেশাগ্রবিশিষ্ঠ এবং রোমযুক্ত হইয়া থাকে।</p>
+<p>৩। মিথুনরাশি ফলম ;---</p>
+<p>মূতুগতিস্থিরগাত্রঃ পাঠবিস্পষ্টবাক্যঃ</p>
+<p>পরজনহিতকারী পণ্ডিতঃ ক্রু রচিত্তঃ।</p>
+<p>প্রকৃতিমলিনবেশঃ শ্লেম্ববাতপ্রপন্নো</p>
+<p>ভবতি মিথুনরাশিগীতবাছান্বরক্ত: ॥ মিথুনরাশির ফল যথা; --- মিথুন রাশিতে জন্মিলে সে ব্যক্তি মৃত্বগতিসম্পন্ন স্থিরগাত্র, পঠনকালে স্পষ্ট বাক্যযুক্ত, পরোপকারী, পণ্ডিত, ক্রুরান্ত:করণ-বিশিষ্ট মলিনবেশধারী, বাতশ্লেশ্বপ্রকৃতিসম্পন্ন এবং গীতবাছাদিতে অন্তর্ক হয় 🖡 👘 👘</p>
+<p>৪। কর্কটরাশি-ফলম্;--</p>
+<p>পবনকফশরীরো দেবদেহপ্রকাশঃ।</p>
+<p>স্বয়মুপচিতবিতো দেবতা বিপ্রভক্তঃ।</p>
+<p>কুলপতিরিবধন্যো মণ্ডলাকার মূর্ত্তি-</p>
+<p>র্ভবতি বিপুলবিত্তঃ কর্কটে। যস্য রাশিঃ ॥</p>
+<p>কর্কটরাশির ফল যথা :-- যাহার কর্কটরাশি হয়, সে ব্যক্তি কফবায় প্রকৃতি, দেবতা সদৃশ হুন্দর দেহবিশিষ্ঠ, স্বোপার্জিত ধনভোগী, দেবদ্বিজে ভক্তিপরায়ণ. কুলুখ্রেষ্ঠ, মণ্ডলাকার মূর্ত্তি ( স্থুল এবং থব্বাকৃতি ) এবং অতিশয় ধনাচ্য হয়।</p>
+<p>৫। সিংহরাশি-ফলম; —</p>
+<p>উদরভরণতুষ্টঃ ক্রোধনো মাংসলুকো</p>
+<p>গহনগিরিগুহানাং সেবনো বন্ধহীনঃ।</p>
+<p>কপিলনয়নযুক্তস্তঙ্গবক্ষা ক্ষুধার্ত্তো</p>
+<p>ভবতি যুবতীসেবী পণ্ডিতঃ সিংহরাশিঃ ৷</p>
+<p>সিংহরাশির ফল যথা :---যাহার সিংহরাশি হয়, সে ব্যক্তি উদর ভরণে সস্কষ্ট. রাগান্বিত, মাংসলোভী, নিবিড় অরণ্য ও গুহায় ভ্রমণরত, বক্সহীন, কপিলবর্ণচক্ষ- ষুক্ত, উচ্চ ৰক্ষঃস্থল বিশিষ্ঠ, ক্ষুধাতুর, যুবতী-সেবাপরায়ণ ও পণ্ডিত হইয়া থাকে।</p>
+<p>৬। কন্যারাশি-ফলম্;---</p>
+<p>বিমলমতি স্থশীলো লেখ্যবৃত্তিঃ কবিৰ্ব্বা</p>
+<p>কৃশতনুঃ ধনযুক্তঃ কান্তধীরঃ স্থথী চ।</p>
+<p>ভবতি নয়নরোগী ধর্মাকর্মান্যুরক্তো</p>
+<p>গুরুজনহিতকারী কন্মকা যস্য রাশি:॥</p>
+<p>কলাবালির ফল যথা:--কলারাশিতে চন্দ্র অবস্থানকালে যে মানবের জন্ম হয়, সে ব্যক্তি নির্মালবুদ্ধিযুক্ত, স্থশীল, লেথ্যবৃত্তিসম্পন্ন অথবা রচনা নিপুণ, কুন্দন্রীরসম্পন্ন ধনবান, মনোহর, নমস্বভাববিশিষ্ট, স্থাী, চক্ষুরোগী, ধর্মাকর্দ্ধে আন্তমক এবং গুরুজনে হিতকারী হইয়া থাকে।</p>
+<p>৭। তুলারাশি-ফলম ;--</p>
+<p>ভবতি শিথিলগাতো নাতিদীর্ঘপ্রমাণো</p>
+<p>জনয়তি পরিতোষং বান্ধবানাং প্রদানে:।</p>
+<p>অতিশয় বহুভাষী জ্যোতিষাং জ্ঞানযুক্তো</p>
+<p>ভবতি হি তুলারাশিভূ ত্যবর্গান্মুরক্তঃ ।</p>
+<p>ভলারাশির ফল যথা;--যে ব্যক্তির তুলারাশি হয়, সে ব্যক্তি শিথিলগাত্ত- সম্পন্ন, ( অর্থাৎ তাহার শরীরের মাংসপেশী সকল দৃঢ় নহে ) অনতিদীর্ঘ দেহ- বিশিষ্ট, দানশীলতায় বন্ধগণের সন্তোষকারী, অত্যস্ত বাচাল, জ্যোতিষজ্ঞ এবং ভূত্যবর্গের প্রতি অন্থরক্ত হইয়া থাকে।</p>
+<p>৮। রশ্চিকরাশি-ফলম্;---</p>
+<p>বহুজনধনভোগী স্ত্রীষু সোঁভাগ্যযুক্তঃ</p>
+<p>পিশুনমতিমনুষ্যো রাজসেবান্থরক্তা।</p>
+<p>অভিলযতি পরার্থং নিত্যমুদেষাগযুক্তো</p>
+<p>দৃঢ়মতিরতিশূরে। বৃশ্চিকো যস্য রাশিং॥</p>
+<p>বুশ্চিকরাশির ফল যথা;- যে মানবের বুশ্চিকরাশি হয়, সেই ব্যক্তি বহু ধনভোগী, বহুজন দ্বারা আদৃত এবং পরিবেষ্টিত হইয়া থাকে। তাহার ভাগ্য বতী পত্নী লাভ হয়; এবং সেই ব্যক্তি খলবুদ্ধিবিশিষ্ঠ, রাজসেবাত্মরক্ত, পরার্থ- লাভের জন্ত সর্বদা উদ্যোগপরায়ণ, কঠিন হদয় এবং অতিশন্ন বলবান হয়।</p>
+<p>ধন্যুরাশি-ফলম্;---</p>
+<p>ধনুরিব গুণযুক্তঃ কীর্ত্তিমান্ পূজনীয়ः</p>
+<p>কুলপতিরসবিজ্ঞো বন্ধুবর্গৈকপাত্রঃ।</p>
+<p>&lt; বহুধনজনযুক্তো দেববিপ্রোপসেবী</p>
+<p>মুত্তগতিরসহিষ্ণু: কার্দ্য্বাব্য ব্যাশিঃ॥</p>
+<p>ধমুরাশির ফল যথা ;— যে ব্যক্তির ধন্তরাশি হয়, সে ব্যক্তি কার্য্যতৎপন্ন, ৰ্ষীৰ্ত্তিমান, পূজনীয়, কুলশ্ৰেষ্ঠ, রসজ্ঞ, বন্ধুগণের একমাত্র স্থহাদ, বহু ধনজন- যুক্ত, দেবদ্বিজপরায়ণ, মুহগতি, এবং অসহিষ্ণু হইয়া থাকে।</p>
+<p>&gt;•। মকররাশি-ফলম্;---</p>
+<p>অভিলষতি পরস্নীং লরসম্পতিভোগী</p>
+<p>নরপতিরিব চণ্ডো মন্ত্রবাদে প্রসক্তঃ।</p>
+<p>কৃশতহুরতিবৃদ্ধিব ক্ষবর্গস্য ভোক্তা</p>
+<p>ভবতি মকরবাশিম নিবো বীবভাব: ॥</p>
+<p>মকররাশির ফল যথা ;--মকররাশি ব্যক্তি পরকামিনী-সন্তোগে অভিলাষবান, লৰ্ধন-ভোগী, নৃপতিতুল্য, প্ৰতাপবান, মন্ত্ৰণা ও বাদাহবাদ নিপুণ, রুশশরীর, অতিশন্ন বুদ্ধিমান, বন্ধগণের ভোক্তা এবং বীরস্বভাবসম্পন্ন হইয়া থাকে।</p>
+<p>&gt;&gt;। কুন্তরাশি-ফলম্;---</p>
+<p>তুরগইব সহিষ্ণু: স্তুন্দরঃ স্বচ্ছচিত্তঃ</p>
+<p>স্থিরখনমভিলাষী মানিনী বক্রচিন্তঃ।</p>
+<p>বহুধনপরিবারো জ্ঞাতি-বন্ধু-প্রমোদী</p>
+<p>পরিজনহিতকারী যস্য রাশিঘটাখাঃ ॥</p>
+<p>কুন্তরাশির ফল যথা ;—কুন্তরাশি জাতক অশ্বসদৃশ কষ্টসহিষ্ণু, মনোহর, বিমলচিত্ত, স্থিরধনে অভিলাধযুক্ত, নাজ, কুটিলান্ত:করণ, ধনাঢ্য বহুপরিবারযুক্ত, জ্ঞাতি ও বন্ধবর্গসহ আমোদকারী, এবং পরিজনের হিতকারী হইয়া থাকে।</p>
+<p>১২। মীনরাশি-ফলম্;---</p>
+<p>জনধনস্থভোক্তা মৈথু নাদিপ্রসক্তঃ</p>
+<p>সমরুচিরশরীরো বস্তুলাডোহর মধ্যঃ।</p>
+<p>অভিভৰতি সগত্নান স্ত্রীজিতাব্যক্তকান্তিঃ</p>
+<p>অতিশয়ধনলোভী পণ্ডিতে। মীনরাশিঃ॥</p>
+<p>মীনরাশির ফল যথা ;---যে ব্যক্তির মীনরাশি হয়, সে ধনজনস্থওভোগী, মিথুন-কার্য্যরত, সমানরুচিবিশিষ্ট, স্থন্দর শরীর যুক্ত, বস্তলাতে সক্ষম, অল মধ্য যুক্ত, শত্রুপরাভবকারী, স্ত্রীজিত, স্থকান্তিযুক্ত, অতিশয় ধনলোভী এবং পণ্ডিত হইয়া থাকে।</p>
+<p><em>Scan pages 81–133 of the <a href="https://archive.org/details/in.ernet.dli.2015.337833">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p94-1">
+<p>দিবাযামাদ্ধ ধিপ চক্ৰ।</p>
+<p>gर्থ</p>
+<p>যামার্দ্ধ সংখ্যা</p>
+<p>৩য়</p>
+<p>রবিবারে</p>
+<p>সোমবারে</p>
+<p>মঙ্গলবারে</p>
+<p>ৰধবারে</p>
+<p>রহস্পতিবারে</p>
+<p>শুক্রবারে</p>
+<p>শনিবারে</p>
+<p>রাত্রিযামান্ধাধিপ চক্র।</p>
+<p>যামাদ্ধ সংখ্যা</p>
+<p>৪র্থ</p>
+<p>২য়</p>
+<p>৩য়</p>
+<p>ঀয়</p>
+<p>রবিবারে</p>
+<p>সোমবারে</p>
+<p>মঙ্গলবারে</p>
+<p>100</p>
+<p>বুধবারে</p>
+<p>রুহম্পতিবারে</p>
+<p>শুক্রবারে</p>
+<p>শনিবারে&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>বচনাম্নযায়ী জন্মদণ্ডাধিপতি নির্ণয় করিবেনা</p>
+<p>দণ্ডাধিপ চক্র।</p>
+<p>দিবাযামার্চ্নের দণ্ডাধিপ</p>
+<p>রাত্রিযামার্দ্ধের দণ্ডাধিপ&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>য়</p>
+<p>৩য়</p>
+<p>২য়</p>
+<p>৩য়&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-3">
+<p>ef</p>
+<p>রবি</p>
+<p>রাত</p>
+<p>রবি</p>
+<p>বুধ রবির যামার্দ্ধের দণ্ডাধিপ</p>
+<p>5.00</p>
+<p>রবি</p>
+<p>রাত</p>
+<p>শনি</p>
+<p>5.97</p>
+<p>বুধ</p>
+<p>Der</p>
+<p>ন্তক</p>
+<p>মঙ্গল সোমের ..</p>
+<p>রবি</p>
+<p>বাত</p>
+<p>ৰুধ</p>
+<p>রবি</p>
+<p>মঙ্গল</p>
+<p>মঙ্গল</p>
+<p>105</p>
+<p>ৰুধ মঙ্গলের</p>
+<p>রবি</p>
+<p>রাত</p>
+<p>ৰুধ</p>
+<p>শনি</p>
+<p>চন্দ্র</p>
+<p>জ্ঞক</p>
+<p>527 ৰুধের</p>
+<p>রবি</p>
+<p>চন্দ্র</p>
+<p>রাত্ত</p>
+<p>মঙ্গল</p>
+<p>ৰুবি</p>
+<p>ন্ত্ৰক</p>
+<p>প্তৰু</p>
+<p>10.19 বৃহম্পতির ,,</p>
+<p>মঙ্গল</p>
+<p>রবি</p>
+<p>শনি</p>
+<p>রাহ শুক্র</p>
+<p>শনি</p>
+<p>শনি</p>
+<p>মঙ্গল</p>
+<p>রবি</p>
+<p>রাহ</p>
+<p>রবি</p>
+<p>200</p>
+<p>মঙ্গ ল শনির&#160;<a class="footnote-backref" href="#fnref:p97-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>দৃষ্ট না হয়েন, তবে ষোড়শ দিবসে, এবং পাপযুক্ত লগ্নস্থ শনি শুভাশুভগ্রহ কর্ত্তক দৃষ্ট হুইলে, এক বর্ষে শিশুর মৃত্যু হয় ৷৩৫&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. দ্বিতীয় অধ্যায়।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়।
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. চতুর্থ অধ্যায়।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. চতুর্থ অধ্যায়।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

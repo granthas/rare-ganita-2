@@ -1,0 +1,832 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-25.html">
+<link rel="prev" href="chapter-24.html">
+<link rel="next" href="chapter-26.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>22. एकविंशतितमो ऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#221" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-25.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#221" class="md-nav__link">
+<span class="md-ellipsis">
+22.1 एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#221" class="md-nav__link">
+<span class="md-ellipsis">
+22.1 एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-22">Chapter 22: एकविंशतितमो ऽध्यायः<a class="headerlink" href="#chapter-22" title="Permanent link">&para;</a></h1>
+<h2 id="221">22.1 एकविंशतितमो ऽध्यायः<a class="headerlink" href="#221" title="Permanent link">&para;</a></h2>
+<p>S THEFT IS HERE</p>
+<p>पूर्व लिङ्गानि केतूनाम्रत्पाताः सदृशाः पुनः ।</p>
+<p>210 AUG 200</p>
+<p>ग्रहा अस्तमनाश्चापि दश्यन्ते चापि लचयेत ॥३॥</p>
+<p>केतुओंके पूर्व चिह्न उत्पातके समान ही हैं, अतः प्रहोंके अस्तोदयको देखकर और छद्य- कर फल कहना चाहिए ॥३॥</p>
+<p>शतानि चैव केतूनां प्रवच्यामि पृथक् पृथक् । AND STOLD TOTAL HILIPPE IN COLUMN IN</p>
+<p>उत्पाता यादृशा उक्ता ग्रहास्तमनान्यपि ॥४॥</p>
+<p>सैकड़ों केतुओंका वर्णन प्रथक-प्रथक् किया जायगा । प्रहोंके अस्तोदय तथा जिस प्रकारके उत्पात कहे गये हैं, उनका वर्णन भी वैसा ही किया जायगा ॥ ४॥</p>
+<p>अन्यस्मिन् केतुभवने यदा केतुश्व दृश्यते ।</p>
+<p>तदा जनपदव्युहः प्रोक्तान् देशान् स हिंसति ॥॥॥</p>
+<p>यदि अन्य केतुभवनमें केतु दिखलायी पड़े तो जनता प्रतिपादित देशोंका घात करती है ॥ शा</p>
+<p>एवं दचिणतो विन्द्यादपरेणोत्तरेण च ।</p>
+<p>कुत्तिकादियमान्तेषु नचत्रेषु यथाक्रमम् ॥६॥</p>
+<p>15121</p>
+<p>इस प्रकार कृत्तिका नक्षत्रसे भरणी तक दत्तिण, पश्चिम और उत्तर इन दिशाओंमें नज्जोंमें कमशः समम छेना चाहिए ॥६॥</p>
+<p>ध्रम्रः चंद्रश्व यो ज्ञेयः केतरङ्गारकोऽग्निपः ।</p>
+<p>प्राणसंत्रासयत्राणी स प्राणी संशयी तथा ॥७॥</p>
+<p>केतु, अंगारक और राहु धूम्रवर्ण और चुद्र दिखलायी पड़े तो प्राणोंका संकट और यात्रा करनेवालोंको अनेक प्रकारके संशय उत्पन्न होते हैं ॥७॥</p>
+<p>P BUR MURE</p>
+<p>१. गृहास्तमनान्ताश्च मु० । २. क्रत्तकादियं मु० ।</p>
+<p>(“音响臣”下了“言情能”。)</p>
+<p>त्रिशिरस्के द्विजभयम् अरुणे युद्धमुच्यते।</p>
+<p>अरश्मिके नूपापायो विरुध्यन्ते परस्परम् ॥=॥</p>
+<p>यदि तीन सिरवाला केतु दिखलायी पड़े तो दिजोंको भय, अरुण केतु दिखलायी पड़े तो युद्ध और किरण रहित केतु दिखळायी पड़े तो राजा और प्रजामें परस्पर विरोध करता है ।।=।।</p>
+<p>विकृते विकृतं सर्वं चीणे सर्वपराजयः ।</p>
+<p>शृङ्गे शृङ्गीवधं पापः कवन्धे जनमृत्युदः ॥१॥</p>
+<p>रोगं सस्यविनाशश्च दुस्कालं मृत्युविद्रवः ।</p>
+<p>मासं लोहितकं ज्ञेयं फलमेवं च पश्चधा ॥१०॥</p>
+<p>विच्लिल-छिद्ररहित केतु दिखलायी पड़े तो प्रजामें फूट और छिद्र सहित केतु दिखलायी पड़े तो पराजय, श्रङ्गाकार दिखलायी पड़े तो सींगवाले पशुओंका वध और कवन्ध-घड़ाकार दिखलायी पड़े तो मनुष्योंकी मृयु होती है। इस प्रकारके केतुमें रोग उत्पन्न होते हैं, धान्य- फसलका विनाश होता है, अकाल पड़ता है, मृत्यु-उपद्रव होते हैं एवं पृथ्वी मांस और खुनसे भर जाती है, इस प्रकार पाँच प्रकारका फल होता है ॥१-१०॥</p>
+<p>मानुषः पशु-पत्तीणां समयस्तापसंचयी ।</p>
+<p>विषाणी दंष्ट्रिघाताय सस्यघाताय शङ्करः ॥११॥</p>
+<p>उपर्युक्त प्रकारका केतु पशु-पत्तियोंके लिए मनुष्योंके समान, दुःखोत्पादक तपस्वियोंको त्त्य करनेके लिए समयके समान, दंष्ट्री-दाँतसे काटनेवाले व्याघादिके लिए विषयुक्त सर्पादिके समान और फसलका विनाश करनेके लिए रुद्रके समान है ॥११॥</p>
+<p>अङ्गारकोऽग्निसङ्काशो धूमकेतुस्तु धूमवान् ।</p>
+<p>*नीलसंस्थानसंस्थानो वैइर्यसदृशप्रभः ॥१२॥</p>
+<p>अग्निके तुल्य केतु अंगारक, धूम्रवर्णका केतु धूमकेतु और वैडूर्यमणिके समान नीलवर्णका केत नीलसंस्थान नामक है ॥१२॥</p>
+<p>कनकाभा शिखा यस्य स केतुः कनकः स्मृतः ।</p>
+<p>यस्योर्ध्वगा शिखा शुक्रा स केतुः श्वेत उच्यते ॥१३॥</p>
+<p>जिस केतुकी शिखा कनकके समान कान्तिवाली है, वह केतु कनकप्रभ और जिस केतुके उ.परकी शिखा शुक्छ है, वह शुक्छ कहा जाता है ॥१३॥</p>
+<p>त्रिवर्णश्चन्द्रवद् वृत्तः समसर्पवद्ङ्करः ।</p>
+<p>त्रिभिः शिरोभिः शिशिरो गुल्मकेतुः सँ उच्यते ॥१४॥</p>
+<p>त्रिवर्णवाला चन्द्रमाके समान गोलकेतु समसर्पवदङ्कुर नामका होता है, तीन सिरवाला केतु शिशिर कहलाता है और गुल्मके समान केतु गुल्मकेतु कहलाता है ॥१४॥</p>
+<p>१. विचिले विचिलं सबं चिला सबंपराजयम्। २. विनाशश्च मु०। ३. दुःकालो मु०। ४. नालां मु० । ५. शुक्ल मु० । ६. समस्यं च दङ्करः मु० । ७. केतुरच गुल्मवत् मु० ।</p>
+<p>विक्रान्तस्य शिखे दीप्ते ऊर्ध्वगे च प्रकीत्तिते ।</p>
+<p>ऊदुर्ध्वमुण्डा शिखा यस्य स खिली केतुरुच्यते ॥१४॥</p>
+<p>जिस केत्की शिखा दोन्न हो, वह विकान्त संज्ञक, जिसकी शिखा ऊपरको हो वह ऊध्वमुण्डा संज्ञक और जिसकी शिखा खुळी हुई हो वह केतु कहा जाता है ॥१४॥</p>
+<p>शिखे विषाणवदु यस्य स विषाणी प्रकीर्त्तितः ।</p>
+<p>व्युच्छिद्यमानो भीतेन रूचा च चिलिका शिखा ॥१६॥</p>
+<p>जिसकी शिखा विषाणके समान हो वह विषाणी तथा भयसे रूज और नष्ट होनेवाला और फैली हुई शिखावाला चिली केतु कहा जाता है ॥१६॥</p>
+<p>शिखाश्वतस्रो ग्रीवाधं कवन्धस्य विधीयते ।</p>
+<p>एकरशिमः प्रदीष्ठस्त स केतर्दीप्त उच्यते ॥१७॥</p>
+<p>जिसकी आधी गर्दन हो और शिखा चारों ओर व्याप्त हो वह कवन्ध नामका केतु और एक किरणवाला प्रदीप्त केत दीप्त कहा जाता है ॥१७॥</p>
+<p>शिखा मण्डलवद यस्य स केतमंण्डली स्मृतः ।</p>
+<p>मयुरपत्ती विज्ञेयो हसनः प्रभयाऽल्पया ॥१८॥</p>
+<p>जिस केतुको शिखा मण्डलके समान हो वह मंडली और अल्प कान्तिसे प्रकाशित होने- वाला केत् मयुरपत्ती कहा जाता है ॥१८॥</p>
+<p>रवेतः सुभिचदो ज्ञेयः सौम्यः शुक्लः शुभार्थिषु ।</p>
+<p>कृष्णादिषु च वर्णेषु चातुर्वर्ण्यं विभावयेत् ॥१६॥</p>
+<p>रवेतवर्णका केतु सुभिक्ष करनेवाला, सुन्दर और शुक्लवर्णका केतु शुभ फल देनेवाला और कृष्ण, पीत, रक्त और शुक्लवर्णके केतुमें चारों वर्णीका शुभाशुभ जानना चाहिए ॥१६॥</p>
+<p>केतोः सम्रुत्थितः केतुरन्यो यदि च दृश्यते ।</p>
+<p>च-च्छस्त्र-रोग-विध्नस्था प्रजा गच्छति संचयम् ॥२०॥</p>
+<p>केतुमेंसे उत्पन्न अन्यकेतु दिखलायी पड़े तो जुधा, शख, रोग, विन्न आदिके साथ प्रजा च्रयको प्राप्त होती है ॥२०॥</p>
+<p>एते च केतवः सर्वे धृमकेतुसमं फलम् ।</p>
+<p>विचार्य वीथिभिश्वापि प्रभाभिश्व विशेषतः ॥२१॥</p>
+<p>उपर्युक्त सभी केत धूमकेतुके समान फल देनेवाले हैं तथापि इनका विशेष विचार वीथि, प्रभा और वर्ण आदिके अनुसार करना चाहिए ॥२१॥</p>
+<p>यां दिशं केतवोऽचिंभिंधूंमयन्ति दहन्ति च।</p>
+<p>तां दिशं पीडयन्त्येते चुधाद्यैः पीडनैर्म्रशम् ॥२२॥</p>
+<p>जिस दिशाको केत् अग्निमयी किरणोंके द्वारा धूमित करता है और जलाता है, वह दिशा च्रधा, रोगादिके द्वारा अत्यन्त पीडित होती है ॥२२॥</p>
+<p>नचत्रं यदि वा केतुर्ग्रहं वाऽप्यथ धूमयेतु ।</p>
+<p>ततः शस्त्रोपजीवीनां स्थावरं हिंसते ग्रहः ॥२३॥</p>
+<p>यदि केतु किसी नच्चत्र या प्रहको अभिधूमित करे तो शस्त्रसे आजीविका करनेवाले एवं स्थावरोंकी हिंसा होती है ॥२३॥</p>
+<p>स्थावरे धूमिते तज्ज्ञा यायिनो यात्रिधूपने ।</p>
+<p>श्वरां भिल्लजातीनां पारसीकांस्तथैव च ॥२४॥</p>
+<p>स्थावर और यात्रियोंके धूमित होनेपर शवर, भिल्छ और पारसियोंको पीड़ित होना पड़ता है ॥२४॥</p>
+<p>शुक्रं दीप्त्या यदि हन्याद्रमकेतुरुपागतः ।</p>
+<p>तदा सस्य-नृपान् नागान् दैत्यान् शूरांश्व पीडयेत् ॥२४॥</p>
+<p>यदि धूमकेतु अपनी दीप्तिसे शुकको घातित करे तो घान्य, राजा, नाग, दैत्य और शर-वोरोंको पीड़ा होती है ॥२४॥</p>
+<p>शुकानां शकुनानां च वृत्ताणां चिरजीविनाम् ।</p>
+<p>शकुनि-ग्रहपीडायां फलमेतत् समादिशेत् ॥२६॥</p>
+<p>शुकुनिमहकी पीड़ामें शुक, पत्ती, चिरकाल तक रहनेवाले वृत्तोंका पीड़ाकारक फल कहना चाहिए ॥२६॥</p>
+<p>शिशुमारो यदा केतुरुपागत्य प्रधूमयेत् ।</p>
+<p>ALL THE HEATEN</p>
+<p>तदा जलचरं तोयं रेवद्भवत्तांश्व हिंसति ॥२७॥</p>
+<p>जब केतु शिशुमार सूंस-नामक जलजन्तुको धूमित करता है तब जलचर जन्तु, जल और वृद्ध वृत्तोंका घात होता है ॥२७॥</p>
+<p>सप्तर्षीणामन्यतमो यदा केतुः प्रधूमयेत् ।</p>
+<p>तदा सर्वभयं विन्दात् त्राह्मणानां न संशयः ॥२=॥</p>
+<p>यदि केतु सप्त ऋषियों में से किसी एकको प्रधूमित करें तो बाह्यणोंको सभी प्रकारका भय निरसन्देह होता है ॥२८॥ बृहस्पतिं यदा हन्यादु धूमकेतुरथाचिभिः ।</p>
+<p>वेदविद्याविदो वृद्धान् नृपांस्तज्ज्ञांश्व हिंसति ॥२६॥</p>
+<p>Part Part</p>
+<p>जब धूम्रकेतु अपनी तेजस्वी किरणों द्वारा ब्रहस्पतिका घात करता है, तब वेदविद्याके पारंगत वृद्ध विद्वान् और राजाओंका विनाश होता है ॥२६॥ एवं शेषान् ग्रहान् केतुर्यदा हन्यात् स्वरशिमभिः ।</p>
+<p>ग्रहयुद्धे यदा प्रोक्तं फलं तत्तु समादिशेत् ॥३०॥</p>
+<p>P 5100, 1163</p>
+<p>इस प्रकार अन्य शेष यहाँको अपनी किरणों द्वारा केतु घातित करे तो जो फल गृहयुद्धका वतलाया गया है, वही कहना चाहिए ।।३०॥</p>
+<p>१. जीवांश्व स्थावरांश्व स हिंसति, सु० । २. व्यापिनस्तथा सु० । ३. त्यकान् घोरान् भये- TEUR 7 रुग्रैः प्रपीडिताः मु० । ४. वध्य मु० । ५. तदा मु० ।</p>
+<p>नचत्रे पूर्वदिग्भागे यदा केतुः प्रदृश्यते ।</p>
+<p>तदा देशान् दिशामुग्रां भञ्जन्ते पापदा नृपाः ॥३१॥</p>
+<p>यदि पूर्वदिग्भागवाले नचत्रमें केतुका उदय दिखलायी पड़े तो पापी राजा देश, दिशा और मामका विनाश करता है ॥३१॥</p>
+<p>वङ्गानङ्गान् कलिङ्गांथ मगधान् काशनन्दनान् ।</p>
+<p>पट्टचावांश्व कौशाम्बीं घेणुसारं सदाहवम् ॥३२॥</p>
+<p>तोसलिङ्गान् सुलान् नेद्रान् माकन्दामलदांस्तथा ।</p>
+<p>कुनटान् सिथलान् महिषान् माहेन्द्रं पूर्वदचिणः ॥३३॥</p>
+<p>वेणान् विदर्भमालांश्व अरमकांश्वेव छर्वणान् ।</p>
+<p>द्रविडान् वैदिकान् दाद्रेकलांश्व दच्चिणापथे ॥३४॥</p>
+<p>कोङ्कणान् दण्डकान् भोजान् गोमान् 'सर्यारकाञ्चनम् ।</p>
+<p>किष्किन्धान् वनवासांश्च लङ्कां हन्यात् स नैरुतैः ॥३४॥</p>
+<p>वंग, अंग, कलिंग, मगध, काश, नन्द, पट्ट, कौशाम्बी, घेणुसार, तोस, लिंग, सुल, नेद्र, माकन्द, मालदा, कुनटा, सिथल, महिष, माहेन्द्र, वेण, विदर्भ, माल और दक्तिणापथके अश्मक, छर्वण, द्रविड़, वैदिक, दाद्रेकल, कॉकण, दंडक, भोज, गोमा, सूर्परि, कंचन, किष्किन्धा, वनवास और छंका इन देशोंका विनाश उपर्युक्त प्रकारका केतु करता है ॥३२-३४॥</p>
+<p>अङ्गान् सौराष्ट्रान् सम्रद्रान् भरुकच्छादसेरकान् ।</p>
+<p>श्वान् हपिजलरुहान् केतुईन्याद्विपथगः ॥३६॥</p>
+<p>यदि विपथग-कुमार्गस्थित केतु हो तो अंग, सौराष्ट्र, समुद्र, भरुकच्छ, असेरक, शूत्र, हपिकेश आदि देशोंका विनाश करता है ॥३६॥</p>
+<p>काम्बोजान् रामगान्धारान् आभीरान् यवरच्छकान् ।</p>
+<p>चैत्रसोत्रेयकान् सिन्धुमहामन्ययुवायुजः ॥३७॥</p>
+<p>बाहीकान् वीनविषयान् पर्वतांश्चाप्यदुस्वरान् ।</p>
+<p>सौधेयं कुरुवैदेहान् केतुईन्याद्यदुत्तराः ॥३८॥</p>
+<p>उत्तर दिशामें स्थित केतु कम्वोज, रामगान्धार, आभीर, यवरच्छक, चैत्रसौत्रेय, सिन्धु, बाह्रीक, वीनविषय, पहाड़ी प्रदेश, सौन्धेय, कुरु, विदेह आदि देशोंका घात करता है ॥३७-३८॥</p>
+<p>चर्म्मासुवर्णुकलिङ्गान् किरातान् वर्षरान् दिजान् ।</p>
+<p>वैदिस्तमिषुलिन्दांश्च इन्ति स्वात्यां सम्रच्छि तः ॥३६॥</p>
+<p>स्वाती नज्ञमें उदित केतु, चर्मकार, स्वर्णकार, कलिंग देशवासी, किरात, वर्वर जातियाँ, दिज, वैदिक, भीछ, पुछिन्द आदि जातियोंका वध होता है ॥३६॥</p>
+<p>१. सूर्परिकंचनम् मु॰ । २. सुराष्ट्रान् मु॰ । ३. सात्यां मु॰ ।</p>
+<p>सदृशाः केतवो हन्युस्तासु मध्ये वधं वदेतु ।</p>
+<p>व्याधि शखं चुधां मृत्युं परचकं च निर्दिशेत ॥४०॥</p>
+<p>सहश केतु घात करते हैं तथा व्याधि, शस्त्र, चुधा, मृत्यु और परशासनकी सूचना देते हैं ॥४०॥</p>
+<p>न काले नियता केतुः न नचत्रादिकस्तथा।</p>
+<p>आकस्मिको भवत्येव कदाचिदुदितो ग्रहः ।।४१॥</p>
+<p>केतुके उदयास्तका समय निश्चित नहीं है और नज्ञत्र, दिशा आदि भी अनिश्चित ही है। अकस्मात् कदाचित् प्रहका उदय हो जाता है ॥४१॥</p>
+<p>षट् त्रिंशत् तस्य वर्षाणि प्रवासः परमः स्मृतः ।</p>
+<p>मध्यमः सप्तविंशं तु जधन्यं तु त्रयोदश् ॥४२॥</p>
+<p>केतुका ३६ वर्षका उत्कुष्ट प्रवास, २७ वर्षका मध्यम प्रवास और तेरह वर्षका जघन्य प्रवास होता है ॥४२॥</p>
+<p>एते प्रयाणां दृश्यन्ते येऽन्ये तीव्रभयादते ।</p>
+<p>प्रवासं शुक्रवचास्य विन्दादुत्पातिकं महत् ॥४३॥</p>
+<p>उक्त प्रमाण या भयके अतिरिक्त अन्य प्रमाण केतुके दिखलायी पड़ते हैं । शुक्रके समान केतु का प्रवास भी अत्यन्त उत्पात कारक होता है ॥४३॥</p>
+<p>धूमध्वजो धूमशिखो धूमाचिर्धूमतारकः ।</p>
+<p>विकेशी विशिखरचैव मयूरो विद्रमस्तकः ॥४४॥</p>
+<p>महाकेतुश्च श्वेतश्च केतुमान् केतुवाहनः ।</p>
+<p>उल्काशिखश्च जाज्वल्यः प्रज्वाली चाम्बरीषकः ॥४४॥</p>
+<p>हेन्द्रस्वरो हेन्द्रकेतुः शुक्लवासोऽन्यदन्तकः ।</p>
+<p>विद्युत्समो विद्युल्लता विद्युद्विद्युत्स्फुलिङ्गकः ॥४६॥</p>
+<p>चिचणो हरणो गुल्मः कवन्धो ज्वलिताङ्कुरः ।</p>
+<p>तालीशः कनकश्चैव विकान्तो मांसरोहितः ॥४७॥</p>
+<p>वैवस्वतो धूममाली महाचिंश्च विधूमितः । दारुणाः केतवो ह्येते भयमिच्छन्ति दारुणम् ॥४=॥</p>
+<p>धूमध्वज, धूमशिख, धूमाचिं, धूमतारक, विकेशी, विशिख; मयूर, विद्धमस्तक, महाकेतु, श्वेत, केतुमान् , केतुवाहन, उल्काशिख, जाज्वल्य, प्रज्वाली, वांवरीषेक, हेन्द्रस्वर, हेन्द्रकेतु, शुक्छवास, अन्यद्ग्तक, विद्युत्सम, विद्युझत, विद्युत् , विद्युत्स्फुलिंगक, चिक्षण, अरुण, गुल्म, कवन्ध, ज्वलितांकुर, तालीश, कनक, विकान्त, मांसरोहित, वैवस्वत, धूममाली, महाचि, विधू- मित और दारुण ये केतु दारुण भय उत्पत्न करनेवाले हैं ॥४४-४८॥</p>
+<p>१. वेणु मु० । २. जघन्यस्तु मु० । ३. प्रायेण मु० । ४. वाम्बरीपकः मु० ।</p>
+<p>284</p>
+<p>जलदो जलकेतुरच जलरेणुसमप्रभः।</p>
+<p>रूचो वा जलवान् शीघ्रं विप्राणां भयमादिशेत् ॥४६॥</p>
+<p>जलद, जलकेतु, जलरेणु, रूच, जलवान् केतु शीघ्र ही बाह्यणोंको भयका निर्देश करता है ॥४६॥</p>
+<p>शिखी शिखण्डी विमलो विनाशी धूमशासनः ।</p>
+<p>विशिखानः शतार्चिश्च शालकेतुरलक्तकः ॥५०॥</p>
+<p>छतो छताचिश्च्यवनश्चित्रपुष्पविद्षणः।</p>
+<p>विलम्बी विषमोऽग्निश्च वातकी हसनः शिखीः ॥ १ १॥</p>
+<p>कुटिलः कड्वखिलङ्गः कुचित्रगोऽथ निश्चयी।</p>
+<p>नामानि लिखितानि च येषां नोक्तं तु लच्णम् ॥ १२॥</p>
+<p>शिखी, शिखण्डो, विमल, विनाशी, धूमशासन, विशिखान, शताचि, शालकेतु, अलक्तक, घृत, घृताचि, च्यवन, चित्रपुष्प, विदृपण, विलम्बी, विषम, अग्नि, वातकी, हसन, शिखी, कुटिल, कड्वखिलंग, कुचित्रग इत्यादि केतुओंके नाम लिखे गये हैं, लज्ञणका निरूपण नहीं किया गया है ॥ १०-५२॥</p>
+<p>येऽन्तरिचे जले भूमौ गोपुरेऽद्वालके गृहे।</p>
+<p>वस्नाभरण-शस्त्रेषु ते उत्पाता न केवलः ॥५३॥</p>
+<p>जो केतु आकाश, जल, भूमि, गोपुर, अट्टारी, घर, वस्त, आभरण और शस्त्रमें दिख- छायी पड़ते हैं, वे उत्पात नहीं करते ॥४३॥</p>
+<p>दीचितान् अर्हदेवांश्च आचार्यांश्व तथा गुरून् ।</p>
+<p>पूजयेच्छान्तिपुष्टचर्थं पापकेतुसम्रुत्थिते ॥५४॥</p>
+<p>पाप केतुओंकी शान्तिके लिए मुनि-आचार्य, गुरु, दीक्षित साधु और तीर्थङ्करोंकी पूजा करनी चाहिए ॥ १४॥</p>
+<p>पौरा जानपदा राजा श्रेणीनां अवराः नराः ।</p>
+<p>पूँजयेत सर्वदानेन पापकेतुः सम्रुत्थिते ॥५५॥</p>
+<p>पुरवासी, नागरिक, राजा, ब्राह्मण, व्यापारी आदि व्यक्तियोंको दान-पूजाका कार्य अवश्य करना चाहिए। अशुभ केतु दान-पूजा द्वारा प्रीतिको प्राप्त होता है ॥११॥</p>
+<p>यथा हि बलवान् राजा सामन्तैः सारपूजितः ।</p>
+<p>नात्यर्थं बाध्यते तत्त तथा केतुः सुपूजितः ॥५६॥</p>
+<p>जिस प्रकार बलवान् राजा सामन्तोंके द्वारा सेवित होनेपर शान्त रहता है, किसी भी प्रकारको बाधा नहीं पहुँचाता, उसी प्रकार दुष्ट केतु भी जिस पापके उदयसे कष्ट पहुँचाता है, उस पापकी शान्ति भगवान् की पूजासे हो जाती है, वह पाप कप्ट नहीं पहुँचाता है ॥४६॥<sup id="fnref:p372-1"><a class="footnote-ref" href="#fn:p372-1">1</a></sup></p>
+<p>सर्पद्ष्टो यथा मन्त्रैरगदैश्व चिकित्स्यते ।</p>
+<p>केतुर्दृष्टस्तथा लोकैर्दानजांपैश्विकित्स्यते ॥५७॥</p>
+<p>जिस प्रकार सर्पके द्वारा काटा गया व्यक्ति मन्त्र और औषधिसे स्वास्थ्य लाभ करता है, उसकी चिकित्सा मन्त्र और औषधि है, उसी प्रकार दुष्ट केतुकी चिकित्सा दान-पूजा है। तात्पर्य यह है कि अशुभ केतु पापोदयसे प्रकट होता है, पाप शान्त होनेपर अशुभ केतु स्वयमेव शान्त हो जाता है। गृहस्थके लिए पाप शान्तिका उपाय जप-तपके अलावा दान-पूजन ही है ॥५७॥</p>
+<p>यः केतुचारमखिलंै यथावत् पठन्तिँ युक्तं अमणः समेत्य ।</p>
+<p>स केतुदग्धांस्त्यजते हि देशान् प्राप्नोति पूजां च नरेन्द्रमूलात् ॥</p>
+<p>जो बुद्धिमान् अमण-मुनि समस्त केतुचारको यथावत् अध्ययन करता है, वह केतुके द्वारा पीड़ित प्रदेशांका त्यागकर अन्यन्न गमन करता है, जिससे राजाओंसे पूजा प्रतिष्ठा प्राप्त करता है ॥४८॥</p>
+<p>इति नैर्धन्धे भद्रबाहुके निमित्ते एकविंशतितमोऽध्यायः ॥२१॥</p>
+<p>विवेचन-केतुओंके भेद और स्वरूप-केतु मूलतः तीन प्रकारके हैं-दिव्य, अन्तरिज्ञ और भौम। ध्वज, शस्त्र, गृह, वृत्त, अश्व और हस्ती आदिमें जो केतुरूप दर्शन होता है, वह अन्तरिज्ञ केतु; नज्जत्रोंमें जो दिखलायी देता है, उसे दिव्यकेतु कहते हैं और इन दोनोंके अतिरिक्त अन्य रूज भौमकेतु हैं। केतुओंकी कुछ संख्या एक हजार या एक सौ एक है। केतुका फछादेश, उसके उदय, अस्त, अवस्थान, स्पर्श और धूम्रता आदिके द्वारा अवगत किया जाता है। केतु जितने दिन तक दिखलायी देता है, उतने मास तक उसके फलका परिपाक होता है। जो केतु निर्मल, चिकना, सरल, रुचिर और शुक्तवर्ण होकर उदित होता है, वह सुभिन्न और सुखदायक होता है। इसके विपरीत रूपवाले केतु शुभदायक नहीं होते, परन्तु उनका नाम धूमकेतु होता है। विशेषतः इन्द्रधनुषके समान अनेक रंगवाले अथवा दो या तीन चोटीवाले केतु अत्यन्त अशुभकारक होते हैं। हार, मणि या सुवर्णके समान रूप धारण करनेवाले और चोटीदार केतु यदि पूर्व या पश्चिममें दिखलायी दें तो सूर्यसे उत्पन्न कहलाते हैं और इनकी संख्या पचीस है। तोता, अग्नि, दुपहरियाका फूछ, छाख या रक्तके समान जो केतु अग्निकोणमें दिखलायी दें, तो वे अग्निसे उत्पन्न हुए माने जाते हैं और इनकी संख्या पच्चीस है। पच्चीस केतु टेढ़ी चोटीवाले, रूखे और कृष्णवर्ण होकर दन्निणमें दिखलायी पड़ते हैं, ये यमसे उत्पन्न हुए माने गये हैं। इनके उदय होनेसे मारी पड़ती है। दर्पणके समान गोल आकारवाले, शिखारहित, किरण युक्त और सजल तेलके समान कान्तिवाले, जो बाईस केत ईशान दिशामें दिखळायी पड़ते हैं, वे पृथ्वीसे उत्पन्न हुए हैं, इनके उदयसे दुर्भित्त और भय होता है । चन्द्रकिरण, चाँदी, हिम, कुमुद या कुन्दपुष्पके समान जो तीन केत हैं, ये चन्द्रमाके पत्र हैं और उत्तर दिशामें दिखलायी देते हैं। इनके उदय होनेसे सभिज्ञ होता है।</p>
+<p>१. सपों दष्टी यदा मु० । २. -जपे मु० । ३. निखिलं मु० । ४. पठेत् सुयुक्तं मु० । त्रझदण्ड नामक युगान्तकारी त्रह्मासे उत्पन्न हुआ एक केतु है, यह तीन चोटीवाळा और तीन रंगका है, इसके उदय होनेकी दिशाका कोई नियम नहीं है। इस प्रकार कुछ एक सौ एक केतुका वर्णन किया गया है । अवशेष ८११ केतुओंका वर्णन निम्न प्रकार है-</p>
+<p>शुकतनय नामक जो चौरासी केतु हैं, वे उत्तर और ईशान दिशामें दिखलायी पड़ते हैं, ये बृहत्-शुक्छवर्ण, तारकाकार, चिकने और तीत्र फल युक्त होते हैं। शनिके पुत्र साठ केतु हैं, ये कान्तिमान, दो शिखावाले और कनक संज्ञक हैं, इनके उदय होनेसे अतिकष्ट होता है। चोटोहीन, चिकने, ग्रुक्लवर्ण, एक तारेके समान, दत्तिण दिशाके आश्रित पैंसठ विकच नामक केतु, बृहस्पतिके पुत्र हैं। इनका उदय होनेसे पृथ्वीमें लोकपापी जाते हैं। जो केतू साफ दिखलायी नहीं देते, सुदम, दीर्घ, शुक्लवर्ण, अनिश्चित दिशावाले तस्कर संज्ञक हैं । ये वुधके पुत्र कहलाते हैं। इनकी संख्या ५१ हैं और ये पाप फल वाले हैं। रक्त या अग्निके समान जिनका रंग है, जिनकी तीन शिखाएँ हैं, तारेके समान हैं, इनकी गिनती साठ है। ये उत्तर दिशामें स्थित हैं तथा कौंकुम नामक मंगलके पुत्र हैं, ये सभी पापफल देनेवाले हैं। तामसधीस नामक पैतीस केतु, जो राहुके पुत्र हैं तथा चन्द्रसूर्य गत होकर दिखलायी देते हैं। इनका फल अत्यन्त शुभ होता है। जिनका शरीर ज्वालाकी मालासे युक्त हो रहा है, ऐसे एकसौ बीस केतु अग्निविश्वरूप होते हैं। इनका फल बनते हुए कार्योंको बिगाड़ना, कष्ट पहुँचाना आदि है। श्यामवर्ण, चमरके समान व्याप्त चिरागवाळे और पवनसे उत्पन्न केतुओंकी संख्या सतहत्तर है। इनके उदय होनेसे भय, आतंक और पाप का प्रसार होता है। तारापुंजके समान आकारवाले प्रजापति युक्त आठ केतु हैं, इनका नाम गयक है। इनके उदय होनेसे कान्तिका प्रसार होता है । विश्वमें एक नया परिवर्तन दिखलायी पड़ता है । चौकोर आकारवाले ब्रह्मसन्तान नामक जो केतु हैं, उनकी संख्या दो सौ चार है। इन केतुओंका फल वर्षाभाव और अन्नाभाव उत्पन्न करता है। छताके गुच्छेके समान जिनका आकार है, ऐसे वत्तीस केक नामक जो केतु हैं, वे वरुणके पुत्र हैं । इनके उदय होनेसे जलाभाव, जलजन्तुओंको कष्ट एवं जलसे आजीविका करनेवाले कष्ट प्राप्त करते हैं। कवन्धके समान आकारवाले छियानवे कवन्ध नामक केत हैं, ये कालयुक्त कहे गये हैं। ये अत्यन्त भयङ्कर, दुःखदायी और कुरूप हैं। बड़े-बड़े एक तारेदार नौ केतु हैं, ये विदिश समुत्पन्न हैं । इनका उदय भी कष्टकर होता है । मधुरा, सुरसेन और विदर्भ नगरीके लिए उक्त केत् अशुभकारक होता है।</p>
+<p>केतुओंकी संख्याका योग निम्न प्रकार है। ( ?x + ?x + ?u + ?? + 3 = 909; 58 + 80 + 8x + x8 + 80 + 33 + 8? + 400 x = + 208+32+26+2=422; 422+208=840)</p>
+<p>जो केत परिचम दिशामें उदय होते हैं, उत्तरदिशामें फैलते हैं, बड़े-बड़े स्निग्धमूर्ति हैं, उनको वसाकेत कहते हैं, इनके उदय होनेसे मारी पड़ती है और उत्तम सुभिन्न होता है। सूचम, या चिकने वर्णके केतू उत्तर दिशासे आरम्भ होकर पश्चिम तक फैछते हैं, उनके उदयसे चुधाभय, डलट-पुलट और मारी फैलती है। अमावास्याके दिन आकाशके पूर्वार्द्धमें सहस्र रश्मिकेत दिखायी देता है, उसका नाम कपाल केतु है। इसके उदय होनेसे चुधा, मरी, अना- वृष्टि और रोगभय होता है। आकाशके पूर्व दक्षिणभागमें शूलके अग्रभागके समान कपिश, रूज्, ताम्रवर्णकी किरणोंसे जुब्ध जो केतु आकाशके तीन भाग तक गमन करता है, उसको रौद्रकेत कहते हैं, इसका फल कपालकेतुके समान है। जो धूम्रकेत पश्चिम दिशामें उदय होता है, द्त्तिणकी ओर एक अंगुल ऊँची शिखा करके युक्त होता है और उत्तर दिशाकी तरफ कमानुसार बढ़ता है, उसको चलकेतु कहते हैं। यह चलकेतु कमशः दीर्घ होकर यदि उत्तर ध्रव, सप्तर्षि मंडल या अभिजित् नचत्रको स्पर्श करता हुआ आकाशके एक भागमें जाकर द्त्तिण दिशामें अस्त हो जाय, तो प्रयागसे लेकर अवन्ति तकके प्रदेशमें दुर्भिक्ष, रोग एवं नाना प्रकारके उपद्रव होते हैं। मध्यरात्रिमें आकाशके पूर्वभागमें दत्तिणके आगे जो केतु दिखलायी दे, उसको धूमकेतु कहते हैं। जिस केतुका आकार गाड़ीके जुएके समान है, वह युगपरिवर्तनके समय सात दिन तक दिखलायी पड़ता है। धुमकेत यदि अधिक दिनोंतक दिखलायी दे तो दश वर्षतक शस्त्रप्रकोप लगातार बना रहता है और नाना प्रकारके संताप प्रजाको देता रहता है। रवेत नामक केतु यदि जटाके समान आकारवाला, रूखा, कपिशवर्ण और आकाशके तीन भाग तक जाकर छौट आवे तो प्रजाका नाश होता है। जो केतु धूम्रवर्णकी चोटीसे युक्त होकर कृत्तिका नज्ञको स्पर्श करे, उसको रश्मिकेतु कहते हैं, इसका फल श्वेत नामक केतुके समान है। अब नामक एक प्रकारका केतु है, इसका आकार, वर्ण, प्रमाण स्थिर नहीं हैं, यह दिव्य, अन्तरिज्ञ और भौम तीन प्रकारका होता है। यह स्निग्ध और अनियत फल देता है। जिस केतुको कान्ति कुमुदके समान हो, चोटी पूर्वकी ओर फैल रही हो, उसको कुमुदकेत कहते हैं। यह बराबर दस वर्ष तक सुभिद्य देनेवाला है। जो केतु सूदम तारेके समान आकारवाला हो और पश्चिम दिशामें तीन घंटोंतक लगातार दिखलायी दे तो उसका नाम मणि केतु है। स्तनके ऊपर दवाव देनेसे जिस प्रकार दूधकी धारा निकलती है, उसी प्रकार जिनकी करणें छिटकती हैं, यह केतु उसी प्रकारकी किरणोंसे युक्त है। इसके उदयसे साढ़े चार मास तक सुभिन्न होता है तथा छोटे-बड़े सभी प्राणियोंको कष्ट होता है। जिस केतुकी अन्य दिशाओंमें ऊँची शिखा हो तथा पिछले भागमें चिकना हो, वह जलकेतु कहलाता है। इसके उदय होनेसे नौ महीने तक शान्ति और सुभिन्न मिलती है। सिंहकी पूँछके समान दक्षिणावर्त शिखा- वाला, स्निग्ध, सूद्रमतारायुक्त पूर्व दिशामें रातमें दिखलायी देनेवाला भवकेतु है। यह भवकेतु जितने मुहूर्ततक दिखलायी देता है, उतने मासतक सुभिन्न होता है। यदि रून्न होता है, तब मरणान्त करानेवाला माना जाता है। फुठवारेके समान किरणवाला, मृडालके समान गौरवर्ण केतु पश्चिम दिशामें रातभर दिखलायी दे तो सात वर्षतक हर्ष सहित सुभिन्न होता है। जो केतु आधीरातके समयतक शिखासव्य, अरुणकी-सी कान्तिवाला, चिकना दिखलायी देता है, उसे आवर्त कहते हैं, यह केत जितने चण तक दिखलायी देता है, उतने मास तक सुभिच रहता है। जो धूम्र या ताम्रवर्णको शिखावाळा भयंकर है और आकाशके तीन भागतकको आक्रमण करता हुआ शूलके अयभागके समान आकारवाला होकर सन्ध्याकालमें पश्चिमकी ओर दिखलायी दे तो उसको संवर्तकेतु कहते हैं। यह केतु जितने मुहूर्ततक दिखलायी देता है, उतने वर्षतक शखाघातसे जनताको कष्ट होता है। इस केतुके उदयकालमें जिसका जन्मनज्ञ आकान्त रहता है, उसे भी कष्ट होता है। जिस-जिस नत्तत्रको केतु आधूमित करे या स्पर्श करे, उस- उस नचत्रवाले देश और व्यक्तियोंको पीड़ा होती है। यदि केतुकी शिखा उल्कासे भेदित हो तो शुभफल, सर्वप्रकारकी वृष्टि एवं सुभिज्ञ होता है।</p>
+<p>केतुओंका विशेषफल—जलकेतु-पश्चिमाम्र शिखावाला होता है। स्निग्धकेतुके अस्त होनेमें जब नौ महीने समय शेष रह जाता है, तब यह पश्चिममें उदय होता है। यह नौ महीने तक सुभित्त, क्षेम और आरोग्य करता है तथा अन्य प्रहोंके सब दोषोंको नष्ट करता है।</p>
+<p>ऊर्मिशीतकेतु-जलकेतुके कर्मान्त गतिमें आगे १८ वर्ष और १४ वर्षके अन्तर पर ये केतु उदय होते हैं। ऊमिं, शंख, हिम, रक्त, कुचि, काम, विसर्पण और शीत ये आठ अमृतसे पैदा हुए सहजकेत हैं । इनके उदय होनेसे सुभिक्ष और क्षेम होता है ।</p>
+<p>भटकेतु और भवकेतु-ऊर्मि आदि शीत पर्यन्तके आठ केतुओंके चारके समाप्त हो जाने पर ताराके रूप एक रातमें भटकेतु दिखायी देता है। यह भटकेतु पूर्व दिशामें दाहिनी ओर घुमी हुई बन्दरकी पूँछकी तरह शिखावाला, स्निग्ध और कृत्तिकाके गुच्छेकी तरह मुख्य ताराके प्रमाणका होता है। यह जितने मुहूर्त्त तक स्निग्ध दीखता रहता है उतने महीनों तक सुभिक्ष करता है। रुज्ञ होगा तो प्राणोंका अन्त करनेवाला और रोग पैदा करनेवाला होगा।</p>
+<p>औद्दालक केतु-श्वेतकेतु, ककेतु-- औद्दालक और श्वेतकेतु इन दोनोंका अग्रभाग दचिणकी ओर होता है और अर्द्धरात्रिमें इनका उदय होता है। ककेतु प्राची-प्रतीची दिशामें एक साथ युगाकारसे उदय होता है। औहालक और श्वेतकेतु सात रात तक स्निग्ध दिखायी देते हैं। ककेतु कभी अधिक भी दिखता रहता है। वे दोनों स्निग्ध होने पर १० वर्ष तक शुभ फल देते हैं और रूज़ होने पर शस्त्र आदिसे दुःख देते हैं। उदालक केतु एक सौ दस वर्ष तक प्रवासमें रहकर भटकेतको गतिके अन्तमें पूर्व दिशामें दिखायी देता है। पद्मकेतु-रवेत केतुके फलके अन्तमें श्वेत पद्मकेतुका उदय होता है, पश्चिममें एक रात दिखायी देनेपर यह सात वर्ष तक आनन्द देता रहता है।</p>
+<p>काश्यप श्वेतकेतु-काश्यप श्वेतकेतु तो रूचा, श्याव और जटाकी-सी आक्ठतिका होता है। यह आकाशके तीन भागको आक्रमण करके बाँयी ओर छौट जाता है। यह इन्द्रांश शिखी ११५ वर्ष तक प्रवासित रहकर सहज पद्मकेतुकी गतिके अन्तमें दिखायी देता है। यह जितने महीने दिखायी दे उतने ही वर्ष सुभित्त करता है। किन्तु मध्य देशके आयोंका और औदीच्योंका नाश करता है।</p>
+<p>आवर्त्तकेतु-श्वेतकेतुके समाप्त होनेपर पश्चिममें अर्द्ध रात्रिके समय शंखकी आभावाला आवर्त्तकेतु उदय होता है। यह केतु जितने मुहूर्त्त तक दिखायी दे, उतने ही महीनों सुभिन्न करता है। यह सदा संसारमें यज्ञोत्सव करता है।</p>
+<p>रश्मि केतु-काश्यप श्वेतकेतुके समान यह रश्मिकेतु फल देता है। यह कुछ धूम्रवर्णकी शिखाके साथ कृत्तिकाके पीछे दिखायी देता है। विभावसुसे पैदा हुआ यह रश्मिकेतु १०० वर्ष प्रोपित रहकर आवर्त्त केतुकी गतिक अन्तमें कृत्तिका नज्ञत्रके समीप दिखायी देता है।</p>
+<p>वसाकेतु, अस्थिकेतु, शस्त्रकेतु-वसाकेतु अत्यन्त स्निग्ध, सुभिन्न और महामारीप्रद होता है। यह १३० वर्ष प्रवासित रहकर उत्तरकी ओर खम्बा होता हुआ उदय होता है। वसाकेतुके समाच अस्थिकेतु रूज्ञ हो तो जुद् भयावह होती है ( मुखमरी पड़ती है )। पश्चिममें वसाकेतुकी समानताका दीखा हुआ शस्त्रकेतु महामारी करता है।</p>
+<p>कुमुदकेतु-कुमुद्की आभावाला, पूर्वकी तरफ शिखावाला, स्निग्ध और दुग्धकी तरह स्वच्छ कुमुदकेतु पश्चिममें वसा केतुकी गतिके अन्तमें दिखायी देता है। एक ही रातमें दिखायी दिया हुआ यह सुभिन्न और दस वर्ष तक सुहद्राव पैदा करता है, किन्तु पारच्यात्य देशोंमें कुल रोग उत्पन्न करता है।</p>
+<p>कपाल किरण-कपाल केतु प्राची दिशामें अमावास्याके दिन उदय हुआ आकाशके मध्यमें धूम्र किरणोंकी शिखावाला होकर रोग, वृष्टि, भूख और मृत्युको देता है। यह १२४ वर्ष प्रवासमें रहकर अमृतोत्पन्न कुमुद केतुके अन्तमें तीन पत्तसे अधिक उदय रहता है। जितने दिन तक यह दीखता रहता है उतने ही महीनों तक इसका फल मिलता है। जितने मास और वर्ष तक दीखता है, उससे तीन पत्त अधिक फल रहता है।</p>
+<p>मणिकेतु-यह मणिकेतु दूधकी धाराके समान स्निग्ध शिखावाछा श्वेत रंगका होता है। यह रात्रिभर एक प्रहर तक सूचम ताराके रूपमें दिखायी देता है। कपाल केतुकी गतिके अन्तमें यह मणिकेतु पश्चिम दिशामें उदय होता है और उस दिनसे साढ़े चार महीने तक सुभिक्ष करता है।</p>
+<p>कलिकिरण रौद्रकेतु-( किरण )-कलिकिरण रौद्रकेतु वैश्वानर वीथीके पूर्वकी ओर इन्य होकर ३० अंश ऊपर चढ़कर फिर अस्त हो जाता है। यह ३०० वर्ष ६ महीने तक प्रवास में रहकर अमृतोत्पन्न मणिकेतुको गतिके अन्तमें उदय होता है। इसकी शिक्षा तीच्ण, रूखी, धूमिल, ताँ वेकी तरह लाल, शुलको आकृतिवाली और दत्तिणकी ओर मुकी हुई होती है। जिसका फल तेरहवें महीने होता है। जितने महीने यह दिखायी देता है उतने ही वर्ष तक इसका भय सममना चाहिए। उतने वर्षों तक भूख, अनावृष्टि, महामारी आदि रोगोंसे प्रजाको दुःख होता है।</p>
+<p>संघत्तकेतु-यह संवर्त्तकेतु १००८ वर्षे तक प्रवासमें रहकर पश्चिममें सायंकालके समय आकाशके तीन अंशोंकी आक्रमण करके दिखायी देता है। धूम्र ताम्रवर्णके शूलकी-सी कान्तिवाला, रूखी शिखावाला यह भी रात्रिमें जितने मुहूर्त तक दिखायी दे उतने ही वर्ष तक अनिष्ट करता है। इसके उदय होनेसे अवृष्टि, दुर्भित्त, रोग, शास्त्रोंका कोप होता है और राजा लोग स्वचक और परचकसे दुःखी होते हैं। यह संवर्त केतु जिस नज्ञत्रमें उदय होता है और जिस नज्ञत्रमें अस्त होता है तथा जिसको छोड़ता है वा जिस नज्ञको म्पर्श करता है उनके आश्रित देशांका नाश हो जाता है।</p>
+<p>भुवकेतु-यह भवकेतु अनियत गति और वर्णका होता है। सभी दिशाओं में जहाँ-तहाँ नाना आइतिका दीख पड़ता है। दु, अन्तरिज्ञ का भूमि पर स्निग्ध दिखायी दे तो शुभ और गृहस्थियोंके गृहांगणमें तथा राजाओंके सेनाके किसी भागमें दिखायी देनेसे विनाशकारी होता है।</p>
+<p>अमृतकेतु-जल, भट, पद्य, आवर्त्त, कुमुद, मणि और संवर्त्त ये सात केतु प्रकृतिसे ही अमृतोत्पन्न माने जाते हैं।</p>
+<p>दुष्ट केतु फल-जो दुष्ट केतु हैं वे कमसे अश्विनी आदि २७ नज्ञत्रोंमें गये हुए निम्न- लिखित देशोंके नरेशोंका नाश करते हैं।</p>
+<p>२७ नक्त्रजों के अनुसार दुष्ट केतुओंका घातक फल</p>
+<p>देश नत्तत्र</p>
+<p>नक्षत्र</p>
+<p>देश अश्विनी</p>
+<p>अश्मक देश घातक</p>
+<p>स्वाती</p>
+<p>कम्वोज (कश्मीर) का घातक</p>
+<p>किरात-भीलोंका घातक भरणी</p>
+<p>विशाखा</p>
+<p>अवधका धातक क्रत्तिका</p>
+<p>उड़ीसा प्रदेशका घातक</p>
+<p>अनुराधा</p>
+<p>पुण्ड्र (मिथिछाके समीपका प्रान्त) रोहिणी</p>
+<p>शरसेनका घातक</p>
+<p>ज्येष्ठा</p>
+<p>कान्यकुटज (कन्नौज) का घातक मृगसिर</p>
+<p>उशीनर ( गन्धार )</p>
+<p>मूल</p>
+<p>मद्रक तथा आन्ध्र आर्रा</p>
+<p>जलजा जीव ( तिरहुत प्रान्त )</p>
+<p>पूर्वाषाढ</p>
+<p>काशीका घातक पुनवेस</p>
+<p>अर्जुनायक, यौधेय, शिविएवं चेदि</p>
+<p>अश्मकका धातक</p>
+<p>उत्ताराषाढ पुष्य</p>
+<p>मगध</p>
+<p>श्रवण</p>
+<p>केकेय (सतलजके पीछे) और आश्लेषा</p>
+<p>असिक</p>
+<p>व्यासके आगेका प्रान्त</p>
+<p>199 मधा</p>
+<p>अंग (वैद्यनाथसे भुवनेश्वरतक)</p>
+<p>धनिष्ठा</p>
+<p>पंचनद (पंजाब)</p>
+<p>शतभिषा</p>
+<p>का घातक</p>
+<p>सिंहल (सीलोन) पूर्वाफाल्गुनी</p>
+<p>पाण्डच (देहली प्रान्त) का घातक</p>
+<p>पूर्वा भा०</p>
+<p>वंग ( वंगाल प्रान्त ) उत्तारा फा०</p>
+<p>अवन्ति (उज्जैन प्रान्त)</p>
+<p>नैमिष</p>
+<p>उत्ताराभा० हस्त</p>
+<p>दण्डक (नासिका पंचवटी) „</p>
+<p>रेवती</p>
+<p>किरात ( भूटान और आसामके चিत्रा</p>
+<p>कुरुक्षेत्र प्रदेशका धातक</p>
+<p>पूर्वके प्रान्त )</p>
+<p>जितने दिनों तक ये दीखते हैं, उतने ही महीनों तक और जितने महीनों तक दीखें उतने ही वर्षों तक इनका फल मिलता है। जब वे दीखें तो उसके तीन पत्त आगे फल देते हैं। जिन केतुओंकी शिखा उल्कासे ताडित हो रही हो वे केतु हुण, अफगान, चीन और चोलसे अन्यत्र देशोंमें श्रेयस्कर होते हैं। जो केतु शुक्ल, रिनग्धतनु, इस्व, प्रसन्न, थोड़े समय ही दीखनेवाला सीधा हो और जिसके उदय होनेसे वृष्टि हुई हो वह शुभ फलदायी होता है।</p>
+<p>चार प्रकारके भूकम्प ऐन्द्र, वारुण, वायव्य और आग्नेय होते हैं, इनका कारण भी राहु और केतुका विशेष योग ही है। जब राहुसे सातवें मंगल, मंगलसे पाँचवें बुध और बुधसे चौथे चन्द्रमा होता है, उस समय भूकम्प होता है।</p>
+<p>स्वाती, चित्रा, उत्तराफाल्गुनी, इस्त, मृगशिरा, अश्विनी, पुनर्वसु इन नत्त्रत्रोंमें अग्नि केतु या संवर्त केतु दिखलायी पड़े तो भूकम्प होता है। पुष्य, कृत्तिका, विशाखा, पूर्वाभाद्रपद, भरणी, पूर्वाफाल्गूनी और मधा इन नचत्रोंका आग्नेय मण्डल कहलाता है। जब कीलक या आग्नेय केंतु इस मण्डलमें दिखलायी देते हैं तो भूकम्प होनेका योग आता है। चल, जल, उभि, औहालक, पद्म और रविरश्मिकेत जब प्रकाशमान होकर किसी भी मध्यरात्रिमें उद्ति होते हैं, तो उसके तीन सप्ताहमें भयद्भर भूकम्प पूर्वके देशोंमें तथा हल्का भूकम्प परिचमके देशोंमें आता है। वसाकेत और कपालकेत यदि प्रतिपदा तिथिको रात्रिके प्रथम प्रहरमें दिखलायी पड़े तो भी भूकम्प आता है । भूकम्पोंके प्रधान निमित्ता केतुओंका उदय है । यों तो प्रह्योगसे गणित द्वारा भूकम्पका समय निकाला जाता है, किन्तु सर्वसाधारण केतुओंके उदयके निरीच्चण मात्रसे आकाशदर्शनसे ही भूकम्प का परिज्ञान कर सकता है।</p>
+<p>WELL STREAM THE SPICE without a sime-with simulation flags approximation and a similar with the statistical and The state of the state of the state with the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of with any other states and the second second second second second second second second second second second second second second second second second second second second second second second second second second second sec with the property and the second states</p>
+<p>A THE REAL PROPERTY AND THE AND THE ADDR</p>
+<p>THE DESCRIPTION OF THE PROPERTY OF THE PROPERTY OF THE PROPERTY OF THE PROPERTY OF THE PROPERTY OF THE PROPERTY OF THE PROPERTY OF THE PROPERTY OF THE PROPERTY OF THE PROPERTY OF THE PROPERTY OF THE PROPERTY OF THE PROPERT</p>
+<p>THE REAL PROPERTY AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRIVEN AND A DRI</p>
+<p>INTER CONTRACTOR DEPENDENCES the deside of the second second second second second second second second second second second second second second second second second second second second second second second second second second second second second s art and a series when the series and a series and a series and<sup id="fnref:p378-1"><a class="footnote-ref" href="#fn:p378-1">2</a></sup></p>
+<p><em>Scan pages 366–378 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p372-1">
+<p>१. रुक्तैश्र मु० । २. पितृदेवांश्च विप्रान् भूतान् वनीपकान् मु० । ३. विप्राश्च वणिजो नराः । ४. दान-पूजां ध्वं कुर्युः केतोः प्रीतिकरोऽन्यतः स० ।&#160;<a class="footnote-backref" href="#fnref:p372-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p378-1">
+<p>[Skt.] Heat [Skt.] </p>
+<p>[Skt.] प्राचन विसर्वे क विसर्वे जिल्हा विस्तिति स्टि</p>
+<p>In the second second&#160;<a class="footnote-backref" href="#fnref:p378-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-24.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 21. विंशतितमो ऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-26.html" class="md-footer__link md-footer__link--next" aria-label="Next: 23. द्वाविंशतितमोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

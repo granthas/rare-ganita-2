@@ -1,0 +1,1371 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-32.html">
+<link rel="prev" href="chapter-31.html">
+<link rel="next" href="chapter-33.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>29. परिशिष्टाध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#291" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-32.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#291" class="md-nav__link">
+<span class="md-ellipsis">
+29.1 परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#291" class="md-nav__link">
+<span class="md-ellipsis">
+29.1 परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-29">Chapter 29: परिशिष्टाध्यायः<a class="headerlink" href="#chapter-29" title="Permanent link">&para;</a></h1>
+<h2 id="291">29.1 परिशिष्टाध्यायः<a class="headerlink" href="#291" title="Permanent link">&para;</a></h2>
+<p>309</p>
+<p>निनिमित्तं मुखे हासः चचुभ्यां जलविन्दवः ।</p>
+<p>अहोरात्रं स्रवन्त्येव नखरोमाणि यान्ति च ॥१४॥</p>
+<p>विना किसी कारणके अधिक हँसी आवे, आँखों में आँस व्याप्त रहे और नख तथा रोमके छिंद्रोंसे पसीना निकलता हो तो सात दिनमें मृत्य समभनी चाहिए ॥१४॥</p>
+<p>सुकृष्णा दशना यस्य न घोषाकर्णनं पुनः ।</p>
+<p>एतैश्चिह्नैस्तु प्रत्येकं तस्यायुद्निसप्तकम् ॥१६॥</p>
+<p>जिसके दाँत काले हो जायँ तथा कर्णछिद्रोंको बन्द करने पर भीतरसे होने वाली आवाज सनाई न पड़े तो सात दिनको आयु समझनी चाहिए ॥१६॥</p>
+<p>निर्गच्छंस्तुव्यते वायुस्तस्य पत्त्वेकजीवनम् ।</p>
+<p>नेत्रयोर्मीलनाज्ज्योतिरदृष्टौ दिनसप्तकम् ॥१७॥</p>
+<p>यदि शरोरसे निकलती हुई वायु वीचमें टूट-सी जाय तो पन्द्रह दिनकी आयु शेष समझनी चाहिए अथवा वाहर निकलनेमें श्वॉस तेज हो तो पन्द्रह दिनकी आयु समझनी चाहिए। दोनों नेत्रोंके अग्रभागको थोड़ा-सा बन्द करने पर उनमेंसे जो ज्योति निकलती है यदि वह ज्योति निकलती हुई दिखलायी न पड़े तो सात दिनकी आयु सममली चाहिए ॥१७॥</p>
+<p>अर्मध्ये नासिका जिह्वादर्शने च यथाक्रमम् ।</p>
+<p>नवत्र्येकदिनान्येव सरोगी जीवति ध्वम् ॥१=॥</p>
+<p>यदि भौंहके मध्यभागको न देख सके तो नौ दिन, नासिका न दिखलायी पड़े तो तीन दिन और जिह्वा न दिखलायी पड़े तो एक दिनकी आयु होती है, अर्थात् उस रोगीकी पूर्वोक्त विनॉमें सत्य हो जाती है ।।१८=॥</p>
+<p>पाणिपादोपरि चिप्तं तोयं शीघ्रं विशुष्यति ।</p>
+<p>दिनत्रयं च तस्यायुः कथितं पूर्वसरिभिः ॥१६॥</p>
+<p>पैरोंके ऊपर डाला गया जल यदि शीघ्र ही सूख जाय तो उसकी तीन दिनकी आयु सममली चाहिए ऐसा पूर्वाचायांने कहा है ॥१६॥</p>
+<p>निर्विश्रामी मुखात्स्वासी मुखाद्रक्तं पतेद्यदा ।</p>
+<p>यदुदृष्टिः स्तब्धः निष्पन्दा वर्णचैतन्यहीनता ॥२०॥</p>
+<p>जिसके मुखसे अधिक धाँस निकलती हो, मुखसे रक्त गिरता हो, दृष्टि स्तव्ध और निस्पन्द हो तथा मुख विवर्ण और चैतन्यहोन दिखलायी पड़े तो उसकी निकट मृत्यु समभानी चाहिए।।२०।।</p>
+<p>स्थिरा ग्रीवा न यस्यास्ति सोत्स्वासो हृदि रुध्यते ।</p>
+<p>नासावदनगुह्येभ्यः शीतलः पवनो बहेत् ॥२१॥</p>
+<p>जिसकी गर्दन टेढ़ी हो जाय या श्वाँसका हृदयमें रुक जाना तथा मुख, नाक और गुप्ते- न्द्रियसे शीतल वायुका निकलना शीघ्र मरण सूचक है ॥२१॥</p>
+<p>न जानाति निजं कार्यं पाणिपादौ च पीडितौ।</p>
+<p>प्रत्येकमेभिस्त्वरिष्टेस्तस्य मृत्युभवेल्लघुः ॥२२॥</p>
+<p>हाथ, पैर आदिके पीड़ित करनेपर भी जिसे पीड़ाका अनुभव न हो उसकी शीघ्र मृत्यु होती है ॥२२॥</p>
+<p>स्थुलो याति कुशत्वं कुशोऽप्यकस्माच जायते स्थुलः ।</p>
+<p>स्थगस्थगति यस्य कायः कृतशीर्षहस्तो निरन्तरं शेते ॥२३॥</p>
+<p>अकस्मात् स्थूल शरीरका छश हो जाना तथा छश शरीरका स्थूल हो जाना और शरीरका काँपने लगना एवं अपने शिरपर हाथ रखकर सोना एक मासकी आयुका चोतक है ॥२३॥</p>
+<p>ग्रीवोपरि करवन्ध्यो गच्छत्यङ्गुलीभिईढ़बन्धं च।</p>
+<p>कमणोद्यमहीनस्तस्यायुर्मासपर्यन्तम् ॥२४॥</p>
+<p>गाड़ बन्धन करनेके लिए जिसकी अंगुलियाँ गलेमें डाली जाँय पर अँगुलियोंसे हड़ बन्धन न हो सके तो ऐसे व्यक्तिकी आयु एक महीना अवशेष रहती है ॥२४॥</p>
+<p>युग्मं अधरनखदशनरसनाः ऋष्णा भवन्ति विना निमित्तेन ।</p>
+<p>पह्रसमेद्मवेताः तस्यायुर्मासपरिमाणम् ॥२५॥</p>
+<p>विना किसी निमित्तके ओठ, नख, दन्त और जिह्वा यदि काली हो जाय तथा पड्र रसका अनुभव न हो तो उसकी आयु एक महीना शेष होती है ॥२४॥</p>
+<p>ललाटे तिलकं यस्य विद्यमानं न दृश्यते ।</p>
+<p>जिह्वा यस्यातिकृष्णत्वं मासमेकं स जीवति ॥२६॥</p>
+<p>जिसके मस्तकके ऊपर लगा हुआ तिलक किसीको दिखलायी न पड़े तथा जिह्ना अत्यन्त काली हो जाय तो उसकी आयु एक महीनेकी होती है ॥२६॥</p>
+<p>धतिमदनविनाशो निद्रानाशोऽपि यस्य जायेत ।</p>
+<p>भवति निरन्तरं निद्रा मासचतुष्कन्तु तस्यायुः ॥२७॥</p>
+<p>धैर्य, कामशक्ति और निद्राके नाश होनेसे चार महीनेकी आयु झेप समझनी चाहिए। अधिक निद्राका आना, दिन-रात सोते रहना भी चार मासकी आयुका सूचक है ॥२७॥</p>
+<p>इत्यवोचमरिष्टानि पिण्डस्थानि समासतः।</p>
+<p>इतः परं प्रवच्यामि पदार्थस्थान्यनुक्रमात् ॥२=॥</p>
+<p>इस प्रकार पिण्डस्थ अरिष्टोंका वर्णन किया है, अब पदस्थ अरिष्टोंका वर्णन करता हूँ ॥२८॥</p>
+<p>चन्द्रस्रयंप्रदीपादीन् विपरीतेन पश्यति ।</p>
+<p>पदार्थस्थमरिष्टं तत्कथयन्ति मनीषिणः ॥२६॥</p>
+<p>चन्द्रमा, सूर्य, दोपक या अन्य किसी वस्तुका विपरीत रूपसे देखना पदस्थ या पर पदार्थ स्थित अरिष्ट विद्वानोंने कहा है ॥२६॥ स्नात्वा देहमलंकृत्य गन्धमाल्यादिभूषणैः ।</p>
+<p>श्र अस्ततो जिनं पूज्य चेदं मन्त्रं पठेत् सुधीः ॥३०॥ 7131197 -----</p>
+<p>ॐ हीं णमो अरहताणं कमले कमले विमले विमले उदरदवदेवी इटिमिटि पुलिन्दिनी स्वाहा।</p>
+<p>एकविंशतिवेलाभिः पठित्वा मन्त्रमुत्तमम् ।</p>
+<p>गुरूपदेशमाश्रित्य ततोऽरिष्टं निरीच्चयेत् ॥३१॥</p>
+<p>पदस्थ अरिष्ठको जाननेकी विधिका निरूपण करते हुए वताया गया है कि स्नान कर श्वेत वस्त्र धारण कर सुगधिन्त द्रव्य तथा आभुवणोंसे अपनेको सजाकर एवं जिनेन्द्र भगवानकी पूजा कर “उँहीं णमो अरिहन्ताणं कमले कमले विमले उदरदेवि इटि मिटि पुलिन्दिनी स्वाहा” इस मंत्रका इकीस बार उचारण कर गुरु-उपदेशके अनुसार अरिष्टोंका निरीचण करें ॥३०-३१॥</p>
+<p>चन्द्रभास्करयोविंग्वं नानारूपेण पश्यति ।</p>
+<p>सच्छिद्रं यदि वा खण्डं तस्यायुर्वेर्षमात्रतः ॥३२॥</p>
+<p>जो कोई संसारमें चन्द्रमा और सूर्यको नाना रूपोंमें तथा छिद्रोंसे परिपूर्ण देखता है उसकी आयु एक वर्षकी होती है ।।३२॥</p>
+<p>दीपशिखां बहुरूपां हिमदवदग्धां यथा दिशा सर्वाङ्गम् ।</p>
+<p>यः पश्यति रोगस्थो लघुमरणं तस्य निर्दिष्टम् ॥३३॥</p>
+<p>जो रोगी व्यक्ति दीपकके प्रकाशकी लौको अनेक रूपमें देखता है तथा दिशाओंको अग्नि या शीतसे जलते हुए देखे तो उसकी मृत्यु निकट समयमें होती है ॥३३॥</p>
+<p>बहुच्छिद्रान्वितं विम्बं सर्यचन्द्रमसोर्भ्रवि ।</p>
+<p>पतन्निरीच्यते यस्तु तस्यायुर्दशवासरम् ॥३४॥</p>
+<p>जो रोगी पृथ्वी पर सूर्य और चन्द्रमाके विम्वको अनेक छिद्रोंसे युक्त भूमि पर गिरते हुए देखता है उसकी आयु ग्यारह (११) दिनको होती है ॥३४॥</p>
+<p>चतुर्दिच रवीन्द्नां पश्येद् विम्बं चतुष्टयम् ।</p>
+<p>छिद्रं वा तदिनान्येव चत्वारश्व मुहर्त्तकाः ॥३४॥</p>
+<p>जो सर्य या चन्द्रमाके चारो विम्बोंको चारो दिशाओंमें देखे तो वह चार घटिका अर्थात् एक घण्टा छत्तीस मिनट (१-३६) जिवित रहता है ॥३४॥</p>
+<p>तयोर्विम्बं यदा नीलं पश्येदायुश्वतुदिनम् ।</p>
+<p>तयोश्छिद्रे विशन्तं अमरोच्चयं .....॥३६॥</p>
+<p>यदि रोगी सूर्य और चन्द्रमाके विम्वको नील वर्णका देखता है तो उसकी आयु ४ चार दिनकी होती है। सछिद्र सूर्य और चन्द्रविम्धमें भौरोंके समूहको प्रवेश करते हुए देखनेसे भी चार दिनकी आयु होती है ॥३६॥</p>
+<p>प्रज्वलदासधूमं वा मुखदा रुधिरं जालम् ।</p>
+<p>यः पश्येत् विम्बमाकाशे तस्यायुः स्याद्दिनानि षट् ॥३७॥</p>
+<p>जो कोई रोगी सूर्य और चन्द्र विम्बमें से धूआँ निकलता हुआ देखे, सूर्य और चन्द्रविम्ब को जलते हुए देखे अथवा सूर्य चन्द्र विम्बमें से रुधिर निकलते हुए देखे तो वह छह दिन जीवित रहता है ॥३७॥</p>
+<p>वाणैभित्रमिवालीढं विम्वं कजलरेखया।</p>
+<p>यो वा पश्यति खण्डानि षण्मासं तस्य जीवितम् ॥३=॥</p>
+<p>जो रोगी सुर्य और चन्द्र विम्वको वाणोंसे छिन्न-भिन्न या दोनोंके विम्वके मध्यमें काळी रेखा देखता है अथवा दोनोंके विम्बके दुकड़े होते हुए देखता है, उसकी आयु छह महीनेकी होती है ॥३=॥</p>
+<p>रात्रौ दिनं दिने रात्रिं यः पश्येदातुरस्तथा।</p>
+<p>शीतलां वा शिखां दीपे शीघं मृत्युं समादिशेत ॥३६॥</p>
+<p>जो रोगी रात्रिमें दिनका अनुभव करता है और दिनमें रात्रिका तथा दीपककी छौंको शीतल अनुभव करता है, उस रोगीकी शीघ्र मृत्यु होती है ॥३६॥</p>
+<p>तन्दलैप्रियते यस्याञ्चलिस्तेषां भक्तं च पच्यते ।</p>
+<p>जहीत्यधिकं तदा चूर्णं भक्तं स्याल्लघुमृत्यवः ॥४०॥</p>
+<p>एक अञ्जलि चावल लेकर भात बनाया जाय यदि पक जानेके अनन्तर भात उस अञ्जलि परिमाणसे अधिक या कम हो तो उसकी निकट मृत्य समझनी चाहिए ॥४०॥</p>
+<p>अभिमन्त्र्यस्तत्र तनुः तचरणैर्मापयेच सन्ध्यायाम् ।</p>
+<p>अपि ते पुनः प्रभाते खत्रे न्यूने हि मासमायुष्कम् ॥४१॥</p>
+<p>“ॐ हीं णमो अरिहन्ताणं कमले कमले विमले विमले उदरदेवि इटि मिटि पुलिन्दिनी स्वाहा" इस मंत्रसे सूतको मंत्रित कर उससे सायंकालमें रोगीके शिरसे लेकर पैर तक नापा जाय और प्रातःकाल पुनः उसी सूतसे शिरसे पैर तक नापा जाय, यदि प्रातःकाल नापने पर सूत छोटा हो तो वह व्यक्ति एक मास जीवित रहता है ॥४१॥</p>
+<p>रवेताः कृष्णाः पोताः रक्ताश्च येन हश्यन्ते दन्ताः ।</p>
+<p>स्वस्य परस्य च मुकुरे लघुमृत्युस्तस्य निर्दिष्टः ॥४२॥</p>
+<p>यदि कोई व्यक्ति दर्पणमें अपने या अन्य व्यक्तिके दातोंको काला, सफेद या पीले रंगका देखे तो उसकी निकट मृत्यु सममत्नी चाहिए ॥४२॥</p>
+<p>द्वितीयायाः शशिविम्वं पश्येत् त्रिश्वज्ञपरिदीनम् ।</p>
+<p>उपरि सधमच्छायं खण्डं वा तस्य गतमायुः ॥४३॥</p>
+<p>शुक्छपक्षकी द्वितीयाको यदि कोई चन्द्रमाके विम्बको तीन कोणके साथ या विना कोणके देखे या धूमिल रूपमें देखे तो उस व्यक्तिका शीव मरण होता है ॥४३॥</p>
+<p>अथवा मृगाङ्ग्रहीनं मलिनं चन्द्रश्च पुरुषसाहश्यम् ।</p>
+<p>प्राणी पश्यति नूनं मासाद्ध्वं भवान्तरं याति ॥४४॥</p>
+<p>यदि कोई चन्द्रमाको मृगचिड्रसे रहित धूमिल और पुरुषाकारमें देखे तो वह एक मास जोवित रहता है ॥४४॥</p>
+<p>इति प्रोक्तं पदार्थस्थमरिष्टं शास्त्रदृष्टितः ।</p>
+<p>इतः परं प्रवच्यामि रूपस्थञ्च यथागमम् ॥४४॥</p>
+<p>115 (24)</p>
+<p>इस प्रकार पदस्थ अरिष्टोंका शास्त्रानुसार निरूपण किया, अव रूपस्थ अरिष्टोंका आगमा- नसार निरूपण करता हूँ ॥४४॥</p>
+<p>स्वरूपं दृश्यते यत्र रूपस्थं तनिरूप्यते ।</p>
+<p>बहुमेदं भवेत्तत्र क्रमेणैव निगद्यते ॥४६॥</p>
+<p>जहाँ रूप दिखलाया जाय वहाँ रूपस्थ अरिष्ट कहा जाता है, यह रूपस्थ अरिष्ट अनेक प्रकारका होता है, इसका अत्र क्रमशः कथन किया जायगा ॥४६॥</p>
+<p>छायापुरुषं स्वप्नं प्रत्यचतया च लिङ्गनिर्दिष्टम् ।</p>
+<p>प्रश्नगतं प्रभणन्ति तद्रूपस्थं निमित्तज्ञाः ॥४७॥</p>
+<p>छाया पुरुष, स्वप्न दर्शन, प्रत्यत्त, अनुमान जन्य और प्रइन द्वारा निरूपितको अरिष्ट वेत्ता ऑने रूपस्थ अरिष्ट कहा है ॥४७॥</p>
+<p>प्रचालितनिजदेहः सितवस्तायैविभूषितः ।</p>
+<p>सम्यक स्वछायामेकान्ते पश्यतु मन्त्रेण मन्त्रित्वा ॥४८॥</p>
+<p>अहीं रक्ते २ रक्तप्रिये सिंहमस्तकसमारूढे कृष्माण्डिनी देवि मम शरीरे अवतर २ छायां सत्यां करु २ हीं स्वाहा ।</p>
+<p>इति मन्त्रितसर्वाङ्गो मन्त्री पश्येन्नरस्य वरछायाम् ।</p>
+<p>शुभदिवसे परिहीने जलधरपवनेन परिहीने ॥४६॥ समशुभतलेऽस्मिन् तोयतुषाङ्गारचर्मपरिहीने ।</p>
+<p>वाले हन गरा</p>
+<p>इतरच्छायारहिते त्रिकरणशुद्धचा प्रपश्यन्तु ॥५०॥</p>
+<p>स्नान कर श्वेत और स्वच्छ वस्त्रोंसे सुसज्जित हो एकान्तमें “ॐ हीं रक्ते रक्ते रक्ते श्रिये सिंहमस्तकसमारूढे कुशमाण्डिनीदेवि मम शरीरे अवतर अवतर छायां सत्यां कुरु कुरु ही स्वाहा" इस मंत्रसे शरीरको मंत्रित कर शुभ वारोंमें-अर्थात् सोम, बुध, गुरु और शुक्रवारके पूर्वाहमें वायु और मेघ रहित आकाशके होनेपर मन, वचन और कामकी शुद्धताके साथ समतल और जल, भूसा, कोयला, चमड़ा या अन्य किसी प्रकारकी छायासे रहित भू-प्रष्ठ पर छायाका दर्शन करें ॥४५-४०॥</p>
+<p>न पश्यति आतरश्छायां निजां तत्रैव संस्थितः ।</p>
+<p>दशदिनान्तरं याति धर्मराजस्य मन्दिरम् ॥४१॥</p>
+<p>जो रोगी उक्त प्रकारके भूपृष्ठ पर स्थित हो अपनी छायाको न देखे तो निश्चयसे वह दश दिनमें मरणको प्राप्त हो जाता है ॥४१॥</p>
+<p>अधोमुखीं निजच्छायां छायायुग्मश्च पश्यति ।</p>
+<p>दिनद्रयञ्च तस्यायुर्भाषितं मुनिपुङ्गवैः ॥५२॥</p>
+<p>जो रोगी व्यक्ति अपनी छायाको अधोमुखी रूपमें देखे तथा छायाको दो हिस्सोंमें विभक्त देखे तो उसकी दो दिनमें मृत्यु हो जाती है, ऐसा श्रेष्ठ मुनियोंने कहा है ॥ ५२॥</p>
+<p>मन्त्री न पश्यति छायामातुरस्य निमित्तिकाम् ।</p>
+<p>सम्यक् निरोच्यमाणोऽपि दिनमेकं स जीवति ॥ ५३॥</p>
+<p>यदि रोगी व्यक्ति उपर्युक्त मंत्रका जापकर छाया पर दृष्टि रखते हुए भी उसे न देख सके तो उसका जीवन एक दिनका समझना चाहिए ॥५३॥</p>
+<p>वृषभकरिमहिषरासभमहिषादिकविविधरूपाकारैः ।</p>
+<p>पश्येत् स्वछायां लघुमरणं तस्य सम्भवति ॥५४॥</p>
+<p>यदि कोई व्यक्ति अपनी छायाको बैल, हाथी, कौआ, गधा, भेड़ा और घोड़ा इत्यादि अनेक रूपोंमें देखता है तो उसका तत्काल मरण जानना चाहिए ॥५४॥</p>
+<p>छायाविम्वं ज्वलत्मान्तं सधूमं वीच्यते निजम् ।</p>
+<p>नीयमानं नरैः कृष्णैस्तस्य मृत्युरुंघु मतः ॥ १ १॥</p>
+<p>यदि कोई व्यक्ति अपनी छायाको अग्निसे प्रज्वलित धूमसे आच्छादित और कुष्णवर्णके व्यक्तियोंके द्वारा छे जाते हुए देखता है तो उसकी शीघ्र मृत्यु होती है ॥४४॥</p>
+<p>नीलां पीतां तथा कृष्णां छायां रक्तां पश्यति ।</p>
+<p>त्रिचतुःपञ्चपड्रात्रं क्रमेणैव स जीवति ॥४६॥</p>
+<p>यदि कोई व्यक्ति अपनी छायाको नीली, पीली, काली और लाल देखता है तो वह कमशः तीन चार पाँच और छह दिन रात तक जीवित रहता है ॥५६॥</p>
+<p>मुद्ररसवलञ्जरिकानाराचखड्गादिशस्त्रघातेन ।</p>
+<p>चुर्णीकृतनिजविम्बं पश्यति दिनसप्तकं चायुः ॥५७॥</p>
+<p>जो कोई व्यक्ति अपनी छायाको मुद्गर, छुरी, बर्छी, भाला, वाण आदिसे टुकड़े किये जाते हुए देखता है उसकी आयु सात दिनकी होती है ॥४७॥</p>
+<p>निजच्छाया तथा प्रोक्ता परच्छायापि तादृशी ।</p>
+<p>विशेषोऽप्युच्यते कश्चिद्यो दृष्टः शास्त्रवेदिभिः ॥५८॥</p>
+<p>इस प्रकार निजळाया दर्शन और उसके फलाफलका वर्णन किया है। परच्छाया दर्शनका फल भी निजच्छाया दर्शनके समान ही सममता चाहिए। किन्तु शास्त्रोंके मर्मझोंने जो प्रधान विशेषताएँ बतलायी हैं उनका वर्णन किया जाता है ॥५८॥</p>
+<p>रूपी तरुणः पुरुषो न्यूनाधिकमानवर्जितो नूनम् ।</p>
+<p>प्रचालितसर्वाङ्गो विलिप्यते स्वेन गन्धेन ॥ १९॥</p>
+<p>एक अत्यन्त सुन्दर युवकको जो न नाटा हो न लम्बा हो, स्नान कराके उज्जवल सुगन्धित गन्ध लेपनसे युक्त करें ॥ १६॥</p>
+<p>अभिमन्त्र्य तस्य कायं पश्चादुक्ते महीतले विमले।</p>
+<p>THE R.L. THE</p>
+<p>छायां पश्यतु स नरो धत्वा तं रोगिणं हृद्ये ॥६०॥</p>
+<p>उस उत्तम पुरुषके शरीरको पूर्वोक्त-“ॐ हीं रक्ते रक्ते रक्तप्रिये सिंहमस्तकसमारुढ़े कुशमाण्डिनीदेवि अस्य शरीरे अवतर अवतर छायासत्यां कुरु कुरु ही स्वाहा” मंत्रसे मंत्रित कर स्वच्छ भूमिपर स्थित हो उस व्यक्तिसे रोगीका ध्यान कराते हुए छायाका दर्शन करे ॥६०॥</p>
+<p>परिशिष्टाध्यायः</p>
+<p>200</p>
+<p>या वका प्राङ्मुखीच्छायाऽद्वी वाधोमुखवर्तिनी ।</p>
+<p>दृश्यते रोगिणो यस्य स जीवति दिनद्वयम् ॥६१॥</p>
+<p>जिस रोगोका ध्यान कर छायाका दर्शन किया जाय, यदि छाया टेढ़ी, अधोमुखी, पराङ्- मुखी दिखायी पड़े तो वह रोगी दो दिन जीवित रहता है ॥६१॥</p>
+<p>हसन्ती कथयेन्मासं रुदन्ती च दिनद्वयम् ।</p>
+<p>धावन्ती त्रिदिनं छाया पादैका च चतुर्दिनम् ॥६२॥</p>
+<p>हँसती हुई छाया देखनेसे एक महीनेकी आयु, रोती हुई छाया देखनेसे दो दिनकी आयु, दौड़ती हुई छाया देखनेसे तीन दिनकी आयु और एक पैरकी छाया देखनेसे चार दिनकी आयु सममनी चाहिए ॥६२॥</p>
+<p>वर्षद्वयं तु हस्तैका कर्णहीनैकवत्सरम् ।</p>
+<p>केशहीनैकषण्मासं जानुहीना दिनैकयम् ॥६३॥</p>
+<p>एक हाथसे हीन छाया दिखलायी पड़नेपर दो वर्षकी आयु, एक कानसे रहित छाया दिखलायी पड़नेपर एक वर्षकी आयु, केशसे रहित छाया दिखलायी पड़नेपर छह महीना और जानुसे रहित दिखळायी पड़नेपर एक दिनकी आयु होती है ॥६३॥</p>
+<p>बाहुसितासमायुक्तं कटिहीना दिनद्वयम्।</p>
+<p>दिनार्धं शिरसा हीना सा पण्मासमनासिका ॥६४॥</p>
+<p>श्वेत बाहुसे युक्त तथा कमरसे रहित छाया दिखलायी पड़े तो दो दिनकी आयु होती है। शिरसे रहित छाया दिखलायी पड़े तो आघे दिनकी आयु एवं नासिका रहित छाया दिखलायी पड़े तो छह महीनेकी आयु होती है ॥६४॥</p>
+<p>हस्तपादाग्रहीना वा त्रिपत्तं सार्द्धमासकम् ।</p>
+<p>अग्निस्फुलिङ्गान् मुचन्ती लघुमृत्युं समादिशेत् ॥६४॥</p>
+<p>हाथ और पाँवसे रहित छाया दिखलायी पड़े तो तीन पक्ष या डेढ़ महीनेकी आयु सम- भानी चाहिए। यदि छाया अग्नि स्फुलिंगोंको उगलती हुई दिखलायी पड़े तो शीघ्र मृत्यु सम- मनी चाहिए ॥६४॥</p>
+<p>रक्तं मजाञ्च मुञ्चन्ती पूतितैलं तथा जलम् ।</p>
+<p>एकद्वित्रिदिनान्येव दिनाई दिनपञ्चकम् ॥६६॥</p>
+<p>रक्त, चर्वी, जल और तैलको अगलती हुई छाया दिखलायी पड़े तो कमशः एक दो तीन डेढ़ दिन और पाँच दिनकी आयु समझनी चाहिए ॥६६॥</p>
+<p>परछायाविशेषोऽयं निर्दिष्टः पूर्वसरिभिः।</p>
+<p>निजच्छायाफलं चोक्तं सर्वं बोद्धव्यमत्र च ॥६७॥</p>
+<p>उक्ता निजपरच्छाया शास्त्रदृष्टया समासतः ।</p>
+<p>इतः परं ब्रुवे छायापुरुषं लोकसम्मतम् ॥६=॥</p>
+<p>पूर्वाचार्योंने परछायाके सम्बन्धमें ये विशेष बातें बतलायी हैं। अवशेष अन्य बातोंको निजच्छायाके समान समम छेना चाहिए। संक्षेपमें शास्त्रानुसार निजपर छायाका यह वर्णन किया गया है, इसके अनन्तर लोकसम्मत लायापुरुषका वर्णन करते हैं ॥६७-६८॥</p>
+<p>मदमदनविकृतिहीनः पूर्वविधानेन वीच्यते ।</p>
+<p>सम्यक् मन्त्री स्वपरच्छायां छायापुरुषः कथ्यते सङ्गिः ॥६९॥</p>
+<p>वह मंत्रित व्यक्ति निश्चयसे छाया पुरुष है जो अभिमान विषय-वासना और छल-कपटसे रहित होकर पूर्वोक्त कृष्माण्डिनी देवीके मंत्रके जाप द्वारा पवित्र होकर अपनी छायाको देखता है ।। ६६॥</p>
+<p>समभूमितले स्थित्वा समचरणयुगप्रलम्बभुजयुगलः ।</p>
+<p>बाधारहिते धर्मे विवर्जिते चुद्रजन्तुगणैः ॥७०॥</p>
+<p>जो समतल-वरावर चौरस भूमिमें खड़ा होकर पैरोंको समानान्तर करके हाथोंको लटकाकर, बाधा रहित और छोटे जीवॉसे रहित [ सूर्यकी घूपमें छायाका दर्शन करता है ] वह छायापुरुष कहलाता है ॥७०॥</p>
+<p>नासाग्रे स्तनमध्ये गुह्ये चरणान्तदेशे ।</p>
+<p>गगनतलेऽपि छायापुरुषो दश्यते निमित्तज्ञैः ॥७१॥</p>
+<p>निमित्तज्ञोंने उसे छायापुरुष कहा है जिसका सम्बन्ध नाकके अत्रभागसे, दोनों स्तनोंके मध्यभागसे, गुप्ताङ्गांसे, पैरके कोनेसे, आकाशसे, अथवा छछाटसे हो ॥७१॥</p>
+<p>विशेष-छायापुरुषकी व्युत्पत्ति कोपमें 'छायायां पुरुष: दृष्ट: पुरुषाकृतिविशेष:' की गई है अर्थात् आकाशमें अपनी छायाकी भाँति दिखायी देनेवाला पुरुष छायापुरुष कहलाता है। तंत्रमें बताया गया है-पार्वतीजीने शिवजीसे भावी घटनाओंको अवगत करनेके लिए उपाय पूछा, उसीके उत्तरमें शिवने छायापुरुषके स्वरूपका वर्णन किया है। बताया गया है कि मनुष्य शुद्ध चित्त होकर अपनी छाया आकाशमें देख सकता है। उसके दर्शनसे पापोंका नाश और छह मासके भीतर होनेवाली घटनाओंका ज्ञान किया जा सकता है। पार्वतीने पुनः पूछा-मतुष्य कैसे अपनी भूमिकी छायाको आकाशमें देख सकता है ? और कैसे छह माह आगेकी वात मार्ख्म हो सकती है ? महादेवजीने बताया कि आकाशके मेघगून्य और निर्मल होनेपर निश्चल चित्तसे अपनी छायाकी ओर मुँदकर खड़ा हो गुरुके उपदेशानुसार अपनी छायामें कण्ठ देखकर निर्निमेष नयनांसे संमुखस्थ गगनतलको देखनेपर स्फटिक मणिवत् स्वच्छ पुरुप खड़ा दिखलायी देता है, इस छायापुरुषके दर्शन विशुद्ध चरित्र वाले व्यक्तियोंको पुण्योदयके होने पर ही होते हैं। अतः गुरुके वचनोंका विश्वास कर उनकी सेवा-शुश्रूपा द्वारा छायापुरुष सम्बन्धी ज्ञान प्राप्त कर उसका दर्शन करना चाहिए । छायापुरुषके देखनेसे छह मास तक मृत्यु नहीं होती, लेकिन छाया पुरुषके मस्तक शून्य देखनेसे छह मासके भीतर ही मृत्यु अवश्य- म्भावी हे ॥७१॥</p>
+<p>छायाविम्वं स्फुटं पश्येद्यावत्तावत् स जीवति ।</p>
+<p>व्याधिविष्नादिभिस्त्यक्तः सर्वसौख्याद्यधिष्ठितः ॥७२॥</p>
+<p>छायापुरुषके स्पष्ट रूपसे देखने पर व्यक्ति दीर्घजीवी होता है तथा व्याधि, विध्न इत्यादि से रहित होकर सुखी रूपमें निवास करता है ॥७२॥</p>
+<p>आकाशे विमले छायापुरुषं हीनमस्तकम् ।</p>
+<p>यस्यार्थं वीच्यते मन्त्री पण्मासं सोऽपि जीवति ॥७३॥</p>
+<p>यदि निर्मल आकाशमें मंत्रित व्यक्ति छायापुरुषको विना मस्तकके देखे तो जिस रोगीके लिए छायापुरुपका दर्शन किया जा रहा है वह छह मास जीवित रहता है ॥७२॥</p>
+<p>308</p>
+<p>पादहीने नरे दृष्टे जीवितं वत्सरत्रयम् ।</p>
+<p>जङ्घाहीने समायुक्तं जानुदीने च वत्सरम् ॥७४॥</p>
+<p>मंत्रित पुरुषको छायापुरुष बिना पैरके दिखलायी पड़े तो जिसके लिए देखा जा रहा है वह व्यक्ति तीन वर्ष तक जीवित रहता है, जंघाहीन और घुटनेहीन छायापुरुष दिखलायी पड़े तो एक वर्ष तक जीवित रहता है ॥७४॥</p>
+<p>उरोहीने तथाष्टादशमासा अपि जीवति ।</p>
+<p>पञ्चदश कटिहीनेऽष्टौ मासान हृदयं विना ॥७४॥</p>
+<p>यदि छायापुरुष हृदय रहित दिखलायी पड़े तो आठ महीनेकी आय, वन्नस्थल रहित दिखलायी पड़े तो अठारह महीनेकी आयु और कटिहीन दिखलायी पड़े तो पन्द्रह महीनेकी आयु सममती चाहिए ॥७४॥</p>
+<p>षड्दिनं गुह्यहीनेऽपि करहीने चतुर्दिनम् ।</p>
+<p>बाह्रहीने त्वहर्युग्मां स्कन्धहीने दिनैककम् ॥७६॥</p>
+<p>यदि छायापुरुष गुप्ताङ्गांसे रहित दिखलायी पड़े तो छह दिनकी आय और हाथसे रहित दिझलायी पड़े तो चार दिनकी आयु और बाहुहीन दिखलायी पड़े तो दो दिनकी आयु और स्कन्ध हीन दिखलायी पड़े तो एक दिनकी आयु समझनी चाहिए ॥७६॥</p>
+<p>यो नरोऽत्र व सम्पूर्णेंः साङ्गोपाङ्गैविंलोक्यते ।</p>
+<p>स जीवति चिरं कालं न कर्त्तव्योऽत्र संशयः ॥७७॥</p>
+<p>जो मनुष्य सम्पूर्ण अंगोपाङ्गांसे सहित छायापुरुषका दर्शन करता है वह चिरकाल तक जीवित रहता है, इसमें सन्देह नहीं है ॥७७॥</p>
+<p>आस्तां तु जीवितं मरणं लाभालाभं शुभाशुभम् ।</p>
+<p>THE R</p>
+<p>यचिन्तितमनेकार्थं छायामात्रेण वीच्यते ॥७=॥</p>
+<p>जीवन, मरण, लाभ, अलाभ, शुभाशुभ इत्यादि अनेक वातें लायापुरुषके दर्शनसे जानी जा सकती हैं ॥७८॥</p>
+<p>स्वप्नफलं पूर्वगतं त्वध्याये चाधुना परः।</p>
+<p>THE THE ST</p>
+<p>1001</p>
+<p>निमित्तं शेषमपि तत्र किञ्चित प्रकथ्यते सत्रतः क्रमशः ॥७६॥</p>
+<p>यद्यपि स्वप्नफलका निरूपण पूर्व अध्यायमें हो चुका है फिर भी सुत्र कमानुसार फल ज्ञात करनेके लिए स्वप्नका निरूपण किया जा रहा है ॥७१॥</p>
+<p>दशपञ्चवर्षेस्तथा पञ्चदशदिनैः क्रमतः ।</p>
+<p>रजनीनां प्रतियामं स्वप्नः फलत्येवायुषः प्रश्ने ॥ = ०॥<sup id="fnref:p456-1"><a class="footnote-ref" href="#fn:p456-1">1</a></sup></p>
+<p>शेषप्रश्नविशेषे द्वादशषट्त्र्येकमासकैरेव ।</p>
+<p>स्वप्नः क्रमेण फलति प्रतियामं शर्वरी दृष्टः ॥=१॥</p>
+<p>आयुके अतिरिक्त होप प्रकारके प्रश्नोंका फल रात्रिके विभिन्न प्रहरोंके अनुसार कमशः वारह छह तीन और एक महीनेमें प्राप्त होता है ॥ ५१॥</p>
+<p>करचरणजानुमस्तकजङ्घांसोदरविभङ्गिते दृष्टे ।</p>
+<p>जिनविम्बस्य च स्वप्ने तस्य फलं कथ्यते क्रमशः ॥=२॥</p>
+<p>हाथ, पैर, घुटने, मस्तक, जंघा, कन्धा तथा उदरके स्वप्नमें भङ्गित होनेका फल तथा स्वप्नमें जिनविम्बके दर्शनका फल कमशः वर्णन करेंगे ॥ २ ॥</p>
+<p>करभङ्गे चतुर्मासैः त्रिमासैः पदभङ्गतः ।</p>
+<p>जानुभङ्गे तु वर्षेण मस्तके दिनपञ्चभिः ॥=३॥</p>
+<p>स्वप्नमें करभङ्ग ( हाथका टूटना ) देखनेसे चार महीनेमें मृत्यु, पदभङ्ग देखनेसे तीन महीनेमें, जानुभङ्ग देखनेसे एक वर्षमें और मस्तक भङ्ग देखनेसे ४ दिनमें मृत्यु होती है ॥ दशा</p>
+<p>वर्षयुग्मेन जङ्घायामंसहीने द्विपच्चतः ।</p>
+<p>त्रयात् प्रातः फलं मन्त्री पत्तेणोदरभङ्गतः ॥=४॥</p>
+<p>स्वप्नमें समस्त जंघाका टूटना देखनेसे दो वर्षमें मृत्यु, और कन्घेका भङ्ग होना देखनेसे दो पत्तमें मृत्यु एवं उदर भङ्ग देखनेसे एक पत्तमें मृत्यु होती है। स्वप्नदर्शक मंत्रका प्रयोग कर तथा स्वच्छ और शुद्धतापूर्वक जब रात्रिमें शयन करता है तभी स्वप्नका उक्त फल घटित होता है ॥ 5811</p>
+<p>छत्रस्य परिवारस्य भङ्गे दृष्टे निमित्तवित् ।</p>
+<p>नृपस्य परिवारस्य ध्रुवं मृत्युं समादिशेत् ॥=४॥</p>
+<p>स्वप्नमें राजाके छत्रका भंग देखनेसे राजाके परिवारके किसी व्यक्तिकी मृत्यु होती हे ॥५४॥</p>
+<p>विलयं याति यः स्वप्ने भच्यते ग्रहवायसैः।</p>
+<p>अथ करोति यरछदिं मासयुग्मं स जीवति ॥=६॥</p>
+<p>जो व्यक्ति स्वप्नमें अपना विखयन तथा गृद्ध और कौओं द्वारा अपना मांस भच्चण देखता है एवं चर्वीका वमन करते हुए देखता है उसकी दो महीनेकी आयु होती है ॥ ५॥</p>
+<p>महिषोष्ट्र खरारुढ़ो नीयते द्त्तिणं दिशम् ।</p>
+<p>घततैलादिभिलिंगो मासमेकं स जीवति ॥=७॥</p>
+<p>स्वप्नमें घृत और तैलसे स्नांत व्यक्ति महिष ( मैंसा ), ऊँट और गवेके ऊपर सवार हो दत्तिण दिशाकी ओर जाता हुआ दिखलायी पड़े तो एक महीनेकी आयु समझनी चाहिए ॥२७॥</p>
+<p>ग्रहणं रविचन्द्राणां नाशं वा पतनं सुवि ।</p>
+<p>रात्रौ पश्यति यः स्वप्ने त्रिपत्तं तस्य जीवनम् ॥८८॥</p>
+<p>यदि रात्रिके समय स्वप्नमें सूर्य, चन्द्र आदि प्रहोंका विनाश अथवा पृथ्वीपर पतन दिख- लायी पड़े, तो तीन पत्तकी आयु समझनी चाहिए ॥पत्र॥</p>
+<p>343</p>
+<p>गृहादाकृष्य नीयेत कृष्णैर्मत्येंर्भयप्रदेः ।</p>
+<p>काष्ठायां यमराजस्य शीघं तस्य भवान्तरम् ॥=६॥</p>
+<p>यदि स्वप्नमें कृष्णवर्णके भयङ्कर व्यक्ति घरसे खींचकर दक्षिण दिशाकी ओर छे जाते हए दिखलायीं पड़े तो शोघ ही मरण होता ॥ ८१॥</p>
+<p>भिद्यते यस्तु शस्त्रेण स्वयं बुद्धचति कोपतः ।</p>
+<p>अथवा हन्ति तान स्वप्ने तस्यायुर्दिनविंशतिः ॥६०॥</p>
+<p>जो स्वप्नमें अपनेको किसी अखसे कटा हुआ देखता है अथवा अखदारा अपनी मृत्युके दर्शन करता है अथवा अस्रोंको ही तोड़ देता है उसकी मृत्यु बीस दिनमें ही हो जाती है ॥ १०॥</p>
+<p>यो नृत्यन् नीयते बद्ध्वा रक्तपुष्पैरलङ्कृतः ।</p>
+<p>सन्निवेशं कृतान्तस्य मासाद्ध्वं स नश्यति ॥६१॥</p>
+<p>जो स्वप्नमें मृतकके समान लाल फूलोंसे सजाया हुआ नृत्य करते हुए द्त्रिण दिशाकी ओर अपनेको बाँधकर ले जाते हुए देखता है वह निश्चित रूपसे एक मास जीवित रहता है ॥ १॥</p>
+<p>तैलपुरितगतीयां रक्तकीकसपुरिभिः ।</p>
+<p>स्वं मग्नं वीच्यते स्वप्ने मासाद्धं म्रियते स वै॥ह२॥</p>
+<p>जो स्वप्नमें रुधिर, चर्वी, पीप (पीब), चमड़ा, घी और तेलका गड्टेमें गिरकर डूबता हुआ देखता है उसकी निश्चित १५ दिनोंमें मृत्यु हो जाती है ॥६२॥</p>
+<p>बन्धनेऽथ वरस्थाने मोचे प्रयाणके धुवम् ।</p>
+<p>सौरमेये सिते दृष्टे यशोलामं निरन्तरम् ॥६३॥</p>
+<p>स्वप्नमें श्वेत गाय बँधी हुई, चलती हुई, ठहरी हुई तथा खूँटेसे खुली हुई दिखलायी पड़े तो हमेशा यश प्राप्ति होती है ॥१३॥</p>
+<p>नदीवृत्त्तरोभृभृत् गृहकुम्भान् मनोहरान् ।</p>
+<p>स्वप्ने पश्यति शोकार्चः सोऽपि शोकेन म्रच्यते ॥९४॥</p>
+<p>स्वप्नमें नदी, वृत्त, तालाव, पर्वत, घर तथा सुन्दर मनोहर कलश दिखलायी पड़े तो दुःखी व्यक्ति भी दुःखसे मुक्त हो जाता है ॥१४॥</p>
+<p>शयनाशनजं पानं गृहं वस्तं सभूषणम् ।</p>
+<p>सालङ्कारं द्विपं वाहं पश्यन् शर्मकदम्बभाक् ॥९४॥ जो स्वप्नमें सोना, भोजन, पान, घर, वस्त्राभूषण, अलङ्कार, हाथी तथा अन्य वाहन आदि का दर्शन करता है उसे सभी प्रकारके सुख उपलब्ध होते हैं ।। १४॥</p>
+<p>पताकामसियष्टिं च पुष्पमालां सशक्तिकाम्।</p>
+<p>काञ्चनं दीपसंयुक्तं लात्वा बुद्धो धनं भजेत् ॥६६।।</p>
+<p>यदि स्वप्नमें पताका, तलवार, लाठी, पुष्पमाला, आदिको स्वर्ण दीपकके द्वारा देखता हुआ दिखलायी पड़े तो धनकी प्राप्ति होती है ॥६६॥</p>
+<p>88038 1</p>
+<p>वश्विकं दन्दशूकं वा कीटकं वा भयप्रदम् ।</p>
+<p>निर्भयं लभते यस्त धनलाभो भविष्यति ॥१७॥</p>
+<p>जो स्वप्नमें बिच्छू, साँप तथा अन्य भयकारक जन्तुओंसे निर्भय अवस्थाको प्राप्त होते हुए देखे उसे धनळाभ होता है ।। १७॥</p>
+<p>पुरीषं छदितं मुत्रं रक्तं रेतो वसान्वितम् ।</p>
+<p>भद्तयेत घुणया हीनस्तस्य शोकविमोचनम् ॥६=॥</p>
+<p>जो स्वप्नमें टही, वमन, मूल, रक्त, वीर्य, चर्वी इत्यादिक घृणित वस्तुओंको घृणा रहित भचण करते हुए देखे उसका शोक नष्ट होता है ॥१=॥</p>
+<p>वृषकुञरप्रासाद्चीरवृत्त्विलोचये ।</p>
+<p>श्वारोहणं शुभस्थाने दृष्टमुत्रतिकारणम् ॥६६॥</p>
+<p>जो स्वप्नमें बैछ, हाथी, महल, पीपल, बड़, पर्वत एवं घोड़के ऊपर चढ़ता हुआ देखे उसकी उन्नति होती है ।। १ १।</p>
+<p>भूपकुञ्जरगोवाहधनलत्त्मीमनोभुवः ।</p>
+<p>भूषितानामलङ्कारैर्दर्शनं विधिकारणम् ॥१००॥</p>
+<p>जो स्वप्नमें राजा, हाथी, गाय, सवारी, धन, छद्मी, कामदेव तथा अल्ङ्कार और आभूपणों से युक्त पुरुषका दर्शन करता है उसकी भाग्यकी बुद्धि होती है ॥१००॥</p>
+<p>पयोधिं तरति स्वप्ने अङक्ते प्रासादमस्तके ।</p>
+<p>दैवतः लभते मन्त्रं तस्य वैश्वर्यमदुभुतम् ॥१०१॥</p>
+<p>जो स्वप्नमें अपनेको समुद्र पार करते हुए, महलके ऊपर भोजन करते हुए तथा किसी अभीष्ट देवतासे मन्त्र प्राप्त करते हुए देखता है, उसे अद्भुत ऐरवर्यकी प्राप्ति होती है।।१०१॥</p>
+<p>शुआलङ्कारवस्त्रात्या प्रमदा प्रियदर्शना ।</p>
+<p>शिलव्यति यं नरं स्वप्ने तस्य सम्पत्समागमः ॥१०२॥</p>
+<p>जिसे स्वप्नमें स्वच्छ वस्त्रों और अलङ्कारोंसे युक्त सुन्दर स्नियाँ आलिङ्गन करती हुई दिखलाई पड़ें, उसे सम्पत्तिकी प्राप्ति होती है ॥१०२॥</p>
+<p>सर्यचन्द्रमसौ पश्येदुद्याचलमस्तके ।</p>
+<p>स लात्यभ्युदयं मत्यों दुःखं तस्य च नश्यति ॥१०३॥</p>
+<p>जो स्वप्नमें उदयाचल पर सूर्य और चन्द्रमाको उदय होते हुए देखे उस मनुष्यको धनकी प्राप्ति होती है तथा उसका दुःख नष्ट हो जाता है ॥१०३॥</p>
+<p>बन्धनं बाहुपाशेन निगडैः पादबन्धनम् ।</p>
+<p>स्वस्य पश्यति यः स्वप्ने लाति मान्यं सुपुत्रकम् ॥१०४॥</p>
+<p>जो स्वप्नमें अपने हाथ और पाँवको बँधा हुआ देखता है उसे पुत्रकी प्राप्ति होता</p>
+<p>हश्यते श्वेतसपेंण द्त्तिणाङ्गं पुमान् भुवि ।</p>
+<p>महान लाभो भवेत्तस्य बुद्धचते यदि शीघतः ॥१०४॥</p>
+<p>जो व्यक्ति स्वप्नमें अपनी दाहिनी ओर श्वेत साँपको देखता है और स्वप्न दर्शनके पश्चात् तत्काल उठ जाता है, उसे अत्यन्त लाभ होता है ॥१०४॥</p>
+<p>अगम्यागमनं पश्येदपेयं पानकं नरः ।</p>
+<p>विद्यार्थकामलाभस्तु जायते तस्य निश्चितम् ॥१०६॥</p>
+<p>जो व्यक्ति स्वप्नमें अगम्या स्नीके साथ समागम करते हुए देखता है तथा अपेय वस्तुओंको पीते हुए देखता है, उसे विद्या, विषयसुख और अर्थलाभ होता है ॥१०६॥</p>
+<p>सफेनं पिवति चीरं रौप्यभाजनसंस्थितम् ।</p>
+<p>धनधान्यादिसम्पत्तिर्विद्यालाभस्त तस्य वै ॥१०७॥</p>
+<p>जो व्यक्ति स्वप्नमें चाँदीके वर्तनमें स्थित फेन सहित दुधको पीते हुए देखता है, उसे निश्चयसे धन-धान्य आदि सम्पत्तिकी प्राप्ति तथा विद्याका लाभ होता है ॥१०७॥ e 1010</p>
+<p>घटिताघटितं हेम पीतं पुष्पं फलं तथा।</p>
+<p>तस्मै दत्ते जनः कोऽपि लाभस्तस्य सुवर्णजः ॥१०८॥</p>
+<p>जो व्यक्ति स्वप्नमें स्वर्णाभूषण स्वर्ण, पीत पुष्प या फलको अन्य किसी व्यक्ति द्वारा प्रहण करते हुए देखता है, उसे स्वर्णकी, स्वर्णाभूषणोंकी प्राप्ति होती है ॥१०=॥</p>
+<p>ग्रमं वृषेभवाहानां ऋष्णानामपि दर्शनम् ।</p>
+<p>शेषाणां कृष्णद्रव्याणामालोको निन्दितो बुधैः ॥१०६॥</p>
+<p>स्वप्नमें कृष्णवर्णके बैळ, हाथी आदि वाहनोंका दर्शन शुभकारक होता है तथा अन्य कृष्ण वर्णकी बस्तुओंका दर्शन विद्वानों द्वारा निन्दित कहा गया है ॥१०६॥</p>
+<p>दध्नेष्टसञ्जनप्रेमगोधूमैः सौख्यसङ्गमः ।</p>
+<p>जिनपूजा यवैर्देष्टः सिद्धार्थेर्लमते शुभम् ॥११०॥</p>
+<p>स्वप्नमें द्धि-द्हीके द्र्शनसे सज्जन-प्रेमकी प्राप्ति, गेहूँके दर्शनसे सुखकी प्राप्ति, जौके दर्शनसे जिनपूजाकी प्राप्ति एवं पीळी सरसोंके देखनेसे शुभ-फलकी प्राप्ति होती है ॥११०॥</p>
+<p>शयनाशनयानानां स्वाङ्गवाहनवेश्मनाम् ।</p>
+<p>दाई दृष्ट्वा ततो बुद्धो लभते कामितां श्रियम् ॥१११॥</p>
+<p>स्वप्नमें शयन, आसन, सवारी और मकानका जलना देखनेके उपरान्त शोघ्र ही जाग जानेसे अभीष्ट वस्तुकी प्राप्ति होती है ॥१११॥</p>
+<p>निजान्त्र वेंष्टयेदु ग्रामं स भवेन् मण्डलाधिपः ।</p>
+<p>नगरं वेष्टयेद्यस्तु स पुनः प्रथिवीपतिः ॥११२॥</p>
+<p>जो स्वप्नमें अपने शरीरकी नसांसे गाँवको वेष्टित करते हुए देखे वह मंडलाधिप तथा जो नगरको बेष्टित करते हुए देखे वह पृथ्वीपति-राजा होता है ॥११२॥</p>
+<p>सरोमध्ये स्थितः पात्रे पायसं यो हि भच्यति ।</p>
+<p>आसनस्थस्तु निश्चिन्तः स महाभूमिपो भवेत् ॥११३॥</p>
+<p>जो स्वप्नमें ताळावमें स्थितको, वर्तनमें रखी हुई खीरको निश्चित होकर खाते हुए देखता है, वह चक्रवर्ती राजा होता है ॥११३॥</p>
+<p>देवेष्टा पितरो गात्रो लिङ्गिनो मुखस्थस्त्रियः।</p>
+<p>वरं ददति यं स्वप्ने सस्तथैव भविष्यति ॥११४॥</p>
+<p>स्वप्नमें देवपूजिका, पितर-व्यन्तर आदिकी भक्ता, या देवका आलिंगन करने वाली नारी जिस प्रकारका वरदान देती हुई दिखलायी पड़ें, उसी प्रकारका फल सममाना चाहिए ॥११४॥</p>
+<p>सितं छत्रं सितं वस्त्रं सितं कर्पूरचन्दनम् ।</p>
+<p>लभते पश्यते स्वप्ने तस्य श्रीः सर्वतोम्रुखी ॥११४॥</p>
+<p>जो स्वप्नमें श्वेत छत्र, श्वेत वस्त्र, श्वेत चन्द्रन एवं कपूर आदि वस्तुओंको प्राप्त करते हुए देखता है, उसे सभी प्रकारके अभ्युदय प्राप्त होते हैं ॥११४॥</p>
+<p>पतन्ति दशना यस्य निजकेशाश्वमस्तकात् ।</p>
+<p>स्वधनमित्रयोर्नाशो बाधा भवति शरीरके ॥११६॥</p>
+<p>जो स्वप्नमें अपने दाँतोंको गिरते हुए तथा अपने सिरसे वाळोंको गिरते या महते हुए देखता है, उसके घन और बान्धव नाशको प्राप्त होते हैं और शारीरिक कष्ट भी उसे होता है॥११६॥</p>
+<p>दंष्ट्री शृङ्गी वराहो वा वानरो मृगनायकः ।</p>
+<p>अभिद्रवन्ति यं स्वप्ने भवेत्तस्य महद्भयम् ॥११७॥</p>
+<p>जो स्वप्नमें अपने पीछे दाँतवाले और सींगवाले शुकर, बन्दर एवं सिंह आदि प्राणियोंको दौड़ते हुए देखता है, उसे महान् भय प्राप्त होता है ॥११७॥</p>
+<p>घृततैलादिभिः स्वाङ्गे वाभ्यङ्गं निशि पश्यति ।</p>
+<p>यस्ततो बुद्धचते स्वप्ने व्याधिस्तस्य प्रजायते ॥११८॥</p>
+<p>जो स्वप्नमें अपने शरीरमें घी या तैलकी मालिश करते हुए देखता है तथा स्वप्न दर्शनके पश्चात् उसकी निद्रा खुळ जाती है, उसे रोगोत्पत्ति होती है ॥११मा।</p>
+<p>रक्तवस्ताद्यलङ्कारैभूषिता प्रमदा निशि।</p>
+<p>यमालिङ्गति सस्नेहा विपत्तस्य महत्यपि ॥११६॥</p>
+<p>जो स्वप्नमें रात्रिके समय लालवर्णके वस्तालंकारोंसे युक्त नारीका सस्नेह आलिंगन करते हए देखता है, उसे महती विपत्तिका सामना करना पड़ता है ॥११६॥</p>
+<p>पीतवर्णप्रसनैर्वालङ्कृता पीतवाससा ।</p>
+<p>स्वप्ने गृहति यं नारी रोगस्तस्य भविष्यति ॥१२०॥</p>
+<p>जो स्वप्नमें पीतवर्णके पुष्पों द्वारा अलंकृत तथा पीतवर्णके वस्त्रोंसे सज्जित नारी द्वारा अपनेको छिपाया हुआ देखे तो वह शीघ्र ही रोगी होता है ॥१२०॥</p>
+<p>354</p>
+<p>पुरीषं लोहितं स्वप्ने मुत्रं वा कुरुते तथा।</p>
+<p>तदा जागतिं यो मत्यों द्रव्यं तस्य विनश्यति ॥१२१॥</p>
+<p>जो स्वप्नमें लालवर्णकी टट्टी करते हुए या लालवर्णका मूत्र करते हुए देखे तथा स्वप्न दर्शनके पश्चात् जाग जाय तो उसका धन नास होता है ॥१२१॥ and is taken SP</p>
+<p>विष्टां लोमानि रौट्रं वा कुङ्कमं रक्तचन्दनम् ।</p>
+<p>दृष्ट्वा यो बुद्धचते सुप्तो यस्तस्यार्थों विलीयते ॥१२२॥</p>
+<p>जिसे स्वप्नमें विष्टा-टट्टी, रोंम, अग्नि, कुंकुम-रोरी एवं लालचन्दन दिखलायी पड़े और स्वप्न दर्शनके अनन्तर निद्रा टूट जाय, उसके धनका विनाश होता है ॥१२२॥</p>
+<p>11199 173 673</p>
+<p>रक्तानां करवीराणामुत्पन्नानामुपानहम् ।</p>
+<p>लामे वा दर्शनं स्वप्ने प्रयातस्य विनिर्दिशेत् ॥१२३॥</p>
+<p>यदि स्वप्नमें लाल-लाल तलवार धारण किये हुए वीर पुरुषोंके जूतेका दर्शन या लाभ हो तो यात्राकी सफलता समझनी चाहिए ॥१२३॥</p>
+<p>下后 四联 雪</p>
+<p>कृष्णवाहाधिरुढो यः कृष्णवासो विभूषितः ।</p>
+<p>उद्रिग्नश्च दिशो याति दत्तिणां गत एव सः ॥१२४॥</p>
+<p>स्वप्नमें कृष्ण सवारीके ऊपर आरूढ़ कृष्ण वस्त्रोंसे विभूषित एवं उद्विग्न दक्षिण दिशाकी ओर जाते हुए देखे तो मृत्यु सममनी चाहिए ॥१२४॥</p>
+<p>कृष्णा च विकृता नारी रौद्राची च भयप्रदा।</p>
+<p>HE PATTYTERH</p>
+<p>कर्षति दचिणाशायां यं ज्ञेयो मृत एव सः ॥१२५॥</p>
+<p>स्वप्नमें जिस व्यक्तिको काली कलूटी विकृतवर्णको भयानक नारी दन्तिण दिशाकी ओर सींचती हुई दिखछायी पड़े तो उसकी मृत्यु समभली चाहिए ॥१२४॥</p>
+<p>ALS INT INTE</p>
+<p>मुण्डितं जटिलं रूचं मलिनं नीलवाससम् ।</p>
+<p>रुष्टं परयति यः स्वप्ने भयं तस्य प्रजायते ॥१२६॥</p>
+<p>जो स्वप्नमें मुण्डित, जटिल, रूक्ष, मलिन और नोल वस्त्र धारण किये हुए रुष्ट रूपमें अपनेको देखता है उसे भयकी प्राप्ति होती है ॥१२६॥ its and</p>
+<p>दुर्गन्धं पाण्डुरं भीमं तापसं व्याधिविकृतिम् ।</p>
+<p>1335 11 3 11 16</p>
+<p>पश्यति स्वप्ने ग्लानिं तस्य निरूपयेत् ॥१२७॥</p>
+<p>स्वप्नमें दुर्गन्धयुक्त पीछे एवं भयङ्कर व्याधि युक्त तपस्वीके देखनेसे ग्ळानि होती है॥१२७॥</p>
+<p>वृत्तं वल्लीं च्छुपगुल्मं वाल्मीकिं निजाङ्कगाम् ।</p>
+<p>WITH HIT P</p>
+<p>दृष्ट्रा जागतिं यः स्वप्ने ज्ञेयस्तस्य धनच्यः ॥१२=॥</p>
+<p>जो स्वप्नमें वृत्तलता, छोटे-छोटे वृत्त गुल्म या वल्मीकि-वाम्बीको अपनी गोदीमें देखता है और स्वप्न दर्शनके पश्चात् जाग जाता है तो उसके धनका विनाश होता है ॥१२८॥</p>
+<p>Addition Addition</p>
+<p>खर्जुरोऽप्यनलो वेणुगुल्मो वाप्यहितो दुमः।</p>
+<p>मस्तके तस्य जायेत गत एव स निश्चितम् ॥१२६॥</p>
+<p>स्वप्नमें जिसके मस्तकपर खजूर, अग्नि संयुक्त वाँस छता एवं वृत्त पैदा हुए दिखछायी पड़े उसकी शीघ्र मृत्यु होती है ॥१२६॥</p>
+<p>हदये वा समुत्पन्नात हद्रोगेण स नश्यति ।</p>
+<p>शेषाङ्गेषु प्ररूढास्ते तत्तदङ्गविनाशकाः ॥१३०॥</p>
+<p>जो स्वप्नमें वत्तस्थलपर उपयुक्त खजूर, बाँस अदिकको उत्पन्न हुआ देखे या जो देखता है उसको हृदय रोगसे मृत्यु होती है तथा शरीरके शेषाङ्गोंमेंसे जिस अङ्गपर उक्त पदार्थीको उत्पन्न होते हुए देखता है उन-उन अङ्गोंका विनाश होता है ॥१३०॥</p>
+<p>रक्तस्वरस्त्रैर्वा रक्तपुष्पैर्विशेषतः ।</p>
+<p>यदङ्गं वेष्व्यते स्वप्ने तदेवाङ्गं विनश्यति ॥१३१॥</p>
+<p>जो स्वप्नमें अपने जिस अंगको लालसूत लालपुष्प, या रक्त लता, तन्तुओंसे वेष्टित देखता है उसके उस अंगका विनाश होता है ॥१३१॥</p>
+<p>द्विपो ग्रहो मनुष्यो वा स्वप्ने कर्षति यं नरम् ।</p>
+<p>मोचं बद्धस्य बन्धे वा मुक्तिं च समादिशेत ॥१३२॥</p>
+<p>स्वप्नमें जिस मनुष्यको जो हाथी मगर या मनुष्यके द्वारा खींचते हुए देखता है उसकी कारागारसे मुक्ति होती है ॥१३२॥</p>
+<p>मधु छत्रं विशेत् स्वप्ने दिवा वा यस्य वेश्मनि ।</p>
+<p>अर्थनाशो भवेत्तस्य मरणं वा विनिदिंशेत् ॥१३३॥</p>
+<p>स्वप्नमें जिसके घरमें दिनमें या रात्रि मधु-मक्खीका छत्ता प्रवेश होते हुए दिखलाई पड़े, उसका धग नाश अथवा मरण होता है ॥१३३॥</p>
+<p>विरेचनेऽर्थनाशः स्यात् छर्दने मरणं धवम् ।</p>
+<p>वाहे पादपछत्राणां गृहाणां घ्वंसमादिशत् ॥१३४॥</p>
+<p>जो स्वप्नमें विरेचन अर्थात् दस्त लगते हुए देखता है उसके धनका नाश होता है। वमन करते हुए देखनेसे मरण होता है। वृत्तकी चोटीपर चढ़ते हुए देखनेसे घरका नाश होता है ॥१३४॥</p>
+<p>स्वगाने रोदनं विद्यात् नर्तने वधवन्धनम् ।</p>
+<p>हसने शोकसन्तापं गमने कलहं तथा ॥१३५॥</p>
+<p>स्वप्नमें अपनेको गाना गाते हुए देखनेसे रोना, नाचना देखनेसे बधवन्धन, हँसना देखनेसे शोक-सन्ताप एवं गमन देखनेसे कलह आदि फल प्राप्त होते हैं ॥१३४॥</p>
+<p>सर्वेषां शुभ्रवस्ताणां स्वप्ने दर्शनमुत्तमम् ।</p>
+<p>भस्मास्थितककापांसदर्शनं न शुभग्रदम् ॥१३६॥</p>
+<p>स्वप्नमें स्वच्छ-श्वेत वस्त्रका देखना उत्तम फलदायक है किन्तु भरम, हड्डी, मठा और कपासका देखना अशुभ है ॥१३६॥</p>
+<p>परिशिष्टाध्यायः</p>
+<p>300</p>
+<p>शुक्लमाल्यां शुक्लालङ्कारादीनां धारणं शुभम् ।</p>
+<p>रक्तपीतादिवस्ताणं धारणं न शुमं मतम् ॥१३७॥</p>
+<p>स्वप्नमें शुक्ल माल्य और अलंकार आदिका धारण करना शुभ है। रक्त, पीत एवं नोलादि वस्त्रोंका धारण करना शुभ नहीं है ॥१३७॥</p>
+<p>मन्त्रज्ञः पापदूरस्थो वातादिदोषजस्तथा ।</p>
+<p>दृष्टः अतोऽनुभूतश्च चिन्तोत्पन्नः स्वभावजः ॥१३=॥ पुण्यं पापं भवेदैवं मन्त्रज्ञो वरदो मतः ।</p>
+<p>तस्माचौ सत्यभृतौ च शोषाः षट्निष्फलाः स्मृताः ॥१३६॥</p>
+<p>स्वप्न आठ प्रकारके होते हैं-पाप रहित मंत्र साधना द्वारा सम्पन्न मंत्रज्ञ स्वप्न, वातादि दोषोंसे उत्पन्न दोषज, दृष्ट, अत, अनुभूत, चिन्तोत्पन्न, स्वभावज, पुण्य-पापके ज्ञापक दैव । इन आठ प्रकारके स्वप्नोंमें मंत्रज्ञ और देव स्वप्न सत्य होते हैं। रोप छह प्रकारके स्वप्न प्रायः निष्फल होते हैं ॥१३५-१३६॥</p>
+<p>मलम्त्रादिवाधोत्थ आधि-व्याधिसम्रद्भवः ।</p>
+<p>मालास्वभावदिवास्वप्नः पूर्वदृष्टश्च निष्फलाः ॥१४०॥</p>
+<p>मल-मूत्र आदिकी बाधासे उत्पन्न होनेवाले स्वप्न, आधि-व्याधि अर्थात् रोगादिसे उत्पन्न स्वप्न, आलस्य इत्यादिसे उत्पन्न स्वप्न, दिवा स्वय्न एवं जागृत अवस्थामें देखे गये पदार्थोंके संस्कारसे उत्पन्न स्वप्न प्रायः निष्फल होते हैं ॥१४०॥</p>
+<p>शुभः प्रागशुभः पश्चादशुभः प्राक् शुभस्ततः ।</p>
+<p>पाश्चात्यः फलदः स्वप्नः पूर्वदृष्टश्च निष्फलः ॥१४१॥</p>
+<p>उक्त स्वप्न शुभ, पूर्वमें शुभ पश्चात् अशुभ फल देते हैं, किन्तु जागृत अवस्थाके संस्कारसे उत्पन्न स्वप्न निष्फल होते हैं ॥१४१॥</p>
+<p>प्रस्वपेदशुभे स्वप्ने पूर्वदृष्टश्च निष्फलः ।</p>
+<p>शुमे जाते पुनः स्वप्ने सफलः स तु तुष्टिकृत् ॥१४२॥</p>
+<p>अशुभ स्वप्नके आनेपर व्यक्ति स्वप्नके पश्चात् जगकर पुनः सो जाय तो अशुभ स्वप्नका फल नष्ट हो जाता है यदि अशुभ स्वप्नके अनन्तर पुनः शुभ स्वप्न दिखलायी पड़े तो अशुभ फल नष्ट होकर शुभ फलकी प्राप्ति होती है ॥१४२॥</p>
+<p>प्रस्वपेदशुमे स्वप्ने जप्त्वा पञ्चनमस्क्रियाम् ।</p>
+<p>दृष्टे स्वप्ने शुभेनैव दुःस्वप्ने शान्तिमाचरेत् ॥१४३॥</p>
+<p>अशुभ स्वप्नके दिखलायी पड़नेपर जगकर णमोकार मंत्रका पाठ करना चाहिए। यदि अशुभ स्वप्नके पश्चात् शुभ स्वप्न आये तो दुष्ट स्वप्नकी शान्तिका उपाय करनेकी आवश्य- कता नहीं ॥१४३॥</p>
+<p>स्वं प्रकाश्य गुरोरग्रे सुधीः स्वप्नं शुभाशुभम् ।</p>
+<p>परेषामशुभं स्वप्नं पुरो नेव प्रकाशयेत् ॥१४४॥</p>
+<p>बुद्धिमान् व्यक्तिको अपने गुरुके समज्ञ शुभ और अशुभ स्वर्ग्नोका कथन करना चाहिए, किन्तु अशुभ स्वप्नको गुरुके अतिरिक्त अन्य व्यक्तिके समज्ञ कभी भी नहीं प्रकाशित करना चाहिए ॥१४४॥</p>
+<p>भद्रवाहसंहिता</p>
+<p>निमित्तं स्वप्नजं चोक्त्वा पूर्वशास्तानुसारतः ।</p>
+<p>लिङ्गेन तं त्रवे इष्टं निर्दिष्टं च यथागमम् ॥१४४॥</p>
+<p>पूर्व शास्त्रोंके अनुसार स्वप्न निमित्तका वर्णन किया गया है अब लिङ्गके इसके इष्टानिष्टका आगमानुकुछ वर्णन करते हैं ॥१४५॥</p>
+<p>शरीरं प्रथमं लिङ्गं दितीयं जलमध्यगम् ।</p>
+<p>यथोक्तं गौतमेनेव तथैवं प्रोच्यते मया ॥१४६॥</p>
+<p>प्रथम लिङ्ग शरीर है और द्वितीय लिङ्ग जल मध्यम जिस प्रकारका पहले गौतम स्वामीने वर्णन किया है वैसा ही मैं वर्णन करता हूँ ॥१४६॥</p>
+<p>स्नातं.लिप्तं सुगन्धेन वरमन्त्रेण मन्त्रितम् ।</p>
+<p>अष्टोत्तरशतेनापि यन्त्री पश्येत्तदङ्गकम् ॥१४७॥</p>
+<p>ॐ ही छा: हू: प: छद्मीं भवीं कुरु कुरु स्वाहा।</p>
+<p>स्नानकर सुगन्धित लेप लगाकर १०८ वार निम्न मंत्रसे मंत्रित होकर स्वप्नका दर्शन करें। इस प्रकार स्वप्नका देखना ही मंत्रज्ञ कहलाता है। "अ ही लाः हः पः लद्मी भवीं कुरु कुरु स्वाहा” इस मंत्रका १०८ वार जाप करना चाहिए ॥१४७॥</p>
+<p>सर्वाङ्गेषु यदा तस्य लीयते मचिकागणः । ETINE ST</p>
+<p>पण्मासं जीवितं तस्य कथितं ज्ञानदृष्टिभिः ॥१४८॥</p>
+<p>जिस व्यक्तिके समस्त शरीरपर अकारण ही अधिक मक्खियाँ लगती हों तो उसकी आयू ज्ञानियोंने छह महीने बतलायी है । यहाँ से प्रत्यत्त अरिष्टोंका वर्णन आचार्य करते हैं ॥१४८॥</p>
+<p>दिग्भागं हरितं पश्येत् पीतरूपेण शुअकम् ! To Tarine de proprie</p>
+<p>गन्धं किञ्चित्र यो वेत्ति मृत्युस्तस्य विनिश्चितम् ॥१४६॥</p>
+<p>जिसको अकारण ही दिशाएँ हरो, पीछी और शुभ्र रूपमें दिखलायी पड़ें तथा गन्धका ज्ञान भी जिसे न हो उसकी सत्यु निश्चित है ॥१४६॥</p>
+<p>शशिख्यौँ गतौ यस्य सुखस्वात्योपशीतलौ । DURING TATION 12</p>
+<p>मरणं तस्य निर्दिष्टं शीघ्रतोऽरिष्टवेदिभिः ॥१५०॥</p>
+<p>जिसे सूर्य और चन्द्रमा दिखलायी न पड़े तथा जिसके मुखसे रवाँस अधिक और तेजीसे निकलता हो उसका शीघ्र मरण विद्वानोंने कहा है ॥१४०॥</p>
+<p>जिह्वामलं न मुश्रति न वेत्ति.रसना रसम्।</p>
+<p>निरीचते न रूपश्च सप्तदिनं स जीवति ॥१५१॥</p>
+<p>जिसकी जिहाके ऊपर सर्वदा अधिक मेळ रहता हो तथा जिसे किसी भी रसका खाद न आता हो और न वस्तुओंके रूपको देख पाता हो उसकी आयु सात दिनकी होती है ।।१५१।।</p>
+<p>वह्निचन्द्रौ न पश्येच्च शुभ्रं वदति कृष्णकम् ।</p>
+<p>तुङ्गच्छायां न जानाति मृत्युस्तस्य समागतः ॥१५२॥ SUNTE HOTE AND जिसे अग्नि और चन्द्रमा दिखलायी न पड़ते हों और काली वस्तु श्वेत मालूम पड़ती हो, उन्नत छाया परिज्ञान न हो उसकी आसन्न मृत्यू रहती है ॥१५२॥</p>
+<p>परिशिष्टाध्यायः</p>
+<p>375</p>
+<p>मन्त्रित्वा स्वमुखं रोगी जानुद्ध्ने जले स्थितः ।</p>
+<p>न पश्येत् स्वम्रखच्छायां पण्मासं तस्य जीवितम् ॥१५३॥</p>
+<p>जो रोगी मंत्रित होकर घुटने पर्यन्त जलमें खड़ा हो अपने मुखकी छाया-प्रतिविम्व न रेख सके उसकी आयु छह महीनेकी होती है ॥१४३॥</p>
+<p>ॐ हीं छा: ह: प: छद्मी मवीं कुरु कुरु स्वाहा।</p>
+<p>भूतं मन्त्रिततैलेन मार्जितं ताम्रभाजनम् ।</p>
+<p>पिहितं शुक्लवस्रेण सन्ध्यायां स्थापयेत् सुधीः ॥१५४॥</p>
+<p>तस्योपरि पुनर्दत्वा नृतनां कुण्डिकां ततः ।</p>
+<p>जातिपुष्पैर्जपेदेवं स्वष्टाधिकशतं ततः ॥१५५॥</p>
+<p>चीरात्रभोजनं कृत्वा भूमौ सुप्येत मन्त्रिणा ।</p>
+<p>प्रातः पश्येत्स तत्र व तैलमध्ये निजं मुखम् ॥१५६॥</p>
+<p>निजास्यं चेन्न पश्येच पण्मासं च जीवति।</p>
+<p>इत्येवं च समासेन द्विधा लिङ्गं प्रभाषितम् ॥१४७॥</p>
+<p>अब आचार्य तैलमें मुख दर्शनकी विधि द्वारा आयुका निश्चय करनेकी प्रक्रिया वतलाते हैं कि “ॐ हीं छाः हः पः छद्मीं भवीं कुरु कुरु स्वाहा” इस मंत्र द्वारा मंत्रित हो और उत्तम तावेंके तैलसे युक्त एक सुन्दर साफ या स्वच्छ वर्तनको सन्ध्या समय शुक्ल वस्त्रसे ढँककर रक्खें पुनः उसके ऊपर एक नवीन कुण्डिका स्थापितकर उपयुक्त मंत्रका जुहीके पुष्पोंसे १०= वार जाप करें, तत्पश्चात् खीरका भोजन कर मंत्रित व्यक्ति भूमिपर शयन करें और प्रातःकाल उठकर उस तैलमें अपने मुखको देखे । यदि अपना मुख इस तिलमें न दिखलायी पड़े तो छह मासकी आय</p>
+<p>इस प्रकार संक्षेपमें आचार्यने दोनों प्रकारके लिङ्गोंका वर्णन किया सममनी चाहिए। 3 11848-82011</p>
+<p>शब्दनिमित्तं पूर्वं स्नात्वा निमित्ततः शुचिवासा विशुद्धधीः ।</p>
+<p>अम्बिकाप्रतिमां शुद्धां स्नापयित्वा रसादिकैः ॥१५=॥</p>
+<p>अचिंत्वा चन्दनैः पुष्पैः श्वेतवस्त्रसुवेष्टिताम् ।</p>
+<p>प्रचिप्य वामकचायां गृहीत्वा पुरुषस्ततः ॥१५६॥</p>
+<p>शब्द निमित्तका वर्णन करते हुए आचार्योंने वतलाया है कि शब्द दो प्रकारके होते हैं- दैवी और प्राकृतिक। यहाँ दैवी शब्दका कथन किया जा रहा है। स्नानकर स्वच्छ और शुभ्र वस्त्र धारण करे । अनन्तर अम्विकाकी मूर्तिका जल, दुग्धादिसे अभिषेककर श्वेत वस्त्रांसे उसे आच्छादित करे। पश्चात् चन्दन, पुष्प, नैवेद्य आदिसे उसकी पूजा करे। अनन्तर वायें हाथके नीचे रखकर [ शब्द सुननेके लिए निम्न विधिका प्रयोग करे ] ॥१५५-१४६॥</p>
+<p>निशायाः प्रथमे यामे प्रभाते यदि वा व्रजेत ।</p>
+<p>इमं मन्त्रं पठन् व्यक्तं श्रोतुं शब्दं शुभाशुभम् ॥१६०॥</p>
+<p>ॐ हीं अम्बे कृष्माण्डिनी (नि) त्राह्मणि वद वद वागीश्वरी (रि) स्वाहा ।</p>
+<p>पुरवीथ्यां त्रजन् शब्दमाद्यं श्रुत्वा शुभाशुभम् ।</p>
+<p>स्मरन् व्यावर्तते तस्मादागत्य प्रविचारयेत् ॥१६१॥</p>
+<p>रात्रिके प्रथम प्रहरमें या प्रातःकालमें “ॐ हीं अम्बे कृष्माण्डिनि ब्राह्मणि देवि वद् वद् वागीश्वरि स्वाहा" इस मंत्रका जापकर शुभाशुभ शब्द सुननेके निमित्त नगरमें अमण करे । इस प्रकार नगरकी सड़कों और गलियोंमें अमण करते समय जो कोई शुभ या अशुभ शब्द पहले सुनाई पड़े, उसे सुनकर वापस लौट आवे और उसी शब्दके अनुसार शुभाशुभ फल अवगत करे । अर्थात् अशुभ शब्द सुननेसे मृत्यु, वेदना, पीड़ा आदि फल तथा शुभ शब्द सुननेसे नीरोगता, स्वास्थ्यलाभ एवं कार्यसिद्धि आदि शुभ फल प्राप्त होते हैं ॥१६०-६१॥</p>
+<p>अहंदादिस्तवो राजा सिद्धिर्धुद्धिस्तु मङ्गलम् ।</p>
+<p>वुद्धिश्री जयऋद्धिश्व धनधान्यादिसम्पदः १६२॥</p>
+<p>जन्मोत्सवप्रतिष्ठाद्याः देवेष्टचादिश्रभक्रियाः ।</p>
+<p>द्रव्यादिनामश्रवणाः शुभाः शब्दाः प्रकीर्तिताः ॥१६३॥</p>
+<p>नगरमें अमण करते समय प्रथम शब्द अईन्त भगवान्का नाम, उनका स्तवन, राजा, सिद्धि, बुद्धि, जय, बुद्धि, चन्द्रमा, श्री, ऋद्धि, धन-धान्य, सम्पत्ति, जन्मोत्सव, प्रतिष्ठोत्सव, देव- पूजन, द्रव्यादिका नाम आदि शब्दोंका सुनना शुभ वतलाया गया है ।।१६२-१६३।।</p>
+<p>अस्विकाशब्दनिमित्तं छत्रमालाध्वजागन्धपूर्णकुम्भादिसंयुतः ।</p>
+<p>व्रषाश्र गृहिणः पुंसः सपुत्राः भूषितास्त्रियः ॥१६४॥</p>
+<p>अम्बिका देवी, छत्र, माला, ध्वज, गन्ध संयुक्त कलश, बैल, गृहस्थ, पुत्र सहित अलंकृत स्त्री इत्यादिका दर्शन सभी कार्योंमें शुभ होता है। शब्दप्रकरण होनेसे उक्त वस्तुओंके नामोंका श्रवण भी शुभ माना जाता है ॥१६३३-१६४॥</p>
+<p>इत्यादिदर्शनं श्रेष्ठं सर्वकार्येषु सिद्धिदम् ।</p>
+<p>छत्रादिपातभङ्गादि दर्शनं शोभनं न हि ॥१६४॥</p>
+<p>किसी भी कार्यके आरम्भमें छत्रभंग, छत्रपात आदिका दर्शन और शब्दश्रवण अशुभ समका जाता है। अर्थात् उक्त वस्तुओंके दर्शन या उक्त वस्तुओंके नामोंको सुननेसे कार्यसिद्धिमें नाना प्रकारकी बाधाएँ आती हैं ॥ १६४॥</p>
+<p>विशेष-वसन्तराज शकुनमें शुभ-शकुनोंका वर्णन करते हुए बताया है कि द्धि, घृत, दूर्वा, तण्डुल-चावल, जल पूर्ण कुम्भ, श्वेत सर्पप, चन्दन, दर्पण, शंख, मत्स्य, मृत्तिका, गोरोचन, गोधूलि, देवमूर्ति, फल, पुष्प, अखन, अलंकार, ताम्यूल, भात, आसन, मद्य, ध्वज, छत्र, माला, व्यञ्जन, वस्त्र, पद्म-कमल, भूंगार, प्रज्वलित अग्नि, हाथो, बकरी, कुश, चामर, रत्न, सुवर्ण, रूप्य, ताम्र, औषधि, पल्लव, एवं हरित वृषका दर्शन किसी भी कार्यके आरम्भमें सिद्धिदायक बताया गया है।</p>
+<p>अंगार, भस्म, काष्ठ, रज्जु-रस्सी, कीचड़, कार्पास-कपास, दाल या फलोंके छिलके, अस्थि, मूत्र, मल, मलिन व्यक्ति, अपांग या विक्रत व्यक्ति, लोहा, काले वर्णका अनाज, पत्थर, केश, साँप, तेल, गुड़, चमड़ा, खाली घड़ा, लवण, तक, श्रंखला, र जस्वला स्त्री, विधवा स्त्री एवं दीना, मलिन-वदन, मुक्तकेशा स्त्रीका दर्शन किसी भी कार्यमें अशुभ होता है।</p>
+<p>नष्टो भग्नश्व शोकस्थः पतितो लुञ्चितो गतः ।</p>
+<p>शान्तितः पातितो बद्धो भीतो दष्टश्च चूणितः ॥१६६॥</p>
+<p>चोरो बद्धो हतः कालः प्रदग्धः खण्डितो मृतः ।</p>
+<p>उद्वासितः पुनर्ग्राम इत्याद्याः दुःखदाः स्मृताः ॥१६७॥</p>
+<p>289</p>
+<p>नष्ट, भग्न, दु:खी, मुण्डित शिर, गिरता-पड़ता, वद्ध, भयभीत, दन्तहीन, चोर, रस्सी या श्वंखलासे जकड़ा, घायल, वेदनायस्त, जला हुआ, खण्डित, मुर्दा, गाँवसे निष्कासित होनेके पश्चात् पुनः गाँवमें निवास करनेवाळा इत्यादि प्रकारके व्यक्तियोंका दर्शन दुःखप्रद होता है ॥१६६-१६७॥</p>
+<p>इत्येवं निमित्तकं सर्वं कार्यं निवेदनम् ।</p>
+<p>मन्त्रोऽयं जपितः सिद्धचेद्वीरस्य प्रतिमाग्रतः ।१६=॥</p>
+<p>इस प्रकार कार्यसिद्धिके लिए निमित्तोंका परिज्ञान करना चाहिए। निम्न मन्त्रकी भगवान् महावीरकी प्रतिमाके सम्मुख साधना करनी चाहिए। मन्त्रजाप करनेसे ही सिद्ध हो जाता हे ॥१६८॥</p>
+<p>अष्टोत्तरशतैर्पुष्पैः मालतीनां मनोहरैः ।</p>
+<p>ॐ हीं णमो अरिहन्ताणं हीं अवतर अवतर स्वाहा ।</p>
+<p>मन्त्रेणानेन हस्तस्य दत्तिणस्य च तर्जनी ।</p>
+<p>अष्टाधिकशतं वारमभिमन्त्र्य मषीकृतम् ॥१६६॥</p>
+<p>भगवान् महावीर स्वामीकी प्रतिमाके समज्ञ उत्तम माळतीके पुष्पोंसे ‘ॐ ह्वीं अई णमो अरिहन्ताणं हीं अवतर अवतर स्वाहा” इस मन्त्रका १०८ वार जाप करनेसे मन्त्र सिद्ध हो जायगा। पश्चात् मन्त्र साधक अपने दाहिने द्दाथकी तर्जनीको एक सौ आठ बार मन्त्रितकर रोगीकी आँखोंपर रखे ॥१६६॥</p>
+<p>तर्जन्यां स्थापयेद्रमौ रविविम्वं सुवर्तुलम् ।</p>
+<p>रोगी पश्यति चेद्रिम्बमायुःषण्मासमध्यगम् ॥१७०॥</p>
+<p>उपर्युक्त कियाके अनन्तर रोगीको भूमिकी ओर देखनेको कहे। यदि रोगी भूमिपर सूर्यके गोळाकार विम्वका दर्शन करे तो छः महीने की आयु सममती चाहिए ॥१७०॥</p>
+<p>इत्यङ्गलिप्रश्ननिमित्तं शतवारं सुधीमन्त्र्यपावनम् ।</p>
+<p>कांस्यभाजने तेन प्रचाल्य हस्तयुगलं रोगिणः पुनः ॥१७१॥</p>
+<p>एकवर्णाजहित्तीराष्टाधिकैः शतविन्दुभिः ।</p>
+<p>प्रचाल्य दीयते लेपो गोमुत्रचीरयोः क्रमात ॥१७२॥ EPPPORT 3</p>
+<p>प्रचालितकरयुगलश्चिन्तय दिनमासक्रमशः। Without Belling</p>
+<p>पञ्चदशवामहस्ते पञ्चदशतिथिश्व दत्तिणे पाणौ ॥१७३॥</p>
+<p>इस प्रकार अँगुली प्रश्नका वर्णन किया। अब अलक्त और गोरोचन प्रश्नविधिका निरू- पण करते हैं । विद्वान व्यक्ति ‘ॐ हीं अहँ णमो अरिहन्ताणं हीं अवतर अवतर स्वाहा' मन्त्रका जापकर किसी काँसेके वर्तनमें अलम्ल-लाजाको भरकर मन्त्रित करे। अनन्तर रोगीके हाथ, पैर आदि अंगोंको घोकर शुद्ध करे । पश्चात गोमूत्र, दूध और सुगन्धित जलसे रोगीके हाथोंका प्रचालन करे । अनन्तर दिन, महीना और वर्षका चिन्तन करे । पन्द्रहकी संख्याकी बाँयें हाथमें और पन्द्रहकी संख्याकी दाहिने हाथमें कल्पना करे ॥१७१-१७३॥</p>
+<p>शुक्तं पत्तं वामे दत्तिणहस्ते च चिन्तयेत् कृष्णम् ।</p>
+<p>प्रतिपत्प्रमुखास्तिथय उभकरयोः पर्वरेखास ॥१७४॥</p>
+<p>वाय हाथमें शुक्लपज्ञकी और दाहिने हाधमें कृष्णपत्तकी कल्पना करे। प्रतिपदादि तिथियोंकी दोनों हाथकी पर्वरेखाओं-गाँठ स्थानोंपर कल्पना करे ॥१७४॥</p>
+<p>एकद्वित्रिचतुःसंख्यमरिष्टं तत्र चिन्तयेत ।</p>
+<p>यदि उक्त कियाके अनन्तर पर्व रेखाओंमें एक, दो, तीन और चार संख्यामें कृष्ण रेखाएँ दिखळायी पड़ें तो अरिष्ट सममतना चाहिए ।।१७५३।।</p>
+<p>हस्तयुगलं तथोद्वत्र्यं प्रातः गोरोचनरसैः ॥१७४॥</p>
+<p>अभिमन्त्रितशतवारं पश्येच करयुगलम् ।</p>
+<p>करे करपर्वणि यावन्मात्राश्च.विन्दवः कृष्णाः ॥१७६॥</p>
+<p>दिनानि तावन्मात्राणि मासान् वा वत्सराणि वा ।</p>
+<p>स्वस्थितो जीवति प्राणी वीचितं ज्ञानदृष्टिभिः ॥१७७॥</p>
+<p>प्रातःकाल लाचा प्रश्नके समान स्नानादि कियाओंसे निवृत्त होकर उपर्युक्त मन्त्रसे मन्त्रित हो सौ बार मन्त्रित गोरोचनरससे हाथोंका प्रचालनकर दोनों हाथोंका दर्शन करे। उक्त किया करनेवाला रोगो व्यक्ति उतने ही दिन, मास और वर्ष तक जीवित रहता है, जितने कृष्णविन्तु उसके हाथके पवामें लगे रहते हैं, इस प्रकारका कथन ज्ञानियोंका है ॥१७४३-१७७॥</p>
+<p>विशेष-अलक प्रश्नको विधि यह है कि किसी चौरस भूमिको एक वर्णकी गायके गोवरसे छीपकर उस स्थानपर 'ओं हीं अहँ णमो अरिहन्ताणं हीं अवतर अवतर स्वाहा' इस मन्त्रको १०म बार जपना चाहिए। फिर काँसेके वर्तनमें अलक्तको भरकर सौ बार मन्त्रसे मन्त्रित कर उक्त भूमि पर उस वर्तनको रख देना चाहिए, पश्चात् रोगीके हाथोंको गोमूत्र और दूधसे घोकर दोनों हाथोंपर मन्त्र पढ़ते हुए दिन, मास और वर्षकी कल्पना करनी चाहिए। अनन्तर पुनः सौ बार उक्त मन्त्रको पढ़कर उक्त अलक्तसे रोगीके हाथ धोने चाहिए। इस क्रियाके पश्चात् रोगीके हाथ धोना चाहिए। उसके हाथोंके सन्धि स्थानोंमें जितने विन्दु काले रंगके दिखलायी पड़े, उतने ही दिन, मास और वर्षकी आयु समझनी चाहिए।</p>
+<p>गोरोचन प्रश्नकी विधि यह है कि अलक प्रश्नके समान एक वर्णकी गायके गोवरसे भूमिको लीपकर उपर्युक्त मन्त्रसे १०८ बार मन्त्रित कर काँसेके वर्तनमें गोरोचनको रखकर सौ वार मन्त्रसे मन्त्रित करना चाहिए । पश्चात् रोगोके हाथ गोमूत्र और दूधसे घोकर मन्त्र पढ़ते हुए हाथोंपर वर्ष, मास और दिनकी कल्पना करनी चाहिए। पुनः सौ बार मन्त्रित गोरोचनसे रोगीके हाथ धुलाकर उन हाथोंसे रोगोके मरण-समयकी परीक्षा करनी चाहिए। रोगोके हाथोंके सन्धि स्थानोंमें जितने काले रंगके विन्दु दिखलायी पड़ें, उतने ही संख्यक दिन, मास और वर्षमें उसकी मृत्य समझनी चाहिए ।</p>
+<p>रोचनाकुङ्कमैर्लाचानामिकारक्तसंयुता ।</p>
+<p>पोडशाचरं लिखेत्पद्मं तद्रहिश्चेव तत्समम् ॥१७=॥</p>
+<p>षोडशाचरतो वाह्ये मुलबीजं दले दले ।</p>
+<p>TOTAL STREET</p>
+<p>प्रथमे च दले वर्षान्मासांश्रेव बहिर्दले ।।१७६॥</p>
+<p>283</p>
+<p>दिवसान् पोडशीरेव साध्यनामसुकणिके।</p>
+<p>सप्ताहं पूजयेचकं तदा तं च निरीच्येत् ॥१=०॥</p>
+<p>लाजा, कुंकुम, गोरोचना इत्यादि विधियोंसे आयुकी परीज्ञा करनेके उपरान्त चक द्वारा आय परीचाकी विधिका निरूपण करते हैं ॥१७७३॥</p>
+<p>सोलह दलका एक कमल भीतर तथा इस कमलके बाहर भी सोलह दलका एक दूसरा कमल बनाना चाहिए। बाह्य कमलके पत्तों पर अ आ आदि मूल स्वरोंको स्थापना करनी चाहिए। भीतरवाळे कमलके पत्तों पर वर्षोंकी तथा बाहरवाले कमलके पत्तों पर महीनोंकी स्थापना करनी चाहिए । कणिंकाओंमें दिवसोंकी स्थापना करनी चाहिए । इस प्रकार निर्मित चक्रकी एक सप्राह तक पूजा करनी चाहिए, पश्चात् उसका निरीक्षण कर शुभाशुभ फलकी जानकारी प्राप्त करनेकी चेष्टा करनी चाहिए ॥१७७३-१८०॥</p>
+<p>यइले चाचरं छप्तं तदिने म्रियते धुवम् ।</p>
+<p>वर्षं मासं दिनं पश्येत् स्वस्य नाम परस्य वा ॥१=१॥ PISTIN -</p>
+<p>निरीचण करने पर जिस तिथि, मास या वर्षकी स्थापनावाळे दलका स्वर लुम हो, उसी तिथि, मास और वर्षमें अपनी या अन्य व्यक्तिकी-जिसके लिए परीचा को जा रही है, मृत्यू समसनी चाहिए ॥१६१॥.</p>
+<p>यदा वणँ न छप्तं स्यात्तदा मृत्युर्न विद्यते ।</p>
+<p>वर्षं द्वादशपर्यन्तं कालज्ञानं विनोदितम् ॥१=२॥</p>
+<p>यदि कोई भी स्वर लुप न हो तो जिसके सम्वन्धमें विचार किया जा रहा है, उसकी मृत्यू नहीं होती । इस चक्र द्वारा बारह वर्षकी आयुका ही ज्ञान किया जाता है ॥१८२॥</p>
+<p>प्रभृतवस्तदाश्विनी भरण्यर्थापहारिणी ।</p>
+<p>प्रदह्याग्निदैवते प्रजेश्वरेऽर्थसिद्धये ॥१८३॥</p>
+<p>अश्विनी नक्षत्रमें नवीन वस्त्र धारण करनेसे बहुत वस्त्र मिळते हैं, भरणीमें नवीन वस्त्र धारण करनेसे अर्थकी हानि होती है, कुत्तिकामें वस धारण करनेसे वस्त दग्ध होता है, रोहिणीमें नवीन वस्त्र धारण करनेसे धन प्राप्ति होती है ॥१८३॥</p>
+<p>मृगे तु मूषकाद्भयं व्यसुत्वमेव शाङ्करे।</p>
+<p>पुनर्वसौ ग्रुभागमस्तदग्र मे धनैर्युतिः ॥१८४॥</p>
+<p>मुगशिरामें नवीन वस्त्र धारण करनेसे वस्त्रोंको चूहोंके काटनेका भय, आर्द्रामें नवीन वस्त्र घारण करनेसे मृत्य, पुनर्वसुमें वस्त्र धारण करनेसे शुभकी प्राप्ति और पुष्यमें वस्त्र धारण करनेसे धनलाभ होता है ॥१८४॥</p>
+<p>भुजङ्गमे विखप्यते मधासु मृत्युमादिशेत् ।</p>
+<p>भगाह्वये नृपाद्धयं धनागमाय चोत्तरा ॥१८४॥</p>
+<p>आइछेपामें पहननेसे वस्त्रका नष्ट हो जाना, मघा नज्ञमें मृत्यु, पूर्वाफाल्गुनीमें राजासे भय एवं उत्तराफाल्गुनीमें वस्त्रधारण करनेसे धनकी प्राप्ति होती है ॥१८४॥</p>
+<p>भद्रबाहुसंहिता 夏老智</p>
+<p>करेण धर्मसिद्धयः शुभागमस्तु चित्रया ।</p>
+<p>शुमं च भोज्यमानिले द्विदैवते जनप्रियः ॥१⊏६॥</p>
+<p>हस्तमें वस्त्र धारण करनेसे कार्यसिद्धि होती है, चित्रामें शुभकी प्राप्ति, स्वातीमें उत्तम भोजनका मिलना एवं विशाखामें जनप्रिय होता है ॥१८६॥</p>
+<p>सुहद्युतिश्व मित्रभे पुरन्द्रेऽम्बरच्यः ।</p>
+<p>जलाप्छतिथ नैऋते रुजो जलाधिदैवते ॥१८७॥ STITLE STREET</p>
+<p>अनुराधामें वस्त्र धारण करनेसे मित्र समागम, ज्येष्ठामें वस्त्रका त्तय, मूलमें नवीन वस्त्र धारण करनेसे जलमें डूबना और पूर्वाषाढ़ामें रोग होता है ॥१८०॥</p>
+<p>मिष्टमन्नमथ विश्वदैवते वैष्णवे भवति नेत्ररोगता ।</p>
+<p>धान्यलव्धिमपि वासवे विदुर्वारुणे विषकृतं महद्भयम् ॥१८८॥</p>
+<p>उत्तरापाढ़ामें मिष्टान्नकी प्राप्ति, अवणमें नवीन वस्त्र धारण करनेसे नेत्ररोग, धनिष्ठामें नवीन वस्त्र धारण करनेसे अन्नलाभ एवं शतभिषामें विषका बहुत भय होता है ॥१८८॥</p>
+<p>भद्रपदासु भयं सलिलोत्थं तत्परतश्च भवेत्सुतलव्धिः । THE PARTY AND</p>
+<p>रतयतिं कथयन्ति च पौष्णे योऽभि नवाम्बरमिच्छति भोक्तुम् ॥</p>
+<p>पूर्वाभाद्रपदामें जलभय, उत्तराभाद्रपदामें पुत्रलाभ और रेवती नज्ञत्रमें नवीन वस्त्र धारण करनेसे रत्नलाभ होता है ॥१८६॥</p>
+<p>वस्रस्य कोणे निवसन्ति देवा नराश्र पाशान्तशान्तमध्ये । किस्ता है कि सि</p>
+<p>शेषास्त्रयश्चात्र निशाचरांशास्तथैव शयनासनपादुकासु ॥१६०॥</p>
+<p>नवीन वस्त्र धारण करते समय उसके शुभाशुभत्वका विचार निम्न प्रकार करना चाहिए। नये वस्त्रके नौ भाग करके विचार करना चाहिए। वस्त्रके कोणोंके चार भागोंमें देवता, पाशान्तके दो भागोंमें मनुष्य और मध्यके तीन भागोंमें राइस निवास करते हैं। इसी प्रकार शय्या, आसन और खड़ाऊँके नौभाग करके फलका विचार करना चाहिए ॥१६०॥</p>
+<p>लिप्ते मयी कर्दमगोमयाद्यैशिछन्ने प्रदग्धे स्फुटिते च विन्दात् । A THE T ALL OF</p>
+<p>पुष्टे नवेऽल्पाल्पतरं च श्रङ्क्ते पापे शुभं वाधिकमुत्तरीये ॥१९ १॥</p>
+<p>यदि धारण करते ही नये वस्त्रमें स्याही, गोवर, कीचड़ आदि लग जाय, फट जाय, जल जाय या तो अशुभ फल होता है। यह फल उत्तरीय वस्त्रमें विशेषरूपसे घटित होता 1183811 5 रुग्राचसांशेष्वथ वापि मृत्युः पुंजन्मतेजश्र मनुष्यभागे ।</p>
+<p>भागेऽसराणामथभोगवुद्धिः प्रान्तेषु सर्वत्र वदन्त्यनिष्टम् ॥१६२॥</p>
+<p>राज्ञसोंके भागोंमें वस्त्रमें छेद हो तो वस्त्रके स्वामीको रोग या मृत्यु हो, मनुष्य भागोंमें छेद आदि हों तो पुत्रजन्म और कान्ति-लाभ, देवताओंके भागोंमें छेद आदि हों तो भागोंकी वृद्धि एवं सभी भागोंमें छेद हों तो अनिष्ठफल होता है। समस्त नवीन वस्त्रमें लिद्र होना अश्रम है।।१६२॥</p>
+<p>कङ्कलवोऌककपोतकाककव्यादगोमायखरोष्टमुर्पाः।</p>
+<p>छेदाकृतिदेवतभागगापि प्रंसां भयं मृत्युसमं करोति ॥१९ ३॥</p>
+<p>कंक पत्ती, मेढक, उल्छ्, कपोत, मांसभत्ती गुधादि, जम्बुक, गधा, ऊँट और सर्पके आकारका छेद देवताओंके भागमें भी हो तो भी मृत्युके समान व्यक्तियोंको पीड़ा एवं भयप्रद होता है। वस्त्रके छिंद्रके आकार पर ही फल निर्भर करता है ॥१६३॥</p>
+<p>छत्रध्वजस्वस्तिकवर्द्धमानश्रीवृत्तकुम्भाम्बुजतोरणाद्याः।</p>
+<p>छेदाकृतिनैंऋतभागगापि पुसां विधरो न चिरेण लत्त्मीम् ॥१९४॥</p>
+<p>छत्र, ध्वज, स्वस्तिक, वर्धमान-मिट्टीका सकोरा, वेल, कल्पा, कमल, तोरणादिके आकारका छिद्र राज्स भागमें हो तो मनुष्योंको छद्तमीकी प्राप्ति होती है। अन्य भागोंमें होते पर तो अत्यन्त शुभफल प्राप्त होता है ॥१९४॥</p>
+<p>भोक्तुं नवाम्बरं शस्तमृचेऽपि गुणवर्जिते । e11/2</p>
+<p>विवाहे राजसन्माने प्रतिष्ठाम्रनिदर्शने ॥१९४॥</p>
+<p>विवाहमें, राज्योत्सवमें या राजाके सम्मानके समय, प्रतिष्ठोत्सवमें, मुनियोंके दर्शनके समय निन्दा नज्ञमें भी वस्त्र धारण करना शुभ है ॥१६४॥</p>
+<p>STATE OF STATE</p>
+<p>1.55</p>
+<p>इति वस्त्रविच्छेदननिमित्तम् ।</p>
+<p>2.25</p>
+<p>LOCAL DATE 217</p>
+<p>IN THE : P</p>
+<p>इति श्रीमद्रवाहुसंहितायां निमित्तनामाध्यायो त्रिशत्तमोऽयम् ३० सम्पूर्शाः ॥ 1000</p>
+<p>THE APPRIC 122</p>
+<p>THEFT DINGS</p>
+<p>FILE TUS</p>
+<p>- Harris Harring</p>
+<p>557</p>
+<p>Total 10</p>
+<p>IL DEP 35 PUES</p>
+<p>1 19 1 H ISS 2.2.1</p>
+<p>-Print Base in to fitter 4.53</p>
+<p>-brannie</p>
+<p>CV E</p>
+<p>-1.- Nfr</p>
+<p>1.14</p>
+<p>Miller Million</p>
+<p>1. 20</p>
+<p>TRANSPORT OF LEVEL</p>
+<p>Total and</p>
+<p>100000000000000000000000000000000000000</p>
+<p>-0.850</p>
+<p>THE PART OF ter- with<sup id="fnref:p472-1"><a class="footnote-ref" href="#fn:p472-1">2</a></sup><sup id="fnref:p472-2"><a class="footnote-ref" href="#fn:p472-2">3</a></sup><sup id="fnref:p472-3"><a class="footnote-ref" href="#fn:p472-3">4</a></sup></p>
+<p>श्लोकानामकाराद्यनुक्रमः</p>
+<p>अनुलोमो विजयं</p>
+<p>अम्बरेषु दकं</p>
+<p>225</p>
+<p>888 अकालजं फलं</p>
+<p>अतृजुः परुषः</p>
+<p>२६८</p>
+<p>380</p>
+<p>अम्लाः सलवणाः</p>
+<p>200 अकाले उदितः</p>
+<p>अनेकवर्णसंस्थानं</p>
+<p>अरएयानि तु सर्वाणि</p>
+<p>2019</p>
+<p>888</p>
+<p>अनेकवर्णसंस्थानं अगम्यागमनं</p>
+<p>288</p>
+<p>अर्दचन्द्र-</p>
+<p>380</p>
+<p>अन्तःपुरविनाशाय अग्रतो या</p>
+<p>240</p>
+<p>अर्द्वचत्ता प्रधावन्ति</p>
+<p>248</p>
+<p>अन्तःपुरेषु अम्रतस्तु सपाषाणं</p>
+<p>अर्धमासं यदा</p>
+<p>280</p>
+<p>278</p>
+<p>383 अङ्गानां च कुरूणां</p>
+<p>अईत्सु वक्णे</p>
+<p>अन्तवश्चादवन्तश्च</p>
+<p>250</p>
+<p>888</p>
+<p>254</p>
+<p>अन्धकारसमु-</p>
+<p>252 अङ्गारकान् नखान्</p>
+<p>अलक्तकं वाऽय</p>
+<p>225</p>
+<p>280</p>
+<p>अन्यस्मिन् केतु- अङ्गारकोऽग्नि-</p>
+<p>355</p>
+<p>अलंकतानां</p>
+<p>250</p>
+<p>३५०</p>
+<p>अपग्रहं तु वि- अङ्गान् सौराष्टान्</p>
+<p>808</p>
+<p>अल्ङ्वारोपघाताय</p>
+<p>385</p>
+<p>823F</p>
+<p>अपग्रहं तु विजानीया अचिरेणैव कालेन</p>
+<p>अल्पचन्द्रं च द्वीपाश्च</p>
+<p>200</p>
+<p>252</p>
+<p>288 अजवीयिमनु-</p>
+<p>अपरस्तु तथा</p>
+<p>अल्पेनापि तु</p>
+<p>238</p>
+<p>280</p>
+<p>अपरां चन्द्रस्यौं अजवीथीमागते</p>
+<p>३२०</p>
+<p>अवृष्टिश्च भयं</p>
+<p>295</p>
+<p>320</p>
+<p>अपरेण च कवन्धस्तु ग्रजवीथी विशाखा</p>
+<p>255</p>
+<p>302</p>
+<p>अशनिश्च</p>
+<p>अपरेण तु या अतः ऊष्वं प्रवद्त्यामि</p>
+<p>230</p>
+<p>3019</p>
+<p>अश्मकान् भरतान्</p>
+<p>ग्रापसव्यं नज्जत्रस्य अत परं प्रवच्यामि-</p>
+<p>अअपूर्णमुखादीनां</p>
+<p>११३,२४३,</p>
+<p>244</p>
+<p>अपि लज्जग्वान्</p>
+<p>अश्वपग्योपजीविनो अतीतं वर्तमानं</p>
+<p>989</p>
+<p>888</p>
+<p>२२६</p>
+<p>अपोरिज्ञात् अतोऽस्य येऽन्य-</p>
+<p>२३६</p>
+<p>339</p>
+<p>अष्टम्यां तु</p>
+<p>305</p>
+<p>44,१३०</p>
+<p>अप्सराणां अत्यम्बु च</p>
+<p>अष्टभ्यां तु यदा</p>
+<p>305</p>
+<p>२५३</p>
+<p>अप्रशास्तो अय गोमूत्र-</p>
+<p>अष्टादशपु मासेपु</p>
+<p>808</p>
+<p>205</p>
+<p>अभद्यभद्तगां चैव</p>
+<p>250 अय चन्द्रा-</p>
+<p>385</p>
+<p>असारवृत्त-</p>
+<p>अभिजिच्चानु- अय नीलाश्च</p>
+<p>असिशकि-</p>
+<p>4.19</p>
+<p>248</p>
+<p>अस्तमायाति</p>
+<p>999 अथ यद्युभयां</p>
+<p>अभिजिच्छवणं</p>
+<p>288 अथ रशिम</p>
+<p>अभिजित्स्यः</p>
+<p>अस्तज्ञते यदा</p>
+<p>308</p>
+<p>228</p>
+<p>ग्रमिनिद् हे अथ सुर्याद्</p>
+<p>अस्तं यात-</p>
+<p>२१,४३</p>
+<p>२१२</p>
+<p>अस्थिमांसै: अथातः संप्रवच्यामि ३४, ४८,</p>
+<p>अभिद्रवन्ति</p>
+<p>भूम,१४म</p>
+<p>25E</p>
+<p>अमीइणं चापि</p>
+<p>अहरच पूर्ण-</p>
+<p>220</p>
+<p>६४, ५१, ६४, १३७,</p>
+<p>अम्युत्थितायां</p>
+<p>अहं कृतं नृपं</p>
+<p>१३५</p>
+<p>१५६</p>
+<p>२०७, ३१७</p>
+<p>अभ्युन्नतो</p>
+<p>अहिच्छत्रं कच्छे अद्वारे द्वारं</p>
+<p>રપ્</p>
+<p>308</p>
+<p>280</p>
+<p>अहिवो वृष्ट्चिकः अनन्तरां</p>
+<p>अभ्रदत्तं</p>
+<p>348 अनार्याः कच्छ-</p>
+<p>अभ्राणां यानि</p>
+<p>अंशुमाली-</p>
+<p>288</p>
+<p>अभ्रशक्ति</p>
+<p>34,05 अनावृष्टिभयं</p>
+<p>६८,७५,२५१ आइतानि</p>
+<p>अभ्राणां लद्ध्यां</p>
+<p>238</p>
+<p>પ્રદ</p>
+<p>आग्नेयी अग्नि- अनुगच्छन्ति</p>
+<p>अभ्राणां यानि अनुराधास्थितो</p>
+<p>अभ्रेषु च</p>
+<p>848</p>
+<p>आज्यविकं गुडं</p>
+<p>३२६</p>
+<p>२२३</p>
+<p>अमनोज्ञैः अनु लोमो-</p>
+<p>250</p>
+<p>आड्कानि</p>
+<p>33,53,73</p>
+<p>50,55</p>
+<p><em>Scan pages 448–473 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p456-1">
+<p>आयुके विचार-कममें रात्रिके विभिन्न प्रहरोंमें देखे गये स्वप्नोंका फल कमशः दस वर्ष, पाँच वर्ष, पाँच दिन तथा दस दिनमें प्राप्त होता है ॥ ८०॥&#160;<a class="footnote-backref" href="#fnref:p456-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-1">
+<p>[Skt.] </p>
+<p>1933.1938 24107</p>
+<p>[Skt.] </p>
+<p>Stor The 6725</p>
+<p>Same</p>
+<p>and Press</p>
+<p>anne torrent is in</p>
+<p>The firstern 455</p>
+<p>[Skt.] !!</p>
+<p>1782 (23) (12) (13)</p>
+<p>Terrer Barrers 101</p>
+<p>112 ...</p>
+<p>0.C.6 ,009</p>
+<p>[Skt.]</p>
+<p>[Skt.] </p>
+<p>[Skt.] </p>
+<p>633 the mount strength when</p>
+<p>112 100</p>
+<p>Linster.</p>
+<p>Au Bucht [Skt.] </p>
+<p>201111</p>
+<p>[Skt.] </p>
+<p>517</p>
+<p>11.13</p>
+<p>CHITTER'S</p>
+<p>シンタ メンシニア</p>
+<p>[Skt.] </p>
+<p>818 1</p>
+<p>and include</p>
+<p>633</p>
+<p>Thinks.</p>
+<p>The improv&#160;<a class="footnote-backref" href="#fnref:p472-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-2">
+<p>Junit</p>
+<p>[Skt.] </p>
+<p>4.17</p>
+<p>Frid</p>
+<p>157</p>
+<p>.Trity at</p>
+<p>619 23.55.23</p>
+<p>Witz -&#160;<a class="footnote-backref" href="#fnref:p472-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-3">
+<p>July&#160;<a class="footnote-backref" href="#fnref:p472-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-31.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 28. सप्तविंशतितमोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-33.html" class="md-footer__link md-footer__link--next" aria-label="Next: श्लोकानामकारादानुकमः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

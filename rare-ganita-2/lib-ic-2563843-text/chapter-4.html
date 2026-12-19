@@ -1,0 +1,711 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. प्रथमोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: प्रथमोऽध्यायः<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 प्रथमोऽध्यायः<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>IN ADDRESS TATIVING ANTINI TATIVIN'S</p>
+<p>THE PARTY PROPERTY AND A DESCRIPTION OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF</p>
+<p>वार्यवाणां विद्याप्रायः वित्यागां संतरकार्यप्रा</p>
+<p>日本目本在 对中国 不可 电环路 法国家国家</p>
+<p>THE THEY HAD THEY BET DESCRIPTION OF LIVE</p>
+<p>भद्रवाहुसंहिता</p>
+<p>W. PHILE PRINT</p>
+<p>प्रथमोऽध्यायः</p>
+<p>नमस्कृत्य जिनं वीरं सुरासुरनतक्रमम् ।</p>
+<p>यस्य ज्ञानाम्युधेः प्राप्य किञ्चिट् वच्चे निमित्तकम्’ ॥१॥</p>
+<p>जिनके चरणोंमें सुर और असुर नम्रित हुए हैं, ऐसे श्रीमहावीर स्वामीको नमस्कार कर, उनके ज्ञानरूपी समुद्रके आश्रयसे मैं निमित्तोंका किखित वर्णन करता हूँ ॥१॥</p>
+<p>मागधेषु पुरं ख्यातं नाम्ना राजगृहं शुभम् ।</p>
+<p>EVI THE DELVIS</p>
+<p>नानाजनसमाकीणें नानागुणविभूषितम् ॥२॥</p>
+<p>143 102 PEPP 1/2 1/2 1/2 1/2</p>
+<p>मगधदेशके नगरोंमें प्रसिद्ध राजगृह नामका एक श्रेष्ठ नगर है, जो नानाप्रकारके मनुष्योंसे व्याप्त और अनेक गुणोंसे युक्त है ॥२॥</p>
+<p>तत्रास्ति सेनजिद् राजा युक्तो राजगुणैः शुभैः ।</p>
+<p>तस्मिन् शैले सुविख्यातो नाम्ना पाण्डगिरिः शुभः ॥३॥</p>
+<p>राजगृह नगरीमें राजाओंके उपयुक्त शुभ गुणोंसे सम्पन्न सेनजित नामका राजा है । तथा इस नगरीमें पाँच पर्वतोंमें विख्यात पाण्डुगिरि नामका श्रेष्ठ पर्वत है ॥३॥</p>
+<p>नानावृत्तसमाकीणों नानाविहगसेवितः ।</p>
+<p>चतुष्पदैः सरोभिश्व साधुभिश्रोपसेवितः ॥४॥</p>
+<p>यह पर्वत अनेक प्रकारके वृत्तोंसे व्याप्त है। अनेक पत्तियोंका कीडास्थल है, नाना प्रकारके पशुओंकी विद्दारभूमि है, तालावोंसे युक्त है और साधुओंसे उपसेवित है ॥४॥</p>
+<p>तत्रासीनं महात्मानं ज्ञानविज्ञानसागरम् ।</p>
+<p>तपोयुक्तं च श्रेयांसं भद्रबाहुं निराश्रयम् ॥ १॥</p>
+<p>द्वादशाङ्गस्य वेत्तारं निग्रंन्थं च महाद्यतिम् ।</p>
+<p>वृत्तं शिष्यैः प्रशिष्यैश्व निपुणं तत्त्ववेदिनाम् ॥६॥</p>
+<p>प्रणम्य शिरसाऽऽचार्यमृतुः शिष्यास्तदा गिरम् ।</p>
+<p>सर्वेषु प्रीतमनसो दिव्यं ज्ञानं बुभुत्सवः ॥७॥</p>
+<p>उस पाण्डुगिरि पर्वत पर स्थित महात्मा, ज्ञान-विज्ञानके समुद्र, तपस्वी, कल्याणमूर्त्ति, रोगरहित, द्वादशाङ्ग अतके वेत्ता, निर्मन्थ, महाकान्तिसे विभूषित, शिष्य-प्रशिष्योंसे युक्त और</p>
+<p>1. यह रलोक मुद्रित प्रतिमें नहीं है। २. पदाकीण मु०। ३. शुभम व०। ४. शोभितः आ०। भ. महाज्ञानं आ० । ६. निरामयम् मु० । ७. वादिनम् मु० A. । म. आचार्यम् मु० । ६. वाचस्पतिम् मु० । तत्त्ववेदियोंमें निपुण आचार्य भद्रवाहको सिरसे नमस्कार कर सब जीवों पर प्रीति करनेवाळे और दिव्यज्ञानके इच्छक शिष्योंने उनसे प्रार्थना की ॥५-७॥</p>
+<p>पार्थिवानां हितार्थाय शिष्यानां हितकाम्यया।</p>
+<p>आवकाणां हितार्थाय दिव्यं ज्ञानं त्रवीहि नः ।।=।।</p>
+<p>राजाओं, भिन्नओं और श्रावकोंके हितके छिए आप हमें दिव्यज्ञान-निमित्तज्ञानका</p>
+<p>शुभाऽशुभं समुद्भृतं अत्वा राजा निमित्ततः</p>
+<p>विजिगीषुः स्थिरमतिः सुखं पाति महीं सदा ॥६॥</p>
+<p>यतः शत्रुओंको जीतनेका इच्छक राजा निमित्तके बलसे अपने शुभाशुभको सनकर स्थिरमति हो सुखपूर्वक सदा पृथ्वीका पालन करता है ॥१॥</p>
+<p>राजाभिः प्रजिताः सर्वे भिचवो धर्मचारिणः ।</p>
+<p>विहरन्ति निरुद्रिग्नास्तेन राजाभियोजिताः ॥१०॥</p>
+<p>धर्मपालक सभी भिद्ध राजाओं द्वारा पूजित होते हुए और उनकी सेवादिको प्राप्त करते हुए निराकुछता पूर्वक लोकमें विचरण करते हैं। ॥१०॥</p>
+<p>पापमुत्पातिकं दृष्ट्वा ययुर्देशांश्च भित्तवः ।</p>
+<p>स्फीतान् जनपदांश्रैव संश्रयेयुः प्रचोदिताः ॥११॥</p>
+<p>भिद्य आश्रित देशको भविष्यत्कालमें पापयुक्त अथवा उपद्रवयुक्त अवगत कर वहाँसे देशान्तरको चले जाते हैं तथा स्वतन्त्रतापूर्वक धन धान्यादि सम्पन्न देशोंमें निवास करते हैं ॥११॥</p>
+<p>श्रावकाः स्थिरसङ्कल्पा दिव्यज्ञानेन हेतुना ।</p>
+<p>नाश्रयेयुः परं तीर्थं यथां सर्वज्ञभाषितम् ॥१२॥</p>
+<p>आवक इस दिव्य निमित्तज्ञानको पाकर हढ़संकल्पी होते हैं और सर्वज्ञकथित तीर्थ-धर्मको छोडकर अन्य तीर्थका आश्रय नहीं लेते ॥१२॥</p>
+<p>सर्वेषामेव सत्त्वानां दिव्यज्ञानं सुखावहम् ।</p>
+<p>भिद्धकानां विशेषेण परपिण्डोपजीविनाम् ॥१३॥</p>
+<p>यह दिव्यज्ञान-अष्टाङ्गनिमित्तज्ञान सव जीवोंको सुख देनेवाला है और परपिण्डोपजीवी साधुओंको विशेषरूपसे सुख देनेवाला है ॥१३॥</p>
+<p>विस्तीण द्वादशाङ्गं तु भिच्चवश्वाल्पमेधसः ।</p>
+<p>भवितारो हि बहवस्तेषां चैंवेदमुच्यताम् ॥१४॥</p>
+<p>द्वादशाङ्ग श्रुत तो बहुत विश्रुत है और आगामी कालमें भिच्च अल्पवुद्धिके धारक होंगे. अतः उनके लिए निमित्त शास्त्रका उपदेश कीजिए ॥१४॥</p>
+<p>१, भिच्णाम मु० । २. राज्ञाभिरभिपूरिताः व० । ३. अनोदिता मु० । ४. माध्रयेयुः मु० A. । भ, सदा आ० । ६. जम्तूनाम् मु० । ७. दिय्यं ज्ञानं मु० । ८. भित्रवः स्वल्पमेथसः मु० A. ।</p>
+<p>सुखग्राहं' लघुग्रन्थं स्पष्टं शिष्यहितावहम् ।</p>
+<p>सर्वज्ञभाषितम् तथ्यं निमित्तं त त्रवीहि नः ॥१४॥</p>
+<p>जो सरखतासे प्रहण किया जा सके, संचिन्न हो, स्पष्ट हो, शिष्योंका हित करनेवाला हो और यथार्थ हो, उस निमित्तशास्त्रका हम लोगोंके लिए उपदेश कीजिए ॥१४॥</p>
+<p>उल्का समासतो व्यासात् परिवेषांस्तथैव च ।</p>
+<p>विद्युतोऽआणि सन्ध्यारच मेघान् वातान् प्रवर्षेणम् ॥१६॥</p>
+<p>गन्धर्वनगरं गर्भान् यात्रोत्पा तांस्तथैव च ।</p>
+<p>ग्रहचारं प्रथक्त्वेन ग्रहयुद्धं च कृत्स्नतः ॥१७॥</p>
+<p>वातिकं चाथ स्वप्नांश्व मुहुताँश्च तिथींस्तथा।</p>
+<p>करणानि निमित्तं च शकुनं पाकमेव च ॥१८॥</p>
+<p>ज्योतिषं केवलं कालं वास्तदिव्येन्द्र सम्पदा ।</p>
+<p>लचणं व्यअनं चिह्नं तथाँ दिव्यौषधानि च ॥१६॥</p>
+<p>बलाऽबलं च सर्वेषां विरोधं च पराजयम् ।</p>
+<p>तत्सर्वमानुपूर्वेण प्रत्रवीहि महामते ! ॥२०॥</p>
+<p>सर्वानेतान् यथोदिष्टान् भगवन् वक्तुमईसि ।</p>
+<p>प्रश्नं शुश्रुषवः सर्वे वयमन्ये च साधवः ॥२१॥</p>
+<p>हे महामते ! संक्षेप और विस्तारसे उल्का, परिवेष, विद्युत्, अभ्र, सन्ध्या, मेघ, वात, प्रवर्षण, गन्धर्वनगर, गर्भ, यात्रा, उत्पात, पृथक्-पृथक् प्रहाचार, गृहयुद्ध, वातिक-तेजी-मन्दी, स्वप्न, महत्त्र, तिथि, करण, निमित्त, शकुन, पाक, ज्योतिष, चास्त, दिव्येन्द्रसंपदा, छत्तण, व्यञ्जन, चिह्न, दिव्यौषध, बलाबल, विरोध और जय-पराजय इन समस्त विषयोंका क्रमशः वर्णन कीजिए। हे भगवन ! जिस कमसे इनका निर्देश किया है, उसी कमसे इनका उत्तर दीजिए। हम सभी तथा अन्य साधुजन इन प्रश्नोंका उत्तर सुननेके लिए उत्कण्ठित हैं ॥१६-२१॥</p>
+<p>इति श्रीमहामुनिनैर्भन्थ "भद्रबाहुसंहितायां "प्रन्थाङ्गसञ्चयो नाम प्रथमोऽध्यायः ।</p>
+<p>विवेचन-इस प्रन्थमें श्रावक और मुनि दोनोंके लिए उपयोगी निमित्तका विवेचन आचार्य भद्रबाह स्वामीने किया है । इसके प्रथम अध्यायमें प्रन्थमें विवेच्य विषयका निर्देश किया गया है। इस प्रन्थमें उन निमित्तोंका निरूपण किया है, जिनके अवलोकन मात्रसे कोई भी व्यक्ति अपने शुभाशुभको अवगत कर सकता है। अष्टाङ्ग निमित्त ज्ञानको आचायौंने विज्ञानके अन्तर्गत रखा है; यतः "मोक्षे धीर्ज्ञानमन्यत्र विज्ञानं शिल्पशास्त्रयोः" अर्थात- निर्वाण प्राप्ति सम्बन्धी ज्ञानको ज्ञान और शिल्प तथा अन्य शास्त्र सम्बन्धी जानकारीको विज्ञान कहते हैं। यह उभय लोककी सिद्धिमें प्रयोजक है, इसलिए गृहस्थोंके समान मुनियोंके लिए भी उपयोगी माना गया है। किसी एक निमित्तसे यथार्थसे निर्णय नहीं हो सकता। निर्णय करना निमित्तोंके स्वभाव, परिमाण, गुण एवं प्रकारों पर भी बहुत अंशोंमें</p>
+<p>१. ब्राह्मं ब०। २. यात्रामुत्पातकाम् मु० A. । ३. स्वप्नश्च मु० A. । ४. निमित्तानि मु० A. । भ. शाकुनं पाकमेव च मु० A. I ६. वसु दिव्येन्द्रसम्पच्च मु० A., वासुदेवेन्द्र आ० I ७. लग्नं मु० I म, विद्यौपधानि च मु० । १. निबोधय आ० । १०. भद्रवाहके निमित्ते । ११. ग्रन्थसञ्चयो आ० । निर्भर है। यहाँ प्रथम अध्यायमें निरूपित वर्ण्य विषयोंका संचिन्न परिभाषात्मक परिचय दे देना भी अप्रासंगिक न होगा।</p>
+<p>उल्का-"ओपति, उप पकारस्य छत्वं क ततः टाप्"-अर्थात् उप धातुके पकार का'ल' हो जानेसे क प्रत्यय कर देने पर स्त्रीलिंगमें उल्का शब्द बनता है। इसका शाब्दिक अर्थ है तेजः- पुञ्ज, ज्वाला या लपट । तात्पर्यार्थ लिया जाता है, आकाशसे पतित अग्नि । कुछ मनीषी आकाशसे पतित होनेवाले उल्काकाण्डोंको टूटा ताराके नामसे कहते हैं। ज्योतिष शास्त्रमें वताया गया है कि उल्का एक उपग्रह है। इंसके आनयनका प्रकार यह है कि सूर्याकान्त नज्ञसे पञ्चम विद्य न्मुख, अष्टम शून्य, चतुर्दश सन्निपात, अष्टादश केत्, एकविंशति उल्का, द्वाविंशति कल्प, त्रयोविंशति वज्र और चतुविंशति निघात संज्ञक होता है। विद्युन्मुख, शून्य, सन्निपात, केतु, उल्का, कल्प, वज्र और निघात ये आठ उपग्रह माने जाते हैं। इनका आनयन पूर्ववत् सुर्य नच्चत्रसे किया जाता है। उदाहरण---</p>
+<p>वर्तमानमें सूर्य कृत्तिका नजत्र पर है। यहाँ कृत्तिकासे गणना की तो पंचम पुनर्वसु नक्षत्र विद्युत्मुख संज्ञक, अष्टम मधा शून्य संज्ञक, चतुर्दश विशाखा नचत्र सन्निपात संज्ञक, अष्टादश पूर्वापाढ़ केतु संज्ञक, एकविंशति धनिष्ठा उल्का संज्ञक, द्वाविंशति शतभिषा कल्प संज्ञक, त्रयोविंशति पूर्वाभाद्रपद् वज्रसंज्ञक और चतुर्विंशति उत्तराभाद्रपद् निघात संज्ञक माना जायगा । इन उपग्रहोंका फलादेश नामानुसार है तथा विशेष आगे बतलाया जायगा ।</p>
+<p>निमित्तज्ञानमें उपग्रह सम्बन्धी उल्काका विचार नहीं होता है। इसमें आकाशसे पतित होनेवाले तारोंका विचार किया जाता है। आधुनिक वैज्ञानिकोंने उल्काके रहस्यको पूर्णतया अवगत करनेकी चेष्टा की है। कुछ लोग इसे Shooting stars टूटनेवाला नत्त्र, कुछ Fire-bells अग्नि-गोलक और कुछ इसे Astervids उपनचत्र मानते हैं। प्राचीन ज्योतिषियोंका मत है कि वायुमण्डलके अर्ध्वभागमें नचत्र जैसे कितने ही दीप्तिमान पदार्थ समय-समय पर देख पड़ते हैं और गगनमार्गमें दुतवेगसे चलते हैं तथा अन्धकारमें लुप्त हो जाते हैं। कभी-कभी कतिपय ब्हदाकार दीप्तिमान पदार्थ दृष्टिगोचर होते हैं; पर वायुकी गतिसे विपर्यय हो जानेके कारण उनके कई खण्ड हो जाते हैं और गम्भीर गर्जनके साथ भूमितल पर पतित हो जाते हैं। उल्काएँ प्रथ्वी पर नाना प्रकारके आकारमें गिरती हुई दिखलाई पड़ती हैं। कभी कभी निरम्न आकाशमें गम्भीर गर्जनके साथ उल्कापात होता है। कभी निर्मल आकाशमें मटिति मेघोंके एकत्रित होते ही अन्धकारमें भीषण शब्दके साथ उल्कापात होते देखा जाता है। योरोपीय विद्वानोंकी उल्कापातके सम्बन्धमें निम्न सम्मति है---</p>
+<p>(१) तरल पदार्थसे जैसे धूम उठता है, वैसे ही उल्का सम्बन्धी द्रव्य भी अतिशय सूच्म आकारमें प्रथ्वीसे वायुमण्डलके उचस्थ मेघ पर जा जुटता है और रासायनिक कियासे मिळकर अपने गुरुत्वके अनुसार नीचे गिरता है।</p>
+<p>(२) उल्काके समस्त प्रस्तर पहले आग्नेय गिरिसे निकल अपनी गतिके अनुसार आकाश मण्डल पर बहुत दूर पर्यन्त चढ़ते हैं और अवशेषमें पुनः प्रबल बेगसे पृथ्वी पर गिर पड़ते हैं।</p>
+<p>(३) किसी-किसी समय चन्द्रमण्डलके आग्नेय गिरिसे इतने वेगमें धातु निकलता है कि प्रथ्वीके निकट आ लगता है और प्रथ्वीकी शक्तिसे खिंचकर नीचे गिर पड़ता है।</p>
+<p>(४) समस्त उल्काएँ उपग्रह हैं। ये सूर्यके चारो ओर अपने-अपने कक्ष्में घूमती हैं। इनमें सुर्व जैसा आलोक रहता है। पवनसे अभिभूत होकर उल्काएँ पृथ्वीपर पतित होती हैं। उल्काएँ अनेक आकार-प्रकारकी होती हैं।</p>
+<p>आचार्यने यहाँ पर देदीप्यमान नज्ञत-पुञ्जांकी उल्का संज्ञा दी है, ये नज्ञत्रपुञ्ज निमित्त सूचक हैं। इनके पतनके आकार-प्रकार, दीप्ति, दिशा आदिसे शुभाशुभका विचार किया जाता है। द्वितीय अध्यायमें इसके फळादेशका निरूपण किया जायगा।</p>
+<p>परिवेष-"परितो विष्यते व्याप्यतेऽनेन" अर्थात् चारो ओरसे व्याप्त होकर मण्डलाकार हो जाना परिवेष है। यह शब्द विष धातुसे घञ् प्रत्यय कर देने पर निष्पन्न होता है। इस शब्दका तात्पर्यार्थ यह है कि सूर्य या चन्द्रकी किरणें जब बायु द्वारा मण्डलीभूत हो जाती हैं तब आकाशमें नानावर्ण आकृति विशिष्ट मण्डल बन जाता है, इसीको परिवेप कहते हैं। यह परिवेष रक्त, नील, पीत, कृष्ण, हरित आदि विभिन्न रङ्गोंका होता है और इसका फलादेश भी इन्हीं रङ्गोंके अनुसार होता है।</p>
+<p>विद्युत-"विशेषेण द्योतते इति विद्युत्"। द्युत् धातुसे किप् प्रत्यय करनेपर विद्युत् शब्द बनता है। इसका अर्थ है बिजली, तडित, शम्पा, सौदामिनी आदि। विद्यतके वर्णकी अपेचासे चार भेद माने गये हैं-कपिछा, अतिछोहिता, सिता और पीता। कपिछ वर्णकी विद्युत् होनेसे वायु, लोहितवर्णकी होनेसे आतप, पीतवर्णकी होनेसे वर्षण और सित वर्णको होनेसे दुर्भिन्न होता है। विद्युदुत्पत्तिका एक मात्र कारण मेघ है। समुद्र और स्थल भागकी ऊपरवाली वायु तडित उत्पन्न करनेमें असमर्थ है, किन्तु जलके वाष्पीभूत होते ही उसमें विद्यत् उत्पन्न हो जाती है। आचार्यने इस प्रन्थमें विद्युत द्वारा विशेष फलादेशका निरूपण किया है।</p>
+<p>अभ्र-आकाशके रूप-रङ्ग, आकृति आदिके द्वारा फलाफलका निरूपण करना अभ्रके अन्तर्गत है। अभ्र शब्दका अर्थ गगन है। दिग्दाह-दिशाओंकी आकृति भी अभ्रके अन्तर्गत आ जाती है।</p>
+<p>सन्ध्या-दिवा और रात्रिका जो सन्धिकाल है उसीको सन्ध्या कहते हैं। अर्द्ध अस्तमित और अर्द्ध उदित सूर्य जिस समय होता है, वही प्रकृत सन्ध्या काल है। यह काल प्रकृत सन्ध्या होनेपर भी दिवा और रात्रि एक-एक दण्ड सन्ध्याकाल माना गया है। प्रातः और सायंको छोड़- कर और भी एक सन्ध्या है, जिसे मध्याह कहते हैं। जिस समय सूर्य आकाशमण्डलके मध्यमें पहुँचता है, उस समय मध्याह सन्ध्या होती है। यह सन्ध्याकाल सप्तम मुहूर्तके बाद अष्टम मुहूत्तेमें होता है । प्रत्येक सन्ध्याका काल २४ मिनट या १ घटी प्रमाण है । सन्ध्याके रूप-रङ्ग, आकृति आदिके अनुसार शुभाशुभ फलका विरूपण इस प्रन्थमें किया जायगा।</p>
+<p>मेध-मिह धातुसे अच् प्रत्यय कर देनेसे मेघ शब्द बनता है। इसका अर्थ है बादल। आकाशमें हमें कृष्ण, श्वेत आदिवर्णकी वायवीय जलराशिकी रेखा वाष्पाकारमें चलती हुई दिखलाई पड़ती है, इसीको मेघ ( Cloud ) कहते हैं। पर्वतके ऊपर कुहासे की तरह गहरा अन्धकार दिखाई देता है, वह मेघका रूपान्तर मात्र है। वह आकाशमें सब्चित घनीभूत जल- वाष्पसे बहुत कुछ तरल होता है। यही तरल कुहरे की जैसी बाष्पराशि पीछे घनीभूत होकर स्थानीय शीतलताके कारण अपने गर्भस्थ उत्तापको नष्टकर शिशिर बिन्दुकी तरह वर्षा करती है। मेघ और कुहासेकी उत्पत्ति एक ही है, अन्तर इतनो ही है कि मेघ आकाशमें चलता है और कुहासा पृथ्वीपर । मेघ अनेक वर्ण और अनेक आकारके होते हैं । फलादेश इनके आकार और वर्णके अनुसार वर्णित किया जाता है। मेघोंके अनेक भेद हैं, इनमें चार प्रधान हैं- आवर्त, संवर्त्त, पुष्कर और द्रोण । आवर्त मेघ निर्मल, संवर्त्त मेघ बहुजल विशिष्ट, पुष्कर दुष्कर- जल और द्रोण शखपुरक होते हैं।</p>
+<p>वात-वायुके गमन, दिशा और चक्रद्वारा शुभाशुभ फल वात अध्यायमें निरूपित किया गया है। वायुका संचार अनेक प्रकारके निमित्तोंको प्रकट करनेवाला है।</p>
+<p>प्रवर्षण-वर्षा विचार प्रकरणको प्रवर्षणमें रखा गया है । ज्येष्ठ पूर्णिमा के बाद यदि पूर्वापाड़ा नज्ञत्रमें वृष्टि हो तो जलके परिमाण और शुभाशुभ सम्बन्धमें विद्वानोंका मत है कि एक हाथ गहरा, एक हाथ लम्वा और एक हाथ चौड़ा गड़ा खोदकर रखे। यदि यह गड़ा वर्षाके जलसे भर जावे तो एक आढ़क जल होता है। किसी-किसीका मत है कि जहाँ तक दृष्टि जाय, वहाँ तक जल ही जल दिखलाई दे तो अतिवृष्टि समझनी चाहिए। वर्षाका विचार ज्येष्ठकी पूर्णिमाके अनन्तर आपाढ़की प्रतिपदा और द्वितीया तिथिकी वर्षासे ही किया जाता है।</p>
+<p>गन्धर्व नगर-गगन-मण्डलमें उद्ति अनिष्टसूचक पुरविशेषको गन्धर्वनगर कहा जाता है। पुद्रलके आकारविशेष नगरके रूपमें आकाशमें निर्मित हो जाते हैं। इन्हीं नगरों द्वारा फलादेशका निरूपण करना गन्धर्व नगर सम्बन्धी निमित्त कहलाता है।</p>
+<p>गर्भ-वताया जाता है कि ज्येष्ठ महीनेकी शुक्ला अष्टमीसे चार दिन तक मेघ वायुसे गर्भ धारण करता है। उन दिनों यदि मन्द वायु चले तथा आकाशमें सरस मेघ दीख पड़ें तो शुभ जानना चाहिए और उन दिनोंमें यदि स्वातो आदि चार नच्त्रोंमें क्रमानुसार वृष्टि हो तो आवण आदि महीनोंमें वैसा ही वृष्टियोग समऋना चाहिए। किसी-किसीका मत है कि कार्त्तिक मासके शुक्छपत्तके उपरान्त गर्भदिवस आता है। गर्गादिके मतसे अगहनके शुक्छपत्तकी प्रतिपदाके उपरान्त जिस दिन चन्द्रमा और पूर्वापाढ़ाका संयोग होता है, उसी दिन गर्भलक्षण समझना चाहिए । चन्द्रमाके जिस नजत्रको प्राप्त होने पर मेघके गर्भ रहता है, चन्द्रविचारसे १६५ दिनोंमें उस गर्भका प्रसवकाल आता है । शुक्तपत्तका गर्भ कृष्णपत्तमें, कृष्णपत्तका शुक्लपत्तमें, दिवस- जात गर्भ रातमें, रातका गर्भ दिनमें एवं सन्ध्याका गर्भ प्रातः और प्रातःका गर्भ सन्ध्याको प्रसव- वर्षा करता है। मुगशिरा और पौप शुक्लपक्षका गर्भ मन्द फल देनेवाला होता है। पौप कृष्णपत्तके गर्भका प्रसवकाल श्रावण शुक्तपत्त, माध शुक्तपत्तके मेघका श्रावण कृष्णपक्ष, माध कृष्णपत्तके मेघका आवण शुक्रपत्त, फाल्गुन शुक्रपत्तके मेघका भाद्रपद कृष्णपत्त, फाल्गुन कृष्ण पक्षके मेघका आश्विन शुक्तपत्त, चैत्र शुक्तपत्तके मेघका आश्विन कृष्णपक्ष एवं चैत्र कृष्णपत्तके मेघका कात्तिक शुक्लपत्त वर्षाकाल है । पूर्वका मेघ पश्चिममें और पश्चिमका मेघ पूर्वमें वरसता है। गर्भसे बृष्टिका परिज्ञान तथा खेतीका विचार किया जाता है। मेघ गर्भके समय वायुके योगका विचार कर लेना भी आवश्यक है।</p>
+<p>यात्रा-इस प्रकरणमें मुख्यरूपसे राजाकी यात्राका निरूपण किया है। यात्राके समयमें होनेवाले शकुन-अशकुनों द्वारा शुभाशुभ फल निरूपित है। यात्राके लिए शुभ तिथि, शुभ नक्षत्र, शुभ वार, शुभ योग और शुभ करणका होना परमावश्यक है। शुभ समयमें यात्रा करनेसे शीघ और अनायास ही कार्यसिद्धि होती है।</p>
+<p>उत्पात-स्वभावके विपरीत घटित होना ही उत्पात है। उत्पात तीन प्रकारके होते हैं दिव्य, अन्तरिज्ञ और भौम । नज्ञत्रोंका विकार, उल्का, निर्घात, पवन और घेरा दिव्य उत्पात हैं, गन्धर्वनगर, इन्द्रधनुपादि अन्तरिक्ष उत्पात हैं और चर एवं स्थिर आदि पदार्थोंसे उत्पन्न हुए उत्पात भोम कहे जाते हैं।</p>
+<p>प्रहचार-सूर्य, चन्द्र, भौम, बुध, गुरु, शुक्र, शनि, राहु और केतु इन प्रहोंके गमन द्वारा शुभाशुभ फल अवगत करना प्रहचार कहलाता है। समस्त नज्ञों और राशियोंमें प्रहोंकी उदय, अस्त, बकी, मार्गी इत्यादि अवस्थाओं द्वारा फलका निरूपण करना प्रहचार है।</p>
+<p>ग्रहयुद्ध-मंगल, बुध, गुरु, शुक और शनि इन प्रहोंमें से किन्हीं दो प्रहोंकी अधोपरि स्थिति होनेसे किरणें परस्परमें स्पर्श करें तो उसे प्रहयुद्ध कहते हैं। बृहत्संहिताके अनुसार अधो- परि अपनी-अपनी कज्ञामें अवस्थित प्रहोंमें अतिदूरत्वनिवन्धन देखनेके विषयमें जो समता होती है, उसे ही महयुद्ध कहते हैं । यहयुति और महयुद्धमें पर्याप्त अन्तर है । महयुतिमें मंगल, बुध, गुरु, शुक्र और शनि इन पाँच प्रहोंमें से कोई भी प्रह जब सूर्य या चन्द्रके साथ समरूप में स्थित होते हैं, तो प्रहयुक्ति कहलातो है और जब मंगलादि पाँचों प्रह आपसमें ही समसूत्रमें स्थित होते हैं तो मह युद्ध कहा जाता है स्थितिके अनुसार महयुद्धके चार भेद हैं-उल्लेख, भेद, अंशुविमर्द और अपसव्य । छायामात्रसे प्रहोंके स्पर्श हो जानेको उल्लेख: दोनां प्रहोंका परिमाण यदि योगफलके आधेसे महद्वयका अन्तर अधिक हो तो उस युद्धको भेद; दो महांकी किरणोंका संघट्ट होना अंशुविर्मद एवं दोनों प्रहोंके अन्तर साठ कलासे न्यून हो तो उसको अपसव्य कहते हैं।</p>
+<p>वातिक या अर्घकाण्ड-प्रहोंके स्वरूप, गमन, अवस्था एवं विभिन्न प्रकारके वाह्य निमित्तोंके द्वारा वस्तुओंकी तेजी मन्दी अवगत करना अर्घकाण्ड है।</p>
+<p>स्वप्न-चिन्ताधारा दिन और रात दोनोंमें समानरूपसे चलती है, लेकिन जागृता- वस्थाको चिन्ताधारा पर हमारा नियन्त्रण रहता है, पर सुषुप्रावस्थाकी चिन्ताधारा पर हमारा नियन्त्रण नहीं रहता है, इसीलिए स्वप्न भी नाना अलंकारमयी प्रतिरूपोंमें दिखलाई पड़ते हैं। स्वप्नमें दर्शन और प्रत्यभिज्ञानुभूतिके अतिरिक्त शेषानुभूतियोंका अभाव होने पर भी सुख, दुःख, कोध, आनन्द, भय, ईर्ष्या आदि सभी प्रकारके मनोभाव पाये जाते हैं। इन भावोंके पाये जानेका प्रधान कारण हमारी अज्ञात इच्छा है। स्वप्न द्वारा भविष्यमें घटित होनेवाली शुभाशुभ घटनाओंकी सूचना अलंकृत भाषामें मिलती है, अतः उस अलंकृत भाषाका विश्लेषण करना ही स्वप्न विज्ञानका कार्य है। अरस्तू (Aristotle) ने स्वप्नके कारणोंका विश्लेषण करते हए लिखा है कि जागृत अवस्थामें जिन प्रवृत्तियोंकी ओर व्यक्तिका ध्यान नहीं जाता, वे ही प्रवृत्तियाँ अर्द्धनिद्रित अवस्थामें उत्तेजित होकर मानसिक जगत्में जागरूक हो जाती हैं। अतः स्वप्नमें भावी घटनाओंकी सूचनाके साथ हमारी छिपो हुई प्रवृत्तियोंका ही दर्शन होता है। एक दसरे पश्चिमीय दार्शनिकने मनोवैज्ञानिक कारणोंकी खोज करते हुए बतलाया है कि स्वप्नमें मानसिक जगतके साथ बाह्य जगत्का सम्बन्ध रहता है, इसलिए हमें भविष्यमें घटनेवाली घटनाओंकी सूचना स्वप्नकी प्रवृत्तियों से मिलती है। डाक्टर सी० जे० ह्विटवे (Dr. C. J. Whitbey) ने मनोवैज्ञानिक ढंगसे स्वप्नके कारणोंकी खोज करते हुए छिखा है कि गर्मीके कारण हृदयकी जो कियाएँ जागृत अवस्थामें सुपुन्न रहती हैं, वे ही स्वप्नावस्थामें उत्तेजित होकर सामने आ जाती हैं। जागृत अवस्थामें कार्य संलग्नताके कारण जिन विचारोंकी ओर हमारा ध्यान नहीं जाता है, निद्रित अवस्थामें वे ही विचार स्वप्नरूपसे सामने आते हैं। पृथग्गोरियन सिद्धान्तमें माना गया है कि शरीर आत्माकी कब है। निद्रित अवस्थामें आत्मा स्वतन्त्ररूपसे असल जीवनकी ओर प्रवृत्त होता है और अनन्त जीवनकी घटनाओंको ठा उपस्थित करती है। अतः स्वप्नका सम्बन्ध भविष्यत्कालके साथ भी है। विवलोनियन ( Bablylonian ) कहते हैं कि स्वप्नमें देव और देवियाँ आती हैं तथा स्वप्नमें हमें उनके द्वारा भावी जीवनकी सूचनाएँ मिछती हैं, अतः स्वप्नकी बातों द्वारा भविष्यन्कालीन घटनाएँ सूचित की जाती हैं। गिलजेम्स (Giljames) नामक महाकाव्यमें लिखा है कि वीरोंको रातमें स्वप्न द्वारा उनके भविष्यकी सूचना दी जाती थी। स्वप्नका सम्बन्ध देवी-देवताओंसे है, मनुष्योंसे नहीं । देवी-देवता स्वभावतः व्यक्तिसे प्रसन्न होकर उसके शुभाशुभकी सूचना देते हैं।</p>
+<p>उपर्युक्त विचार धाराओंका समन्वय करनेसे यह स्पष्ट है कि स्वप्न केवल अवदमित इच्छाओंका प्रकाशन नहीं, बल्कि भावी शुभाशुभका सूचक है। फ्राइडने स्वप्नका सम्बन्ध भविष्यतमें घटनेवाळी घटनाओंसे कुछ भी नहीं स्थापित किया है; पर वास्तविकता इससे दर है। स्वप्न भविष्यका सूचक है ! क्योंकि सुपुप्रावस्थामें भी आत्मा तो जागृत ही रहती है, केवल इन्द्रियाँ और मनकी शक्ति विश्राम करनेके लिए सुपुप्त-सी हो जाती हैं। अतः ज्ञानकी मात्राकी उज्जवलतासे निद्रित अवस्थामें जो कुछ देखते हैं, उसका सम्बन्ध हमारे भूत, वर्तमान और भावी जीवनसे है। इसी कारण आचार्योंने खप्नको भूत, भविष्य और वर्तमानका सचक वताया है।</p>
+<p>मुहूर्त्त-माङ्गलिक कार्योंके लिए शुभ समयका विचार करना मुहूर्त्त है। यतः समयका प्रभाव प्रत्येक जड़ एवं चेतन सभी प्रकारके पदार्थों पर पड़ता है। अतः गर्भाधानादि पोडश संस्कार एवं प्रतिष्ठा, गृहारम्भ, गृहप्रवेश, यात्रा प्रभृति शुभ कार्योंके लिए महर्तका आश्रय लेना परम आवश्यक है।</p>
+<p>तिथि-चन्द्र और सूर्यके अन्तरांशोंपरसे तिथिका मान निकाला जाता है। प्रतिदिन १२ छांशोंका अन्तर सूर्य और चन्द्रमाके भ्रमणमें होता है, यही अन्तरांशका मध्यम मान है। अमावास्याके बाद प्रतिपदासे लेकर पूर्णिमा तककी तिथियाँ, शुक्लपत्तकी और पूर्णिमाके बाद प्रतिपदासे लेकर अमावास्या तककी तिथियाँ कृष्णपत्तकी होती हैं। ज्योतिप शास्त्रमें तिथियोंकी गणना शक्लपत्तकी प्रतिपदासे आरम्भ होती है।</p>
+<p>तिथियोंकी संज्ञाएँ-१1६1११ नन्दा, २1७1१२ भट्रा, ३1८1१३ जया, ४1६1१४ रिक्ता और ५।१०।१५ पूर्णा संज्ञक हैं।</p>
+<p>पत्तरन्ध्र-४।६।दाधा १२।१४ तिथियाँ पत्तरन्ध्र हैं । ये विशिष्ट कार्योमें त्याज्य हैं ।</p>
+<p>मासग्रस्य तिथियाँ-चैत्रमें दोनों पत्तोंकी अष्टमी और नवमी; वैशाखके दोनों पत्तोंकी द्वादशी, ज्येष्ठमें ऋष्णपक्षकी चतुर्दशी और शुकलपत्तकी त्रयोदशी; आषाढ़में कृष्णपत्तकी पष्ठी और शुक्लपत्तकी सप्तमी; श्रावणमें दोनों पश्लोंकी द्वितीया और तृतीया; भाइपदमें दोनों पत्तोंकी प्रतिपदा और द्वितीया; आश्विनमें दोनों पक्षोंकी दशमी और एकादशी; कार्तिकमें कृष्णपत्तकी पख्रमी और शुक्छपक्षकी चतुर्दशी; मार्गशीर्षमें दोनों पक्षोंकी सप्तमी और अष्टमी; पौषमें दोनों पक्षोंकी चतुर्थी और पंचमी; माधमें कृष्णपत्तकी पंचमी और शुक्लपत्तकी षष्टी एवं फाल्गनमें कृष्णपत्तकी चतुर्थी और शुक्लपक्षकी तृतीया मास शून्य संज्ञक हैं।</p>
+<p>सिद्धा तिथियाँ-मंगळवारको ३।=।१३, बुधवारको २।७।१२, गुरुवारको ४।१०।१४, शकवारको १।६।११ एवं शनिवारको ४।६।१४ तिथियाँ सिद्धि देनेवाळी सिद्धा संज्ञक हैं।</p>
+<p>दग्ध, विप और इताशन संबक तिथियाँ-रविवारको द्वादशी, सोमवारको एकादशी, मंगळवारको पंचमी, बुधवारको तृतीया, गुरुवारको पष्ठी, शुक्रको अष्टमी, शनिवारको नवमी दग्धा संज्ञकः रविवारको चतुर्थां, सोमवारको पष्टी, मंगलवारको सप्तमी; बुधवारको द्वितीया; गुरुवारको अष्टमी, शुक्रवारको नवमी और शनिवारको सप्तमी विपसंज्ञक एवं रविवारको द्वादशी, सोमवारको पष्ठी, मंगलवारको सप्तमी; बुधवारको अष्टमी, बृहरपतिवारको नवमी. शकवारको दशमी और शनिवारको एकादशी हुताशनसंज्ञक है। ये तिथियाँ नामके अनसार फल देती हैं।</p>
+<p>करण-तिथिके आधे भागको करण कहते हैं अर्थात् एक तिथिमें दो करण होते हैं। करण ११ होते हैं-(१) वव (२) वालव (३) कौलव (४) तैतिल (४) गर (६) वणिज (७) विष्टि (म) शकुनि (१) चतुष्पद (१०) नाग और (११) किंस्तुघ्न । इन करणोंमें पहलेके ७ करण चर संज्ञक और अन्तिम ४ करण स्थिरसंज्ञक हैं।</p>
+<p>करणोंके स्वामी-ववका इन्द्र, बाखवका ब्रह्मा, कौलवका सूर्य, तैतिलका सूर्य, गरकी प्रथ्वी, वणिजकी छद्मी, विष्टिका यम, शकुनिका कछि, चतुष्पादका रुद्र, नागका सर्प एवं किंस्तृष्नका वायु है। विष्टि करणका नाम भट्रा है, प्रत्येक पद्धांगमें भट्राके आरम्भ और अन्तका समय दिया रहता है।</p>
+<p>निमित्त-जिन छत्तणोंको देखकर भूत और भविष्यमें घटित हुईं और होनेवाली घटनाओंका निरूपण किया जाता है, उन्हें निमित्त कहते हैं। निमित्तके आठ भेद हैं-- (१) व्यंजन--तिल, मस्सा, चट्टा आदिको देखकर शुभाशुभका निरूपण करना, व्यंजन निमित्तज्ञान है। (२) मस्तक, हाथ, पाँव आदि अंगोंको देखकर शुभाशुभ कहना अंगनिमित्तज्ञान है। (३) चेतन और अचेतनके शब्द सुनकर शुभाशुभका वर्णन करना स्वर निमित्तज्ञान है। (४) पृथ्वीकी चिकनाई और रूखेपनेको देखकर फलादेश निरूपण करना भौम निमित्तज्ञान है। (४) वस्त्र, शास्त्र, आसन, छत्रादिको छिदा हुआ देखकर शुभाशुभ फल कहना छिन्न निमित्त ज्ञान है। (६) प्रह, नचत्रोंके उदयास्त द्वारा फल निरूपण करना अन्तरिज्ञ निमित्तज्ञान है। (७) स्वस्तिक, कलश, शांख, चक आदि चिह्नों द्वारा एवं इस्तरेखाकी परीचाकर फलादेश बतलाना लच्चण निमित्त ज्ञान है। (=) स्वप्न द्वारा शुभाशुभ फल कहना स्वप्न निमित्तज्ञान है। ऋषिपुत्र निमित्त शास्त्रमें निमित्तांके तीन ही भेद किये हैं---</p>
+<p>जो दिंद्र भुविरसण्ण जे दिट्रा कुहमेण कत्ताणं।</p>
+<p>सदसंकुलेन दिट्ठा वउसट्रिय ऐण</p>
+<p>णाणघिया ॥</p>
+<p>अर्थात-पृथ्वीपर दिखलाई देनेवाले निमित्त, आकाशमें दिखलाई देनेवाले निमित्त और शब्द अवण द्वारा सुचित होनेवाले निमित्त, इस प्रकार निमित्तके तीन भेद हैं।</p>
+<p>शकुन-जिससे शुभाशुभका ज्ञान किया जाय, वह शकुन है। वसन्तराज शाकुनमें बताया गया है कि जिन चिह्नोंके देखनेसे शुभाशुभ जाना जाय, उन्हें शकुन कहते हैं। जिस निमित्त द्वारा शुभ विषय जाना जाय उसे शुभ शकुन और जिसके द्वारा अशुभ जाना जाय उसे अशुभ शकुन कहते हैं । द्धि, घृत, दूर्वा, आतप, तण्डुल, पूर्णकुम्भ, सिद्धान्त, श्वेत सर्वप, चन्दन, शंख, मृत्तिका, गोरोचन, देवमूत्ति, वीणा, फल, पुष्प, अलंकार, अस्त्र, ताम्बूल, मान, आसन, ध्वज, छत्र, व्यञ्जन, वस्त्र, रत्न, सुवर्ण, पद्म, भुङ्गार, प्रज्वलित वहि, इस्ती, छाग, कुश, रूप्य, ताम्न, वंग, औषध, पल्छव इन वस्तुओंकी गणना शुभ शकुनोंमें की गई है। यात्राके समय इनका दर्शन और स्पर्शन शुभ माना गया है। यात्रा कालमें संगीत सुनना, वाद्य सुनना भी शुभ माना गया है। गमन कालमें यदि कोई खालो घड़ा लेकर पथिकके साथ जाय और घड़ा भर कर लौट आवे तो पश्चिक भी कृतकार्य होकर निर्विधन छौटता है। यात्रा कालमें चुल्छ् भर जलसे कुल्ली करनेपर यदि अकस्मात कुछ जल गलेके भीतर चला जाय तो अभीष्ठ कार्यकी सिद्धि होती है।</p>
+<p>अंगार, भस्म, काष्ठ, रज्जु, कर्द्म-कीचड़, कपास, तुष, अस्थि, विष्ठा, मलिन व्यक्ति, लौह, कुल्गधान्य, प्रस्तर, केश, सर्प, तेळ, गुड़, चमड़ा, खाछी घड़ा, छवण, तिनका, तक, शृंखछा आदिका दर्शन और स्पर्शन यात्रा कालमें अशुभ माना जाता है। यदि यात्रा करते समय गाड़ी पर चढते हए पैर फिसल जाय अथवा गाड़ी छूट जाय तो यात्रामें विध्न होता है। मार्जारयुद्ध, मार्जारशब्द, कुटुम्बका परस्पर विवाद दिखलायी पड़े तो यात्राकालमें अनिष्ट होता है। यात्रा करना वर्जित है। नये घरमें प्रवेश करते समय शव दर्शन होनेसे मृत्य अथवा वड़ा रोग होता है।</p>
+<p>जाते अथवा आते समय यदि अत्यन्त सुन्दर शुक्तवस्त्र और शुक्त मालाधारी पुरुष या स्त्रीके दर्शन हों तो कार्य सिद्ध होता है। राजा, प्रसन्न व्यक्ति, कुमारी कन्या, गजारुढ़ या अश्वाहद व्यक्ति दिखलाई पड़े तो यात्रामें शुभ होता है। रवेत वस्त्रधारिणी, रवेतचन्दनलिप्ता और सिर पर श्वेत माला धारण किये हुए गौरांग नारी मिल जाय तो सभी कार्य सिद्ध होते हैं।</p>
+<p>यात्राकालमें अपमानित, अंगहीन, नग्न, तैललिप्त, रजस्वला, गर्भवती, रोदनकारिणी, मलिनवेशधारिणी, उन्मत्त, मुक्तकेशी नारी दिखलाई पड़े तो महान् अनिष्ट होता है। जाते समय पीछेसे या सामने खड़े हो दसरा व्यक्ति कहे-'जाओ, मंगल होगा' तो पथिकको सब प्रकारसे विजय मिलती है । यात्राकालमें शब्दहीन श्रगाल दिखलाई पड़े तो अनिष्ट होता है । यदि श्रगाल पहले 'हुआ-हुआ' शब्द करके पीछे 'टटा' ऐसा शब्द करे तो शभ और अन्य प्रकारका शब्द करनेसे अशुभ होता है। रात्रिमें जिस घरके पश्चिम ओर शृगाल शब्द करे, उसके मालिकका उचाटन, पूर्व ओर शब्द होनेसे भय, उत्तर और दक्तिण ओर शब्द करनेसे शुभ होता है।</p>
+<p>यदि अमर बाई ओर गुन-गुन शब्द कर किसी स्थानमें ठहर जायँ अथवा अमण करते रहें तो यात्रामें लाभ, हर्ष होता है। यात्राकालमें पैरमें काँटा लगनेसे विध्न होता है।</p>
+<p>अंगका दत्तिण भाग फड़कनेसे शुभ तथा पृष्ठ और हृदयके वामभागका स्फरण होनेसे अशुभ होता है। मस्तक स्पन्दन होनेसे स्थान वृद्धि तथा भ्र और नासा स्पन्दनसे प्रियसंगम होता है। चतुःस्पन्दनसे भृत्यलाभ, चतुके उपान्त देशका स्पन्दन होनेसे अर्थलाभ और मध्य देशके फड़कनेसे उद्वेग और मृत्यु होती है। अपाङ्ग देशके फड़कनेसे स्त्रीलाभ, कर्णके फड़कनेसे प्रियसंवाद, नासिकाके फड़कनेसे प्रणय, अधर ओष्ठके फड़कनेसे अभीष्ट विषयलाभ, कण्ठदेशके फड़कनेसे सुख, बाहके फड़कनेसे मित्रस्नेह, स्कन्धप्रदेशके फड़कनेसे सुख, हाथके फड़कनेसे धन- लाभ, पीठके फड़कनेसे पराजय, और वत्तस्थलके फड़कनेसे जयलाभ होता है। स्त्रियोंकी कुत्ति और स्तन फड़कनेसे सन्तान लाभ, नाभि फड़कनेसे कष्ट और स्थान च्युति फल होता है। स्त्रीका वामांग और पुरुषका दक्षिणाङ्ग ही फल निरूपणके लिए प्रहण किया जाता है।</p>
+<p>पाक-सूर्यादि प्रहोंका फल कितने समयमें मिलता है, इसका निरूपण करना ही इस अध्यायका विषय है।</p>
+<p>ज्योतिष--सुर्यादि प्रहोंके गमन, संचार आदिके द्वारा फलका निरूपण किया जाता है। इसमें प्रधानतः ग्रह, नज्ञ, धूमकेतु आदि ज्योति पदार्थौंका स्वरूप, संचार, परिभ्रमणकाल, प्रहण और स्थिति प्रभुति समस्त घटनाओंका निरूपण एवं प्रह, नज्ञत्रोंकी गति, स्थिति और संचारानुसार शभाशभ फलोंको कथन किया जाता है। कतिपय मनीषियोंका अभिमत है कि नभोमंडलमें स्थित ज्योतिःसम्बन्धी विविध विषयक विद्याको ज्योतिर्विद्या कहते हैं, जिस शास्त्रमें इस विद्याका साङ्गोपाङ्ग वर्णन रहता है, वह ज्योतिपशास्त्र कहलाता है ।</p>
+<p>वास्तु-वासस्थानको वास्तु कहा जाता है। वास करनेके पहले वास्तुका शुभाशुभ स्थिर करके वास करना होता है। छत्तणादि द्वारा इस बातका निर्णय करना होता है कि कौन वास्तू शुभकारक है और कौन अशुभकारक। इस प्रकरणमें गृहोंकी लम्बाई, चौड़ाई तथा प्रकार आदि का निरूपण किया जाता है।</p>
+<p>दिव्येन्द्र संपदा-आकाशकी दिव्य विभूति द्वारा फलादेशका वर्णन करना ही इस अध्यायके अन्तर्गत है।</p>
+<p>लक्षण-इस विषयमें दीपक, दन्त, काछ, श्वान, गो, कुक्कुट, कूर्म, छाग, अश्व, गज, पुरुष, स्त्री, चमर, छत्र, प्रतिमा, शय्यासन, प्रासाद प्रभृतिका स्वरूप गुग आदिका विवेचन किया जाता है। स्त्री और पुरुषके लक्षणोंके अन्तर्गत सामुद्रिक शास्त्र भी आ जाता है। अंगोपाझोकी बनावट एवं आकृति द्वारा भी शुभाशुभ लज्ञणोंका निरूपण इस अध्यायमें किया जाता है।</p>
+<p>चिह्न-विभिन्न प्रकारके शरीर वाह्य एवं शरीरान्तर्गत चिह्नों द्वारा शुभाशुभ फल निर्णय करना चिह्नके अन्तर्गत आता है। इसमें तिल, मस्सा आदि चिह्नोंका विचार विशेष रूपसे होता है।</p>
+<p>लग्न-जिस समयमें कान्तिवृत्तका जो प्रदेश स्थान चितिज वृत्तमें लगता है, वही लग्न कहलाता है। दसरे शब्दोंमें यह भी कहा जा सकता है कि दिनका उतना अंश जितनेमें किसी एक राशिका उदय होता है, लग्न कहलाता है। अहोरात्रमें वारह राशियोंका उदय होता है, इसलिए एक दिन-रातमें वारह लग्न मानी जाती हैं। लग्न निकालनेकी किया गणित द्वारा की जाती है। मेप, वृष, मिथुन, कर्क, सिंह, कन्या, तुछा, वुश्चिक, धनु, मकर, क्रम्भ और मीन ये लग्न राशियाँ हैं।</p>
+<p>मेष-पुरुष जाति, चर संज्ञक, अग्नितत्त्व, रक्तपीतवर्ण, पित्तप्रकृति, पूर्वदिशाकी स्वामिनी और प्रष्ठोदयी है।</p>
+<p>वृप-सीराशि, स्थिरसंज्ञक, भूमितत्त्व, शीतलस्वभाव, वातप्रकृति, श्वेतवर्ण, विषमोद्यी और दत्तिणकी स्वामिनी है।</p>
+<p>मिथुन-पश्चिमकी स्वामिनी, वायुतत्त्व, हरितवर्ण, पुरुषराशि, द्विस्वभाव, उष्ण और दिनबली है।</p>
+<p>कर्क-चर, स्त्री जाति, सौम्य, कफ प्रकृति, जलचारी, समोदयी, रात्रिवली और उत्तर दिशाकी स्वामिनी है।</p>
+<p>सिंह-पुरुषजाति, स्थिरसंज्ञक, अग्नितत्त्व, दि्नवली, पित्तप्रकृति, पुष्टशरीर, अमणप्रिय और पूर्वकी स्वामिनी है।</p>
+<p>कन्या-पिंगलवर्ण, स्त्रीजाति, द्विस्वभाव, दक्षिणकी स्वामिनी, रात्रिवली, वायु-पित्त प्रकृति और पृथ्वीतत्त्व है।</p>
+<p>तुला—पुरुष, चर, वायुतत्त्व, पश्चिमकी स्वामिनी, श्यामवर्ण, शीर्षोदयो, दिनवली और कर स्वभाव है।</p>
+<p>वृश्चिक-स्थिर, शुभ्रवर्ण, स्त्रीजाति, जलतत्त्व, उत्तर दिशाकी स्वामिनी, कफ प्रकृति, रात्रिवली और हठी है।</p>
+<p>धनु-पुरुष, कांचनवर्ण, द्विस्वभाव, कर, पित्त प्रकृति, दिनवली, अग्नितत्त्व और पूर्वकी स्वामिनी है।</p>
+<p>मकर-चर, स्त्री, पृथ्वीतत्त्व, वातप्रकृति, पिंगलवर्ण, रात्रियली, उचाभिलापी और दत्तिणकी स्वामिनी है।</p>
+<p>कुम्म-पुरुष, स्थिर, वायुतत्त्व, विचित्रवर्ण, शीर्षोद्य, अर्द्धजल, त्रिदोष प्रकृति और दिनवली है।</p>
+<p>मीन-दिस्वभाव, स्त्रीजाति, कफप्रकृति, जलतत्त्व, रात्रिवली, पिंगलवर्ण और उत्तरकी स्वामिनी है।</p>
+<p>इन लग्नोंका जैसा स्वरूप बतलाया गया है, उन लग्नोंमें उत्पन्न हुए व्यक्तियोंका वैसा ही स्वभाव होता है।</p>
+<p>OTHER CONSTRUCTION AND TAXABLE PARTY an astronom at some and and and</p>
+<p>AND TRANS TOWN "DATED AND THE STREET LINE tent beiten firme fortenfte ft ein eraff fame &amp; allefte feiten finer</p>
+<p>- - THUR MADE the second section of the second statements Are a spectral second second second second second second second second second second second second second second second second second second second second second second second se ber ben fit en mit bit fit en trapp prefering a l'an interes en a fifter fiche mit mit</p>
+<p><em>Scan pages 80–90 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: विषय-सूची">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+विषय-सूची
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. द्वितीयोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

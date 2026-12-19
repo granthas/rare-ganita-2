@@ -1,0 +1,679 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-22.html">
+<link rel="prev" href="chapter-21.html">
+<link rel="next" href="chapter-23.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>19. अष्टादशोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#191" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-22.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-19">Chapter 19: अष्टादशोऽध्यायः<a class="headerlink" href="#chapter-19" title="Permanent link">&para;</a></h1>
+<h2 id="191">19.1 अष्टादशोऽध्यायः<a class="headerlink" href="#191" title="Permanent link">&para;</a></h2>
+<p>A REAL TO PROVE A</p>
+<p>भद्रबाहुसंहिता 282</p>
+<p>उदितः पृष्ठतः सौम्यश्चत्वारि चरते धुवम् ।</p>
+<p>पञ्चमेऽस्तमितः पष्ठे दृश्यते पूर्वतः पुनः ॥=॥</p>
+<p>प्रष्ठतः डदित होकर बुध चार नज्ञ प्रमाण गमन करता है, पाँचवें नज्ञ पर अस्त होता है और छठवें पर पुनः दिखलाई पड़ता है ॥५॥</p>
+<p>चत्वारि षट् तथाष्ठौ च कुर्यादस्तमनोदयौ ।</p>
+<p>सौम्यायां तु विमिश्रायां संचिप्तायां यथाक्रमम् ॥ १॥</p>
+<p>सौम्या, विमिश्रा और संचिप्ता गतिमें कमशः चार, छः और आठ नच्नत्रों पर अस्त और उद्यको बुध प्राप्त होता है ॥ १॥</p>
+<p>नच्त्रमंस्य चिह्नानि गतिभिस्तिसभिर्थदा ।</p>
+<p>पूर्वाभिः पूर्वसस्यानां तदा सम्पत्तिरुत्तमा ॥१०॥</p>
+<p>उक्त तीनों गतियोंमें जब बुध नच्नत्रोंको पुनः प्रहण करता है तो पूर्णरूपसे धान्यकी उत्पत्ति होती है और उत्तम सम्पत्ति रहती है ॥१०॥</p>
+<p>वधो यदोत्तरे मार्गे सुवर्णः पुजितस्तदा ।</p>
+<p>मध्यमे मध्यमो ज्ञेयो जघन्यो द्त्तिणे पथि ॥११॥ पूर्वोत्तर मार्गमें वुध अच्छे वर्णवालों द्वारा पूजित होता है अर्थात् उत्तम फलदायक होताहै, मध्यमें मध्यम और दत्तिणमार्ग जघन्य माना जाता है ॥११॥</p>
+<p>वसु कुर्यादतिस्थुलो ताम्रः शस्त्रप्रकोपनः ।</p>
+<p>ेअतरचारुणवर्णरच बुधः सर्वत्र पूजितः ॥१२॥</p>
+<p>अति स्यूल बुध धनकी वृद्धि करता है, ताम्रवर्णका बुध शस्त्रकोप करता है, सूचम और अरुण वर्णका बुध सर्वत्र पूजित-उत्तम होता है ॥१२॥</p>
+<p>पृष्ठतः पुरलम्भाय पुरस्तादर्थवृद्धये ।</p>
+<p>स्निग्धो रूचो बुधो ज्ञेयः सदा सर्वत्रगो बुधैः ॥१३॥</p>
+<p>बुधका पीछे रहना नगर प्राप्तिके लिए, सामने रहना अर्थवृद्धिके लिए और स्निग्ध और रूच बुध सदा सर्वत्र गमन करनेवाला होता है ॥१३॥</p>
+<p>गुरोः शुक्रस्य भौमस्य वीथीं विन्दाद् यथा बुधः ।</p>
+<p>दीप्तोऽतिरूचः सङ्ग्रामं तदा घोरं निवेदयेत ॥१४॥</p>
+<p>जब बुध गुरु, शुक्र और मंगलकी बीथिको प्राप्त होता है तब अत्यन्त रूज्ञ और दीप्त होता है, अतः घोर संग्राम होता है ॥१४॥</p>
+<p>भार्गवस्योत्तरां वीथीं चन्द्रशृङ्गं च दचिणम् ।</p>
+<p>बुधो यदा निहन्यात्तानुभयोर्दचिणापथे ॥१४॥ राज्ञां चक्रधराणां च सेनानां शख्रजीविनाम् ।</p>
+<p>पौर-ँजनपदानां च क्रिया काचित्र सिध्यति ॥१६॥</p>
+<p>१. मनुगृह्वाति मु० । २. अणु मु० । ३.-रचोत्तरां मु० । ४.-जान० मु० ।</p>
+<p>अष्टादशोऽध्यायः</p>
+<p>223</p>
+<p>यदि शुक्र उत्तरा वीथिमें हो और चन्द्रशृङ्ग दत्तिणकी ओर हो तथा उनको दत्तिण मार्गमें वुध घातित करे तो राजा, चक्रधर-शासक, सेना, शस्त्रसे आजीविका करनेवाले, पुरवासी और नागरिकोंकी कोई भी किया सिद्ध नहीं होती है ॥१५-१६॥</p>
+<p>शुक्रस्य दत्तिणां वीथीं चन्द्रशृङ्गमधोत्तरम् ।</p>
+<p>भिन्दान्निखेत् तदा सौम्यस्ततो राज्याग्निजं भयम् ॥१७॥</p>
+<p>शुक्र यदि दत्तिण वीथिमें दो और चन्द्रशृङ्ग नीचेकी ओर उत्तर तरफ हो तथा बुध इनका भेदनकर स्पर्श करे तो उस समय राज्य और अग्निका भय होता है ॥१७॥</p>
+<p>यदा बुधोऽरुणाभः स्यादुर्भगो वा निरीच्यते ।</p>
+<p>तदा स स्थावरान् हन्ति प्रक्ष-चत्रं च पीडयेत ।।१ =।।</p>
+<p>जब वध अरुण कान्तिवाला हो अथवा दर्भग-कुरूप दिखलाई पड़ता हो तो स्थावर- नागरिकोंका विनाश करता है और ब्राह्मण और चत्रियोंको पीडित करता है ॥१८॥</p>
+<p>चान्द्रस्य दत्तिणां वीथीं भित्त्वा तिष्ठेदु य ग्रहः ।</p>
+<p>रूचः स कालसङ्काशस्तदा चित्रविनाशनम् ॥१९८॥</p>
+<p>चित्रमृत्तिंश्च चित्रांश्च शिल्पिनः कुशलांस्तथा ।</p>
+<p>तेषां च बन्धनं कुर्यात् मरणाय समीहते ॥२०॥</p>
+<p>जब कोई मह बुधकी दत्तिण वीथिका भेदन करे तथा वह रूत्त दिखलाई पड़े तो शिल्प- कला एवं चित्रकलाका विनाश होता है। चित्र, मूर्त्ति, कुशल मूर्त्तिकार और चित्रकारोंका बन्धन और विनाश होता है। अर्थात् उक्त प्रकारकी स्थितिमें छछित कछाओं और छछि कछाओंके निर्माताओंका विनाश एवं मरण होता है ॥१६-२०॥</p>
+<p>भिच्चा यदोत्तरां वीथीं दासकांशोऽवलोकयेत्।</p>
+<p>सोमस्य चोत्तरं शृङ्गं लिखेदु भद्रपदां वधेतु ॥२१॥</p>
+<p>शिल्पिनां दारुजीवीनां तदा षाण्मासिको भयः।</p>
+<p>अकर्मसिद्धिः कलहो मित्रभेदः पराजयः ॥२२॥</p>
+<p>यदि बुध उत्तरावीथिका भेदन कर काष्ठ-तृणका अवलोकन करे एवं चन्द्रमाके उत्तर शृंगका स्पर्श करे तथा पूर्वाभाद्रपदका वेध करे तो काछजीवी शिल्पियोंका छः महीनेमें बध होता है। अकार्यकी सिद्धि होती है, कलह, मित्रभेद और पराजय आदि फल घटित होते हैं ॥२१-२२॥</p>
+<p>पीतो यदोत्तरां वीथीं गुरुं भित्त्वा प्रलीयते ।</p>
+<p>तदा चतुष्पदो गर्भो कोशधान्यं बुधो वधेत् ॥२३॥</p>
+<p>वैश्यश्च "शिल्पिनश्चापि गर्भ मासश्च सारथिः ।</p>
+<p>सो नयेद्भजते मासं भद्रवाहुवचो यथा ॥२४॥</p>
+<p>पीतवर्णका वुध उत्तरावीथिमें बृहस्पतिका भेदन कर अस्त हो जाय तो चौपाएँ गर्भ, खजाना, धान्य आदिका विनाश करता है। उक्त प्रकार की बुधकी स्थिति वैश्य और शिल्पियोंको</p>
+<p>२. रोगान्निजं भयम् मु० । ३. स्यादुचगो वा मु० ।</p>
+<p>१. शकस्त म० ।</p>
+<p>४. वधः म० । ५. शिहिपनां चापि भयं भवति दारुणम् मु० ।</p>
+<p>CONTRACTOR OF A STREET OF A</p>
+<p>भद्रवाहसंहिता 885 दारुण भय होता है। यह भय एक महीने तक रहता है, ऐसा भद्रवाह स्वामीका वचन हे ॥२३-२४॥</p>
+<p>विस्राजमानो रक्तो वा वधो दृश्येत करचन ।</p>
+<p>नागराणां च स्थिराणां च दीचितानां च तद्भयम् ॥२४॥</p>
+<p>यदि कभी शोभित होनेवाला रक्तवर्णका बुध दिखलाई पड़े तो नागरिक, स्थिर और दीचित-साधु-मुनियोंको भय होता है ॥२५॥</p>
+<p>कृत्तिकास्वग्निदो रक्तो रोहिण्यां स चयङ्करः।</p>
+<p>सौम्ये रौद्रे तथा ऽऽदित्ये पुष्ये सर्पे बुधः स्मृतः ॥२६॥</p>
+<p>पितदैवं तथाऽऽश्लेषां कलुषो यदि 'दृश्यते ।</p>
+<p>पित स्तान विहङ्गांश्च सस्यं स भजते नयः ॥२७॥</p>
+<p>कृत्तिकामें लालवर्णका बुध हो तो अग्निप्रकोप करनेवाला, रोहिणीमें हो तो चय करने- वाला और मृगशिरा, आर्ट्रा, पुनर्वस, पुष्य, आश्लेषा, मधा इन नज्ञत्रोंमें कलुषित बुध हो तो पितर और विहंगमों तथा धान्यकी प्राप्ति होती । अर्थात् धान्यकी उत्पत्ति होती है ॥२६-२७॥</p>
+<p>बधो विवणों मध्येन विशाखां यदि गच्छति ।</p>
+<p>ब्रह्म-चेत्रविनाशाय तदा ज्ञेयो न संशयः ॥२८॥</p>
+<p>यदि विवर्ण बुध विशाखाके मध्यसे गमन करे तो बाह्यण और चुत्रियोंका विनाश होता है, इसमें सन्देह नहीं है ।।२८।।</p>
+<p>मासोदितोऽनुराधायां यदा सौम्यो निषेवते ।</p>
+<p>पशुधनचरान् धान्यं तदा पीड्यते मुशम् ॥२६॥</p>
+<p>जब मोसादित बुध अनुराधामें रहता है तो मूक-गूँगे, कहो और ऊँधोंको अत्यधिक कष्ट देता है ॥२६॥</p>
+<p>अवणे राज्यविश्रंशो त्राह्मे त्राह्मणपीडनम् ।</p>
+<p>धनिष्ठायां च वैवर्ण्यं धनं हन्ति धनेश्वरम् ॥३०॥</p>
+<p>अवण विक्ठतवर्णवाला बुध यदि नचत्रमें हो तो राज्य अष्ट होता है, अभिजित्में हो तो त्राझणोंको पीड़ा होती है और धनिष्ठामें हो तो धनिकोंका धन नष्ट होता है ॥३०॥</p>
+<p>उत्तराणि च पूर्वाणि याम्यायां 'दिशि हिंसति ।</p>
+<p>धातुवादविदो हन्यात्तज्ज्ञांश्च परिपीडयेत ॥३१॥</p>
+<p>यदि बध दच्चिणमार्गमें तीनों उत्तरा-उत्तराफाल्गुनी, उत्तराषाढा और उत्तराभाद्रपद तथा तीनों पूर्वा-पूर्वाफाब्गुनी, पूर्वापाढा और पूर्वाभाद्रपदका घात करे तो धातुवादके ज्ञाताओंको पीड़ा होती है ॥३१॥</p>
+<p>ज्येष्ठायामनुपूर्वेण स्वातौ च यदि तिष्ठति ।</p>
+<p>व्रधस्य चरितं घोरं महादुःखदमुच्यते ॥३२॥</p>
+<p>1. सेवते मू० । २. मूकान्धवधिरांश्चेव मु० । ३. यदि मु० । ४. महाजनिक मु० ।</p>
+<p>अष्टादशोऽध्यायः</p>
+<p>284</p>
+<p>यदि ज्येष्ठा और स्वातिमें बुध रहे तो उसका यह घोर चरित अत्यन्त कष्ट देनेवाला देता है ॥३२॥</p>
+<p>उत्तरे त्वनयोः सौम्यो यदा दृश्येत पृष्ठतः ।</p>
+<p>पितृदेवमनुप्राप्तस्तदा मासम्रुपग्रहः ॥३३॥</p>
+<p>जब सौम्य बुध उत्तरमें इन दोनों नज्ञत्रोंमें-ज्येष्ठा और स्वातिमें पृष्ठतः-पीछेसे दिखलाई पड़े तथा मधाको प्राप्त हो तो एक महीनेके लिए उपग्रह-कष्ट होता है ॥३३॥</p>
+<p>पुरस्तात् सह शुक्रेण यदि तिष्ठति सुप्रभः ।</p>
+<p>वधो 'मध्यगतो चापि तदा मेघा बहुद्काः ॥३४॥</p>
+<p>सम्मुख शुकके साथ श्रेष्ठ कान्तिवाला बुध रहे तो उस समय अधिक जलकी वर्षा होती है ॥३४॥</p>
+<p>दचिणेन तु पार्श्वेण यदा गच्छति दुःप्रभः ।</p>
+<p>तदा सृजति लोकस्य महाशोकं महद्भयम् ॥३४॥</p>
+<p>यदि बरी कान्तिवाला बुध दक्षिणकी ओरसे गमन करे तो लोकके लिए अत्यन्त भय और शोक उत्पन्न होता है ॥३४॥</p>
+<p>धनिष्ठायां जलं हन्ति वारुणे जलजं वधेत् ।</p>
+<p>वर्णहीनो यदा याति बुधो दत्त्रिणतस्तदा ॥३६॥</p>
+<p>यदि वर्णहीन बुध दक्तिणकी ओरसे घनिष्ठा नज्ञत्रमें गमन करे तो जलका विनाश और पूर्वाषाढामें गमन करे तो जलको रोकता है ॥३६॥</p>
+<p>तनुः समार्गो यदि सुप्रभोऽजितः समप्रसन्नो गतिमागतोन्नतिम् ।</p>
+<p>यदा न रूचो न च दूरगो बुधस्तदा प्रजानां सुखमूर्जितं सृजेत् ॥३७॥</p>
+<p>हस्व, मागी, सुकान्तिवाला, समाकार, प्रसन्न गतिको प्राप्त वुध जव न रूज् होता है और न दूर रहता है, उस समय प्रजाको सुख-शान्ति देता है ॥३७॥</p>
+<p>इति नैर्मन्थे भद्रवाहुके निमित्ते बुधचारो नाम अष्टादशोऽध्यायः ॥१८॥</p>
+<p>चिवेचन-- बुधका उदय होनेसे अन्नका भाव महँगा होता है। जब बुध उदित होता है उस समय अतिवृष्टि, अग्निप्रकोप एवं तूफान आदि आते हैं। अवण, धनिष्ठा, रोहिणी, मृग- शिरा, उत्तराषाढ़ा नज्ञको मर्दित करके बुबके विचरण करनेसे रोगभय, अनावृष्टि होती है। आर्दासे लेकर मधा तक जिस किसी नच्त्रमें बुध रहता है, उसमें ही शखपात, भूख, भय, रोग, अनावृष्टि और सन्तापसे जनताको पीड़ित करता है। इस्तसे लेकर ज्येष्ठा तक छः नचत्रोंमें बुध विचरण करे तो मवेशीको कष्ट, सुभिच, पूर्ण वर्षा, तेळ और तिळहनका भाव महँगा होता है। वंगाल, आसाम, विहार, बम्बई, सौराष्ट्र, महाराष्ट्र, मध्यप्रदेश, मध्यभारतमें सुभिज्ञ, काश्मीरमें अन्नकष्ठ, राजस्थानमें दुष्काल, वर्षाका अभाव एवं राजनैतिक उथल-पुथल समस्त</p>
+<p>१. विस्जते काले मु० २. शोकं महद्रयहरः मु० ।</p>
+<p>भद्रबाहसंहिता 284 देशमें होती है। जापानमें चावलकी कमी हो जाती है। रूस और अमेरिकामें खाद्यान्नकी प्रचुरता रहनेपर भी अनेक प्रकारके कष्ट होते हैं। उत्तराफाल्गुनी, कृत्तिका, उत्तराभाद्रपद और भरणी नक्षत्रमें बुधका उदय हो या बुध विचरण कर रहा हो तो प्राणियोंको अनेक प्रकारकी सुख-सुविधाओंकी प्राप्तिके साथ, धान्य भाव सस्ता, उचित परिमाणमें वर्षा, सुभित्त, व्यापारियोंको लाभ, चोरोंका अधिक उपद्रव एवं विदेशोंके साथ सहानुभूति,-पूर्ण सम्पर्क स्थापित होता है। पंजाब, दिल्ली और राजस्थान राज्योंकी सरकारोंमें परिवर्तन भी उक्त बुधकी स्थितिमें होता है। घी, गुड़, सुवर्ण, चाँदी तथा अन्य खनिज पदार्थौंका मूल्य वढ जाता है । उत्तराभाद्रपद नज्ञमें वधका विचरण करना देशके सभी वर्गों और हिस्सोंके लिए सुभिन्नप्रद होता है। द्विजोंको अनेक प्रकारके लाभ और सम्मान प्राप्त होते हैं। निम्न श्रेणीके व्यक्तियोंको भी अधिकार मिलते हैं तथा सभी जनता सुख-शान्तिके साथ निवास करती है। यदि बुध अश्विनी, शतभिषा, मूळ और रेवती नज्ञत्रका भेदन करे तो जल-जन्तु, जलसे आजीविका करनेवाले, वैद्य-ढाक्टर एवं जलसे उत्पन्न पदार्थोंमें नाना प्रकारके उपद्रव होते हैं । पूर्वापाढा और पूर्वाभाद्रपद इन तीन नत्त्रजोंमेंसे किसी एकमें शुक्र विचरण करे तो संसारको अन्नकी कमी होती है। रोग, तस्कर, शुख्र, अग्नि आदिका भय और आतंक व्याप्त रहता है। विज्ञान नये-नये पदार्थोंकी शोध और खोज करता है, जिससे अनेक प्रकारकी नई बातों पर प्रकाश पड़ता है। पूर्वापाढ़ा नज्ञमें बुधका उदय होनेसे अनेक राष्ट्रोंमें संघर्ष होता है तथा वैमनस्य उत्पन्न हो जानेसे अन्तर्राष्ट्रीय स्थिति परिवर्तित हो जाती है। उक्त नच्चत्रमें बुधका उदय और विचरण करना दोनों ही राज- स्थान, मध्यभारत और सौराष्ट्रके लिए हानिकारक है। इन प्रदेशोंमें वृष्टिका अवरोध होता है। भाइपद और आश्विनमासमें साधारण वर्षा होती है। कार्तिकमासके आरम्भमें गुजरात और वम्वई प्रदेशमें वर्षा अच्छी होती है। राजस्थानके मन्त्रिमण्डलमें परिवर्तन भो उक्त यह स्थितिके कारण होता है।</p>
+<p>पराशरके मतानुसार बुधका फलादेश-पराशरने बुधकी सात प्रकारकी गतियाँ बतलाई हें -प्राकृत, विमिश्र, संचिप्त, तीदण, योगान्त, घोर और पाप । स्वाति, भरणी, रोहिणी और कुत्तिका नच्चत्रमें बुध स्थित हो तो इस गतिको प्राकुत कहते हैं। बुधकी यह गति ४० दिन तक रहती है, इसमें आरोग्य, वृष्टि, धान्यको वृद्धि और मंगल होता है। प्राकृत गति भारतके पूर्व प्रदेशोंके लिए उत्तम होती है। इस गतिमें गमन करने पर वध बुद्धिजीवियोंके लिए उत्तम होता है। कलाकौशलकी भी वृद्धि होती है। देशमें नवीन कल-कारखाने स्थापित किये जाते हैं। अनाज अच्छा उत्पन्न होता है और वर्षा भी अच्छी होती है। कलिंग--उड़ीसा, विदेह-- मिथिला, काशी, विदर्भ देशके निवासियोंको सभी प्रकारके लाभ होते हैं। मरुभूमि-राज- स्थानमें सुभिन्न रहता है, वर्षा भी अच्छी होती है। फसल उत्तम होनेके साथ मवेशीको कष्ट होता है। मधुरा और सूरसेन देशवासियांका आर्थिक विकास होता है। व्यापारीवर्गको साधारण लाभ होता है ! सोना और चाँदीके सट्टेमें हानि उठानी पड़ती है । जूटका भाव वहत ऊँचा चढ़ जाता है, जिससे व्यापारियोंको हानि होती है।</p>
+<p>मुगाशिरा, आर्ट्रा, मघा और आश्लेषा नच्चत्रमें बुधके विचरण करनेको मिश्रा गति कहते हैं। यह गति ३० दिनों तक रहती है। इस गतिका फल मध्यम है। देशके सभी राज्यों और प्रदेशोंमें सामान्य वर्षा, उत्तम फसल, रस पदार्थोंकी कमी, धातुओंके मूल्यमें वृद्धि एवं उच्चवर्गके व्यक्तियोंको सभी प्रकारसे सुख प्राप्त होता है। वुधकी मिश्रा गति मध्यप्रदेश और मध्यभारतके निवासियोंके लिए अधिक शुभ होती है। उक्त राज्योंमें उत्तम वृष्टि होती है और फसल भी अच्छी ही होती है। पुष्य, पुनर्वसु, पूर्वाफाल्गुनी और उत्तराफाल्गुनी नत्तत्रमें संक्षिप्रा गति होती है। यह गति २२ दिनों तक रहती है। इस गतिका फल भी मध्यम ही है पर विशेषता</p>
+<p>250</p>
+<p>अष्टादशोऽध्यायः यह है कि इस गतिके होने पर घी, तैळ पदार्थोंका भाव महँगा होता है। देशके दक्तिणभागके निवासियोंको साधारण कष्ट होता है। द्त्रिणमें अन्नकी फसल अच्छी होती है। उत्तरमें गुड़, चीनी और अन्य मधुर पदार्थोंकी उत्पत्ति अच्छी होती है। कोयला, लोहा, अभ्रक, ताँवा, सीसा भूमिसे अधिक निकलता है। देशका आर्थिक विकास होता है। जिस दिनसे बुध उक्त गति आरम्भ करता है, उसी दिनसे लेकर जिस दिन यह गति समाप्त होती है, उस दिन तक देशमें सुभित्त रहता है। देशके सभी राज्योंमें अन्न और वस्त्रकी कमी नहीं होती। आसाममें बाढ आजानेसे फसल नष्ट होती है। विहारके वे प्रदेश भी कष्ट उठाते हैं, जो नदियोंके तटवर्ती हैं। उत्तरप्रदेशमें सब प्रकारसे शान्ति व्याप्न रहती है। पूर्वाभाद्रपद, उत्तराभाद्रपद, ज्येष्ठा, आश्विनी और रेवती नच्चत्रमें बुधकी गति तीच्ण कहलाती है। यह गति १५ दिनकी होती है। इस गतिके होनेसे वर्षाका अभाव, दुष्काल, महामारी, अग्निप्रकोप और शस्त्रप्रकोप होता है। मूल, पूर्वाषाढ़ा और उत्तराषाढ़ा नज्ञत्रमें बुधके विचरण करनेसे बुधकी योगान्तिका गति कहलाती है। यह गति १ दिन तक रहती है। इस गतिका फल अत्यन्त अनिष्टकर है। देशमें रोग, शोक, मगढ़े आदिके साथ वर्षाका भी अभाव रहता है। श्रावण और ज्येष्ठ मासमें साधा- रण वर्षा होती है, इसके पश्चात् अन्य महीनोंमें वर्षा नहीं होती है। जब तक बुध इस गतिमें रहता है, तब तक अधिक लोगोंकी मृत्यु होती है। आकस्मिक दुर्घटनाएँ अधिक घटती हैं। अवण, चित्रा, धनिष्ठा और शतभिषा नज्ञमें शुक्रके रहनेसे उसकी घोर गति कहलाती है। यह गति १४ दिन तक रहती है। जब बुध इस गतिमें गमन करता है, उस समय देशमें अत्याचार, अनीति, चोरी आदिका व्यापकरूपसे प्रचार होता है। उत्तरप्रदेश, पंजाब, बंगाल, और दिल्ली राज्यके लिए यह गति अत्यधिक अनिष्ट करनेवाली है। वुधके इस गतिमें विचरण करनेसे आर्थिक चति, किसी बड़े नेताकी मृत्यु, देशमें अर्थसंकट, अन्नाभाव आदि फल घटित होते हैं। इस्त, अनुराधा या ज्येष्ठा नक्त्रमें बुधके विचरण करनेसे पापागति होती है। इस गतिके दिनोंकी संख्या ११ है। इस गतिमें बुधके रहनेसे अनेक प्रकारकी हानियाँ उठानी पड़ती हैं। देशमें राजनैतिक उलट-फेर होते हैं। विहार, आसाम और मध्यप्रदेशके मन्त्रिमण्डलमें परिवर्तन होता है।</p>
+<p>देवलके मतसे फलादेश-देवलने बुधकी चार गतियाँ बतलाई हैं-ऋज्वी, बका, अति- वका और विकला । ये गतियाँ कमशः ३०, २४, १२ और ६ दिन तक रहती हैं । ऋज्वी गति प्रजाके लिए हितकारी, वकामें शाखभय, अतिवकामें धनका नाश, और विकलामें भय तथा रोग होते हैं। पौष, आषाढ़, आवण, वैशाख और माधमें बुध दिखलाई दे तो संसारको भय, अनेक प्रकारके उत्पात एवं धन-जनकी हानि होती है। यदि उक्त मासोंमें बुध अस्त हो तो शुभ होता है। आश्विन या कार्त्तिक मासमें बुध दिखलाई दे तो शस्त्र, रोग, अग्नि, जल और जुधाका भय होता है। पश्चिम दिशामें बुधका उदय अधिक शुभ फल करता है तथा सभी देशको शुभ- कारक होता है। स्वर्ण, हरित या सस्यकमणिके समान रंगवाला बुध निर्मल और स्वच्छ होकर उदित होता है, तो सभी राज्यों और देशोंके लिए मंगल करनेवाला है।</p>
+<p>NUMBER OF STREET if allering attant and any west laws and an and all a start, the lot with mill through the</p>
+<p><em>Scan pages 340–346 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-21.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 18. सप्तदशोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-23.html" class="md-footer__link md-footer__link--next" aria-label="Next: 20. एकोनविंशतितमो ऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,545 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-gc-sh1-0314-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>சிவப்பிரகாசசுவாமிகள் முதலிய நாற்ரொல்த்தலவிஷயசூசனம். - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+சிவப்பிரகாசசுவாமிகள் முதலிய நாற்ரொல்த்தலவிஷயசூசனம்.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Cittānta cikāmaṇi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinasaivisme-simprabasa-swan-siddhanta-sikhamani.html" class="md-nav__link">
+<span class="md-ellipsis">
+Vinasaivisme Simprabasa Swan Siddhanta Sikhamani
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="3.html" class="md-nav__link">
+<span class="md-ellipsis">
+இப்புத்தகத்திலடங்கியவை. 3. சித்தாந்தசிகாமணியில் காணும் புராணசரித்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+சிறப்புப்பாயிரம்.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+சாத் துகவிகள்.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+உபோத்காதம்.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+செய்யுள்முதற்குறிப்பகராதி.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="2.html" class="md-nav__link">
+<span class="md-ellipsis">
+விஷய அட்டவ 2ண.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+சிவப்பிரகாசசுவாமிகள் வரலாறு.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+சிவப்பிரகாசசுவாமிகள் முதலிய நாற்ரொல்த்தலவிஷயசூசனம்.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+சிவப்பிரகாசசுவாமிகள் முதலிய நாற்ரொல்த்தலவிஷயசூசனம்.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+சிவப்பிரகாசசுவாமிகள் முதலிய நாற்ரொல்த்தலவிஷயசூசனம்.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. சித்தாந்தசிகாமணி மூலமும் உரையும்.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. இரே ணுகர்காதை.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. உபதேசம்.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. அங்கலிங்கோ த்பவம்.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ப்ரதமபரிச்சேதம்.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. த்விதியபரிச்சேதம்.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. அங்கலிங்க ஸம்பந்தம்.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. சித்தாந்தசிகாமணியில் காணும் புராணசரித்திரம்.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+சிவப்பிரகாசசுவாமிகள் முதலிய நாற்ரொல்த்தலவிஷயசூசனம்.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">சிவப்பிரகாசசுவாமிகள் முதலிய நாற்ரொல்த்தலவிஷயசூசனம்.<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">சிவப்பிரகாசசுவாமிகள் முதலிய நாற்ரொல்த்தலவிஷயசூசனம்.<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>சிவமயம்.</p>
+<p>சிவப்பிரகாசசுவாமிகள் முதலிய</p>
+<p>மூவருமருளிய பிரபக்தங்கள்.</p>
+<p>600000</p>
+<p>இருபத்தெண்சீர்க்கழிகெடிலடியாசிரியவிருத்தம். கொள்சிவப்பிரகாசவடிகளருளிய நூல்கள் சீர்ச்சோணசைலமால</p>
+<p>செந்திலந்தா திவெங்கைக்கோவைவெங்கைக்கலம்பகம்வெங்கையினுலா செப்பரியவெங்கையினலங்காரமேசிவப்பிரகாசால்விகாசஞ்</p>
+<p>சேர்தர்க்கபரிபா ஷை நால்வர் நான் மணிமா லே திரி பில் சதமணி மாலேயே யருளு அஞ்சிவஞானி நெஞ்சு விடுதாததாலாட்டு பிள் கோத்தமிழ்கலம்</p>
+<p>பகமொடும்பள்ளியினெழுச்சிகூலப்புராணம்பிரபுலிங்கலீல யமையும்வேதாந்தசூடாமணிசித்தாந்தசிகாமணிரல்பழமலேயினந்</p>
+<p>தாதி பிக்ஷாடங்கவமணிமால்யுடனறைகொச்சகக்கலிப்பா மருள தனேமாற்றுபெரியம்மைக்கலித்துறைவளர் நெடுவிருத்தம்எசு</p>
+<p>மதநிராகரணான்னெறியோடுசிவநாமமகிமைதலவெண்பாமுறை வதியிஷ்டலிங்கவபிஷேகமாலயு ொடுங்கழி ொடில்கு றங்கழி நெடில்</p>
+<p>மாஙிரஞ்சாமா லகைத் தலமா லேயா மற்றுவேலேயர் நூல்கள் வருளில்கைத்தலமாலோல்லூர்ப்புராணமலர்விரிபாரிசாதலீல</p>
+<p>வீ ச சிங்கா தன பு சா ண மயிலா சலவி சட்டை மணி மா லேயொ கொ பிளிர்குகை மச்சிவாயர் லீலேகருணேப் ரகாசர் நா லிஷ்ட லிங்க</p>
+<p>விதியகவல்சீகாளத்திப்புராணந்தனேவிரித்தனரிம்மூவருமரோ.</p>
+<p>ஆக நால்கள் - சுஉ</p>
+<p>1144</p>
+<p>சிவமயும். நாற்ரொல்த்தலவிஷயசூசனம். ஜனன மாணமுள்ள சமுசாரத்தில் சக்கிரம்போல சுழலும் ஜீவன் கர்மபரிபா கத்திரைல் சத்திரிபாதம் பதிர்து சுத்தார்தக்கான மடையும் பக்தனுதலின் பிண்டனென்னும் மூர்த்திப் ரஹ்மப்பெயாடைதல். பக்தன் ஆத்மாக்களேவிட ஈஸ்வான் பிரோகனென்னும் ஞானமடைதல். பக்தன் சமுசாரங்களேத் துச்சமாகக்கானும் வைராக்ய புத்தியடைதல். பக்தன் ஸ்ரீஸத்குரு சந்நிதியடைந்து பஞ்சப் ஹம கலசாபிஷேகஞ் செய்யப் பட்டு இஷ்ட ப்ராண பாவநாதீனக் செய்யப்பெறு தல்.</p>
+<p>பரசிவலிங்கமா பக்தன் தனது ஹருதயகமலத்திலிருக்கும் சிர்மூர்த்தியே மென்று ஸ்த்தால வைக்க்கம் காரண தேஹங்களில் ஸீஸத்குருவானவர் விதிப் படி இஷ்ட ப்ராணபாவலிங்கங்களேத் தாரணஞ்செய்து அவைகளேப் பூஜிக் கும் முறையை அவனுக்குபதேசிக்க, அதனுல் தான் சிவபக்தனென்றறிதல். சிவபக்தன் பவத்தையொழித்து மஹதைஸ்வர்யமளிக்கும் பரசிவத்தின் விபூதி தா எணஞ்செய்தல். சிவடக்தன் டாசிவத்தின் ஞானமேத் ததினின் அதித்த சிர்தாமணியாகிய ருத் ராக்ஷத்தைத் தாரணஞ்செய்தல். சிவபக்தன் சிவதத்வ ப்ரகாருமாகும் ஸீபஞ்சாக்ஷரீ மந்த்ரத்தை ஸ்ருஷ்ட்யாத க் பமத்தை யறிர் து ஜபித்தல். சிவபக்தன் நவவிதபக்தியுடன் சிவபெருமானேயே பூஜித்தலும், சூதகங்களே விடு தலும், குருலிங்கஐங்கமத்தில் பக்தி செலுத்ததலும், சகசதாகஞ்செய்தலு மாகிய பக்திமார்க்கத்தினேயடைதல். சிவபக்தன் லிங்கஸ்வரூபமும் ஸ்ளேத்குருவும் ஒருவரேயென்னும் புத்தியுடன் பூஜித்தல். சிவபக்தன் குருலிங்கஜங்கமர்களிடத்தில் ஒரேவிதமான புத்தியுடன் பூஜித்தல். 555. சிவபக்தன் குருலிங்கஜங்கமபூஜையுடன் அவர்களின் ப்பலாதங்கீனயும் ஸ்லீ கரித்தல்.</p>
+<p>தாகஞ்செய்தல் சிவபச்தன் குருலிங்கஜங்கமர்களுக்குப் பலாபேக்ஷையினுல் 8. TE .. அதமமென்றறிதல்.</p>
+<p>தாரஞ்செய்தல்</p>
+<p>குருலிங்கஜங்கமர்களுக்குட்டபலா பேக்ஷையின் றி சிவபக்தன் மத்திமமென்றறிதல்.</p>
+<p>குருலிங்கஐங்கமர்களுக்குத் தாரஞ்செயகையில் கொடுப்பவனும் 45 (T5). சிவபக் தண ஏற்பவனும் தா கப்பொருளும் கிவஸ்வரூபமென் றும் தான் கொடுக்கத்தக்கவ னன்றென்றம் எண்ணித் தாகஞ்செய்தல் உத்தமமென்றறிதல். சிவபக்தன் பாமசிவன் ஒருவனே மிகச்சிறந்தவனென்றறிர்து அவனிடத்தில் SS STr. வைராக்ய புத்தியுள்ளவனுதலில் மாஹேஸ்வரனென்னும் பிண்டப் ரஹ்மப் பெயாடைதல். மாஹேய்வான் சிவலிங்கபூஜையென்னும் மஹா</p>
+<p>வாதத்தை எஞ்ஞால் றும் கைவிடா திருத்தல்.</p>
+<p>யறவே மாஹேஸ்வான்</p>
+<p>ஜா திகுலஸம்பர் தத்தால் வரும் பூர்வதர்மங்களே கைவிடு தல். மாஹேய்வரன்</p>
+<p>அத்வைதஞானத்தை விட்டு லிங்கமே பூஜ்யன் அங்கமே பூஜ &#36; 500 கன் என்னும் தவைதஞானமடைதல். மாஹேய்வான் இஷ்டலிங்கத்தில் பூஜைக்குரிய ஆஹ்வா மஞ்செய்தலே விடுதல். மாஹேய்வான் அஷ்டமூர்த்தங்கள் பசுக்களென்றும் சிவத்தினிடத்தில் அவை கள் ஏகத்வமடைந்தவைகளன்றென்றுமறிந்து அவைகளின் பேதத்தையறவே விடு தல். மாஹேய்வான் பூஜாகார்யத்தினியித்தம் சிவன் எவ்விடத்திலு பிராமல் gose லிங்கத்திலேயே கிலேத்திருப்பனென்றறிதல். மாஹேய்வான் சிவன் ஸர்வ வ்யாபகனென்றறிதல். 212. மாஹேய்வரன் சிவபக்தர்களின் ஹ்ருதயகமலத்தில் சிவன் விசேஷமாய்ப் பிர காசிப்பனென்றறிதல். மாஹேய்வான் இஷ்டப்ராணபாவலிங்கங்களினிடத்தில் அர்ப்பிதமானபதார்த் 2.15. தங்க2ளயே நகர்தலின் பிரசா தியென்னும் சலாப்ரஹ்மப்பெயரடைதல். பிரசாதி வைகல சித்திகளேக்கொடுக்கும் பரிபூர்ன வாக்ஷாத் சிவமே ஸீஸத்குரு வென்றறிதல். பிரசாதி ஒஞாகஸ்வரூபமும் சர்வகாரணமும் ஸ்வப்ரகாயமும் ஸர்வோத்க்ருஷ் 2.67. டமுமாக விளங்குதலே லிங்கமென்றறிதல். பி சாதி மன் ஊயும் பொன் ஊயும் ஒருபடித்தாய்க்கானும் சிவஞானமடைக் தவனே ஐங்கமனென்ற நிதல். பிரசாதி குருலிங்க ஜங்கமர்களின் மஹிமைகளே யறிர்து காயத்தினும் மனத்தி 2.50. னும் வாக்கினுமாகிய கிரியைகளினுல் லிங்கரூபமான மஹாதேவணப் பூஜித்தல். பிரசாதி பரமசிவனே மோக்ஷத்துக்குக் காரணனென்றறிக்து சானடைதல். IFLO. பிரசாதி குரு லிங்கம் ஐங்கமன் சிவபக்தன் சாணன் இவர்களின் மஹிமா நப 152.55. வம் சிவப்பிரசாதத்தாலுண்டாவதென்றறிதல். பாசாத தன் நாபிக்கிழங்கின் மத்தியிலருக்து வெளிப்படும் ஜ்யோதியே The. பிரானலிங்கமென் உறிபவனுதலின் பிரானலிங்கியென்னும் ஆநந்த ப் ரஹ்மப் பெயாடைதல். பிரானலிங்கி பாவநாபுஷ்பாதி ஜ்ஞா நஸ்வரூபமான மாமலிக த்ரவ்யங்களினுல் IT.IT. பூஜித்து ப்ராணலிங்க ஸம்பர்தமாதல். பிராணலிங்கி சிவோகம்பாவநா நுஸ்தாநஞ்செய்தல். IT.P. பிராணலிங்கி லிங்கத்தின் அபரோக்ஷா நபவமடைதல். 15.15. பிராணலிங்கி ஜீவாத்மாவில் லிங்கமும் லிங்கத்தில் ஜீவாத்மாவும் ஸமரஸமா The Str. யிருக்கும் ஞானமுண்டாதலின் அங்கலிங்கியாதல். பிரானலிங்கி கற்புடைய மங்கைபோன்ற ஸதபதியின் ஸம்யோகத்தினுலன் IEG. டாகும் சுகா நபவமடைதலின் சாணனென்னும் விஜ்ஞாரப் ரம்ஹமப்பெய 1டைதல். சரணன் தமோ ரஜோ குணங்களே விட்டு ஸத்வகுணங்களே யடைதல், The of. சாணன் தமோகுணங்களே நீக்கத்தக்க ஞானமடைதல். The do. சானன் பாதத்வத்தை யறியவேண்டுமென்னும் அபேகைஷயும் ப்ரத்யக்ஷா நு பவமுமாகிய சேலங்கள் யடைதல், சாணன் சிவன் என்னும் லிங்கத்தில் ஏகத்வமடைதலின் ஐக்யனென்னும் பாப்ர ஹமப்பெயானடதல். ஐக்யன் ஜாதி சூதகம் வர்ணம் முதலிய ஸ்வேச்சாசாரங்களில் ஸம்பர்தியா திருத்தல். ஐக்யன் தனக்கும் சிவனுக்கும் ஜகத்துக்கும் பேதமில்லாமல் எல்லாம் சிவமய FIT. மாகியே காணுதல். ஐக்யன் தான் வ்பாபகனுதலின் தன்னில் சிவணேயும் குருவையும் லோகத்தையும் ஏகரூபமாய் ஸம்யோகஞ்செய்த பிரபஞ்சத்தின் பின்னபாவத்தைக்கெடுத் தல். சரு. ஐக்யன் சிறப்புற்ற சிவஞானத்தைக் கொடுப்பதும் மும்மலக்கட்டுகளே யறுப்பது மாகிய தீக்ஷையைச் செய்பவனே தீக்ஷாகுருவென்றறிதல். ஐக்யன் தக்ஷாகுருவே வினுவிடைவாயிலாக சீஷனுக்கு ஸதாசாரங்களே விதிப் For. பவனுதலின் சுக்ஷாகுருவென்றறிதல். ஐக்யன் சிக்ஷாகுருவே சீஷனுக்குச் சர்தேகங்களேகீக்கி ஜீவன் முக்திக்குத் தாய சுஎ. கமான சிவஞானத்தை யுண்டுபண்ணுபவனுதலின் ஞானகுருவென்றறித். ஐக்யன் தேதனது ஸத்க்ரியைகளெல்லாம் லயமடையும் இவ்தடலிங்கமே க்ரியா லிங்கமென்றறிதல். ஐக்யன் சீஷனது பாவங்களெல்லாம் லயமடையும் பிராணலிங்கமே பாவலிங்க 8º50. மென்றறிதல். ஐக்யன் சீஷனது பிராணலிங்கத்தைப் பிரகாசப்படுத்தும் ஞானம் லயமடை வதும், த்ரிமூர்த்திகளேயும் முக்குணங்களயும் கடர்ததுமாக அறியப்பட்டுள்ள வஸ் துவே ஞானலிங்கமென்றறிதல். ஐக்யன் சிவதத்துவப்பிரகாச ஞானம்பொருந்தி யொடுங்கு</p>
+<p>மெய்ஞ்ஞான மடைந்து உலகக் கூட்டு றவினின் ற விடுபட்டவனு பிருப்பினும் கிரியை யுள்ளவ ஞகக் காணப்படுதலின் சுயன் என்னும் பெயாடைதல். சுயன் ஜ்ஞாநஸ்வரூபமொன்றையே தரித்த ஸாக்ஷாத் சிவஸ்வரூபதைச் சஞ் சரிப்பவ தைலின் சான் என்னும் பெயாடைதல். சான் தன்ணேவிட வேறெருபதார்த்தமின்றென்பவனுதலின் பான் என்னும்</p>
+<p>ஆசாாலிங்கப் பெயாடைதல். பான் விதப்படி செய்யும் இஷ்டலிங்கபூஜைக்குரிய கிரியைகளே லோகத்தா</p>
+<p>ருக்குச் சாஸ்திரமா தலின் கிரியாகமன் என்னும் பெயரடைதல். கிரியாகமன் அகத்தும் புறத்தும் நோக்கும் கிவோஹம்பாவநாகின்னங்களே லோகத்தாருக்குச் சாஸ்திரமாதலின் பாவாகமன் என்னும் பெயரடைதல். பாவாகமன் சுவத்தைவிட வேறுபதார்த்தமின்று நானே சுவனுயிருக்கின்றேன்</p>
+<p>என்னும் ஞானசின்னங்களே லோகத்தாருக்குச் சாஸ்திரமாதலின் ஞானு கமன் என்னும் பெயாடைதல். ஞானுகமன் கிரியாஞான பூஜைகளுக்கு வேண்டியதாயிருக்கும்</p>
+<p>சரீதத்தை ருஎ.</p>
+<p>வை ாக்யத்தினுல் அழியாதிருக்கச் செய்தலின் சகாயன் என்னும் பெய</p>
+<p>எடைதல். சகாயன் தான் தேஹஸஹிதனுயிருப்பினும் மனிதனல்லன் தேவனல்லன் ராக்ஷ ஸைனல்லன் சிவனுபிருக்குறேன் என்னும் உணர்ச்சியினுல் தேஹவ்யவஹாரங்க ளில்லா திருத்தலின் அகாயன் என்னும் பெயரடைதல். அகாயன் ஜ்ஞாநாநந்தனு யிருப்பினும் சரீரியாயிருத்தலானும். சிவமென்னும் ருகு. ப் ாஹமமேதானென்ற றிதலானும் பாகாயன் என்னும் பெயாடைதல். பாகாயன் தான் அனுஷ்டிக்கும் அஹிம்ஸை முதலிய தர்மாசா ாங்களே உலகத் தாருக்குச் சாஸ்தாமாயிருத்தலின் தர்மாசாரன் என்னும் பெயரடைதல். தர்மாசாரன் தான் செய்யும் ஸத்பாவமே உலகத்தாருக்குச் சாஸ்திரமாயிருத் Jor to. தலின் பாவாசாரன் என்னும் பெயரடைதல். பாவாசாரன் தான் சிவைக்யத்திரைல் கூடின ஞாரைாரமே உலகத்தாருக்குச் Er2. சாஸ்திரமா யிருத்தலின் ஞானசாரன் என்னும் குருலிங்கப் பெயரடைதல். ஞாசைாரன் லோகா நுக்கிரசுத்தினியித்தம் தேஹதா ரணஞ் செய்துகொண் Smith. டிருத்தலின் காயா நுக்கிரகன் என்னும் பெயாடைதல். காயா நாக்கிரகன் லோகா நாக்கிரகத்தினிமித்தம் இர்த்ரியங்களுக்குரித்தாய ராக 578. த்வேஷா தகள் வெளிமுகஞ் செல்லாத உள்ளத்தில் சுவனிடம் லயிக்கச் செய்தலின் இந்த்ரியா நக்கிரகன் என்னும் பெயரடைதல். இர்த்ரியா நுக்கிரகன் லோகா நுக்கிரகத்தினியித்தம் தன் பிராணவாயுவைத் 55- (15). தடுக்கச் சிவலிங்கம் தனக்குத் தரிசனமா தலின் பிராணைநக்கிரகன் என்னும் பெயாடைதல். பிரானைநக்கிரகன் லிங்கபூஜா விஷயத்தில் தேஹாபிமானத்தை தயாகஞ்செய் Sr Sr. தலின் காயார்ப்பிதன் என்னும் பெயாடைதல். காயார்ப்பிதன் காணங்களெல்லாவற்றையும் சிவலிங்கத்தில் புணர்த்திடுதலின் 5.61. கானூர்ப்பிதன் என்னும் பெயாடைதல். காணர்ப்பிதன் லிங்கத்திற்கு மகோவிகாரங்களான பாவங்களேச் சமர்ப்பணஞ் the A. செய்தலின் பாவார்ப்பிதன் என்னும் பெயாடைதல். பாவார்ப்பிதன் சிவயோகியினுல் சிகூதிக்கப்படுதற்கு யோக்யனுதலின் trito.</p>
+<p>Faz னென்னும் பெயாடைகல். சீஷன் குருவைக்கு றித்து நித்யம் யாது? அநித்யம் யாது? ஜீவன் யாவன்? 6T O. சிவன் யார்? என்று வினுவுதலால் தன்னேச் சிஷன் என்றறிதல். சீஷன் ஸீஸத்குரூபதேசத்திருல் சிவாத்வைதஞானத்தைச் சம்பாதித்துக் கொண்டவனுதலின் சேவியன் என்னும் சிவலிங்கப் பெயாடைதல். சேவியன் ஜீவபாவணேயை விட்டு பாதத்வத்தைப்பாவித்தலின் ஜீவாத்மா என் or2, னும் பெயாடைதல். ஜீவாத்மா ஸ்வஸ்வரூபஜ்ஞாமத்தினுல் ஜீவபாவத்தை நாசஞ்செய்தலின் அர்த 61 Th ... ராத்மா என்னும் பெயாடைதல், அந்தராத்மா சிவாத்வைதஜ்ஞாநத்தினுல் பரமாத்மாவினிடமுள்ள ஸாமரஸ்யம் ப்ராப்தமாதலின் பரமாத்மா என்னும் பெயரடைதல். பாமாத்மா ஸ்த்தாலாதி தேஹஸம்பர்தங்களே மீக்கியிருத்தலின் கிர்த்தேஹாக et (15). மன் என்னும் பெயரடைதல். நிர்த்தேஹா கமன் இர்த்ரிய விகா ரமில்லாத மகோவ்யாபா ர ஸித்தியடைர்திருத் GT Sir. தலின் கிர்ப்பாவாகமன் என்னும் பெயாடைதல். கிர்ப்பாவாகமன் த்ரிபுடிமயமான பிரபஞ்சம் சூனியமாய் பேதஞானம் நஷ்ட бтбт. மாதலின் நஷ்டாகமன் என்னும் பெயரடைதல். ாவ்தடாகமன் சிவன் அனேத்துக்கும் மூலகாாணனென்றறிக்து அவனது அநுக் காகத்தை யடைதலின் ஆதிப்பிரசாதி என்னும் பெயரடைதல். ஆதிப்பாசாதி சகல பதார்த்தங்களுக்கும் லயஸ்த்தானமான பரசுவனே அனேத் ot So. துக்கும் அர்தியனு யிருப்பவனென்றறிர்து அவனது அநாக்கிரகத்தை யடை தலின் அர்தியப்பிரசாதி என்னும் பெயரடைதல். அர்தியப்பிரசாதி அனத்துக்கும் சிவனே தேசிகனென்றறிர்து அவனது ஆதுக் தாகத்தை யடைதலின் சேவியப்பிரசாதி என்னும் ஜங்கமலிங்கப்பெய ாடை தல். சேவியப்பிரசாதி சிவதீகைஷயினல் தவைதஞானம் மீங்கி குருசீஷர்களுக்கு</p>
+<p>அபேதஞானம் பிறக்த அதனுடன் ஆகக்தாஸம் ஐக்கியமாயிருத்தலின் தீக்ஷா பாதோதகன் என்னும் பெயாடைதல். அட. தக்ஷாபாதோதகன் கிக்ஷாபாதோதகத்தையடைய, அதனுல் குருசீஷர்களின்</p>
+<p>அபேதஞானம் ஜங்கம லிங்கியைப் பிரேரேபிக்க, அதனுல் சிக்ஷா ஞானங் களின் ஸாமாஸ்ய முண்டாக, அதனுல் சுகா நபவமை தலின் சுக்ஷாபா</p>
+<p>தோதகன் என்னும் பெயாடைதல். கிக்ஷாபாதோதகன் ஞானைக்தத்தை யடைதலின் ஞானபாதோதகன் என்னும் STE. பெயாடைதல். ஞானபாதோதகன் ரஜ்ஜுவினிடத்தில் சர்ப்பப்ரார்தி யுண்டாவ துபோல க்ரியா ஜுப்பமான பலன் தன்ணப்பற்று திருத்தலின் கிரியா கிஷ்பத்திமான் என்னும்</p>
+<p>பெயாடைதல். கிரியாரிஷ்பத்திமான் சுக்திரஜத கியாயத்தைப்போல பாவசம்பர்த மிருத்த லானும், அக்கியானது விறகு முதலானவற்றைத் தகித்துவிட்டுத் தானும் நகத்துப்போவ துபோல துக்கத்தைவிட்டு சுவபாவனேயும் நீங்குவனுதலின்</p>
+<p>பாவநிஷ்பத்திமான் என்னும் பெயாடைதல். பாவரிஷ்பத்திமான் நான் அறியத்தக்கவன் இது அறியத்தக்கது என்னும்</p>
+<p>வ்யவஹாாங்களில்லா திருத்தலானும் கனுப்போல் ஞானமேற்படுதலானும்</p>
+<p>ஞான நிஷ்பத்திமான் என்னும் பெயரடைதல். ஞான நிஷ்பத்திமான் அத்வை தலக்ஷண யுக்தனுகி, கடத்தில் தோன்றும் ஆகா 2/67.</p>
+<p>சம்போல ஆத்மா தேஹோபாதியா யிருப்பினும் பரிபூர்ணனுவனென்ற</p>
+<p>றிக்து தியானஞ்செய்தலின் பிண்டாகாசன் என்னும் பெயாடைதல். பிண்டாகாசன் உலகில் எவர்க்கும் மேலாயுள்ள ஆகாசத்தை வ்யாபகமென்</p>
+<p>றறிவதுபோல ஆத்மா வ்யாபகனுயிருப்ப னென்றி தலின் விர்தாகாசன் என்</p>
+<p>னும் பெயாடைதல். விர்தாகாசன் பிரமாண்ட பிண்டாண்டங்களே யடைந்திருக்கும் ஆகாசம் பின்ன A. Es.</p>
+<p>மாகா தருப்பதபோல ஆத்மாவைப் பார்க்கினும் பாமாத்மா பின்னமாயிருப்</p>
+<p>பதின்றென்ற நிதலின் மஹதாகா சன் என்னும் பெயாடைதல். மஹதாகாசனை சிவயோகி சிவஸ்வரூபத்தை யறுஸக்தாகஞ் செய்தலின் கி</p>
+<p>யாப்பிரகாசன் என்னும் பெயரடைதல், கிரியாப்பிரகாசன் சமுத்திரத்திற்பிறர்த அலே முதலானவைகள் கடலினின் றம் வேருகாத தபோல புத்தி முதலான பாவனேகள் ஆத்மாவினின் றம் வேறு யிருப்பனவன் றென்ற நிதலின் பாவப்பிரகாசன் என்னும் பெயரடைதல், பாவப்பிரகாசன் முக்யார்த்தமாகிய வாச்யார்த்தத்தில் பொருத்தமின்மை யேற் Jac. பட லக்ஷணவிருத்தியைப்பற்று தலானும் அங்கம் லிங்கம் என்னும் ஜ்ஞாக த்வயத்தை ஏகீபாவத் தினுல் ஸம்யோகஞ்செய்தலானும் ஞானப்பிரகாசன் என்னும் பிரசாதலிங்கப் பெயரடை தல். ஞானப்பிரகாசன் அங்கலிங்க ரூபமான ஜீவேஸ்வரர்களின் பேதத்தை நாசஞ் Solt. செய்த அபரோக்ஷ ஞானப்பிரகாசமுள்ளவகை சச்சிதாநர்த ஸ்வரூபமாய் விளங்கும் சிவனிடத்தில் விஷயங்களே சமர்ப்பித்து ஞானப்பிரகாசத்தை சுவிசரிப்பவனுதலின் சுவிகிருதப்பிரசாதி என்னும் பெயரடைதல். சுவிகிருதப் பிரசாதி எஞ்சிரின்ற மாயாதத்வமாகிய சகல பதார்த்தங்களேயும் Sof. ஸ்வஸ்வரூபத்திரைல் கொகித்துச் சுகித்து மாயை கிங்கரீபாவத்தையடையச் செய்தலின் சிஷ்டோதனன் என்னும் பெயாடைதல். சிஷ்டோதனன் நானுதமான சராசரப்ரபஞ்சங்களில் வ்யாபித்திருக்கும் சிவனில் ஐக்யத்வமடைந்து, உலகத்தோற்றமொழிந்து, சிவணேவிட வேறு ன்றுமறியானுதலின் சராசரலயன் என்னும் பெயாடைதல். சராசரலயனு சிவயோக அரேககோடிப் ரஹ்மாண்டங்களின் ஸ்ருஷ்ட்யாத Sofr. களுக்கு ஆதாரமாயிருக்கும் பராசத்தி யென்னும் பாண்டத்தில் சமுத்திரத் தன் அல்போன்ற சக்திமுதல் பிருதிவி ஈருகவுள்ள சகல தத்வங்களே யுமுடையவனுகி பாாஹர்தையடைந்து ஆத்மஸ்வரூபத்தில் நிற்பவ தைலின் பாண்டன் என்னும் பெயாடைதல். பாண்டனை சிவயோக வித்தில் மரமடங்கி யிருப்பதுபோல பரசிவன் என் Sa GT னும் பிரமத்தில் கிஃலைபெற்றாள்ள விமரிசம் என்னும் பராசக்தியைத் தன்னி டம் அடக்கிக்கொண்டிருக்கும் சிவஸ்வருபனுதலின் பாஜனன் என்னும் பெய ாடை தல். பாஜனஞுகிய சிவயோகி புகை முதலியவற்றுல் ஆகாசமான த லிப்தமாயில்லா 5021. த தபோல புண்யபாபகர்மங்களிஞல் லிப் தமாகாமலும் விதிவிலக்கு சங்கல்ப விகல்பங்களில்லாமலும் எல்லாம் தன் ஸ்வரூபமாகக் காண்டலின் அங்கலே பன் என்னும் பெயாடைதல். அங்கலேபனுகிய சிவயோகி ஸ்வகத ஸுஜாதீய விஜாதீய பேத சூனியமாகவும் Eu En. சிதா நர்தஸ்வரூபமாகவுமிருக்கும் பாப் ரஹ்மத்தில் ஸாமாஸ்யத்தையடைர் து தன்னேயாவது மற்றெதையாவது அறியானுதலின் சுபராஜ்ஞன் என்னும் பெயாடைதல். சுபராஜ்ஞன் நான் நீ என்னும் தன்மையில்லாது சூனியம்போன்று சிதாகாச 500. மாகிய சிவத்தில் ஐக்யத்தையடைந்து எந்த வஸ் துவினிடத்தினும் பாவமும் அபாவமுமில்லா திருத்தலின் பாவாபாவலயன் என்னும் பெயாடைதல். பாவாபாவலய ஸம்பந்நனை சிவயோகி தனக்குச் சிவனேவிட் சர்வமும் சூனிய BO5. மாகி, பாவாபாவ விவேகம் பாப்ரஹ்மத்தை யணுகாததுபோல சித்ரூபமா யுள்ள ஜயோதிர்லிங்கத்தில் தான் பின்னப்பொருளாகாது ஏகத்வமடைக்து விருத்திஞானம் நடுத்து, இரண்டாவதோர் வடிவமிலதாகி ஸ்வப்ரகாயமுள்ள பாமுக்ததைலின் ஞானசூனியஸம்பர்கனென்னும் மஹாலிங்கப்</p>
+<p>பெயா டை தல்.</p>
+<p>சிவமயம்.</p>
+<p>பி ைழ திருத்தம். இந்நூலே வாசிக்கு முன்னரே பிழையைத் திருத்திக்கொள்க. பக்கம். வரி.</p>
+<p>பிழை.</p>
+<p>தருத்தம். லிங்கள்தலம் The_</p>
+<p>அங்கஸ்தலம் பொய்த்துறுது</p>
+<p>பொய்த்தடாது 2-21 லிங்கதத்தற்கு</p>
+<p>லிங்கத் திற்கு E 50 2150 டா்க்குமருட்</p>
+<p>டாக்குமருட் 420 H வாகங</p>
+<p>க்குவா ந TETE 822</p>
+<p>என்ற வருமிடங்கள்தோறும் ஆவாகாம் 822 Th_ GT</p>
+<p>ஆக்குவாடம் என்ற திருத்த</p>
+<p>க்கொள்க</p>
+<p>கிரஸாத்தலம், ஆக்குவாரம் கி எஸாத்தல, ம் ஆவாகாம் 42.2</p>
+<p>இதை முற்றிலும் அடித்துவிடுக (தாடித்தல் எனினுமாம்.) 15-4 &amp;The The ப்ரவசிவ</p>
+<p>பாசிவ 4F A The of ஒர் # Str F 450 சூருலிங்கப்பாணி</p>
+<p>களுவிங்கப்பாணி 2.2(5) TE_0 ஒள் எ ழ</p>
+<p>ஒள்ள மு 2257 ஓப்பற</p>
+<p>ஒப்பற 2 Th Th 4Th</p>
+<p>St. Lp (TF, LD 2 (75) 557 சுழறும் # Jon ရွာပြာခာ ဤ</p>
+<p>ஒழிவற 2572</p>
+<p>നംന്നതമ്പ ന്നാന് തെരുട TTE_(T5) 2572</p>
+<p>(பிராணலிங்கிக்குச்சேர்ந்த உட் 2 STITE Th-J</p>
+<p>பிரிவுகள்,) என்பதைச் சேர்த்</p>
+<p>துக்கொள்க. ஒருபொரு</p>
+<p>ஒருபொரு 202</p>
+<p>ஆரியணேட, என்பதற்குமுன் e gitz</p>
+<p>ஏரியல்முனிவ—, என்பதைச்</p>
+<p>சேர்த்துக்கொள்க</p>
+<p>தாமங்க தாமங்க Th_0 The Off சிவயோகி</p>
+<p>(சிவ) போகி ரட்ட 0 க #IFL</p>
+<p>ஸ்வரூபனு அம் வைரூபனுகவும் The Hon</p>
+<p>ஸ்வபாஜஞாக லை வபாஜ் குராக TE2F பீவபெருமான்</p>
+<p>யிலபெருமான TE TE F 215</p>
+<p>பொருள் பொருள 52 (F) 5540 வாயுட</p>
+<p>வாகுட 25021</p>
+<p>சிவன் தான் ஆன்மா —, (அவன்) சிவன்தான் —, ஆன்மாவாய் 25021 சிவப்பாகாச சுவாமிகள் வாலாறு.</p>
+<p>மத்தன் மத்தன 55 Fm</p>
+<p>இவற்றை அடித்துவிடுக அ அம் E Sm</p>
+<p>லிங்கைக்ய லிங்கைகிய 2(17) ন স্দ ETT</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0096.jpg" alt="Page 96 of the scan: a picture, a plate or a page with little text." loading="lazy" width="884" height="1400">
+<figcaption><strong>Scan page 96.</strong> Page 96 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 88–96 of the <a href="https://archive.org/details/gc-sh1-0314">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: சிவப்பிரகாசசுவாமிகள் வரலாறு.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+சிவப்பிரகாசசுவாமிகள் வரலாறு.
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. சித்தாந்தசிகாமணி மூலமும் உரையும்.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. சித்தாந்தசிகாமணி மூலமும் உரையும்.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

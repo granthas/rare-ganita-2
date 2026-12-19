@@ -1,0 +1,842 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-15.html">
+<link rel="prev" href="chapter-14.html">
+<link rel="next" href="chapter-16.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. एकादशोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-15.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 एकादशोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 एकादशोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12">Chapter 12: एकादशोऽध्यायः<a class="headerlink" href="#chapter-12" title="Permanent link">&para;</a></h1>
+<h2 id="121">12.1 एकादशोऽध्यायः<a class="headerlink" href="#121" title="Permanent link">&para;</a></h2>
+<p>they a sumpt</p>
+<p>शस्रोत्पातं तदा विन्दादु दारुणं समुपस्थितम् ॥४॥</p>
+<p>यदि रक्त गन्धर्वनगर पूर्व दिशामें दिखलाई पड़े तो शस्त्रोत्पात-मार-काटका भय समभता चाहिए ॥४॥</p>
+<p>पीतं गन्धर्वनगरं दिशं दीप्तां यदा भवेत् ।</p>
+<p>व्याधिं तदा विजानीयात प्राणिनां मृत्युसन्निभम् ॥॥॥</p>
+<p>यदि पीत-पीछा गन्धर्वनगर दिखलाई पड़े तो प्राणियोंके लिए मृत्युके तुल्य कष्टदायक व्याधि उत्पन्न होती है ॥ ॥</p>
+<p>कृष्णं गन्धर्वनगरमपरां दिशिमासृतम् ।</p>
+<p>ेंवधं तदा विजानीयाद् भयं वा श्रु द्रयोनिजम् ॥६॥</p>
+<p>यदि कृष्ण वर्ण-काले रंगका गन्धवनगर पश्चिम दिशामें दिखलाई पड़े तो वध- मार-काटसे उत्पन्न वध होता है तथा शुद्रोंके लिए भयोत्पादक है ॥६॥</p>
+<p>श्वेतं गन्धर्वनगरं दिशं सौम्यां यदा भृशम् ।</p>
+<p>राज्ञो विजयमाख्यति "नगरश्च धनान्वितम् ॥७॥</p>
+<p>यदि श्वेत गन्धर्वनगर उत्तर दिशामें दिखलाई पड़े तो राजाकी विजय होती है और नगर धन-धान्यसे परिपूर्ण होता है ॥७॥</p>
+<p>१. नैग्रन्थे निपुणे यथा मु० । २. अस्तं याते यथाऽऽदित्ये मु० । ३. तदा मु० । ४. भयं मु० । ५. भृशम् मु० । ६. याम्यां मु० । ७. भृशम् मु० । ८. अपरस्यां मु० । १. सतं दिशि मु० । १०. वर्ष मु॰ । ११. नगरस्य मु॰ । 992</p>
+<p>सर्वास्वपि यदा दिद्य गन्धर्वनगरं भवेतु ।</p>
+<p>सर्वे वर्णा विरुध्यन्ते सर्वदिद्य परस्परम् ॥=॥</p>
+<p>यदि सभी दिशाओंमें गन्धर्वनगर हो तो सभी दिशाओंमें सभी वर्णवाले परस्पर विरोध करते हैं-कलह करते हैं ॥ - ॥</p>
+<p>कपिलं सस्यधाताय माझिष्ठं हरिणं 'गवाम् ।</p>
+<p>अव्यक्तवर्ण करुते बलचोभंंन संशयः ॥६॥</p>
+<p>कपिल वर्णका गन्धर्वनगर धान्य द्योतक, माख्रिष्ठ वर्णका गन्धर्वनगर हरिण, गौ आदि पशुओंका घातक और अव्यक्त वर्णका गन्धर्वनगर सेनामें चोभ उत्पन्न करता है ॥धा</p>
+<p>गन्धर्वनगरं स्निग्धं सप्राकारं सतोरणम् ।</p>
+<p>शान्तदिशि समाश्रित्य राज्ञस्तदु विजयं वदेत ॥१०॥</p>
+<p>यदि स्निग्ध, परकोटा और तोरण सहित गन्धर्वनगर नीरव दिशामें दिखलाई पड़े तो राजाके लिए विजय देनेवाला होता है ॥१०॥</p>
+<p>गन्धर्वनगरं व्योम्नि पुरुषं यदि दृश्यते।</p>
+<p>वाताशनिनिपातांस्तु तत् करोति सुदारुणम् ॥११॥</p>
+<p>यदि आकाशमें परुष-कठोर गन्धर्वनगर दिखलाई पड़े तो वायुके चलने और विजलीके गिरनेसे महान भय होता है ॥११॥</p>
+<p>इन्द्रायुधसवणें च धूमाग्निसदृशं च यत् ।</p>
+<p>तदाग्निभयमाख्याति गन्धर्वनगरं नृणाम् ॥१२॥</p>
+<p>यदि इन्द्रधनुषके समान वर्णवाला और धूमयुक्त अग्निके समान गन्धर्वनगर दिखलाई पडे तो मनुष्योंको अग्नि-भय होता है ॥१२॥</p>
+<p>खण्डं विशीणें सच्छिद्रं गन्धर्वनगरं यदा ।</p>
+<p>तदा तस्करसङ्घानां 'भयं सञ्जायते सदा ॥१३॥</p>
+<p>यदि खण्डित, विश्रङ्गलित और छिट्रयुक्त गन्धर्वनगर दिखलाई पड़े तो पृथ्वी पर चोरों का भय होता है ॥१३॥</p>
+<p>यदा गन्धर्वनगरं सप्राकारं सतोरणम् ।</p>
+<p>दृश्यते तस्करान हन्ति तदा चानूपवासिनः ॥१४॥</p>
+<p>यदि गन्धर्वनगर परकोटा और तोरणसहित दिखलाई पड़े तो वनवासी तस्करों-चोरों और अनूपदेश निवासियोंका विनाश होता है ॥१४॥</p>
+<p>विशेषतापसव्यं तु गन्धर्वनगरं यदा ।</p>
+<p>परचक्रेण महता नगरं "चाभिभूयते ॥१५॥</p>
+<p>यदि विशेषरूपसे अपसत्य-दत्तिणकी ओर गन्धर्वनगर किखलाई पड़े तो परशासनके द्वारा नगरका घेरा डाला जाता है-परशासनका आक्रमण होता है ॥१४॥</p>
+<p>1. तथा मू०। २. समन्ततः मु०। ३. -इरम् मु०। ४. छिद्रं वा मु०। ५. स भयो जायते भुवि मु॰ । ६. तवान्तवासिनः मु॰ । ७. पारिवायंते मु॰ ।</p>
+<p>गन्धर्वनगरं चित्रं जायते चाभिद्चिणम् ।</p>
+<p>स्वपचागमनं चैव जयं वृद्धिं जलं वहेत 1१६॥</p>
+<p>यदि शीव्रतापूर्वक दत्तिणकी ओर गन्धर्वनगर गमन करता हुआ दिखलाई पड़े तो स्वपत्त की सिद्धि, जय, वृद्धि और बल-सामर्थ्यकी प्राप्ति होती है ।।१६।।</p>
+<p>यदा गन्धवेनगरं प्रकटं तु दवाग्निवत ।</p>
+<p>दृश्यते पुररोधाय तदुभवेन्नात्र संशयः ॥१७॥</p>
+<p>जब गन्धर्वनगर दाधाग्नि-अरण्यमें लगी अग्निके समान दिखलाई पढ़े तब नगरका अवरोध अवश्य होता है, इसमें सन्देह नहीं है ॥१७॥</p>
+<p>3अपसव्यं विशीणं तु गन्धवंनगरं यदा ।</p>
+<p>तदा विखुप्यते राष्ट्रं बलचोभश्च जायते ॥१=॥</p>
+<p>अपसव्य-द्त्तिणकी ओर जर्जरित गन्धर्वनगर दिखलाई पड़े तो राष्ट्रमें विष्लव-उपद्रव और सेनामें चोभ होता है ॥१८॥</p>
+<p>यदा गन्धर्वनगरं प्रविशेचाभिदत्तिणम् ।</p>
+<p>अपूर्वां लभते राजा तदा स्फीतां वसुन्धराम् ॥१९॥</p>
+<p>जब गन्धर्वनगर दत्तिणसे प्रवेश करे-दत्तिणसे चारों दिशाओंको ओर घुमता हुआ दिखलाई दे तब राजा अपूर्व विशालभूमि प्राप्त करता है ॥१६॥</p>
+<p>सध्वजं सपताकं वा सुस्निग्धं सुप्रतिष्ठितम् ।</p>
+<p>शान्तां दिशं प्रपद्येत राजवृद्धिं तथा भवेत् ॥२०॥</p>
+<p>ध्वजा और पताकाओंसे युक्त स्निग्ध तथा सुव्यवस्थित शान्त दिशा-नीरव दिशामें गन्धर्वनगर दिखलाई पड़े तो राजधुद्धिका फलादेश सममना चाहिए ।।२०।।</p>
+<p>यदा अचा अर्धनैमिश्रं सधनैः सबलाहकम् ।</p>
+<p>गन्धर्वनगरं स्निग्धं विन्द्यादुदकसंप्लवम् ॥२१॥</p>
+<p>यदि शुभ मेघोंसे युक्त विद्यत् महित स्निग्ध गन्धर्वनगर दिखलाई पड़े तो जलकी बाढ़ आती है-वर्षा अधिक होती है और नदियोंमें बाद आती है; सर्वत्र जल ही जल दिखलाई पड़ता है ॥२१॥</p>
+<p>सध्वजं सपताकं वा गन्धर्वनगरं भवेत्।</p>
+<p>दीप्तां दिशं समाश्रित्य नियतं राजमृत्युदम् ॥२२॥</p>
+<p>यदि ध्वजा और पताका सहित गन्धर्वनगर पूर्वदिशामें दिखलाई पड़े तो नियमित रूपसे राजाकी मृत्यु होती है ॥२२॥</p>
+<p>विदिद्य चापि सर्वासु गन्धवनगरं यदा ।</p>
+<p>सङ्करः सर्ववर्णानां तदा भवति दारुणः ॥२३॥</p>
+<p>यदि सभी विदिशाओं में गन्धर्वनगर दिखलाई पड़े तो सभी वर्णीका अत्यन्त संकर सम्मिश्रण होता है ॥२३॥<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">1</a></sup></p>
+<p>भद्रबाहसंहिता 998</p>
+<p>दिवर्णं वा त्रिवर्णं व गन्धर्वनगरं भवेत् ।</p>
+<p>चातर्वर्ण्यमयं मेदं तदाऽत्रापि विनिर्दिशेत् ॥२४॥</p>
+<p>यदि दो रंग, तीन रंग या चार रंगका गन्धर्वनगर दिखलाई पड़े तो भी उक्त प्रकारका हो फल घटित होता है ॥२४॥</p>
+<p>अनेकवर्णसंस्थानं गन्धर्वनगरं 'यदा ।</p>
+<p>चभ्यन्ते तत्र राष्टाणि ग्रामाश्च नगराणि च ॥२४॥</p>
+<p>सङ्ग्रामाश्रापि जायन्ते मांसशोणितकईमाः ।</p>
+<p>ऐतैश्व लत्त्रणैर्युक्तं भद्रबाहुवचो यथा ॥२६॥</p>
+<p>यदि अनेक वर्ण और आकारका गन्धर्वनगर दिखलाई पड़े तो नगर, त्राम और राष्ट्रमें चोभ उत्पन्न होता है युद्ध होते हैं, और मांस तथा रक्तको कीचड़ उत्पन्न हो जाती है। उक्त प्रकारके निमित्तसे अनेक प्रकारका उत्पात होता है, इस प्रकारका भद्रवाहु स्वामीका वचन है ॥२५-२६॥</p>
+<p>रक्तं गन्धवनगरं चत्रियाणां भयावहम् ।</p>
+<p>पीतं वैश्यान निहन्त्याशु कृष्णं शुद्रान् सितं द्विजान् ॥२७॥</p>
+<p>लाल रंगका गन्धर्वनगर चत्रियोंके लिए भयोत्पादक, पीतवर्णका गन्धर्वनगर वैश्योंको, कृष्णवर्णका गन्धर्वनगर शुद्रोंको और श्वेतवर्णका गन्धर्वनगर बाह्यणोंको भयोत्पादक होनेके साथ शीघ्र ही विनाश करता है ॥२७॥</p>
+<p>अरण्यानि तु सर्वाणि गन्धर्वनगरं यदा ।</p>
+<p>आरण्यं जायते "सर्वे "तद्राष्ट्रं नात्र संशयः ॥२=॥</p>
+<p>यदि अरण्यमें गन्धर्वनगर दिखलाई पड़े तो शीघ्र ही राष्ट्र उजड़कर अरण्य-जंगल वन जाता है, इसमें सन्देह नहीं है ॥२८॥</p>
+<p>अम्बरेषुदकं विन्दाद भयं प्रहरणेषु च ।</p>
+<p>अग्निजेष्ट्रपकरणेषु भयमग्नेः समादिशेत् ॥२६॥</p>
+<p>यदि स्वच्छ आकाशमें गन्धर्वनगर दिखलाई पड़े तो जलकी युष्टि, अस्त्रोंके बीच गन्धर्व- नगर दिखलाई पड़े तो भय और अग्नि सम्बन्धी उपकरणोंके मध्य गन्धर्वनगर दिखलाई पड़े तो अग्निभय होता है ॥२१॥</p>
+<p>श्चभाऽशुभं विजानीयाचातुर्वर्ण्यं यथाक्रमम् ।</p>
+<p>दिज्ञ सर्वासु नियतं भद्रवाहुवचो यथा ॥३०॥</p>
+<p>त्राह्मण, चत्रिय, वैश्य और शूद्र वर्णको कमानुसार पूर्वादि सभी दिशाओंके गन्धवनगरके अनुसार भद्रवाहुस्वामीके वचनांसे शुभाशुभत्व जानना चाहिए ॥३०॥</p>
+<p>उल्कावत् साधनं दिद्यु जानीयात् पूर्वकीर्तितम् ।</p>
+<p>गन्धर्वनगरं सर्वं यथावदनुपूर्वशः ॥३१॥</p>
+<p>उल्काके समान पूर्व बताये गये निमित्तोंके अनुसार गन्धर्वनगरोंके फलाफलको अवगत कर लेना चाहिए ॥३१॥</p>
+<p>इति भद्रबाहविरचिते निखिलनिमित्तीयाधिकारद्वादशाङ्गात-उद्धत-</p>
+<p>निमित्तशाखे गन्धर्वनगरं एकादशमं लक्षराम् ।</p>
+<p>विवेचन-वराहमिहिरने उत्तर, पूर्व, दत्तिण और पश्चिम दिशाके गन्धर्वनगरका फला- देश कमशः प्रोहित, राजा, सेनापति और युवराजको विघ्नकारक बताया है। श्वेत, रक्त, पीत और कृष्ण वर्गके गन्धवनगरको बाह्यण, च्त्रिय, वैश्य और शूदोंके नाशका कारण मात्र है। उत्तर दिशामें गन्धर्वनगर ही तो राजाओंको जयदायी, ईशान, अग्नि और आयुकोणमें स्थित हो तो नीच जातिका नाश होता है। शान्त दिशामें तोरणयुक्त गन्धवनगर दिखलाई दे तो प्रशासकोंकी विजय होती है। यदि सभी दिशाओं में गन्धर्वनगर दिखलाई दे तो राजा और राज्यके लिए समान रूपसे भयदायक होता है। धूम, अनल और इन्द्रधनुषके समान हो तो चोर और वनवासियोंको कष्ट देता है । कुछ पाण्डुरंगका गन्धर्वनगर हो तो वज्रपात होता है, भयंकर पवन भी चलता है। दीप्त दिशामें गन्धर्वनगर हो तो राजाकी मृत्य, वाम दिशामें हो तो शत्रभय और दक्तिण भागमें स्थित हो तो जयकी प्राप्ति होती है। नाना रंगकी पताकासे युक्त गन्धर्वनगर दिखलाई पड़े तो रणमें हाथी, मनुष्य और घोड़ोंका अधिक रक्तपात होता है।</p>
+<p>आचार्य ऋषिषुत्र ने बतलाया है कि पूर्व दिशामें गन्धर्वनगर दिखाई पड़े तो पश्चिम दिशाका नाश अवश्य होता है। पश्चिममें अन्न और वस्त्र की कमी रहती है। अनेक प्रकारके कष्ट पश्चिम निवासियोंको सहन करने पड़ते हैं। दत्तिण दिशामें गन्धर्वनगर दिखलाई दे तो राजाका नाश होता है, प्रशासक वर्गमें आपसी मनमुटाव भी रहता है, नेताओंमें परस्परिक कलह होती है. जिससे आन्तरिक अशान्ति होती रहती है। पश्चिम दिशाका गन्धर्वनगर पूर्वके वैभवका विनाश करता है । पूर्वमें हैजा, प्लेग जैसी संक्रामक बीमारियाँ फैलती हैं और मलेरिया का प्रकोप भी अधिक रहेगा। उक्त दिशाका गन्धर्वनगर पूर्व दिशाके निवासियोंको अनेक प्रकारका कष्ट देता है। उत्तर दिशाका गन्धर्वनगर उत्तर निवासियोंके लिए ही कष्टकारक होता है। यह धन, जन और वैभवका विनाश करता है। हेमन्तऋतुके गन्धर्वनगरसे रोगोंका विशेष आतंक रहता है। वसन्तऋतुमें दिखाई देनेवाला गन्धर्वनगर सुकाल करता है तथा जनताका पूर्णरूपसे आधिक विकास होता है। प्रीष्मऋतुमें दिखलाई देनेवाला गन्धर्वनगर नगरका विनाश करता है, नागरिकों में अनेक प्रकारसे अशान्ति फैलाता है। अनाजकी उपज भी कम होती है। वस्त्राभावके कारण भी जनतामें अशान्ति रहती है। आपसमें भी भगड़े बढ़ते हैं, जिससे परि- स्थिति उत्तरोत्तर विषम होती जाती है। वर्षा ऋतुमें दिखलाई देनेवाला गन्धर्वनगर वर्षाका अभाव करता है । इस गन्धर्वनगरका फल दुष्काल भी है । व्यापारी और कुपक दोनोंके लिए ही इस प्रकारके गन्धर्वनगरका फलादेश अशुभ होता है। जिस वर्षमें उक्त प्रकारका गन्धर्व- नगर दिखलाई पड़ता है, उस वर्षमें गेहूँ और चावलकी उपज भी बहुत कम होती है।</p>
+<p>१. गन्धवंनगरं सब । शरद्ऋतुमें गन्धर्वनगर दिखाई पड़े तो मनुष्योंको अनेक प्रकारकी पीड़ा होती है। चोट लगना, शरीरमें घाव लगना, चेचक निकलना, एवं अनेक प्रकारके फोड़े होना आदि फल घटित होता है। अवशोप ऋतुओंमें गन्धर्वनगर दिखलाई दे तो नागरिकोंको कष्ट होता है। साथ ही छः महीने तक उपद्रव होते रहते हैं। प्रकृतिका प्रकोप होनेसे अनेक प्रकारकी बीमारियाँ भी होती हैं। रात्रिमें गन्धर्वनगर दिखलाई पड़ ेतो देशकी आर्थिक हानि, वैदेशिक सम्मानका अभाव, तथा देशवासियोंको अनेक प्रकारके कष्ट सहन करने पड़ते हैं। यदि कुछ रात्रि शेष रहे तव गन्धर्वनगर दिखलाई पड़े तो चोर, नृपति, प्रबन्धक एवं पूँजीपतियोंके लिए हानिकारक होता है। रात्रिके अन्तिम पहरमें--- ब्रह्ममुहूर्त कालमें गन्धर्वनगर दिखलाई पड़े तो उस प्रदेशमें धनका अधिक विकास होता है। भूमिके नीचेसे धन प्राप्त होता है। यह गन्धवनगर सुभिक्ष कारक है। इसके दारा धन-धान्यकी वृद्धि होती है। प्रशासक वर्गका भी अभ्यूदय होता है। कला-कौशलकी वृद्धि- के लिए भी इस समयका गन्धर्वनगर श्रेष्ठ माना गया है।</p>
+<p>पँचरंगा गन्धर्वनगर हो तो नागरिकोंमें भय और आतङ्का सख्रार करता है, रोगभय भी इसके द्वारा होते हैं। हवा बहुत तेज चलती है, जिससे फसलको भी ज्ञति पहुँचती है। रवेत और रक्तवर्णको वस्तुओंकी मँहगाई विशेषरूपसे रहती है। जनतामें अशान्ति और आतङ्क फैलता है। रवेतवर्णका गन्धर्वनगर हो तो घी, तेल और दूधका नाश होता है। पशुओंकी भी कमी होती है और अनेक प्रकारकी व्याधियाँ भी व्याप्त हो जाती हैं। गाय, बैठ और घोड़ों की क्रीमतमें अधिक वृद्धि होती है। तिलहन और तिलका भाव ऊँचा बढ़ता है। बिदेशोंसे व्यापारिक सम्बन्ध हढ़ होता है। काले रङ्गका गन्धर्वनगर वस्त्रनाश करता है, कपासकी उत्पत्ति कम होती है तथा वस्त्र बनानेवाले मिलॉमें भी हड़ताल होती है, जिससे वस्त्रका भाव तेज हो जाता है। कागज तथा कागजके द्वारा निर्मित वस्तुओंके मूल्यमें भी बुद्धि होती है। पुरानी वस्तुओंका भाव मी बढ़ जाता है तथा वस्तुओंकी कमी होनेके कारण वाजार तेज होता जाता है। लालरङ्गका गन्धर्वनगर अधिक अशुभ होता है, यह जितनी ज्यादा देर तक दिखलाई पड़ता रहता है, उतना ही हानिकारक होता है। इस प्रकारके गन्धर्वनगरका फल मारपोट, भगड़ा, उपद्रव, अख-शासका प्रहार एवं अन्य प्रकारसे भगड़े -टण्टोंका होना आदि है। सभी प्रकारके रङ्गोंमें ठालरङ्गका गन्धवनगर अशुभ कहा गया है। इसका फल रक्तपात निश्चित है। जिस रङ्गका गन्धर्वनगर जितने अधिक समय तक रहता है, उसका फल उतना ही अधिक शुभाशुभ समझना चाहिए।</p>
+<p>गन्धर्वनगर जिस स्थान या नगरमें दिखलाई देता है, उसका फलादेश उसी स्थान और नगरमें सममतना चाहिए। जिस दिशामें दिखलाई दे उस दिशामें भी हानि या लाभ पहुँचाता है। इसका फलादेश विश्वजनीन नहीं होता, केवल थोड़ से प्रदेशमें ही होता है। जब गन्धर्व- नगर आकाशके तारोंकी तरह बीचमें छाया हुआ दिखळाई दे तो मध्य देशको अवश्य नाश करता है। यह जितनी दूर तक फैला हुआ दिखलाई दे तो समझ लेना चाहिए कि उतनी दूर तक देशका नाश होगा। रोग, मरण, दुर्भिक्ष आदि अनिष्ठकारक फलादेशोंकी प्राप्ति होती है। इस प्रकारका गन्धर्वनगर जनता, प्रशासक और उच्चवर्गके लोगोंके लिए भी भयदायक होता है। अवर्षण, सूखा आदिके कारण फसल भी मारी जाती है। यदि गन्धर्वनगर इन्द्रधनुषाकार या सॉपके बिलके आकारमें दिखलाई पड़े तो देशनाश, दुर्भिच, मरण, व्याधि आदि अनेक प्रकारके अनिष्टकारक फल प्राप्त होते हैं। यदि चहारदीवारीके समान गन्धर्वनगरकी भी चहार- दीवारी दिखलाई पड़े और ऊपरके गुम्बज भी दिखलाई पड़ें तो निश्चयतः प्रशासक या मन्त्री का विनाश होता है। नगरके मुखियाके लिए भी इस प्रकारका गन्धर्वनगर अत्यन्त दुःख- दायक बताया गया है। जिस गन्धर्वनगरका ऊपरी हिस्सा टूटा हुआ दिखलाई दे तो दस दिन के भीतर ही किसी प्रधान व्यक्तिकी मृत्यु करता है। ऊपर स्वर्णकी गुम्बजें दिखलाई पड़ें और उनपर स्वर्ण-कल्लश भी दिखलाई देते हों तो निश्चयतः उस प्रदेशकी आर्थिक हानि, किसी प्रधान व्यक्तिकी मृत्यु, वस्तुओंकी मँहगाई और रोगादि उपद्रव होते हैं। जब गन्धर्वनगरके घरोंकी स्थिति ऊँचे मन्दिरोंके समान दिखलाई दे और उनके कलशों पर मालाएँ लटकती हुई दिखलाई पड़ें तो सुभिन्न, समयानुसार वर्षा, कृषिका विकास, अच्छी फसल और धन-धान्यकी समृद्धि होती है। टूटते-ढहते गन्धर्वनगर दिखलाई दें तो उनका फल अच्छा नहीं होता। रोग और मानसिक आपत्तियोंके साथ पारस्परिक कलहकी भी सूचना समझनी चाहिए। जिस गन्धर्व नगरके द्वारपर सिंहाकृति दिखलाई दे, वह जनतामें वल, पौरुष और शक्तिका विकास करता है। वृषभाकृतिवाला गन्धर्वनगर जनताको धर्म-मार्गकी ओर ले जानेवाला है। उस प्रदेशकी जनतामें संयम और धर्मकी भावनाएँ विशेषरूपसे उत्पन्न होती हैं। जो व्यक्ति उक्त प्रकारके गन्धर्वनगरोंको स्वर्णाकृतिमें देखता है, उसे उस क्षेत्रमें शान्ति समभ छेनी चाहिए।</p>
+<p>मास और वारके अनुसार गन्धर्वनगरका फलादेश---यदि रविवारको गन्धर्वनगर दिखलाई पड़े तो जनताको कष्ट, दुर्भिच्च, अन्नका भाव तेज, तृणकी कमी, वृश्चिक-सर्प आदि विषेळे जन्तुओंकी बृद्धि, व्यापारमें लाभ, कृषिका विनाश और अन्य प्रकारके उपद्रव भी होते हैं । तेज वायु चलता है, आश्विन मासमें कुछ वर्षा होती है, जिससे साधारण रूपसे चैती फसल हो जाती है। रविवारको सन्ध्यामें गन्धर्वनगर देखनेसे भूकम्पका भय, मध्याह्न में गन्धर्वनगर देखनेसे जनतामें अराजकता एवं प्रातःकाल सूर्योदयके साथ गत्धर्वनगर दिखलाई पड़े तो नगरमें साधारणतः शान्ति रहती है। सन्ध्याकालका गन्धर्वनगर बहत अधिक वरा समझा जाता है। रातमें दिखलाई देनेसे कम फल देता है। मेघविजय गणिने रविवारके गन्धर्वनगरको अधिक अशुभकारक बतलाया है। इस दिनका गन्धर्वनगर वर्षाका अभाव करता है तथा व्यापारिक दृष्टिसे भी हानिकारक होता है। सोमवारको गन्धर्वनगर दीप्तियुक्त दिखलाई पड़े तो कलाकारोंके लिए शुभफल, प्रशासकवर्ग और कृषकोंके लिए भी शुभ-फलदायक होता है। इस प्रकारके गन्धर्वनगरके देखनेसे आवण और आषाड़ मासमें अच्छी वर्षा होती है। साट्रपद और आश्विन में वर्षाकी कमी रहती है। यदि इस प्रकारका गन्धर्वनगर ज्येष्ठमासमें रविवारको दिखलाई पड़ो तो निश्चयतः दुर्भित्त होता है । आपाढ़में रविवारको दिखलाई पड़े तो आश्विनमें वर्षा, अव- शेष महीनोंमें वर्षाका अभाव तथा साधारण फसल, आवणमें दिखलाई पड़े तो भूकम्पका भय, मार्गशीर्षमें अल्प वर्षा, वन-बगीचोंकी बुद्धि, खनिज पदार्थोंकी उपजमें कमी; भाद्रपद मासमें रविवारको गन्धर्वनगर दिखलाई पड़े तो आश्विन और कार्त्तिकमें अनेक प्रकारके रोग, जनतामें अशान्ति तथा उपद्रव होते हैं। आश्विन मासमें रविवारको गन्धर्वनगर दिखलाई पड़े तो साधारण कष्ट, माघमें ओलोंकी वर्षा, भयद्भर शीतका प्रकोप और चैती फसलकी हानि होती है। कात्तिक और अगहन मासमें रविवारके दिन गन्धर्वनगर दिखलाई पड़े तो अनेक प्रकारके रोगोंके साथ घृत, द्ध, तैल आदि पदार्थों का अभाव होता है, पशुओंके लिए चारेकी भी कमी रहती है। पौप और माघ मासमें गन्धर्वनगर रविवारको दिखलाई पड़े तो छः महीनों तक जनताको आर्थिक कष्ट रहता है। निमोनिया और प्लेग दो महीने तक विशेष रूपसे उत्पन्न होते हैं। होलीके दिन गन्धर्वनगर दिखलाई पड़े तो आगामी वर्ष घोर दुर्भिन्न पड़ता है। अन्नकी अत्यन्त कमी रहती है, चोर और छटेरोंका भय-आतंक बढ़ता चला जाता है। फाल्गून और चैन्नमें रविवारके दिन गन्धर्वनगर दिखलाई पड़े तो जिस दिन गन्धर्वनगरका दर्शन हो उससे ग्यारह दिनके भोतरमें भूकम्प या अन्य किसी भी प्रकारका महान् उत्पात होता है । वज्रपात होना या आकस्मिक घटनाओंका घटित होना आदि फलादेश सममतना चाहिए । वैशाख महीनेमें रविवार को गन्धर्वनगर दिखलाई पड़े तो साधारणतः शुभ फल होता है। केवल उस प्रदेशके प्रशासका- 195 धिकारीके लिए अनिष्टप्रद सममना चाहिए । इसी प्रकार ज्येष्ठमासमें सोमवारको गन्धर्वनगर दिखलाई पड़े तो जनतामें साधारण शान्ति, आषाढ़ मासमें सोमवारको गन्धर्वनगर दिखलाई पड़ तो श्रावणमें वर्षाकी कमी, धान्योत्पत्तिकी साधारण कमी, वस्त्रके व्यापारमें लाभ, घी, नमक और चीनीके व्यापारमें अत्यधिक लाभ, सोना-चाँदीके व्यापारमें साधारण हानि और अन्नके व्यापारमें लाभ होता है। आवण मासमें सोमवारको गन्धवनगर दिखलाई पड़े तो चातुर्मासमें अच्छी वर्षा, श्रेष्ठ फसल और जनतामें सुख-शान्ति रहती है। व्यापारियोंके लिए भी इस महीनेका गन्धर्वनगर उत्तम माना गया है। भाद्रपद और आश्विनमासमें सोमवार के दिनका गन्धर्वनगर अनिष्टकारक, छोहा, सोना, चाँदी आदि धातुओंके व्यापारमें अत्यधिक लाभ, फसल साधारण एवं जनतामें शान्ति रहती है। कार्त्तिकमासके सोमवार को गन्धर्वनगर दिखलाई पड़े तो शरद ऋत्में अत्यधिक हवा चलती है, जिससे शीतका प्रकोप बढ़ जाता है। अगहन मासमें गन्धर्वनगर सोमवारको दिखलाई पड़े तो सुभिक्ष, शान्ति और आर्थिक विकास होता है। मांगलिक कार्योंकी वृद्धिके लिए यह गन्धर्वनगर उत्तम माना गया है। पौष, माघ और फाल्गुन मासमें सोमवारको गन्धर्वनगर दिखलाई पड़े तो आगामी वर्ष सुभित्त, अनेक प्रकारके रोगोंकी वृद्धि, देशकी समृद्धि और व्यापारमें साधारण लाभ होता है। चैत्रमासमें सोमवारको गन्धर्वनगर दिखलाई पडे तो जनताको कष्ट, आर्थिक चति, अनेक प्रकारकी व्याधियाँ और प्रशासकवर्गका विनाश होता है । अन्य प्रदेशोंसे संघर्षका भी भय रहता है । वैशाखमासमें सोमवारको गन्धर्वनगर दिखलाई दे तो जनतामें धार्मिक रुचि उत्पन्न होती है, उस वर्ष अनेक धार्मिक महोत्सव होते हैं। राजा, प्रजा सभीमें धर्माचरणका विकास होता है।</p>
+<p>ज्येष्ठमासमें मंगळवारको गन्धर्वनगर दिखलाई पड़े तो उस वर्ष आपाटमें साधारण वर्षा होती है, आवण और भाद्रपदमें वर्षाकी कमी रहती है तथा आश्विनमासमें पुनः वर्षा हो जाती है, जिससे फसल अच्छी हो जाती है। व्यापारिक दृष्टिसे वर्ष अच्छा नहीं रहता। लोहा, सोना और वस्त्रके व्यापारमें हानि उठानी पड़ती है। पुराने पदार्थींके व्यापारमें लाभ होता है। कागजके मूल्यमें भी वृद्धि होती है। इसी मद्दीनेमें व्रधवारको गन्धवनगर दिखलाई पड़े तो अशान्ति, कष्ट, भूकम्प, वज्रपात, रोग, धनहानि आदि फल प्राप्त होता है। गुरुवारको गन्धर्वनगर दिखलाई पड़े तो जनताको लाभ, पारस्परिक प्रेम, शान्ति और सुभिन्न होता है। शुकवारको इस महीनेमें गन्धर्वनगर दिखलाई पड़े तो साधारण व्यक्तियोंको विशेष लाभ, धनो-मानियोंको कष्ट, प्रशासकवर्गकी हानि, ततप्रदेशीय किसी नेताकी मृत्य, कलाकारोंको कष्ट और वर्षा साधारणतः अच्छी होती है। फसल भी अच्छी होती है। इसी महीनेमें शनिवारको गन्धर्वनगर दिखलाई पड़े तो वर्षाका अभाव, दुर्भिच, जनताको कष्ट, तेज वायु या तूफानोंका प्रकोप, अग्निभय, शस्त्रभय, विपैछे जन्तुओंका विकास तथा उनके प्रभावसे जनतामें अधिक आतंक होता है।</p>
+<p>आषाड महीनेमें मंगलवारके दिन गन्धर्वनगर दिखलाई पड़े तो अच्छी वर्षा, सुभिन्न, अन्नका भाव सस्ता, सोना, चाँदीके मूल्यमें भी गिरावट, कलाकार और शिल्पियोंको सुख-शान्ति, देशका आर्थिक विकास, व्यापारी समाजको सुख और प्रशासकोंको भी शाग्ति मिलती है। केवल लोहेकी बनी वस्तुओं में हानि होती है। इसी महीनेमें वुधवारको गन्धवनगर दिखलाई पड़े तो जनताको साधारण कष्ट, अच्छी वर्षा, सुभिक्ष और व्यापारमें साधारण लाभ होता है। बज्रपातका योग अधिक रहता है। इस दिन गुरुवारको गन्धर्वनगर दिखलाई पड़े तो भी जनताको विशेष लाभ, अच्छी वर्षा, सुभिन्न, अेष्ठ फसल, व्यापारमें लाभ और सभी प्रकारका अमन-चैन रहता है। शकवारको गन्धर्वनगर दिखलाई पड़े तो साधारण वर्षा, पर फसल अच्छी, वस्त्रके व्यापारमें अधिक लाभ, मशीनोंके कल-पुर्जोंमें अधिक लाभ, गुड़, चीनीका भाव सस्ता एवं प्रतिदिन उपभोगमें आनेवाळी वस्तुएँ मँहगी होती हैं । शनिवारको गन्धर्वनगर उक्त महीनेमें दिखलाई पड़े तो साधारण वर्षा, फसलकी कमी और व्यापारियोंको कष्ट होता है।</p>
+<p>श्रावणमासमें मंगळवारको गन्धर्वनगर दिखळाई पड़े तो वर्षांकी कमी, किन्तु भाद्रपदमें अच्छी वर्षा, फसल साधारण, धन-धान्यकी वृद्धि, व्यापारियोंको लाभ, जनताको कष्ट, वस्त्रका अभाव, आपसी-कलह और उक्त प्रदेशमें उपद्रव होते हैं। वुधवारको गन्धर्वनगर दिखलाई पड़ तो अल्पवर्षा, साधारण फसल, घी की मँहगी, तैलको भी मँहगी, वस्त्रका बाजार सस्ता, सोना- चाँदीका बाजार भी सस्ता, शरद ऋतमें अधिक शीत, अन्नका भाव भी मँहगा रहता है। साधारण जनताको तो कप्ट होता ही है, पर धनो-मानियोंको भी अनेक प्रकारके कप्ट सहन करने पड़ते हैं। गुरुवारको गन्धर्वनगर दिखलाई पड़े तो अच्छी वर्षा, सुभिक्ष, जनतामें शान्ति और व्यापारियोंको साधारण लाभ होता है। शुक्रवारको गन्धर्वनगर दिखलाई पड़े तो वर्षाभाव, दुर्भित्त और जनताको आर्थिक कष्ट होता है। शनिवारको गन्धर्वनगर दिखलाई पड़े तो घोर दर्भिच और नाना प्रकारके उपद्रव होते हैं।</p>
+<p>भाद्रपद मासमें मङ्गळवारको गन्धर्वनगर दिखलाई पड़े तो अल्पवर्षा, फसलको कमी, जनताको कष्ट एवं आर्थिक चति होती है। वुधवारको दिखालाई पड़े तो अच्छी वर्षा, सुभिक्ष, व्यापारी समाजको लाभ, मसालेके व्यापारमें हानि एवं पशुओंमें अनेक प्रकारके रोग फैलते हैं। गुरुवारको गन्धर्वनगर दिखलाई पड़े तो अतिवृष्टि, फसलकी कमी, बाढ़, राजाकी मृत्यु, नागरिकोंको अशान्ति, वृत, तैलके व्यापारमें लाभ और गुड़, चीनोका भाव घटता है। शुकवार- को गन्धर्व नगर दिखलाई पड़े तो जनताको कष्ट, अनेक प्रकारके उपद्रव, व्यापारमें हानि और अभिजात्य वर्गके व्यक्तियोंको कष्ट होता है । शनिवारको गन्धर्वनगर दिखलाई पड़े तो वर्षामें रुकावट, फसलकी कमी और धान्यका भाव मँहगा होता है।</p>
+<p>आहिवन मासमें मंगळवारको गन्धर्वनगर दिखलाई पड़े तो सामान्य वर्षा, माधमें विशेष वर्षा और शीतका प्रकोप, फसल साधारण, खनिज पदार्थोंका विकास और देशकी समृद्धि होती है । बधवारको गन्धर्वनगर दिखलाई पड़े तो अच्छी वर्षा, सामान्य शीत, माधमें वज- पात, अन्नका भाव मँहगा और व्यापारीवर्ग या धोबी, कुम्हार, नाई आदिके लिए फाल्गुन, चैत्र और वैशाखमें कष्ट होता है। गुरुवारको गन्धर्वनगर दिखलाई पड़ तो जिस दिन इसका दर्शन होता है, उस दिनके आठ दिन परचात् ही घोर वर्षा होती है। इस वर्षासे नदियोंमें वाढ आनेकी भी संभावना रहती है। व्यापारीवर्गके लिए यह दर्शन उत्तम माना गया है। शकवारको गन्धर्वनगर दिखलाई पड़े तो जनताको आनन्द, सुभिन्न, परस्परमें सहयोगकी भावनाका विकास, धन-जनकी वृद्धि एवं नागरिकोंको सुख-शान्ति मिळती है। शनिवारको गन्धर्वनगर दिखलाई पड़े तो साधारण जनताको भी कष्ट होता है। वर्षा अच्छी होती है, पर असामयिक वर्षा होनेके कारण जनताके साथ पशुवर्गको भी कष्ट उठाना पड़ता है।</p>
+<p>कात्तिक मासमें मंगलवारको गन्धर्वनगर दिखलाई पड़े तो अग्निका प्रकोप होता है. अनेक स्थानों पर आग लगनेकी घटनाएँ सुनाई पड़ती हैं। व्यापारमें घाटा होता है। देशमें कछ अशान्ति रहती है। पशुओंके लिए चारेका अभाव रहता है। वुधवारको गन्धर्वनगर दिखलाई पड़े तो शीतका प्रकोप होता है। शहरोंमें भी ओले बरसते हैं। पशु और मनुष्योंको अपार कष्ट होता है। गुरुवारको गन्धर्वनगर दिखलाई पड़े तो जनताको अपार कष्ट होता है। यद्यपि आर्थिक विकासके लिए इस प्रकारके गन्धर्वनगर दिखलाई पड़ना उत्तम होता है । शकको गन्धर्वनगर दिखलाई पड़े तो शान्ति रहती है । जनतामें सहयोग बढ़ता है। औद्योगिक विकास- के लिए उत्तम होता है। शनिवारको गन्धर्वनगर दिखलाई पड़े तो सिंह, व्याघ्र आदि हिंसक पशुओं द्वारा जनताको कष्ट होता है। व्यापारके लिए इस प्रकारके गन्धर्वनगरका दिखलाई पडना शभ नहीं है।</p>
+<p>मार्गशीर्ष मासमें मंगलवारके दिन गन्धर्वनगर दिखलाई पडे तो जनताको कष्ट, आगामी वर्ष उत्तम वर्षा, फसल अच्छी और वड़े पुँजीपतियोंको कष्ट होता है । वुधवारको गन्धर्वनगर दिखलाई पड़े तो भी जनताको कष्ठ होता है। गुरुवारको गन्धर्वनगरका दिखलाई पड़ना अच्छा होता है, देशका सर्वाझीण विकास होता है। शुक्रवारको गन्धर्वनगरका देखा जाना लाभ, सख, आरोग्य और शनिवारको देखनेसे हानि होती है । शनिवारकी शामको यदि पश्चिम दिशामें गन्धर्वनगर दिखलाई पड़ ेतो गदर होता है। कोई किसीको पछता नहीं, मारकाट और छटपाटकी स्थिति उत्पन्न हो जाती है।</p>
+<p>पौषमासमें मंगलवारको गन्धर्वनगर दिखलाई पड़े तो प्रजाको कष्ट, रोग और अग्निभय; बुधवारको दिखलाई पड़े तो शान्ति, धन और यशकी प्राप्ति; गुरुवारको दिखलाई पड़े तो पर्ण सभित्त, धान्यका भाव सस्ता, सोना-चाँदीका भाव मँहगा; शुक्रवारको दिखलाई पड़े तो आगामी वर्ष घनघोर वर्षा, आर्थिक कष्ट, आवासकी समस्या और अन्नकष्ट; एवं शनिवारको गन्धर्वनगर दिखलाई पड़े तो राजा और प्रजा दोनोंको अपार कष्ट होता है।</p>
+<p>माधमासमें मंगळवारको गन्धवनगर दिखळाई पड़े तो चैती फसल बहुत उत्तम, लोहाके व्यापारमें पूर्ण लाभ, रब्बर या गोंदुके व्यापारमें हानि, राजनैतिक उपद्रव और अशान्ति; बुध- वारको दिखलाई पड़े तो उत्तम वर्षा, सुभिन्न, आर्थिक विकास और शान्ति; गुरुवारको दिख- लाई पड़े तो सख, सभिच और प्रसन्नता; शुक्रवारको दिखलाई पड़े तो शान्ति, लाभ और आनन्द एवं शनिवारको दिखलाई पड़े तो अपार कष्ट होता है। प्रातःकाल शनिवारको इस महीनेमें गन्धवनगरका देखना शुभ होता है । उस प्रदेशमें सभिक्ष, सख और शान्ति रहती है ।</p>
+<p>फाल्गनमासमें मंगळवारको गन्धर्वनगर दिखलाई पड़े तो आषाइसे आश्विन तक अच्छी वर्षा होती है, गेहूँ, धान, ज्वार, जौ, गन्नाके भावमें मँहगी रहती है। यद्यपि कार्त्तिकके पश्चात् ये पदार्थ भी सस्ते हो जाते हैं। व्यापारियों, कलाकारों और राजनीतिज्ञोंके लिए वर्ष उत्तम रहता है। व्रधवारको गन्धर्वनगर दिखलाई देनेसे फसलमें कमी, राजा या अधिकारी शासकका विनाश, पंचायतमें मतभेद एवं सोना-चाँदीके व्यापारमें लाभ; गुरुवारको दिखलाई दे तो पीले रंगकी वस्तओंका भाव सरता, लाल रंगकी वस्तुओंका भाव मँहगा और तिल, तिलहन आदिका भाव समर्घ, शुकको दिखलाई पड़े तो पत्थर, चूनेके व्यापारमें विशेष लाभ, जुटमें घाटा और वर्षा समयानुसार एवं शनिवारको दिखलाई पड़ तो वर्षा अच्छी और फसल सामान्यतया अच्छी ही होती है।</p>
+<p>चैत्र मासमें मंगलवारको सन्ध्यासमय गन्धर्वनगर दिखलाई पड़े तो नगरमें अग्निका प्रकोप, पशुओंमें रोग, नागरिकोंमें कलह और अर्थहानि; बुधवारको मध्याह्नमें दिखलाई पड़ तो अर्थविनाश, नागरिकोंमें असन्तोष, रसादि पदार्थांका अभाव और पशुओंके लिए चारेकी कमी; गुरुवारको रात्रिमें गन्धर्वनगर दिखलाई पड़े तो जनताको अत्यन्त कष्ट, व्यसनोंका प्रचार, अधार्मिक जीवन एवं अर्थज्ञति, शुक्रवारको दिखलाई पड़े तो चातुर्मासमें अच्छी वर्षा, उत्तम फसल, अनाजका भाव सस्ता, घी, दूधकी अधिक उत्पत्ति, फलोंकी अधिक उत्पत्ति, व्यापारियोंको लाभ एवं शानिवारको मध्यरात्रि या मध्य दिनमें गन्धर्वनगर दिखलाई पड़े तो जनतामें घोर संघर्ष, मारकाट एवं अशान्ति होती है। अराजकता सर्वत्र फेल जाती है। वैशाख मासमें मंगळवारको प्रातःकाल या अपराज कालमें गन्धर्वनगर दिखलाई पड़े तो चातर्मासमें अच्छी वर्षां और सभित्त, वधवारको दिखलाई पड़े तो व्यापारियोंमें मतभेद, आपसमें फगड़ा और आर्थिक चति; गुरुवारको दिखलाई पडे, तो अनेक प्रकारके लाभ और सुख, शुक्रवारको दिखलाई पडे, तो समय पर वर्षा, धान्यकी अधिक उत्पत्ति और वस्त्र-व्यापारमें लाभ एवं शनिवारको गन्धर्वनगर दिखलाई पड ेतो सामान्यतया अच्छी फसल होती है।</p>
+<p>गन्धर्वनगर सम्बन्धी फलादेश अवगत करते समय उनकी आकृति, रंग और सौम्यता या कुरूपताका भी ख्याल करना पड़ेगा। जो गन्धर्वनगर स्वच्छ होगा उसका फल उतना ही अच्छा और पूर्ण तथा कुरूप और अस्पष्ट गन्धर्वनगरका फलादेश अत्यल्प होता है।</p>
+<p>तत्काल वर्षा होनेके निमित्त-वर्षा ऋतुमें जिस दिन सूर्य अत्यन्त जोशीला, दुस्सह और घृतके रङ्गके समान प्रभावशाली हो उस दिन अवश्य वर्षा होती है। वर्षाकालमें जिस दिन उदयके समयका सर्य अत्यन्त प्रकाशके कारण देखा न जाय, पिघले हुए स्वर्णके समान हो, स्निग्ध वैडर्य मणिकी-सी प्रभावाला हो और अत्यन्त तीव्र होकर तप रहा हो अथवा आकाशमें बहुत ऊँचा चढ़ गया हो तो उस दिन खुब अच्छी वर्षा होती है। उदय या अस्तके समय सुर्य अथवा चन्द्रमा फीका होकर शहदके रङ्गके समान दिखलाई पड़े तथा प्रचण्ड वायु चले तो अतिवृष्टि होती है। सूर्यकी अमोघ किरणें सन्ध्याके समय निकली रहें और बादल पृथ्वीपर मुके रहें तो ये महावृष्टिके छत्तण समझने चाहिए। सूर्यापण्डसे एक प्रकारकी जो सीधो रेखा कभी- कभी दिखलाई देती है, वह अमोघ किरण कहलाती है। चन्द्रमा यदि कबूतर और तोतेकी आँखोंके सहश हो अथवा शहदके रङ्गका हो और आकाशमें चन्द्रमाका दूसरा विम्व दिखलाई दे तो शोघ ही वर्षा होती है। चन्द्रमाके परिवेप चकवाककी आँखोंके समान हों तो वे वृष्टिके सूचक होते हैं और यदि आकाश तीतरके पङ्घोंके समान वादलोंसे आच्छादित हो तो वृष्टि होती है। चन्द्रमाके परिवेष हो, तारागणोंमें तीत्र प्रकाश हो, तो वे युष्टिके सुचक होते हैं। दिशाएँ निर्मल हों और आकाश काकके अण्डेकी कान्तिवाला हो, वायुका गमन रुक कर होता हो एवं आकाश गोनेत्रकी-सी कान्तिवाला हो तो यह भी वृष्टिके आगमनका लज्जण है। रातमें तारे चमकते हों, प्रातःकाल लालवर्णका सूर्य उदय हो और विना वर्षाके इन्द्रधनुष दिखलाई पड़े तो तत्काल वृष्टि समभनी चाहिए। प्रातःकाल इन्द्रधनुप पश्चिम दिशामें दिखलाई देता हो तो शीघ वर्षा होती है। नीलरङ्गवाले बादलोंमें सूर्यके चारों ओर कुण्डलता हो और दिनमें ईशानकोण के अन्दर विजली चमकती हो तो अधिक वर्षा होती है। आवण महीनेमें प्रातःकाल गर्जना हो और जल पर मछलीका भ्रम हो तो अठारह प्रहरके भीतर पृथ्वी जलसे पूरित हो जाती है। आवणमें एक बार ही दत्तिणकी प्रचण्ड हवा चले तो हस्त, चित्रा, स्वाती, मूल, पूर्वापाढ़ा, अवण, पूर्वाभाद्रपद, रेवती, भरणी, उत्तराफाल्गुनी, उत्तरापाढ़ा, उत्तराभाद्रपद और रोहिणी इन नजत्रींके आने पर वर्षा होती है । रातमें गर्जना हो और दिनमें दण्डाकार बिजली चमकती हो और प्राची दिशामें शीतल हवा चलती हो, तो शीघ्र ही वर्षा होती है। पूर्व दिशामें धूम्रवर्ण बादल यदि सूर्यास्त होनेपर काला हो जाय और उत्तरमें मेघमाला हो तो शोघ ही वर्षा होती है। प्रातःकाल सभी दिशाएँ निर्मल हों और मध्याहके समय गर्मी पड़ती हो तो अर्द्धरात्रिके समय प्रजाके सन्तोपके लायक अच्छी वर्षा होती है। अत्यन्त वायुका चलना, सर्वथा वायुका न चलना, अत्यन्त गर्मी पड़ना, अत्यन्त शीत पड़ना, अत्यन्त बादलोंका होना और सर्वथा ही बादलोंका न होना छः प्रकारके मेघके लज्ञण बतलाए गए हैं। बायुका न चलना, बहुत बाय चलना, अत्यन्त गर्मी पड़ना वर्षी होनेके लक्षण हैं। वर्षाकालके आरम्भमें दत्तिण दिशाके अन्दर यदि वाय, वादल या विजली चमकती हुई दिखलाई पड़े तो अवश्य वर्षा होती है। शकवार के निकले हुए बादल यदि शनिवार तक ठहरे रहें तो वे बिना वर्षा किए कभी नष्ट नहीं होते ! उत्तरमें बादलोंका घटाटोप हो रहा हो और पूर्वसे वायु चलता हो तो अवश्य वर्षा होती है। सायझालके समय अनेक तहवाले वादल यदि मोर, धनुष, लाल पूष्प और तोतेके तुल्य हों अथवा जल-जन्तु, लहरों एवं पहाड़ोंके तुल्य हों तो शीघ्र ही वर्षी होती है। तीतरके पंखोंकी-सी आभा वाले विचित्र वर्णके मेघ यदि उदय और अस्तके समय अथवा रात-दिन दिखलाई दे तो शीघ ही बहुत वर्षा होती है। मोटे तहवाले बादलोंसे जब आकाश ढका हआ हो और हवा चारों ओरसे रुकी हुई हो तो शीघ्र ही अधिक वर्षा होती है।</p>
+<p>घड़ में रखा हुआ जल गर्म हो जाय, सब लताओंका मुख ऊँचा हो जाय, कुंकुमका-सा तेज चारों ओर निकलता हो, पत्ती स्नान करते हों, गीदड़ सायंकालमें चिल्लाते हों, सात दिन तक आकाश मेघाच्छन्न रहे, रात्रिमें जुरानू जलके स्थानके समीप जाते हों तो तत्काल वृष्टि होती है। गोवरमें कीटोंका होना, अत्यन्त कठिन परितापका होना, तक-छाछका खट्टा हो जाना, जलका स्वाद रहित हो जाना, मछलियोंका भूमिकी ओर कुदना, बिल्लीका पृथ्वीको खोदना, लोहकी जंगसे दुर्गन्ध निकलना, पर्वतका काजलके समान वर्णका हो जाना, कन्दराओंसे भाषका निकलना, गिरगिट, कुकलास आदिका वृत्तके चोटी पर चढ़कर आकाशको स्थिर होकर देखना, गायोंका सूर्यको देखना, पशु-पत्ती और कुत्तोंका पंजों और खुरों द्वारा कानका खुजलाना, मकानकी छत पर स्थित होकर कुत्तेका आकाशको स्थिर होकर देखना, वगुलोंका पंख फैलाकर स्थिरतासे बैठना, वृत्तपर चढे हए सपौंका चीत्कार शब्द होना, मेढकोंकी जोरकी आवाज आना, चिडियोंका मिट्रीमें स्नान करना, टिटिहरीका जलमें स्नान करना, चातकका जोरसे शब्द करना, छोटे-छोटे सपौँका वृत्त पर चढ्ना, वकरीका अधिक समय तक पवनकी गतिकी ओर मुँह करके खडा रहना, छोटे पेड़ोंकी कलियोंका जल जाना, बड़े पेड़ोंमें कलियोंका निकल आना, बड़की शाखाओंमें खोखलोंका हो जाना, दाढ़ी-मूलोंका चिकना और नरम हो जाना, अत्यधिक गर्मीसे प्राणियोंका व्याकुल होना, मोरके पंखोंमें भन-भन शब्दका होना, गिरगिटका लाल आभा युक्त हो जाना, चातक-मोर-सियार आदि का रोना, आधी रातमें मुर्गौका रोना, मक्खियोंका अधिक घूमना, भ्रमरोंका अधिक घूमना और उनका गोवरकी गोलियोंको ले जाना, काँसेके वर्तनमें जंग लग जाना, वृत्ततुल्य लता आदिका स्निग्ध, छिद्र रहित दिखलाई पड़ना, पित्त प्रकृतिके व्यक्तिका गाढ निद्रामें शयन करना, कागज पर लिखनेसे स्याहीका न सखना, एवं वातप्रधान व्यक्तिके सिरका धमना तत्काल वर्षाका सचक है।</p>
+<p>वर्षाज्ञानके लिए अत्युपयोगी सप्तनाड़ी चक--शनि, बृहस्पति, मंगल, सूर्य, शुक्र, वध और चन्द्रमा इनकी क्रमसे चण्डा, समीरा, दहना, सौम्या, नीरा, जला और अमृता ये सात नाडियाँ होती हैं।</p>
+<p>कृत्तिकासे आरम्भ कर अभिजित् सहित २८ नच्चत्रोंको उपर्युक्त सात नाड़ियोंमें चार बार धुमाकर विभक्त कर देना चाहिए। इस चकमें नच्त्रोंका कम इस प्रकार होगा कि कृत्तिकासे अनुराधा तक सरलकमसे और मघासे धनिष्ठा तक विपरीत कमसे नज्ञोंको लिखे । सात नाडियाँ के मध्यमें सौम्य नाड़ी रहेगी और इसके आगे-पीछे तीन-तीन नाड़ियाँ। दक्तिण दिशामें गई हुई नाड़ियाँ कर कहलायेंगी और उत्तर दिशामें गई हुई नाड़ियाँ सौम्य कहलायेंगी। मध्यमें रहने- बाळी नाड़ी मध्यनाड़ी कही जायगी। ये नाड़ियाँ प्रहयोगके अनुसार फल देती हैं।</p>
+<p>दत्तिणमें निर्जल नाडी दिशा</p>
+<p>उत्तरमें सजल नाडी</p>
+<p>मध्य नाईकि</p>
+<p>समीरा</p>
+<p>चण्डा</p>
+<p>सौम्या</p>
+<p>दहना</p>
+<p>नोरा</p>
+<p>जला</p>
+<p>अमृता नाम स्वामी</p>
+<p>सूर्य या गुरु</p>
+<p>शनि</p>
+<p>गुरु या स्य</p>
+<p>मंगल</p>
+<p>चन्द्रमा</p>
+<p>হাক</p>
+<p>बुध</p>
+<p>कुत्तिका</p>
+<p>रोहिणी</p>
+<p>आश्लेषा</p>
+<p>मुगशिर</p>
+<p>पुनर्वस्</p>
+<p>आद्दी</p>
+<p>पुष्य</p>
+<p>उत्तराफालग्नी पूर्वाफालग्नी</p>
+<p>विशाखा</p>
+<p>स्वाती</p>
+<p>चित्रा</p>
+<p>हस्त</p>
+<p>मधा नचन</p>
+<p>अनुराधा</p>
+<p>उयेषा</p>
+<p>पूर्वापाढा</p>
+<p>उत्तरापाढा</p>
+<p>अभिजित</p>
+<p>श्रवण</p>
+<p>मूल</p>
+<p>भरणी</p>
+<p>अश्विनी</p>
+<p>पूर्वाभाद्रपद</p>
+<p>शतभिषा</p>
+<p>धनिष्टा</p>
+<p>रेवती</p>
+<p>उत्तराभाद्रपद</p>
+<p>सप्तनाड़ी चकद्वारा वर्षाज्ञान करनेकी विधि-जिस प्राममें वर्षाका ज्ञान करना हो, उस मामके नामानुसार नचुत्रका परिज्ञान कर लेना चाहिए। अब इष्टमामके नचुत्रको उपयुक्त चकमें देखना चाहिए कि वह किस नाडीका है। यदि प्राम नचत्रकी सौम्यानाडी-आर्ट्रा, हस्त, पूर्वापाढ़ा और पूर्वाभाद्रपद हो और उसपर चन्द्रमा ग्रुकके साथ हो अथवा प्राम नच्चत्र, चन्द्रमा और शुक्र ये तीनों सौम्या नाड़ीके हों तथा उसपर पापग्रहकी दृष्टि या संयोग नहीं हो तो अच्छो वर्षा नहीं होती है। पापयोग दृष्टि बाधक होती है। इस विचारके अनुसार चण्डा वायु और अग्नि नाड़ियाँ अशुभ हैं, शेप सौम्या, नीरा, जला और अमृता शुभ हैं।</p>
+<p>चकका विशेष फल--चण्डानाड़ीमें दो-तीनसे अधिक स्थित हए प्रहप्रचण्ड हवा चलाते हैं। समीर नाड़ीमें स्थित होने पर वाय और दहननाड़ी पर स्थित होनेसे ऊष्मा पैदा करते हैं। सौम्यानाडीमें स्थित होनेसे समता करते हैं. नीरा नाडीमें स्थित होने पर मेघोंका सख्रय करते हैं, जला नाड़ीमें प्रविष्ट होनेसे वर्षा करते हैं तथा वे ही दो-तीनसे अधिक एकत्रित यह अमृता नाडीमें स्थित होनेपर अतिवृष्टि करते हैं। अपनी नाड़ीमें स्थित हुआ एक भी यह उस नाड़ीका फल दे देता है। किन्तु मंगल सभी नाड़ियों में स्थित नाड़ीके अनुसार ही फल देता है। पंत्रहों-गुरू, मंगल और सुर्यके योगसे घुँआ, स्ती-चन्द्रमा और शुक्र और पुंग्रहोंके योगसे वर्षा तथा केवल स्त्री महोंके योगसे छाया होती है, जिस नाड़ीमें कर और सौम्यग्रह मिछे हुए स्थित हों उसमें जिस दिन चन्द्रमाका गमन हो, उस दिन अच्छी वर्षी होती है । यदि एक नज्ञमें प्रहोंका योग हो तो उस कालमें महावृष्टि होती है। जब चन्द्रमा पापप्रहोंसे या केवल सौम्ययहोंसे बिद्ध हो तब साधारण वर्षा होती है तथा फसउ भी साधारण ही होती है।</p>
+<p>चन्द्रमा जिस बहकी नाड़ीमें स्थित हो, उस बहसे यदि यह मुक्त हो जावे तथा जीण न दिखलाई देता हो तो वह अवश्य वर्षा करता है। तात्पर्य यह है कि शक्लपचकी पश्चीसे कृष्म पत्तकी दशमी तकका चन्द्रमा जिस नाड़ीमें हो और नाड़ीका स्वामी चन्द्रमाके साथ बैठा हो या उसे देखता हो तो वह अवश्य वर्षा करता है । चन्द्रमा सौम्य एवं कर प्रहोंके साथ यदि अमृत- बाड़ीमें हो तो एक, तीन या सात दिनमें दो, पाँच या सातवार वर्षा होती है। इसो प्रकार चन्द्रमा कर और सौम्य प्रहोंसे युक्त हो और जल नाड़ीमें स्थित हो तो इस योगसे आधा दिन, एक पहर या तीन दिन तक वर्षो होती है । यदि सभी मह अमृत नाड़ीमें स्थित हों तो १= दिन. जलनाडीमें हो तो १२ दिन और नोरा नाड़ीमें हो तो ६ दिन तक वर्षा होती है। मध्य नाडीमें गए हए सब प्रह तीन दिन तक वर्षा करते हैं। शेप नाड़ियोंमें गए हुए सब प्रह महावाय और दृष्ट बृष्टि करते हैं। अधिक शूरमहोंके भोग निर्जला नाड़ियाँ भी जलदायिनी तथा कर महाँके भोग से सजल नाडियाँ भी निर्जला बन जाती हैं। दक्षिणकी तीनों नाड़ियोंमें गए हुए यह अनावृष्टि की सूचना देते हैं। और ये ही करप्रह शुभ-प्रहोंसे युक्त हों और उत्तरकी तीन नाड़ियोंमें स्थित हों तो कुछ वर्षा कर देते हैं। जलनाड़ीमें स्थित चन्द्र और शुक्र यदि कर प्रहोंसे युक्त हो जावें तो वे इस कर योगसे अल्पवृष्टि करते हैं। जलनाड़ीमें स्थित हुए वुध, शुक और बहरपति ये चन्द्रमासे युक्त होनेपर उत्तम वर्षा करते हैं। जलनाड़ीमें चन्द्रमा और मंगल आरुढ हों तो वे चन्द्रमासे समागम होनेपर अच्छी वर्षा करते हैं । जलनाड़ीमें चन्द्रमा और मंगल, शनि द्वारा दृष्ट हों तो वर्षाकी कमी होती है। गमनकाल, संयोगकाल, वक्रगतिकाल, मार्गगतिकाल, अस्त या उदयकालमें इन सभी दशाओंमें जलनाड़ीमें प्राप्त हुए सभी यह महावृष्टि करनेवाले होते हैं।</p>
+<p>अत्तर क्रमानुसार ब्रामनत्तत्र निकालनेका नियम-तू चे चो ला=अश्विनी, ली लु ले लो=भरणी, अई उए=कृत्तिका,ओ वा वी वू=रोहिणी, वे वो का की=मृगशिर, कू घ ङ छ= आर्द्रा, के को हा ही = पुनर्वसु, हू हे हो डा = पुष्य, डो डू डे डो = आश्लेषा, मा मी मू मे = मघा, मो टा टी टू=पूर्वाफाल्ग्नी, टे टो पा पी= उत्तराफाल्गुनी, पूष ण ठ=हस्त, पे पी रा री= चित्रा, रू रे रो ता=स्वाती, ती तू ते तो=विशाखा, ना नी नू ने=अनुराधा, नो या यी यू= ज्येष्ठा, ये यो भा मी=मूल, भू धा फा ढा=पूर्वाषाड़ा, भे भो जा जी=उत्तराषाड़ा, खी खु खे खो=अवण, गा गो गू गे=धनिष्ठा, गो सा सी सू=शतभिपा, से सो दा दी=पूर्वाभाद्रपद, द थ क व = उत्तराभाद्रपद, दे दो चा चो = रेवती।</p>
+<p>वर्षाके सम्बन्धमें एक आवश्यक वात यह भी जान लेनी चाहिए कि भारतमें तीन प्रकारके प्राकृतिक प्रदेश हैं-अनूप, जोगल और मिश्र । जिस प्रदेशमें अधिक वर्षा होती है, वह अनूप; कम वर्षा वाळा जोगल और अल्पजलवाला मिश्र कहलाता है। मारवाड़में मामूली भी अशुभ योग वर्षाको नष्ट कर देता है और अनूप देशमें प्रवल अशुभ योग भी अल्पवर्षा कर ही देता है। जिस प्रहके जो प्रदेश बतलाये गए हैं, वह प्रह अपने ही प्रदेशोंमें वर्षाका अभाव या सद्भाव करता है।</p>
+<p>ब्रहोंके प्रदेश--सूर्यके प्रदेश--द्रविड़ देशका पूर्वार्ड, नर्मदा और सोन नदीका पूर्वार्ड, यमुनाके दत्तिणका भाग, इचुमती नदी, श्री शैल और विन्ध्याचलके देश, चम्प, मुण्डू, चेदीदेश, कौशाम्बी, मगध, औण्ड्, सुङ्म, बंग, कलिङ्ग, प्राग्ओतिप, शवर, किरात, मेकल, चीन, वाहीक, यवन, काम्बोज और शक हैं।</p>
+<p>चन्द्रमाके प्रदेश-दुर्ग, आर्ट्र, द्वोप, समुद्र, जलाशय, तुपार, रोम, स्त्रीराज, मरुकच्छ और कोशल हैं।</p>
+<p>मंगलके प्रदेश-नासिक, दण्डक, अश्मक, केरल, कुन्तल, काँकण, आन्ध्र, कान्ति, उत्तर पाण्ड्य, द्रविड, नर्मदा, सोन नदी और भीमरथीका पश्चिम अर्धभाग, निर्वित्थ्या, चित्रा, वेत्रवती, वेणा, गोदावरी, मन्दाकिनी, तापी, महानदी, पयोष्णी, गोमती तथा विन्ध्य, महेन्द्र और मलयाचलकी नदियाँ आदि हैं।</p>
+<p>वुधके प्रदेश-सिन्धु और लौहित्य, गंगा, मंदीरका, रथा, सरयू और कौशिकोके प्रान्तके देश तथा चित्रकृट, हिमालय और गोमन्त पर्वत, सौराष्ट्र देश और मधुराका पूर्व भाग आदि हैं।</p>
+<p>बहस्पतिके प्रदेश-सिन्धुका पूर्वार्ढ, मधुराका पश्चिमार्डभाग तथा विराट और शतद नदी, मत्स्यदेश (धौळपुर, भरतपुर, जयपुर आदि ) का आधा भाग, उदीच्यदेश, अर्जुनायन, सारस्वत, वारधान, रमट, अम्बष्ट, पारत, सूच्न, सौबीर, भरत, साल्व, त्रेगर्त, पौरव और यौचेय हैं।</p>
+<p>एकादशोऽध्यायः</p>
+<p>224</p>
+<p>शुक्रके प्रदेश-वितस्तार, इरावती और चन्द्रभागा नदी, तज्तशिला, गान्धार, पुष्कलावत, मालवा, उशीनर, शिवि, प्रस्थल, मार्तिकावत, दशार्ण और कैकेय हैं।</p>
+<p>शनिके प्रदेश-वेदस्मृति, विदिशा, कुरु चेत्रका समीपवर्ती देश, प्रभास क्षेत्र, पश्चिम देश, सौराष्ट्र, आभीर, शू द्रकदेश तथा आनर्तसे पुष्कर प्रान्त तकके प्रदेश, आबू और रेवतक पर्वत हैं।</p>
+<p>केतुके प्रदेश—मारवाड़, दुगाचलादिक, अवगाण, श्वेत हुणदेश, पल्लव, चोल और चौलक हैं।</p>
+<p>वृष्टिकारक अन्य योग--सूर्य, गुरु और बुधका योग जलकी वर्षा करता है । यदि इन्हींके प्रहोंके साथ मंगलका योग हो जाय तो वायुके साथ जलकी वर्षा होती है। गुरु और सूर्य, राह और चन्द्रमा, गुरु और मंगल, शनि और चन्द्रमा, गुरु और मंगल, गुरु और बध तथा शक और चन्द्रमा इन प्रहोंके योग होनेसे जलकी वर्षा होती है।</p>
+<p>सुभिन्न-दुर्भित्तका परिज्ञान---</p>
+<p>प्रभवाद द्विगुणं कृत्वा त्रिभिन्यूंनं च कारयेत् । सप्तभिस्तु हरेद्रागं शेषं ज्ञेयं शुभाशभम् ॥</p>
+<p>एकं चरवारि दुर्भिचं पञ्चद्वाभ्यां सुभिचकम् । त्रिपष्ठे तु समं ज्ञेयं जून्ये पीडा न संशयः ॥</p>
+<p>अर्थात् प्रभवादि क्रमसे वर्तमान चाऌ संवत् की संख्याको दुगुना कर उसमेंसे तीन घटाके सातका भाग देनेसे जो शेष रहे, उससे शुभाशुभ फल अवगत करना चाहिए। उदाहरण- साधारण नामका संवत् चल रहा है । इसकी संख्या प्रभवादिसे ४४ आती है, अतः इसे दुगुना किया। ४४×२===, == - ३==४, =५+७=१२ छ०, १ रोष, इसका फल दुर्भित्त है। क्योंकि एक और चार शेषमें दुर्भिन्न, पाँच और दो शेषमें सुभिन्न, तीन या छः शेषमें साधारण</p>
+<p>अन्य नियम-विक्रम संवत्की संख्याको तीनसे गुणा कर पाँच जोडना चाहिए। योगफलमें सातका भाग देनेसे रोष कमानुसार फल जानना। ३ और ४ रोषमें दुर्भिन्न, शून्यमें महाकाल और १,२,४,६ शेषमें समिच होता है।</p>
+<p>उदाहरण-विक्रम संवत् २०१३, इसे तीनसे गुणा किया; २०१३×३=६०३६, ६०३८ + 4 ६०४४, इंसमें ७ का भाग दिया, ६०४४ ÷ ७= = ६३ छव्धि, शेष ३ रहा। इसका फल दुर्भित्त हुआ । संवत् २०१३ में साधारण संवत्सर भी है, इसका फल भी दर्भित्त आया है ।</p>
+<p>संवत्सर निकालनेकी प्रक्रिया</p>
+<p>संवरकालो प्रहयुतः कृत्वा</p>
+<p>श्चन्यरसंहतः ।</p>
+<p>शेषाः संवत्सरा ज्ञेयाः प्रभवाद्या बुधैः क्रमात् ॥</p>
+<p>अर्थात-विकम संवत्में १ जोड़कर ६० का भाग देनेमें जो शेष रहे, वह प्रभवादि गत संवत्सर होता है, उससे आगेवाला वर्तमान होता है। उदाहरण--विक्रम संवत् २०१३, इसमें ध जोडा तो २०१३ + E=२०२२ ÷ ६० = ३३ उपलव्धि, शेष ४२, अतः ४२ वीं संख्या कोलक की थी, जो गत हो चुका है, वर्तमानमें सौम्य संवत् है, जो आगे वदछ जायगा, और वर्षान्तमें साधारण ही हो जायगा । 256 प्रमानम् स्वत्सरवोधक चक्र</p>
+<p>ALINE ILST</p>
+<p>संख्या</p>
+<p>संख्या</p>
+<p>संख्या</p>
+<p>संवत्सर</p>
+<p>संवत्सर</p>
+<p>संवत्सर</p>
+<p>संख्या</p>
+<p>- संवत्सर 有效通</p>
+<p>A and TEDING</p>
+<p>परिधावी</p>
+<p>हेमलम्बी</p>
+<p>चित्रमान</p>
+<p>प्रभव</p>
+<p>BPP</p>
+<p>विलम्बी</p>
+<p>प्रमादी</p>
+<p>विभव</p>
+<p>सुभानु The sit</p>
+<p>विकारी</p>
+<p>आनम्द</p>
+<p>যক্ত</p>
+<p>तारण</p>
+<p>शावरी</p>
+<p>प्रमोद</p>
+<p>पार्थिव</p>
+<p>राचस</p>
+<p>THIP</p>
+<p>व्यय</p>
+<p>प्लच</p>
+<p>प्रजापति - They</p>
+<p>सर्वजित</p>
+<p>पिंगल</p>
+<p>अंगिरा</p>
+<p>शभक्रत ·11. 2111</p>
+<p>श्रीमुख</p>
+<p>सर्वधारी</p>
+<p>शोभन</p>
+<p>मालयुक्त</p>
+<p>VI HIS 第日 記</p>
+<p>कोधी</p>
+<p>सिद्धार्थी</p>
+<p>भाव</p>
+<p>विरोधी sto sto</p>
+<p>रौद्र</p>
+<p>विक्रति</p>
+<p>विश्वावस</p>
+<p>युवा</p>
+<p>दर्मति</p>
+<p>धाता</p>
+<p>स्वर</p>
+<p>पराभव</p>
+<p>प्लवंग</p>
+<p>दुन्दुभि</p>
+<p>नन्द न</p>
+<p>ईश्वर</p>
+<p>रुधिरोद्रारी</p>
+<p>विजय</p>
+<p>कोलक</p>
+<p>4.19</p>
+<p>वहधान्य</p>
+<p>सौम्य</p>
+<p>रकाची</p>
+<p>प्रमार्था 11577</p>
+<p>विकम</p>
+<p>कोधन</p>
+<p>सन्मथ</p>
+<p>साधारण</p>
+<p>Tarrito</p>
+<p>दुर्मुख</p>
+<p>विरोधकृत</p>
+<p>ब्रुष हिहाइ</p>
+<p>JUST HIS THE REAL</p>
+<p>पाँच वर्षका एक युग होता है, इसी प्रमाणसे ६० वर्षके १२ युग और उनके १२ स्वामी 1977 हें-विष्णु, बृहस्पति, इन्द्र, अग्नि, ब्रह्मा, शिव, पितर, विश्वदेवा, चन्द्र, अग्नि, अश्विनीकुमार और सर्य।</p>
+<p>201 N. T. T.</p>
+<p>मतान्तरसे प्रथम बीस संवत्सरोंके स्वामी ब्रह्मा, इसके आगे वीस संवत्सरोंके स्वामी विष्णु और इससे आगेवाले बीस संवत्सरोंके स्वामी रुद्र-शिव हैं। आजकल रुद्रवीसी चल रही है। regt # 2 and a fait and and and an and an a state was after an a ter I were the पत्र जीवच हाथ ! एसिए रेस्स, में १९१० में सेलिए भी हे, रेस्का रह भी बोबेज आता है !</p>
+<p>The state of the second second</p>
+<p>I dependent they wonth field if there is an annual with land the अयोग- विहल गंगाये र वीयाज्य ६० का आग होती जो होय गई. वह दलपाहि यह र्शन्तर लंगा है, प्राल आये गया त्यापित होती है। प्रार्थ्य-विक्रम मंदम १०१३ एकमें. with the right of and a start of a right of a sin with age weather, with and all</p>
+<p>I THERE IT IN THEFT</p>
+<p>NUS</p>
+<p><em>Scan pages 190–205 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p192-1">
+<p>१. द्त्रिणे जायते यदा । २. अपरां दिशि विशीर्येत् मु० । ३. तदाऽऽदिशेत् मु० । ४. शुभे- मु० ५. सविद्युत् मु० । ६. यदा मु० । ७. चैव मु० । १. यदा मु॰ । २. भवेत् मु॰ । ३. अनुवर्तन्ते मु॰ । ४. एतस्मिल्लचगोत्पाते मु॰ । ५. राष्ट्रं मु॰ । ६. अचिरातात्र संशयः ।&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-14.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. दशमोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. दशमोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-16.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. द्वादशोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

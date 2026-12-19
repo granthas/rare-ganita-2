@@ -1,0 +1,1036 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-gc-sh1-0482-text/chapter-14.html">
+<link rel="prev" href="chapter-13.html">
+<link rel="next" href="chapter-15.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>செய்யுண் முதற்குறிப்பகராதி - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+செய்யுண் முதற்குறிப்பகராதி
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Civañāṉacittiyār (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+சிவஞானசித்தியார் சுபக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+சூத்திர அதிகாண அட்டவண
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+பாயிரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. முதற் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. இரண்டாஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. மூன்ருஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ஐந்தாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ஆருஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. எழாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. எட்டாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ஒன்பதாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. பத்தாஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. பதினெரண்டாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+செய்யுண் முதற்குறிப்பகராதி
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-14.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+செய்யுண் முதற்குறிப்பகராதி
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+செய்யுண் முதற்குறிப்பகராதி
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+நாற்பொருளகராதி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+நூற்பொருளகராதி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+பிழை இருத்தம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+செய்யுண் முதற்குறிப்பகராதி
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">செய்யுண் முதற்குறிப்பகராதி<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">செய்யுண் முதற்குறிப்பகராதி<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>செய்யுண் முதற் குறிப்பகராதி.</p>
+<p>Bold Michard</p>
+<p>LIBBE เวธัธฌ.</p>
+<p>பக்கம்.</p>
+<p>இருவிண்ச்செயல் க இடு สระโลยแ<sup id="fnref:p483-1"><a class="footnote-ref" href="#fn:p483-1">1</a></sup><sup id="fnref:p483-2"><a class="footnote-ref" href="#fn:p483-2">2</a></sup><sup id="fnref:p483-3"><a class="footnote-ref" href="#fn:p483-3">3</a></sup><sup id="fnref:p483-4"><a class="footnote-ref" href="#fn:p483-4">4</a></sup><sup id="fnref:p483-5"><a class="footnote-ref" href="#fn:p483-5">5</a></sup><sup id="fnref:p483-6"><a class="footnote-ref" href="#fn:p483-6">6</a></sup><sup id="fnref:p483-7"><a class="footnote-ref" href="#fn:p483-7">7</a></sup><sup id="fnref:p483-8"><a class="footnote-ref" href="#fn:p483-8">8</a></sup><sup id="fnref:p483-9"><a class="footnote-ref" href="#fn:p483-9">9</a></sup><sup id="fnref:p483-10"><a class="footnote-ref" href="#fn:p483-10">10</a></sup><sup id="fnref:p483-11"><a class="footnote-ref" href="#fn:p483-11">11</a></sup><sup id="fnref:p483-12"><a class="footnote-ref" href="#fn:p483-12">12</a></sup><sup id="fnref:p483-13"><a class="footnote-ref" href="#fn:p483-13">13</a></sup></p>
+<p>Listic.</p>
+<p>பக்கம். பக்கம்.</p>
+<p>32 à ஒசைகற் 276</p>
+<p>FALDAT 2.5015(5</p>
+<p>149 Sy Silly STOF உரைத்தவித்</p>
+<p>284</p>
+<p>子面子的方</p>
+<p>270<sup id="fnref:p484-1"><a class="footnote-ref" href="#fn:p484-1">14</a></sup><sup id="fnref:p484-2"><a class="footnote-ref" href="#fn:p484-2">15</a></sup><sup id="fnref:p484-3"><a class="footnote-ref" href="#fn:p484-3">16</a></sup><sup id="fnref:p484-4"><a class="footnote-ref" href="#fn:p484-4">17</a></sup><sup id="fnref:p484-5"><a class="footnote-ref" href="#fn:p484-5">18</a></sup><sup id="fnref:p484-6"><a class="footnote-ref" href="#fn:p484-6">19</a></sup><sup id="fnref:p484-7"><a class="footnote-ref" href="#fn:p484-7">20</a></sup><sup id="fnref:p484-8"><a class="footnote-ref" href="#fn:p484-8">21</a></sup><sup id="fnref:p484-9"><a class="footnote-ref" href="#fn:p484-9">22</a></sup></p>
+<p>பக்கம்.</p>
+<p>பக்கம்.</p>
+<p>பக்கம்.</p>
+<p>சுத்தமாம்</p>
+<p>डा का का जिस</p>
+<p>பக்க ஆன் இன</p>
+<p>130</p>
+<p>= 3,2 Q L W</p>
+<p>271</p>
+<p>தானமியா</p>
+<p>333</p>
+<p>LODL GETO</p>
+<p>223<sup id="fnref:p485-1"><a class="footnote-ref" href="#fn:p485-1">23</a></sup><sup id="fnref:p485-2"><a class="footnote-ref" href="#fn:p485-2">24</a></sup></p>
+<p>பக்க்டீ,</p>
+<p>பக்கம்,</p>
+<p>பக்கம்.</p>
+<p>LIT</p>
+<p>LDIT</p>
+<p>GUIT</p>
+<p>133</p>
+<p>யாதொரு</p>
+<p>மாசறுகாட்டு</p>
+<p>போகியா</p>
+<p>493</p>
+<p>யான்செ</p>
+<p>மாயைதான்</p>
+<p>193</p>
+<p>போககாரி</p>
+<p>மாயையிற்</p>
+<p>160</p>
+<p>151</p>
+<p>்பா தார a mon D &amp;</p>
+<p>மாயையினு<sup id="fnref:p486-1"><a class="footnote-ref" href="#fn:p486-1">25</a></sup><sup id="fnref:p486-2"><a class="footnote-ref" href="#fn:p486-2">26</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0483.jpg" alt="Page 483 of the scan: a picture, a plate or a page with little text." loading="lazy" width="855" height="1377">
+<figcaption><strong>Scan page 483.</strong> Page 483 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0485.jpg" alt="Page 485 of the scan: a picture, a plate or a page with little text." loading="lazy" width="855" height="1377">
+<figcaption><strong>Scan page 485.</strong> Page 485 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0486.jpg" alt="Page 486 of the scan: a picture, a plate or a page with little text." loading="lazy" width="855" height="1377">
+<figcaption><strong>Scan page 486.</strong> Page 486 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 483–486 of the <a href="https://archive.org/details/gc-sh1-0482">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p483-1">
+<p>Mis [Skt.]</p>
+<p>250</p>
+<p>152</p>
+<p>இருவின் ச்செயல்</p>
+<p>அங்கித்தம்</p>
+<p>到前家民间</p>
+<p>207</p>
+<p>412</p>
+<p>[Skt.]</p>
+<p>263</p>
+<p>a n coof</p>
+<p>225</p>
+<p>அறியாரு</p>
+<p>अझ इंद्र (फ</p>
+<p>இருவின்ய</p>
+<p>業原語</p>
+<p>220</p>
+<p>343</p>
+<p>ुन उंकि कारी</p>
+<p>ஆறியான:ம</p>
+<p>இருவின்பத்</p>
+<p>115</p>
+<p>375</p>
+<p>अंतिविम (12) हे</p>
+<p>203</p>
+<p>அறிவனதம்</p>
+<p>இரு விளே யென் னே</p>
+<p>அறிலரியான</p>
+<p>- And</p>
+<p>197</p>
+<p>443</p>
+<p>A 2001 L 4 (55)</p>
+<p>399</p>
+<p>இவனுலக</p>
+<p>அறிவிக்க</p>
+<p>272</p>
+<p>அத்துவா மு</p>
+<p>இற்கியாங்</p>
+<p>அறிவிச்சை</p>
+<p>214</p>
+<p>21517 Silli</p>
+<p>420</p>
+<p>314</p>
+<p>அறிவிலன்</p>
+<p>(ସ୍ଥିରୀ ତା ବା ତ୍ର</p>
+<p>244</p>
+<p>அநா தியே</p>
+<p>இன்றவனிங்</p>
+<p>126</p>
+<p>391</p>
+<p>அறிவுடல்</p>
+<p>235</p>
+<p>अते दारी</p>
+<p>(g) on ற a Com</p>
+<p>249</p>
+<p>ஆர்கியாகி</p>
+<p>அறிவுறும்</p>
+<p>257</p>
+<p>265</p>
+<p>253</p>
+<p>இறைவன்</p>
+<p>भाषा का ती</p>
+<p>211</p>
+<p>அறுவகை</p>
+<p>ஆயன் றகோ&#160;<a class="footnote-backref" href="#fnref:p483-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-2">
+<p>2607 5 51</p>
+<p>263</p>
+<p>அன் னியசா இ</p>
+<p>139</p>
+<p>434&#160;<a class="footnote-backref" href="#fnref:p483-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-3">
+<p>1 म क्या के</p>
+<p>M.F. [Skt.] -5</p>
+<p>135</p>
+<p>[Skt.] </p>
+<p>ரு ஸ் டெக்</p>
+<p>158</p>
+<p>அரன் வீதி</p>
+<p>ஆங்காரம்</p>
+<p>167</p>
+<p>202&#160;<a class="footnote-backref" href="#fnref:p483-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-4">
+<p>8 9 53 10</p>
+<p>233&#160;<a class="footnote-backref" href="#fnref:p483-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-5">
+<p>[Skt.]</p>
+<p>ஆனாவங்</p>
+<p>423</p>
+<p>अ 15 के झे छा 1 3</p>
+<p>222</p>
+<p>2Lalim?</p>
+<p>ஆணையால</p>
+<p>138</p>
+<p>அருமறை</p>
+<p>306</p>
+<p>உடலின்</p>
+<p>206</p>
+<p>अस् 1 दलका</p>
+<p>Sith a Guar&#160;<a class="footnote-backref" href="#fnref:p483-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-6">
+<p>Loi al [Skt.]&#160;<a class="footnote-backref" href="#fnref:p483-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-7">
+<p>81 55</p>
+<p>258</p>
+<p>ு பா, வ வி சா</p>
+<p>213&#160;<a class="footnote-backref" href="#fnref:p483-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-8">
+<p>L ji Ge u</p>
+<p>454</p>
+<p>अला एत भी जेत</p>
+<p>212</p>
+<p>अ (15 की करी हुआ</p>
+<p>260</p>
+<p>உணாராத</p>
+<p>ஆருவருவீனு</p>
+<p>203</p>
+<p>உணர்வன</p>
+<p>218</p>
+<p>இன்குநா&#160;<a class="footnote-backref" href="#fnref:p483-8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-9">
+<p>(Th a) (Th a)</p>
+<p>134</p>
+<p>உதிப்பது</p>
+<p>256&#160;<a class="footnote-backref" href="#fnref:p483-9" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-10">
+<p>sus</p>
+<p>भारत का माम</p>
+<p>125</p>
+<p>உயிதனவ</p>
+<p>அருளினை</p>
+<p>Dis son</p>
+<p>221&#160;<a class="footnote-backref" href="#fnref:p483-10" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-11">
+<p>15 11 2007</p>
+<p>396</p>
+<p>பஞ்ளின் லு</p>
+<p>140</p>
+<p>இர்த்ரிய</p>
+<p>ല്പിന്ദ്ത</p>
+<p>405</p>
+<p>152</p>
+<p>回方局でい</p>
+<p>204</p>
+<p>ອເລ:ລາລາ</p>
+<p>349</p>
+<p>உயிரைன</p>
+<p>219</p>
+<p>Ruanaig</p>
+<p>[Skt.] </p>
+<p>அவ்வடன்</p>
+<p>118</p>
+<p>இம்மையே</p>
+<p>2:0:50</p>
+<p>362</p>
+<p>உருவருள்</p>
+<p>216 1 Stor</p>
+<p>[Skt.]</p>
+<p>உருவினி</p>
+<p>223</p>
+<p>31, St. 60 M</p>
+<p>205,50</p>
+<p>239</p>
+<p>உருவன்</p>
+<p>170</p>
+<p>245</p>
+<p>இரும்பை</p>
+<p>2.010000</p>
+<p>237</p>
+<p>216</p>
+<p>e, majus&#160;<a class="footnote-backref" href="#fnref:p483-11" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-12">
+<p>3 2 g m CD</p>
+<p>(3) (K al as 5&#160;<a class="footnote-backref" href="#fnref:p483-12" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-13">
+<p>(5 Qain B&#160;<a class="footnote-backref" href="#fnref:p483-13" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-1">
+<p>ev &amp; Gury</p>
+<p>254</p>
+<p>क मि रे</p>
+<p>304</p>
+<p>555455</p>
+<p>161</p>
+<p>offic [Skt.]&#160;<a class="footnote-backref" href="#fnref:p484-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-2">
+<p>சத்திதன் வடி</p>
+<p>உலகினிற்</p>
+<p>185</p>
+<p>சத்திதா ஞத&#160;<a class="footnote-backref" href="#fnref:p484-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-3">
+<p>au Bi [Skt.]&#160;<a class="footnote-backref" href="#fnref:p484-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-4">
+<p>த்திதான் பல</p>
+<p>100</p>
+<p>131</p>
+<p>包含上的</p>
+<p>கன்டபொருளா</p>
+<p>185</p>
+<p>≠த்தியாய்</p>
+<p>2. [Skt.]</p>
+<p>373</p>
+<p>കഞ്ഞ് പ ഖിതാഖ</p>
+<p>370 + &#36; 5 4 05</p>
+<p>107</p>
+<p>உள்ள த</p>
+<p>I con 12 G in&#160;<a class="footnote-backref" href="#fnref:p484-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-5">
+<p>j B G wale</p>
+<p>De of [Skt.] War</p>
+<p>235</p>
+<p>क लोग कि लागः ग</p>
+<p>இத சந்தி பன் வ</p>
+<p>219</p>
+<p>சன் ஹு தல்</p>
+<p>215</p>
+<p>मतंत्री जिल</p>
+<p>386</p>
+<p>சுரணங்கள்</p>
+<p>எம்குந்தானி</p>
+<p>430</p>
+<p>[Skt.]</p>
+<p>สลเปล่</p>
+<p>க (ரு. து கா நண்</p>
+<p>எங்குந்தானை</p>
+<p>357</p>
+<p>315</p>
+<p>சன் மார்க்கள் சகமர</p>
+<p>म (75 की म 12) के</p>
+<p>353</p>
+<p>எம்குர் தான் வி</p>
+<p>C.S.A.</p>
+<p>327</p>
+<p>சன் மார்க்களுச்சுல</p>
+<p>சாதலியாம</p>
+<p>203</p>
+<p>188</p>
+<p>எல்லாமாய்</p>
+<p>251</p>
+<p>சருவியாற்</p>
+<p>127</p>
+<p>எவ்விடத்து</p>
+<p>க ரு வியும்</p>
+<p>252</p>
+<p>159</p>
+<p>F [Skt.]</p>
+<p>351</p>
+<p>नत के की त के</p>
+<p>கருவினுள</p>
+<p>201</p>
+<p>231</p>
+<p>मा सं की व तान</p>
+<p>233</p>
+<p>என் னுடல்</p>
+<p>294</p>
+<p>சுற்றதாற்</p>
+<p>[Skt.]</p>
+<p>என் னேயிப்</p>
+<p>รากเปลกอ</p>
+<p>· Stat</p>
+<p>சாற்றியப</p>
+<p>172</p>
+<p>காண்டல் வாயில்</p>
+<p>எ தமூன் ரு</p>
+<p>130</p>
+<p>A [Skt.] 6507 12 . 21 501</p>
+<p>காயத்தின ழிவு</p>
+<p>166</p>
+<p>नेतं इ एग</p>
+<p>242</p>
+<p>“没事」四年日落</p>
+<p>An as Quon ig</p>
+<p>415</p>
+<p>372</p>
+<p>ने इंड्रा हंड&#160;<a class="footnote-backref" href="#fnref:p484-5" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-6">
+<p>7 1</p>
+<p>彩海野东南</p>
+<p>ने या यहन का ह</p>
+<p>தா ரண வணு</p>
+<p>353</p>
+<p>ธ ก กินเล ก ม ออก</p>
+<p>186</p>
+<p>निवाकं इ के जी क</p>
+<p>905 Canc</p>
+<p>Law</p>
+<p>[Skt.] LI</p>
+<p>निवाल्ड म इंडिला</p>
+<p>201</p>
+<p>270&#160;<a class="footnote-backref" href="#fnref:p484-6" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-7">
+<p>Falor (1, a) (5</p>
+<p>STONGIESLO]</p>
+<p>ஒருபுல</p>
+<p>ஒருபொரு</p>
+<p>สิลใส เมลเ</p>
+<p>A MA</p>
+<p>435</p>
+<p>ஒருவன</p>
+<p>ମିରାରେ ନିରା</p>
+<p>கு எச ப் க ரோ ப</p>
+<p>215</p>
+<p>ஒருவனே</p>
+<p>क की क मंत्र का</p>
+<p>172</p>
+<p>113</p>
+<p>Gilg is a</p>
+<p>(5 p) &#36; 54. 19. 19</p>
+<p>27.9</p>
+<p>Far [Skt.] </p>
+<p>139</p>
+<p>ைன் றதாய&#160;<a class="footnote-backref" href="#fnref:p484-7" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-8">
+<p>Dja &amp; G 37</p>
+<p>[Skt.] Faimidi =</p>
+<p>103</p>
+<p>102</p>
+<p>ஒன் றதாயி</p>
+<p>200</p>
+<p>ைன் ஹெனா</p>
+<p>173</p>
+<p>331 45,535</p>
+<p>267</p>
+<p>[Skt.]</p>
+<p>is sor a margi</p>
+<p>225&#160;<a class="footnote-backref" href="#fnref:p484-8" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-9">
+<p>662307200</p>
+<p>243 F 5 5 101 10T</p>
+<p>தன் இழுடொன் படைப்பா இ சுக்குமங் 154 தாவியாற பண்டைகற் 128 சுக்குமதே 228 [Skt.] பக்களுக் 448 (5, 6 (B) Dant பாளன 418 [Skt.] ஞ க குமவு 217 [Skt.] 457 தாலமாமு 156 (द्ती Шक ता के 339 பரிதியை 192 பலவிதமா 280 தெரிந்து 255 6.5 ธ รบลง பன்னக 145 4.20 a shanu 422 பெப்பிரைய் பன்னிற' 152 355 Grich J J 434 [Skt.] G&#36;JAL செயல்களே 348 127 பாசஞா 362 Gga Al Goo Gruident 128 [Skt.] 360 செய்தவர் 129 [Skt.] 282 G F [Skt.] 1. [Skt.] 431 பாவீப்ப Carinur 230 264 Garm தோற்றமு தோற்று வித G &amp; 11 [Skt.] 607 208 பினாத் தினோ 203 [Skt.] புகையா&#160;<a class="footnote-backref" href="#fnref:p484-9" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p485-1">
+<p>and and B</p>
+<p>ஞாலமதன்</p>
+<p>346</p>
+<p>นุธชิต ธรสไป</p>
+<p>345</p>
+<p>நரர்களாய்</p>
+<p>150</p>
+<p>ருநான த்தா</p>
+<p>337</p>
+<p>4. 5100</p>
+<p>ராப்பி</p>
+<p>102</p>
+<p>390</p>
+<p>கோ கா நாற</p>
+<p>நற்தொலி</p>
+<p>புத்திரமார்</p>
+<p>321</p>
+<p>160</p>
+<p>[Skt.] I [Skt.] </p>
+<p>105</p>
+<p>பந்தியை</p>
+<p>234</p>
+<p>Съп со Сшп</p>
+<p>453</p>
+<p>40-Cor</p>
+<p>237</p>
+<p>EnGEafl</p>
+<p>000</p>
+<p>பரடன்ற</p>
+<p>183</p>
+<p>[Skt.]</p>
+<p>389</p>
+<p>262</p>
+<p>த த து வஞ்&#160;<a class="footnote-backref" href="#fnref:p485-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p485-2">
+<p>p3 &#36; [Skt.]</p>
+<p>808</p>
+<p>நாயகன்</p>
+<p>தத்து வமெ</p>
+<p>179</p>
+<p>புறம்பே</p>
+<p>394</p>
+<p>[Skt.]</p>
+<p>தத்துவருப</p>
+<p>178</p>
+<p>கிகழ்க் திடு</p>
+<p>தந்தைதாய்</p>
+<p>127</p>
+<p>புகளுகர</p>
+<p>143</p>
+<p>சிக்கி பகங்</p>
+<p>123</p>
+<p>137</p>
+<p>र हिंदी के म स्था</p>
+<p>கித்தமா</p>
+<p>E [Skt.] </p>
+<p>159</p>
+<p>146</p>
+<p>120</p>
+<p>Girmin</p>
+<p>டிய இபின்</p>
+<p>132</p>
+<p>ser. Eon wi</p>
+<p>116</p>
+<p>[Skt.]</p>
+<p>கிலப்புன</p>
+<p>பொறிபுலன்</p>
+<p>248</p>
+<p>பொன்மை</p>
+<p>108</p>
+<p>319</p>
+<p>தாதமார்</p>
+<p>பொன்னணி</p>
+<p>232</p>
+<p>ரைல்லி</p>
+<p>425</p>
+<p>135</p>
+<p>தாபரசன் 164 வருங்குண மாயையின்கா 195 259 เภ่อชัก เมือกใ อัง மாயையின் வ 227 170 வாக்கொ&#160;<a class="footnote-backref" href="#fnref:p485-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p486-1">
+<p>कंग कारी की हो</p>
+<p>மாயையே</p>
+<p>192</p>
+<p>อเก เมก 🗟</p>
+<p>เอส ตามาอา</p>
+<p>மண்ணு வோ</p>
+<p>142</p>
+<p>153</p>
+<p>199</p>
+<p>வா ழவை</p>
+<p>174</p>
+<p>மானுடப்</p>
+<p>200</p>
+<p>ம்ஸ்ரபுன</p>
+<p>மைத்திரங்</p>
+<p>291</p>
+<p>163</p>
+<p>விச்சையி</p>
+<p>455</p>
+<p>342</p>
+<p>டிக்கதொரு</p>
+<p>மைத்திரத்</p>
+<p>155</p>
+<p>வீதிப்படி</p>
+<p>மங்திரமத</p>
+<p>வித்தத</p>
+<p>மும்மலகெ</p>
+<p>194</p>
+<p>மர்தாமத்து</p>
+<p>வி ததைகள்</p>
+<p>141</p>
+<p>முற்செயல்</p>
+<p>122</p>
+<p>மருத்துவ</p>
+<p>233</p>
+<p>പി த்தையி</p>
+<p>மருவான ந</p>
+<p>229</p>
+<p>வித்தையோ</p>
+<p>103</p>
+<p>196</p>
+<p>மூவகைய</p>
+<p>வி ந்து வின்</p>
+<p>மலமாயை</p>
+<p>295</p>
+<p>191</p>
+<p>eip in m B</p>
+<p>wawawa</p>
+<p>Gai</p>
+<p>மூன் றுபக்கம்</p>
+<p>மைறைகளி</p>
+<p>137</p>
+<p>385</p>
+<p>வேதசரத்</p>
+<p>[Skt.]</p>
+<p>311</p>
+<p>மறையினு</p>
+<p>வேதநால்</p>
+<p>வேற்றுமைப்</p>
+<p>723</p>
+<p>168 : Curais</p>
+<p>மனமதுதை</p>
+<p>132</p>
+<p>[Skt.]</p>
+<p>ः त्र त्वा १० का री</p>
+<p>273 [Skt.]</p>
+<p>180 mais flas&#160;<a class="footnote-backref" href="#fnref:p486-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p486-2">
+<p>हम हम ना हहा&#160;<a class="footnote-backref" href="#fnref:p486-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-13.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. பதினெரண்டாஞ் சூத்திரம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. பதினெரண்டாஞ் சூத்திரம்
+</div>
+</div>
+</a>
+<a href="chapter-15.html" class="md-footer__link md-footer__link--next" aria-label="Next: நாற்பொருளகராதி">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+நாற்பொருளகராதி
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

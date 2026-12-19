@@ -1,0 +1,537 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-dli-ernet-424486-text/chapter-18.html">
+<link rel="prev" href="chapter-17.html">
+<link rel="next" href="chapter-19.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. अथ हलन्तपुंलिङ्गप्रकरणम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. अथ हलन्तपुंलिङ्गप्रकरणम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Siddhanta Kaumudi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="siddhanta-kaumudi.html" class="md-nav__link">
+<span class="md-ellipsis">
+SIDDHANTA KAUMUDI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रथमसंस्करणस्य उपोद्धातः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयानुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धान्तकौमुदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ संज्ञाप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथ परिभाषां प्रकरणः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अथाच्सन्धिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अथ हल्सन्धिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अथ विसर्गसन्धिप्रकरणः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अथ स्वादिसन्धिप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अथ शब्दाधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अथ ओदन्तप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अथ ऐदन्तप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. अथ अजन्तस्त्रीलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अथ ईदन्तप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अथ अजन्तनपुंसकलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अथ इदन्तप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अथ उदन्तप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. अथ हलन्तपुंलिङ्गप्रकरणम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-18.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. अथ हलन्तपुंलिङ्गप्रकरणम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 अथ हलन्तपुंलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अथ जकारान्तप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. अथ हलन्तस्त्रीलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 अथ हलन्तपुंलिङ्गप्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15">Chapter 15: अथ हलन्तपुंलिङ्गप्रकरणम्<a class="headerlink" href="#chapter-15" title="Permanent link">&para;</a></h1>
+<h2 id="151">15.1 अथ हलन्तपुंलिङ्गप्रकरणम्<a class="headerlink" href="#151" title="Permanent link">&para;</a></h2>
+<p>प्रकरणम् ]</p>
+<p>॥ अथ ऐदन्तप्रकरणम् ॥ प्ररि प्ररिणी प्ररीणि । प्ररिणा । एकदेशविकृतस्यानन्यत्वात् ‘रायो हलि’ (सू २८६) इत्यात्वम् । प्रराभ्याम् प्रराभिः । ‘नुमचिर—’ ( वा ४३७४ ) इति नुट्यात्वे प्रराणाम् इति माधवः । वस्तुतस्तु संनिपातपरिभापया नुट्यात्वं न । ‘नामि’ ( सू २०९ ) इति</p>
+<p>॥ इत्यैदन्ताः ॥ दीर्घस्त्वारम्भसामर्थ्यात्संनिपातपरिभाषां बाधत इत्युक्तम् । प्ररीणाम् ॥</p>
+<p>॥ अथ औदन्तप्रकरणम् ॥ सुनु सुनुनी सुनूनि । सुनुना । सुनुने इत्यादि ॥ े ॥ इत्यौदन्ताः ॥</p>
+<p>॥ इत्यजन्तनपुंमकछिङ्गप्रकरणम् ॥</p>
+<p>॥ अथ हलन् ष्टुंलिङ्गप्रकरणम् ॥ ३२४ । हो ढः । ( ८-२-३१ ) हस्य ढः स्याज्झलि पदान्ते च । ‘हल्ङवाप्--' ( सू २५२) इति सुलोपः । पदान्तत्वाद्धस्य ढः । जइत्वचर्त्वे । लिट्-लिड् , लिहौ, लिहः । छिहम् लिहौ लिहः । लिहा लिड्भ्याम् इत्यादि । लिट्त्यु-लिट्सु ॥ शब्दः ओदन्तः स एवेदानी नपुंसकः, तस्य हस्वान्तत्वेऽपि एकदेशविकृतस्यानन्यत्वात् । अतः पुंवत्त्वविकल्पोऽ स्त्येवेत्याहुः ॥ एवमप्रेऽपीति ॥ प्रारे, सुनु इत्यादावपीत्यर्थः ॥ इत्यादन्ताः ॥</p>
+<p>अध पेदन्ता निरूप्यन्ते ॥ एकारान्तस्योदाहरणं तु स्मृतः इः येन सः स्मृतेः । सु शोभनः स्मृते- र्यस्य तत् सुस्मृति इत्यादि बोध्यम् ॥ प्ररीति ॥ प्रकृष्टः राः धनं यस्य इति बहुव्वीहैं। प्ररैशब्दः । तस्य नपुंसक- दृस्वत्वेन इकारः । सुटि वारिवत् । सोर्लुप्तलात् ‘रायो हलि’ इत्यात्वं न, टादावचि पुंवभवविकल्पः प्रयुशब्दवत् । भ्यामादौ हलि विशेषमाह--- रायो हलीत्यात्वमिति ॥ ननु रेशब्दस्य ऐदन्तस्य धिहितमालं कथमिदन्त- स्येलत आह— एकदेशविकृतस्यानन्यत्वादिति ॥ आमि विशेषमाह— नुमचिरेति ॥ नुटि 'राये। हलि' इत्यात्वे प्रराणामित्यन्वयः । ननु प्रार आमिति स्थितं नुटं बाधित्वा परत्वान्नुमि तस्याङ्गभक्तत्वात् हलादि- विभक्तयभावात् कथमात्वमित्यत आह- नुमचिरेति ॥ पूर्वविप्रतिषेधान्नुमं बाधित्वा नुव्याः वं निर्बाधमिति भावः ॥ संनिपतिति ॥ हस्वान्तत्वमुपजीव्य प्रवृत्तस्य नुटस्तद्विधातकमात्वं प्रति निमित्तत्वासंभवात् इति भावः । ननु तर्हि हस्वान्तत्वमुपजीव्य प्रश्तस्य नुटः तद्विघातकं 'नामि' इति दीर्घं प्रति कथं निमित्तत्वमित्यत आह---- नामीति दी घोरेत्वति ॥ इन्युक्तमिति ॥ रामराब्दाधिकारे इति रोष ॥ इत्येदन्ताः ॥</p>
+<p>अध औदन्ता निरूप्यन्ते ॥ सुशोभना नौर्यस्येति विग्रहे बहुवीहौं ‘हुस्वो नपुंसके’ इति हस्वः उकार इति मत्वाह- सुनु इति ॥ इत्यांदन्ताः ॥</p>
+<p>इति श्रीवासुदेवदीक्षितविदुषा विरचितायां सिद्धान्तकौमुदीव्याख्यायां</p>
+<p>बालमनोरमायां अजन्तनपुंसकालिङ्गनिरूपणं समाप्तम् ॥ अय हकारान्ता निरूप्यन्ते ॥ तत्र वर्णसमाम्रायकममनुस्रत्य हकारान्तमादौ निरूपयितुमाह -- हो दः ॥ ह इति षष्ठवन्तम् । 'झले झलि' इलतो झलील्यनुवर्तते । पदस्येलधिकृतम् । 'स्कोः संयोगाचोरन्ते च' इल- तोऽन्ते इत्यनुवर्तते । तदाह--- हस्येति ॥ झलीति ॥ झलि परतः पूर्वस्य हकारस्य पदान्ते विद्यमानस्य हकारस्य चेल्यर्थः । नच डकार एव कुतो न विहित इति वाच्यम्, 'वा दुह्' इल्पल वक्ष्यमाणत्वात् ॥ पदान्त- रवादिति ॥ बुलोपे सति प्रखयलक्षणमाश्रित्य झल्परत्वाचेत्यपि बोध्यम् ॥ लिडिति ॥ 'लिह आस्वादने'</p>
+<p>सिद्धान्तकौमुदी</p>
+<p>हलन्तप् १५२ ३२५ । दादेर्धातोर्धः । ( ८-२-३२ ) उपदेशे दादेर्धातोईस्य घः स्याज्झलि पदान्ते उपदेशे किम् । अधोक् इत्यत्र यथा स्यात् । दामलिहमात्मनः इच्छति दामलिहाति । किपि दामलिट् । अत्र मा भूत् ॥ ३२६ । एकाचो बज्ञो भष् झषन्तस्य स्थ्वोः । ( ८-२-३७ ) धातोरवयवो य ए झपन्तस्तद्वयवस्य बशः स्थाने भप् स्यात्सकारे ध्वशब्दे पदान्ते च । एकाचो धातोः सामानाधिकरण्येनान्वये त्विह न स्यात् । गर्दभमाचष्टे गर्दभयति । ततः किप् , णिलोप किए । हल्डगादिना सुलोपः । हस्य दत्वे 'वावसाने' इति चर्त्वविकल्प इति भावः ॥ लिडभ्यामि ‘स्वादिष्वसर्वनामस्थाने’ इति पदत्वात् ‘झलां जशाSन्ते’ इति जरत्वमिति भावः ॥ इत्यादीति ॥ लिर्डा लिइभ्यः । लिहे । लिहः । लिहा । लिहोः । लिहाम् ॥ लिट्रम्स इति ॥ लिह स इति स्थिते ढः । तस्य जरत्वेन डः । 'खरि च' इति चर्त्वस्यासिद्धत्वात्ततः प्रागेव 'डः सि' इति धुटु । ततो डस्य चर्त्वेन धटश्वर्त्वसंपन्नस्य तकारस्यासिद्धत्वात् ‘चयो द्वितीयाः’ इति न भवति । ‘न पदान्तात्’ इति तकारस्य प्रत्वं छिटस इति ॥ धुडभावे रूपम् । हस्य डः । तस्य जस्त्वेन डः । तस्य चत्वेन टः । तस्यासिद्धत्वात् द्वितीयाः’ इति न । ‘न पदान्तात्’ इति सस्य न पृत्वमिति भावः । दुदृधातीः क्रिवन्तात्मुलोपे दुद्द इत्यन्न प्राप्ते ढत्वं कचिदपवदति- दादेधातोः ॥ 'हो टः' इत्यतः ह इति षष्टयन्तमनुवर्तते । झलि इति पदस अन्ते इति च पूर्ववदन्वर्तते । धातोरित्यावर्तते । एकं धातुग्रहणमवयवषष्टयन्तं हकोरेऽन्वेति-धातोरवर हस्येति । दादेरित्येतन्त्र धातोरित्यत्र सामानाधिकरण्येनान्वेति । दः आदिर्यस्येति बहुर्व्राहिः । धाताारीति र्त धातुग्रहणं तु धातोरुपदेशकालं लक्षयति । ततश्व फलितमाह-- उपदेशे इत्यादिना ॥ धातूपदेशकां दकारादिर्धातः तदवयवस्य हस्गेत्यर्थः । आवृत्तधानुग्रहणलब्धोपदेशग्रहणस्य फलं पृच्छति- उपदेशे मिति ॥ अधोगिति ॥ 'दुइ प्रपूरणे' लङ्, अडागमः, तिप्, शप्, तस्य लुक्, लघूपधगुणः, हल्ड्यादिना लोपः, 'दादेः' इति हस्य घः, 'एकाचे वशः' इति भष्भावेन दकारस्य धकारः । 'वावसाने' इति चर्त्व इति भावः ॥ यथा स्यादिति ॥ यथोते प्राप्तियोग्यतायाम् । घत्वमत्र प्राप्तियोग्यम् , तच उपदेशप्रहणे स स्यादित्यर्थः । घत्वप्रवृत्तिवेळायां दुहधातोर्दकारादित्वं नास्ति, कृते अडागमे ‘तदागमास्तद्गहणेन गृह्यन्ते’ इत रादित्वात् । अतोऽत घत्वं न स्यादित्यव्याप्तिः स्यात् । उपदेशग्रहणे तु नायं दोषः, घत्वप्रवृत्तिवेळायां दु दकारादित्वाभावेऽपि धातूपदेशकाले दादित्वादिति भावः । तदेवमव्याप्तिपरिहारफलमुक्ता अतिव्याप्तिपरिहार माह--- दामेति ॥ ग्रीवासु गर्वाादपशुबन्धनार्थरञ्जुपर्यायो दामशब्दः । 'लिह आखादने' दाम लेढीति लिट् । तमात्मन इच्छर्तात्मथें ‘सुप आत्मनः क्यच्’ इति क्यचि ‘सनाद्यन्ताः’ इति धातुत्वात् तिपि शपि लिहातीति रूपम् ॥ ततः किपीति ॥ क्यजन्तात् कर्तारं किपि अल्लेपे यलेपे च दामलिह्शब्दात् सोलों ढः’ इति ढत्वे ‘वावसाने’ इति चर्त्वविकल्पे दामलिट्-दामलिड् इति रूपामिखर्थः ॥ अन्न मा भूदिरि माङि लुङ् । सर्वलकारापवादः । अत्र घत्वं न भवेदित्येतदर्थमप्युपदेशप्रहणम् । कृते तु तस्मिन् घत्वम भवति । धातूपदेशे दामलिद् इति मुब्धातोः पाठाभावादिति भावः । तथाच प्रकृतोदाहरणे सौ दुघ इति सि एकाचो बशो ॥ स च ध्व च स्थ्वी तयोरिति विग्रहः । वश इति स्थानषष्ठी । एकाच इत्यवयवषष्ठी । अच् यस्येति विग्रहः । झषन्तस्येत्यस्य शब्दस्येति विशेष्यम् । एकाच्कस्य झषन्तशब्दस्यावयवे। यो बश् भष स्यादित्यन्वयः । 'दादेर्धातोः' इत्यतो धातो।रित्यवयवषष्ठधन्तमनुवर्तते । तच झषन्तशब्देनान्वेति । स्येत्यधिकृतम् । ‘स्कोः संयोगायोः’ इत्यतः अन्ते चत्यनुवर्तते । तदाह — धातोरवयव इत्यादिना संभवति सामानाधिकरण्ये वैयधिकरण्याश्रयणस्यान्याय्यत्वात् एकाच् झषन्तो यो धातुः तद्वयवस्य बश इत्येव उचित इत्यत आह --- एकाचो धातोरित्यादि ॥ गर्दभयतीति ॥ 'तत्करोति तदाचष्टे' इति णिजन्तस्य ' यन्ताः' इति धातुत्वात्तिबादि ॥ ततः किबिति ॥ गर्दभि इति ण्यन्तात् कर्तरि किबित्यर्थः । कपा गर्धप् । झलीति निवृत्तम् रथ्वोर्प्रहणसामर्थ्यात् । तेनेह न । दुग्धम् । दोग्धा । व्यपदे- शिवद्भावेन धात्ववयवत्वाद्भष्भावः । जइत्वचर्त्वे । धुक्–धुग् , दुहौ, दुहः । षत्वचत्वे घक्ष ॥ ३२७ वा दुहमुहण्णुहण्णिहाम् । ( ८-२-३३ ) एषां हस्य वा घः स्याज्झालि पदान्ते च । पक्षे ढः । धुक्-धुग्-धुट्-धुड् , दुहौ, दुहः । धुग्भ्याम्-धुड्भ्याम् । धुक्षु-धुट्त्सु- भ्रट्सु । एवं मुहष्णुहाष्णिहाम् ॥ वेलोंपः ॥ णिलोप इति ॥ 'णेरनिटि' इत्यनेनेति शेषः ॥ गर्धप इति ॥ गर्दम् इत्यस्म.त् सुः हल्डयादि- लोपः । 'एकाचो बशः' इति दस्य थः । 'वावसाने' इति चर्त्वम् । एकाचो धातोः झषन्तस्येखन्वये गर्दभ् इत्यस्य मुब्धातोरनेकाच्त्वात् दकारस्य भग्भावो न स्यात् । धात्ववयवस्य झषन्तस्येत्यन्वये तु दभ् इति एकाचो झष न्तस्य धात्ववयवत्वात् तदवयवस्य दस्य भष्भावो निर्वाध इति भावः । अत्र प्राचीनैः झलीत्यनुवर्तितम् । तदयु- क्तमित्याह --- झलीति निवृत्तमिति ॥ सामर्थ्यादिति ॥ झलात्यनुवृत्तौ तद्वैयर्थ्यादिति भावः । ननु झलीखस्यानुवृत्तिरेवास्तु । स्थ्वोरित्येव न क्रियतामित्यत आह---- तेनेति ॥ झलीखननुवर्तनेनेत्यर्थः ॥ दुग्ध- मिति ॥ दुहेः क्तः । कित्त्वात् न लघूपधगुणः । 'दादेः' इति हस्य घः । 'झषस्तथोधोंऽधः' इति तकारस्य धः 'झलां जश् झांश' इति घस्य गः । दुग्धमिति रूपम् ॥ दोग्धेति ॥ दुहेस्तृच् । लघूपधगुणः । 'दादेः' इति हस् घः । 'झषस्तथोः' इति तकारस्य धः । 'ऋदुशनस्' इत्यनङ् । 'सर्वनामस्थाने च' इति दीर्घः । हत्ङ्यादिलोपः । ‘न लोपः’ इति नकारलोपः , दोग्धा इति रूपम् । झलीत्यनुवृत्तौ इहोभयत्रापि घत्वे कृते भष्भावः स्यादिति भावः । ननु दुहैः क्रिबन्तात् सोर्लीपे 'दादेः' इति घत्वे कृते दुघ् इति झषन्तमेकाच्कम् । तस्य धातुत्वात् धात्व- वयवत्वाभावात् कथमिह दकारस्य भष्भावेन धकारः स्यादिखत आह— वयपदेशिवद्भावेनेति ॥ विशिष्टः अपदेशः व्यपदेशः मुख्यव्यवहारः, सोऽस्यास्तीति व्यपदेशी, तेन तुल्यं व्यपदेशिवत् । धातावेव धात्ववयवत्व- व्यवहारो गौणः, राहोश्शिरः इत्यादिवदिति भावः । इदंच 'आद्यन्तवदेकस्मिन्' इति सूत्रे भाष्ये स्पष्टम् ॥ धाक- धुगिति ॥ क्रिपः प्राक प्रवृत्ताया धातुसंज्ञाया अनपायात् 'दादेः' इति घत्वे कृते झषन्तत्वात् भष्भावे चत्वे- विकल्प इति भावः । दुही दुहः । दुहम् दुही दुहः । दुहा । भ्यामादी ‘दादेः’ इति घत्वे कृते स्वादिध्विति पदत्वात् पदान्तत्वप्रयुक्तो भष्भावः । 'झलां जशोऽन्ते' इति जश्त्वम् । धुग्भिः । दुहे धुग्भ्याम् धुग्भ्यः । दुहः दुहः दुहोः दुहाम् । दुह सु इति स्थिते प्रक्रियां दर्शयति- षत्वेति ॥ घत्वे कृते भष्भावे 'झलां जशोऽन्ते' इति जङ्खेन गकारः । तस्य 'खरि च' इति चर्त्वस्यासिद्धत्वात् 'आदेशप्रत्यययोः' इति षत्वे कृते चत्वे धुक्ष इति रूपमिति भावः । दुह जिघांसायाम् , मुह वैचित्त्ये, ष्णुह उद्रिरणे, ष्णिह प्रीतौ एभ्यः क्रिबन्तेभ्यः सोलेंपि हुहे र्दादित्वात् ढत्वं बाधित्वा नित्यं घत्वे प्राप्ते इतरेषामदादित्वादप्राप्ते घत्वे इदमारभ्यते ॥ घा द्वहः ॥ 'दादेः' इखतो घ इत्यनुवर्तते । झलीति पदस्येति अन्ते इति पूर्ववदनुवर्तते । तदाह --- पदामिति ॥ दुहादीनां चतु र्णामित्यर्थः ॥ ध्रुक्-ध्र्गिति ॥ घत्वपक्षे भष्भावे चर्त्वविकल्प इति भावः ॥ ध्रुट्-ध्रुडिति ॥ घत्वाभावपक्षे 'हो ढः' इति ढले भष्भावे चर्त्वविकल्पः । अत्र भष्भावार्थमेव 'हो ढः' इति सूत्रे ढ एव विहितः, नतु डः । तथा सति झपन्तत्वाभावात् भष्भावो न स्यात् । अचि सुपि दुहम् इत्यादि ॥ धुग्भ्यामिति ॥ घत्वपक्षे भष्भावः धुइम्यामिति ॥ घत्वाभावपक्षे ढत्वे जदत्वे रूपम् । एवं भिसि भ्यसि च रूपद्रयम् । द्रुहः । द्रुहः हुहो दुहाम् ॥ ध्रक्विति ॥ घत्वे भष्भावे 'आदेशप्रत्यययोः' इति षत्वे 'खारे च' इति चत्वम् ॥ ध्रुट्तिस्वति घरवामावपक्षे ढत्वे भष्भावे ढस्य जश्त्वे धुटि चत्वें चर्त्वम् । चर्त्वस्यासिद्धत्वात् ‘चयो द्वितीयाः’ इति तकारस यो न भवति । 'न पदान्तात्' इति छुत्वं न ॥ धुट्स्विति ॥ धुडभावे रूपम् । हस्य ढः, भष्भावः, ढस्य क रत्वेन डः, तस्य चत्वेन टः ॥ एवमिति ॥ मध्भाववर्जमिति शेषः । विश्वं बह्तीत्यर्थे 'भजो ण्विः' इत्यतो ण्विर्म त् बनुबुसौ 'बहुब' इति णिः । जकार इत् । वेलोंपः । 'अतं उपधायाः' इति वृद्धिः । उपपदसमासः । विश्वव ३२८ । इग्यणः संप्रसारणम् । ( १-१-४५ ) यणः स्थाने प्रयुज्यमानो य इः संप्रसारणसंज्ञः स्यात् ॥ ३२९ । वाह ऊठ् । ( ६-४-१३२ ) भस्य वाहः संप्रसारणमूठ् स्यात् ॥ ३३० । संग्रसारणाच । ( ६-१-१०८ ) संप्रसारणादाचि पूर्वरूपमेकादेशः स्य ‘एत्येभत्यूठ्सु’ ( सू ७३ ) । विश्वौहः । विश्वौहेत्यादि । छन्दस्येव णिवः इति पक्षे 🗉 न्ताद्विच् ॥ ३३१ । चतुरनडुहोराम्रुदात्तः । ( ७-१-९८ ) अनयोराम् स्यात्सर्वनामस्थाने परे, चोदात्तः ॥ ३३२ । सावनइहः । ( ७-१-८२ ) अस्य नुम् स्यात्सौ परे । आत् इत्यधिकारादः इति रूपम् । ततस्सोईल्ङग्राबिति लोपे 'हो ढः' इति ढत्वे 'वावसाने' इति चर्त्वविकल्पे विश्ववाट्-विश्व विश्ववाहो, विश्ववाहः । विश्ववाहम् विश्ववाहां इति मुटि रूपाणि सुगमत्वादुपेक्ष्य शसादो अचि संप्रसार वक्ष्यन् संप्रसारणसंभां दर्शयति- इग्यणः संप्रसारणम् ॥ यणः स्थाने इति ॥ व्याख्यानात् स् र्थलाभः । ‘षष्ठी स्थानेयोगा’ इति तु नेह भवति, अनुवांदे परिभाषाणामनुपरिथतेः षष्ठीश्रुतौ सर्वत्र व्याख्य स्थानार्थलाभसंभवात् ‘षष्ठा स्थानेयोगा’ इत्येतत् ‘निर्दिख्यमानस्यादेशा भवन्ति’ इत्येतदर्थमिति भाष्ये सिर तत्वाच ॥ संप्रसारणसंब इति ॥ ततश्व वसोः संप्रसारणम् , वचिस्वधियजादीनाम् इत्यादौ संप्रस श्रतौ यण्स्थानिक इगुपस्थिते। भवति । ततान्तरतम्याद्यस्य इकारः, वकारस्य उकारः, रेफस्य ऋकारः, लुकार इति ज्ञेयम् ॥ वाह ऊट् ॥ 'भस्य' इत्याधकृतम् । 'वसोः संप्रसारणम्' इत्यतः संप्रसारणमित्यनुव तच ऊठ् इत्यनेनान्येति । तदाह- भस्येत्यादिना ॥ संप्रसारणमिति ॥ तेन वाहो यो यण्वकार ऊट् इति लभ्यते । संप्रसारणमित्यननुवृत्तौं ‘अलेाऽन्त्यस्य’ इति हकारस्य स्यान् । तदनुवृत्तौ तु ऊठो यण्स कत्वलाभात् नालोऽन्त्यस्येति भवति । विश्व ऊ आह् अस् इति स्थिते ॥ संप्रसारणाद्य ॥ ‘इको यणचि’ अचीति 'अमि पूर्वः' इत्यतः पूर्व इति चानुर्वतते । 'एकः पूर्वपरयोः' इत्यधिकृतम् । तदाह---संप्रसारण त्यादिना ॥ विश्व ऊह् अस् इति स्थिते आदुणमाशङ्कयाह - पत्ये घत्यु रू स्वाते ॥ अनेन गुणा वृद्धिति रोषः । विश्वीहः । विश्वीहा ॥ इत्यादीति ॥ विश्ववाड्भ्याम् विश्ववाड्भिः । विश्ववाड्भ्यः । श्वींहे । विश्वींहः । विश्वींहाः । विश्वींहाम् । विश्ववार्त्सु-विश्ववार्ट्सुं । ननु वहश्वेति णि, 'छन्दांस सहः' इत्यतः छन्दसीति केचिदनुवर्तयन्ति । तन्मते विश्ववाहराब्दस्य लोके कथं प्रयोग इत्यत अ छन्दस्येष णिवरिति पक्षे णिजन्ताद्विजिति ॥ विश्वं वाहयतीत्यर्थे वाह इ इति ण्यन्तात् 'अन्येभं हरयते' इति बिचि 'नेडूबि क्रति' इति इडभावे णिलोपे अप्टक्तलेपे उपपदसमासे विश्ववाह्राब्दो लोके प्र ईः । किन्तु तस्य ऊढ् न भवति, 'अचः परस्मिन्' इति णिलोपस्य स्थानिवत्त्वेन शसि तस्य भत्वाभाव वाह्यतेः क्रिपि विश्ववाह्शब्दस्य तु ऊट् निर्बाध एव, 'क्रौ छप्तम्' इति णिलोपस्य स्थानिवत्त्वाभावेन भत्वानपायात् । अत एव 'विभाषा पूर्वाह्रापराह्राभ्याम्' इति सुत्रे प्रष्ठीहः आगतं प्रष्ठवाङ्रूप्यमिति लोकिन् हवाक्ये प्रष्ठौहः इति प्रयोगः संगच्छते । कवित् पुस्तके 'छन्दस्येव णिवः इति प्रामाणिकाः' इति पठ 'कव्यपुरीष' इत्यायुत्तरसूत्रे तदनुवृत्तेरावश्यकत्वादिति तदाशयः । अनः शकटं वहतीत्यर्थे अनसि वहेः अनसो डश्व इति सस्य डश्व । 'वचिस्वपियजादीनां किति' इति यजादित्वात् वकारस्य संप्रस उकारः । 'संप्रसारणाच' इति पूर्वरूपम् । अनडुह इति रूपम् । ततः सुबुत्पत्तिः । अनडुह् स् इति स्थितं चतुरनद्दहोः ॥ अनयोरिति ॥ चतुरनदुहोरित्यर्थः ॥ सर्वनामस्थान इति ॥ ‘इतोऽत्सर्वनामस् इत्यतः सर्वनामस्थाने इत्यनुवृत्तेरिति भावः । आमि मकार इत् । मित्त्वादन्त्याद्वः परः । उकारस्य यण् די ו אוויה איד אין איין איין איין איין איין איין א त्परोऽयं नुम् । अतो विशेषविहितेनापि नुमा आम् न बाध्यते । अमा च नुम् न वाध्यते । सोर्लोपः । नुम्विधिसामर्थ्यान् ‘वसुस्रंसु--' ( सू ३३४ ) इति दत्वं न । संयोगान्तलोप- स्यासिद्धत्वान्नलोपो न । अनडुान् ॥ ३३३ । अम् संबुद्धा । ( ७-१-९९ ) चतुरनडुहोरम् स्यात्संबुद्धौ । आमोऽपवादः । हे अनडून् । अनडुाही अनडुाहः । अनडुह: । अनडुहा ।; 'आच्छीनद्योर्नुम्' इत्यतो नुमित्यनुवृत्तोरिति भावः । नुमि मकार इत् । उकार उच्चारणार्थः । मित्त्वादन्त्यादचः परः । अनड्रान् ह् स् इति स्थितम् । ननु आम्नुमा एतां मित्त्वादन्त्यादचः उकारात् परौ प्राप्तौ । तत्र ‘चतुरन- डुहोः' इत्याम् सर्वनामस्थाननिमित्तकः सामान्यविहितः । 'सावनद्धहः' इति नुम् तु सर्वनामस्थानविशेषे सौ वि- हितत्वाद्विशेषविहितः । सच निरवकाशत्वात् सामान्यविहितमामं बाधेत, सोरन्यत्राम्विधेश्वरितार्थत्वात् । तथाच अनडुन् इति स्यात् । अनडुान् इति न स्यात् । किंच संबुद्धौ हे अनडुह स इति स्थिते 'अम् संबुद्धौं' इत्यमा- गमः आमपवादोऽनुपदमेव वक्ष्यते । तल 'सावन डुहः' इति नुमपि प्राप्तः । सच संबुद्धाव संबुद्धौ च विहित- त्वात् सामान्यविहितः । 'अम् संबुद्धौ' इत्यम् तु संबुद्धोवेव विहितत्वात् विशेषविहितः । सच निरवकाशत्वात् सामान्यविहितं नुमं बाधेत, असंवुद्धौ सौ नुम्विधश्वारेतार्थत्वात् । ततश्व हे अनडून्निति न स्यात् । 'हो डः' इति बले हे अनडूट् इति स्यादित्याश इयाह - आदित्यधिकारादित्यादि नुमून बाध्यत रत्य- न्तम् ॥ 'सावनडुंहः' इति नुम्विधां तावत् 'आच्छीनद्योः' इत्यतः आदिति पश्चम्यन्तमनुवर्तते । अतः अनडुहः अवर्णोत् परो नुमिति लाभात् विशेषविहितेनापि 'सावनडुद्दः' इति नुमा 'चतुरनडुहोः' इति सामान्यविहितः आम् न बाध्यते, अवर्णात् परत्वेन विधीयमानं नुमं प्रति आम उपजीव्यत्वात् उपजीव्योपजीवकयोविंरोधाभावेन बाध्यबाधकभावविरहात् प्रत्युत आमभावे नुमः प्रवृत्त्यसम्भवात् । तथा 'अम् संयुद्धौ' इत्यमा च विशेषविहितेन ‘सावनडुहः’ इति नुम् न बाध्यते । नुम उपजीवकत्वेन विरोधाभावात् , प्रत्युत अमभावे नुमः प्रवृत्त्यसंभवादित्य- र्थः । ननु ‘सावनदुहः’ इति नुम्विधौ आदित्यनुवर्ततां नाम । तथापि आमुपर्जावकत्वं नुमा न लभ्यते अनदुहि नुमो नकाराकारात् परत्वेsपि आदित्यनुवृत्तेरविरोधादिति चेत्, मैवम्---'सावनडुहः' इति नुम्विधौ मित्त्वादन्त्या- दच इत्युपस्थितम् । तत्र च आदित्यनुतृत्तमन्वेति । ततश्वानडुहि यः अन्त्यरूपः अवर्णः तस्मात् परो नुमिति लभ्यते । नकाराकारस्तु नैवंविध इत्यामुपजवकत्वं नुमा निर्बाधमेव । एवं संबुद्धां अमुपजीवकत्वमपि झेयम् । कवित्पुस्तके आमा च नुम् न वाध्यत इति पठ्यते । ततेयं योजना । ननु बह्र्नड्रांहि कुलानीत्यत्र ‘नपुंसकस्य झलचः' इति नुमपेक्षया परत्वादाम् स्यात् । कृते त्वामि पुनर्नुम् न भवति, 'विप्रतिषेधेन यद्वाधितं तद्वाधि- तमेव' इति न्यायादित्यत आह--- आमा च नुम् न बाध्यत इति ॥ 'पुनः प्रसङ्गविज्ञानात् सिद्धम्' इति कचिद्विप्रतिषेधेन बाधितस्य पुनरुन्मेषादामि कृतेऽपि 'नपुंसकस्य झलचः' इति नुम् निर्बाध इति भावः ॥ सोलोंप इति ॥ अनड्रान् द् स् इत्यत्र हल्ङयादिनेति शेषः । ननु कृते सुलोपे हकारस्य संयोगान्तलोपे नुमो नकारस्य पदान्तत्वात् ‘वसुस्रंसुखंस्वनडुहां दः’ इति दत्वं कुतो न स्यादित्यत आह--- नुमिवधीति ॥ यदि ग्रत्र नुमो नस्य दत्वं स्यात् , तर्हि अनड्राह् इत्यत नुमभावेऽपि हस्य दत्वेनैव अनड्राद् इति सिद्धेः नुम्विधिरन- र्थकः स्यात् । अतो नुमा नस्य दत्वं नेति विद्वायत इति भावः । ननु अनड्वान् ह् स् इत्यत्र सुलोपे संयोगान्तलोपे च क्वते नकारस्य प्रातिपदिकान्तत्वात् पदान्तत्वाच ‘न लोपः प्रातिपदिकान्तस्य’ इति नलोपः किं न स्यात् । नच नुम्बिधिसामर्थ्याचात नलोप इति वाच्यम् । नलोपाभावस्थले संबुद्धी ‘हे अनडून्’ इत्यत नुम्बिधे- श्वरितार्थत्वात् तत्र 'न क्रिंबुद्ध्योः' इति नलोपप्रतिषेधादित्यत आह--- संयोगान्तेति ॥ हकारलोप- स्यासिद्धत्वे सति नकारस्य प्रातिपदिकान्तत्वाभावात् पदान्तत्वाभावाच नत्वोपो नेत्यर्थः ॥ अनडानिति ॥ अनडुह् स् इति स्थिते आम् , यण् , नुम् , सुलोपः संयोगान्तलोपश्च । अथ संबुद्धौ हे अनडुह् स् इति स्थिते चतुरनडुहीः इखामागमे प्राप्ते ॥ अम् संबुद्धी ॥ ‘चतुरनडुहोः’ इत्यनुवर्तते । तदाह------------------------------------ अमो मकार इत् । मिल्वादन्त्यादचः परः ॥ हे अनडुन्निति ॥ अम् , यण् , नुम् , सुलोपः, संयोगान्तलं।पश्च ॥ ३३४। वसुसंसुध्वंस्वनडुहां दः । ( ८-२-७२ ) सान्तवस्वन्तस्य स्नंस्वादेश्च दः स्यात्प- दान्ते । अनुबद्ध्यामित्यादि । सान्त इति किम् । विद्वान् । पदान्त इति किम् । सरतम् । ण्वस्तम् ॥ ३३५। सहेः साडः सः । ( ८-३-५६ ) साड्रूपस्य सहेः सस्य मूर्धन्यादेशः स्यात् । तुराषाट्-नुराषाड् तुरासाहौ तुरासाहः । तुराषाड्भ्यामित्यादि । तुरं सहत इत्यर्थे ‘छन्दसि सहः’ ( सू ३४०९ ) इति णिवः । लोके तु साहयतेः किप् । ‘अन्येषामपि ---' (सू ३५३९) इति पूर्वपदस्य दीर्घः ॥ ॥ इति हान्ताः ॥</p>
+<p>॥ अथ वकारान्तप्रकरणम् ॥ ३३६ । दिव औत् । ( ७-१-८४ ) दिविति प्रातिपदिकस्य औत्स्यात्सौ परे । अल्विध- अनडुाहाविति ॥ सर्वनामस्थानत्वादाम् । नुम् तु न। तस्य सावेव विधानात् ॥ अनडुह इति ॥ शसादावचि अविकृत एवानडुद्दशब्द इति भावः । भ्यामादौँ हलि विशेषमाह ॥ वसुस्नंसु ॥ वसुः प्रत्ययः तेन तदन्तं गृहाते । 'संसु थ्वंसु अवसंसने' इनि धात् । 'ससजुषो रुः' इत्यतः स इति छप्तषष्टीकमनुवृत्तम् । तेन च बसुर्विशेष्यते । तदन्तविधिः । सान्तत्वं स्रंमुध्वंस्वोर्न विशेषणम् , अव्यभिचारात् । नाप्यनडुहः, असंभवात् । पदस्येत्यधिकृतं बहुवचनान्तत्वेन विपरिणम्यते । 'अलोऽन्त्यस्य' इति तदन्तस्य भवति । फलितमाह--- सा- न्तेत्यादिना ॥ यथासंभवं रुत्वढत्वयोरपवादः ॥ अनडद्भधामिति ॥ 'स्वादिष्वसर्वनामस्थाने' इति पद- त्वादिति भावः ॥ इत्यादीति ॥ अनडुद्भिः । अनडुन्नः । अनडुहे । अनडुहः । अनडुहः अनडुहोः अन- डुहाम् । दत्वे 'खारे च' इति चर्त्वम् अनडुत्सु ॥ सान्तेति किमिति ॥ वसोरपि सान्तत्वाव्यभिचारात् प्रश्नः ॥ विद्वानिति ॥ विद्वस् स् इति स्थिते 'अत्वसन्तस्य' इति दीर्घे 'उगिदचाम्' इति नुमि सुलोपे संयो- गान्तलोपे च रूपम् । अत्र वसोः सकारान्तत्वाभावाच दर्त्वामति भावः ॥ स्नस्तं ध्वस्तमिति ॥ क्तप्रत्यया- न्तम् । अत्र पदान्तत्वाभावान्न दत्वम् । विद्वांमी, अनड्राहावित्यायपि प्रत्युदाहार्थम् । अथ तुरासाह्शब्दात् सोईल्ड्यादिलोपे हस्य दले कृते विशेषमाह ॥ सहेः साडः सः ॥ ‘इक्शितपा धातुनिर्देशे’ इति ‘पह मर्थ- णे' इति धातोरिकप्रत्यये 'धात्वादेः पः सः' इति पस्य सत्वे महिशःदः । षह्धातोरित्यर्थः । साड इति क्वतढत्वड- त्ववृद्धेः अनुकरणम् । तदाह - साड्रूपस्येति ॥ मूधन्यति ॥ 'अपदान्तस्य मूर्धन्यः' इति तदधिकारा- दिति भावः । मूर्धनि भवः मूर्धन्यः । मूर्धस्थानक इत्यर्थः ॥ तुराषाट तुराषाडिति ॥ सुलोपे ढत्वे जझ्त्वेन ड- त्वे सस्य मूर्धन्यः षकारः, विवृतप्रयत्नसाम्यात्। 'वावसाने' इति चर्त्वपक्षेऽपि मूर्धन्यो भवत्येव, सूत्रे साड इति कृतजक्त्वनिर्देशस्य पदान्तोपलक्षणत्वादिति भावः ॥ तुरासाहाविति ॥ अपदान्तद्वान्न मूर्धन्य इति भावः ॥ इत्यादीति ॥ तुराषाड्भिः । तुराषाड्भ्यः । तुरासाहे । तुरासाहः । तुरासाहः । तुरासाहोः । तुराषाट्यु-तुराषाट्त्यु । अथ तुराषाट्शब्दं व्युत्पादयति ॥ तुरं सहते इत्यर्थे छन्द्ति सह इतीति ॥ कर्मण्युपपदे सहेर्णिः स्यात् छन्दसीति तदर्थः । णकार इत् , उपधावृद्धिः, अष्टक्तलोपः । ननु ण्विप्रखयस्य छन्दोविषयत्वेन तुरासाहृशब्दस्य कर्य लोके प्रयोग इत्यत आह---लोके तिवानि ॥ सहेर्ण्यन्तातृ किपि णिलोपे अपुक्तलोपे च सति लोके प्रयोज्य इति भावः । ननु 'नहिन्नतिवृषिव्यधिरुचिसहितनिषु कौ' इति हि सहौ क्रिबन्ते पर एव पूर्वपदस्य विहितो दीर्घः कथमिह स्यादित्यत आह- अन्येषामपीति ॥ सहेः किम् । डकारेण सहितः सडः मुडादिशब्दः सः यस्य नाम सोऽपि लक्षणया सडः तस्यापत्यं साडिः । अत इज् । 'यस्येति च' इत्यकारलोपः । आदिवृद्धिः । साडिरिति रूपम् । अत्र न मूर्धन्यः इति भाष्ये स्थितम् ॥ इति हान्ताः ॥</p>
+<p>अध बकारान्ता निरूप्यन्ते ॥ दिव्शब्दः स्नीलिङ्गः । ‘‘द्योदिवौ द्वे सियामभ्रं व्योम पुष्करमम्बरम्” इत्यमरः । सु सोभना यौर्यस्येति बहुवीहौ पुंसि सुदिव् स् इति स्थिते ॥ विध आति ॥ 'सावनडुहः' इत्यतः त्वेन स्थानिवत्त्वाभावात् ‘हल्ङ याप्--' ( सू २५२ ) इति सुलोपो न । सुधौः सुदिवौ सुदिवः । सुदिवम् सुदिवौ ॥ ३३७। दिव उत् । ( ६-१-१३१) दिवोऽन्तादेश उकारः स्यात्पदान्ते । सुद्युभ्याम् । सुद्यभिः इत्यादि ॥</p>
+<p>॥ इति वान्ताः ॥ अथ रेफान्तप्रकरणम् ॥ चत्वारः । चतुरः । चतुर्भिः । चतुर्भ्यः । चतुर्भ्यः ॥ ३३८ षट्चतुर्भ्यश्च । ( ७-१-५५ ) पट्संज्ञकेभ्यश्चतुरश्च परस्यामो नुडागमः स्यात् । णत्वम् , द्वित्वम् । चतुर्ण्णाम् ॥ ३३९ । रो: सुपि । ( ८-३-१६ ) सप्तमीबहुवचने रोरेव विसर्जनीयो नान्यरेफस्य । षत्वम । षस्य द्वित्वे प्राप्ते ॥ ३४० । शरोऽचि । ( ८-४-४९ ) अचि परे शरो न दे साः । चतुर्षु । प्रियचत्वाः । हे सां इत्यनुवर्तते । दिव इति षष्टयन्तम् । ‘दिवेर्डिविः’ इत्यांणादिकम् अच्युत्पन्नं वा प्रातिपदिकं गृह्यते, नतु ‘दि- वु कांडादौं' इति धातुः, 'निरनुबन्धकप्रहणे न सानुबन्धकस्य' इति न्यायात् । तदाह--- दिधिति प्रात्तिप- दिकस्येति ॥ आंदिति तकार उचारणार्थः नत्वादेशे तकारः श्रयते । एवं चानेकाल्त्वप्रयुक्तं सर्वादेशत्वं न । तकारस्य इत्संता तु न फलाभावान् । तित्स्वरितस्य तु नात्र संभवः । 'तिति प्रत्ययग्रहणम्' इति वार्तिकात् । ननु सुदिव स इत्यत्र वकारस्यौंग्वे इकारस्य यणि आंकारस्य स्थानिवत्त्वेन हल्त्वात् हल्ड्यादिना सुलोपः स्यादित्यत आह—अल्विधित्वेनेति ॥ आंकारादेशस्थानिभृतात् वकारात्मकहरुः परत्वमाश्रित्य प्रवर्तमानस्य सुलोपस्या- स्विधित्वादिति भावः ॥ सुद्यौरिति ॥ आङ्गत्वात् तदन्तस्याप्यौत्त्वे यण् । रुत्वविसगौ ॥ सुदिवाचिति ॥ अजादिषु सुदिवशब्दः अविकृत एवेति भावः । भ्यामादौ हलि विशेषमाह ॥ दिव उत् ॥ अन्तादेश इति ॥ अलोऽन्त्यसूत्रलभ्यम् ॥ पदान्त इति ॥ पदान्तादित्यनुवृत्तं सप्तम्या विपरिणम्यत इति भावः । उतस्तपरत्वं तु 'भाव्यमान उकारः सवर्णप्राहकः' इति ज्ञापनार्थमिति 'तित्स्वारितम' इति स्ते भाष्ये स्पष्टम ॥ सुद्यभ्यामिति ॥ वकारस्य उत्ते इकारस्य यण्। अत्र उकारस्य हल इति दीर्घस्तु न, वकारस्थाने उकारस्य संप्रसारणत्वानवसायात् संप्रसारणशब्देन विहितस्यैव इवस्थानिकस्य यणः संप्रसारणत्वात् इति ‘इग्यणः’ इति सुत्रे शब्देन्दुरोखरे स्पष्टम् ॥ इत्यादीति ॥ सुदिवे । सुग्रुभ्यः । सुदिवः सुदिवोः सुदिवाम् । सुग्रुषु ॥ इति वान्ताः ॥</p>
+<p>अध रेफान्ता निरूप्यन्ते ॥ 'चतेरुरन्' इत्युणादिषु चतुर्शब्दो व्युत्पादितः नित्यं बहवचनान्तः ॥ चत्यार इति ॥ जसि रूपम् । 'चतुरनडुहोः' इत्युकारात् आम् । उकारस्य यणिति भावः ॥ चतुर इति ॥ शसादी सर्वनामस्थानत्वाभावान्नाम् । चतुर् आम् इति स्थिते हस्वाद्यन्तत्वाभावात् नुव्यशसे ॥ षट्चतुर्भ्य- श्च ॥ षट्चतुर्भ्य इति पश्चमी । 'आमि सर्वनाम्नः' इत्यतः आमीत्यनुवृत्तं षष्ठया विपरिणम्यते । षडिति षट्सं- राकं गृह्यते । नतु षट्शब्दः , 'क्वात्रिमाक्वात्रिमयोः' इति न्यायात् । तदाह --- षट्संझकेभ्य इत्यादिना ॥ नुटि टकार इत, उकार उचारणार्थः । टित्त्वादायवयवः ॥ णश्वामिति ॥ 'रषाभ्याम्' इत्यनेनेति शेषः ॥ द्वि- त्वमिति ॥ 'अचो रहाभ्याम्' इति णकारस्येति शेषः । द्वित्वस्यासिद्धत्वात् पूर्वं णत्वे कृते ततो णस्य द्वित्वम् । नच 'पूर्वत्रासिद्धमद्विर्वचने' इति निषेधः शङ्कथः, द्वित्वे कर्तव्ये अन्यदसिद्धं नेति हि तद्र्थः । न तु द्वित्वस्याप्यसि- दत्वं नेति तदर्थ इति णत्वोत्तरमेव दित्वमिति भावः । चतुर् सु इति स्थिते रेफस्य विसर्गे प्राप्ते ॥ रोः सुपि ॥ खगीत्यनुकृतेः सप्तमीबहुवचनमेवात्र सुप् , खरवसानयोरित्येव सिद्धे नियमार्थ एवेष विभिरित्याह ॥ रोरेचेति ॥ विपरीतनियमस्तु न, हलेऽनन्तराः संयोग इति निर्देशात् ॥ षत्वामति ॥ 'आदेशप्रत्यययोः' इत्यनेनेति शेषः । रेफस्य इण्लेन ततः परत्वादिति भावः ॥ बस्य द्वित्व इति ॥ अचो रहाभ्यामित्यनेनेति शेषः ॥ ज्ञरोऽ- चि ॥ 'अचो रहाभ्याम ' इत्यतो द्वे इति 'नादिन्याकोशे' इत्यतो नेति चानुवर्तते । तदाह-- अचि पर 246 प्रियचत्वः। प्रियचत्वारौ ब्रियचत्वारः । गौणत्वे तु नुट् नेष्यते । प्रियचतुराम् । प्राधान्ये तु स्यादेव । परमचतुर्णाम् ॥</p>
+<p>॥ इति रेफान्ताः ॥</p>
+<p>॥ अथ लकारान्तप्रकरणम् ॥ कमलं कमलां वा आचक्षाणः कमल् कमलौ कमलः । षत्वम् । कमल्पु ।। ॥ इति लान्ताः ॥</p>
+<p>॥ अथ मकारान्तप्रकरणम् ॥ ३४१ । मो नो धातोः । ( ८-२-६४ ) मान्तस्य धातोर्नः स्यात्पदान्ते । नत्वस्यासिद्ध- त्वान्नलोपो न । प्रशाम्यतीति प्रशान् प्रशामौ प्रशामः । प्रशान्भ्यामित्यादि ॥ ३४२ किमः कः । ( ७-२-१०३ ) किमः कः स्याद्विभक्तौ । अकच्सहितस्याप्ययमा- इत्यादिना ॥ तथाच चतुर्षु इत्येकषकारमेव रूपम् । नच सत्यपि द्वित्वे ‘झरो झारे सवर्णे’ इति लोपादेव एकषकाररूपसिद्धेरिदं व्यर्थमिति वाच्यम् । लोपस्य वैकल्पिकत्वादिति भावः । प्रियाः चत्वारो यस्येति बहुवीहौ प्रियचतुर शब्दो विशेष्यनिघ्नः एकद्विबहुवचनान्तः । तस्य सौ रूपमाह ॥ प्रियचत्वाः इति ॥ प्रियचतुर् स इति स्थिते 'चतुरनद्वहोः' इत्युकारादाम् । तस्याङ्गत्वेन तदन्तेऽपि प्रवृत्तेः । तत उकारस्य यण् । हुल्ङ्यादिलोपश्चे- ति भावः ॥ हे प्रियचत्वः इति ॥ 'अम् संवुद्धां' इलमिति भावः ॥ प्रियचत्वाराचिति ॥ सुटि सर्व- नामस्थानत्वादाम् । प्रियचत्वारः । प्रियचत्वारम् , प्रियचत्वारौ । शसादावाम् न । प्रियचतुरः । प्रियचतुरा प्रियचतुर्भ्याम् प्रियचतुर्भिः । प्रियचतुरे । प्रियचतुर्भ्यः । प्रियचतुरः । प्रियचतुरः प्रियचतुराः । आमि ‘षट्च- तुर्भ्यश्च' इति नुटमाशङ्कयाह-गौणत्वे दिवति ॥ 'षट्चतुर्भ्यश्च' इति बहुवचननिर्देशात् तदर्धप्राधान्य एव नुडिति भावः । प्रियचतुरि । प्रियचतुर्षु ॥ परमचतुण्णामिति ॥ कर्मधारयः । आङ्गलात्तदन्तादपि नुडिति</p>
+<p>॥ इति रान्ताः ॥ भावः</p>
+<p>अध लका रान्ता निरूप्यन्ते !! कमलमिति ॥ कमलं पद्म । कमला लक्ष्मीः । कमलमाचष्टे इत्यर्थे कमलशब्दान् कमलामाचष्टे इत्यर्थे कमलाशब्दान् 'तत्करोति तदाचष्टे' इति णिचि 'सनाद्यन्ताः' इति धातत्वात तदवयवस्य सुपो लुकि 'णाविष्ठवत् प्रातिपदिकस्य' इति इष्ठवत्त्वाहिलोपे कमल इ इत्यतः कर्तारे क्रिपि 'णेरनिटि' इति णिलोपे अप्रक्तलोपे कमल इति रूपम् । ततः सोईल्ङगादिलोपे कमल इति रूपम् ॥ कमलाविति ॥ औजसादिषु न कोऽपि विकार इति भावः । कमलम् कमलौ कमलः । कमला कमल्भ्याम् कमल्भिः । कम- ले । कमल्भ्यः । कमलः । कमलः कमलोः कमलाम् । सुपि विशेषमाह--- षत्वं कमलः विवति ॥ लकारस्य इण्त्वादिति भावः । तोयमाचष्टे तोय् इत्यादियकारान्तास्तु न सन्त्येव, क्रिपि 'लोपो व्योः' इति यलोपस्य दुर्वार- त्वात् । णिलोपस्य स्थानिवत्त्वं तु न भवति, यलोपे तन्निषेधात् । वस्तुतस्तु ‘न पदान्ता हले। यणः सन्ति’ इति लण्सूत्रस्थभाष्यादनभिधानमेवंजातीयकानामिति हरदत्तः । 'भोभगो' इति सूत्रे वृक्षव् करोतीति भाष्यं तु एक- देख्यकिरिति तदाशय इत्यलम् ॥ इति लान्ताः ॥</p>
+<p>अध मकारान्ता निरूप्यन्ते ॥ अथ प्रधुर्वात् शमुधातोः क्रिपि 'अनुनासिकस्य क्रिझलोः क्विते' इति दीर्घे सति निष्यन्ने प्रशाम्शब्दे विशेषमाह ॥ मो नो धातोः ॥ म इति षष्ठयन्तं धातोरित्यस्य विशेष- णम् । तदन्तविधिः । पदस्येत्याधकृतम् । ‘स्कोः संयोगाद्योः’ इत्यतः अन्ते इत्यनुवर्तते । तदाह- मान्तस्य धातोरित्यादिना ॥ 'अलोऽन्त्यस्य' इति मकारस्य भवति । तत्र सोईल्ड्यादिलोपे सति नकारस्य प्रातिपदि- कान्तत्वात् पदान्तत्वाच 'न लोप: प्रातिपदिकान्तस्य' इति नलोपमाशङ्कथाह--- नत्वस्येति ॥ प्रज्ञा- निति ॥ स्वरादिपाठेऽप्यस्य नाव्ययत्वम्, सत्तवनाचित्वात् । असत्तवनाचित्वे तु स्वरादिपाठादव्ययत्वमेवेति भावः ॥ प्रशान्भ्यामिति ॥ भ्यामादौ हलि 'स्वादिष्वस्वनामस्थाने' इति पदत्वान्नत्वमिति भावः ॥ इत्या-<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">1</a></sup> देशः । कः कौ के । कम् कौ कान् इत्यादि सर्ववत् ॥ ३४३ । इदमो म: । ( ७-२-१०८ ) इदमो मस्य मः स्यात्सौ परे । त्यदाद्यत्वापवादः ॥ ३४४ । इदोऽय् ग्रंसि । ( ७-२-१११ ) इदम इदोऽय् स्यात्सौ पुंसि । सोर्स्रोपः । अय- म । त्यदाद्यत्वं पररूपत्वं च ॥ ३४५ । दश्च । ( ७-२-१०९ ) इदमो दस्य मः स्याद्विभक्तौ । इमौ इमे । त्यदादेः संबोधनं नास्ति इत्यूत्सर्गः ॥ ३४६ । अनाप्यकः । ( ७-२-११२ ) अककारस्येदम इदोऽन् भुयादापि विभक्तौ । आप इति टा इत्यारभ्य सुपः पकारेण प्रत्याहारः । अनेन ॥ कः ॥ विभक्ताविति ॥ 'अष्टन आ विभक्तां' इत्यतस्तदनुवृत्तेरिति भावः । नन् 'इसः' इत्येव सुत्रचताम । खदादीनाम इखनुवत्ती खदादीनाम इमः अकारः स्यादिव्यर्थलाभात् । द्विपर्यन्तानाः भेति तु न संबध्यते, द्विपर्य- न्तेषु त्यदादिषु इमोऽसंभवात् । एवंच किंशब्द इम इत्यस्य स्थाने अकारे सति क इत्यदन्तत्वं सिध्यति । नच 'अलोऽन्त्यस्य' इति किंशब्दे इमो मकारस्येव अकारः स्यात् । ततश्व इकारस्य यणि क्य इति स्यादिति वाच्यम्, 'नानर्थकेऽलोऽन्त्यविभिः' इति निषेधेन अले।ऽन्त्यपरिभाषाया अप्रवृतौं इमः कृत्तास्य स्थाने अकारे सति क इत्यस्य सिद्धेरित्यत आह- अकच्सहितस्येति ॥ त्यदादेरिमः अकारविधौ 'ध्रव्ययसर्वनाम्राम्' इति किंश- ब्दस्य अकचि क्रते ककिम इति स्थिते इमः अकारे कृते कक इति रूपं स्थात् । 'किमः कः' इत्युक्तां तु साक- च्कस्यापि किंशब्दस्य 'तन्मध्यपतितस्त हहणेन गृह्यते' इति न्यायेन किंशब्दत्वात्तरस्य कादेशे सति क इत्येव रूपं सिध्यतीति भावः । अत्र त्यदादीनामित्यनुवर्त्य वचनविपरिणामेन त्यदादैः किर्भाः क इति व्याख्येयम् । अतः सर्वाद्यन्तर्गणकार्यत्वादुपसर्जनत्वे कादेशो न भवति । एवंच विभक्तयुत्पत्तां कादेशे सर्वशब्दवद्रपार्णात्याह---- कः कावित्यादि ॥ 'मारुते वेधसि ब्रध्ने पुंसि कः कं िरोऽम्बुनोः' इत्यमरः । तल क्रैंशब्दस्य किंशब्दत्वाभावात् न सर्वनामत्वम । वेधसि तु किंशब्दोऽप्यस्ति । तस्य सर्वनामत्वमस्ति नास्तीति पक्षद्वेयम् 'कस्येत्' इति सूत्रे भाष्ये स्थितम----कार्य हविरित्यत्र यदि किम. कादेशः, यदि वा शब्दान्तरम् उभयथापि किस्मा अनुब्र्हाति भवितव्यम् । सर्वस्य सर्वनामसंज्ञा । सर्वश्व प्रजापतिः । प्रजापतिश्व कः । अपर आह---उभयश्यापि कायानुबृहीत्येव । संज्ञेषा तत्रभवत इति। अथ इदंशब्दे विशेषमाह ॥ इदमो मः ॥ साविति ॥ ‘तव्याः सः सौ’ इत्यतस्तदनवत्तोरीत भावः । 'अलोऽन्त्यस्य' इत्यन्त्यस्य मस्य मः । ननु मस्य मविधिव्यर्थ इत्यती आह- त्यदाद्यत्वापवाद इति ॥ इदम् स् इति स्थिते ॥ इनोडय पुंसि ॥ इद इति स्थानषष्ठी । इदम् इत्यनुवर्तते । अवयवषष्ठयेषा । 'यः सौ' इत्यतः साबित्यनुवर्तते । तदाह- इदम इति ॥ इरम्शब्दस्यावयवी यः इद् तस्येत्यर्थः । अयम् स इति स्थिते ॥ सोल्होंप इति ॥ हल्ड्यादिनेति शेषः ॥ अयमिति ॥ सुलिपे प्रत्ययलक्षणमाश्रित्य मकार- स्यानुस्वारस्तु न, मकारविधिसामर्थ्यात् । अन्यथा अनुस्वारमेव विदध्यात् । विर्णाश्रये नास्ति प्रत्ययलक्षणम' इति निषेधात्र । अथ औजसादिषु विशेषमाह ॥ त्यदाद्यत्वमिति ॥ इदम् औ इति स्थिते 'त्यदादीनाम्' इति मस्य अकार इत्यर्थः ॥ पररूपत्वामिति ॥ इद अ औ इति स्थिते 'अतो गुणे' इति अकारयोरेकं पररूपम् अकार इत्यर्थः । इद औ इति स्थिते ॥ दश्च ॥ 'इदमो मः' इत्यनुवर्तते । द इति षष्ठी । इदमो दकारस्य इति लभ्यते । 'अष्टन आ विभक्ती' इत्यतः अतिव्यवहितमपि विभक्तावित्येतत् मण्ईकप्छत्या अनुवर्तते । 'तदोः सः सौ' इत्यतः साविति तु संनिहितमपि नानुवर्तते, सौ इदमो दस्याभावात् ‘यई सौ' इत्युत्तरसूत्रे सौंग्रहणाच । तदाह- इदमो दस्येत्यादिना ॥ तथाच इम औ इति स्थिते रामसदूपाणीत्याह- इमावित्यादि ॥ स्यवादेः संबोधनं नास्तीति ॥ प्रचुरप्रयोगादर्शनादिति भावः । नम्वेवं सति 'तदोः सः सौ' इति सूत्रे हे स इति भाष्यविरोध इरयत आह- उत्सर्ग इति ॥ प्रायिकमित्यर्थः । टादावचि विशेषमाह ॥ अनाप्य- कः ॥ अन्, आपि, अकः इति छेदः । न विदाते क् यस्य सः अक्, तस्य अकः ककारराहतस्येत्यर्थः । 'इद- ३४७ । हलि इग्रेपः । ( ७-२-११३ ) अककारस्येदम इदो लोपः स्यादापि हलादौ । ‘नानर्थकेऽछोऽन्स विधिरनभ्यासविकारे’ ( वा ४९० ) ॥ ३४८ । आद्यन्त वदेकस्मिन् । ( १-१-२१ ) एकस्मिन्कियमाणं कार्यमादाविवान्त इव च स्यात । आभ्याम् ॥ ३४९ नेदमदसं रिकोः ( ७-१-११ ) अककारयोरिदमदसोर्भिस ऐस् न स्यात् । एत्त्वम् एभिः । अत्वम् , निखत्वात् डेः स्मै , पश्चाद्धलि लोपः । अस्मै आभ्याम् एभ्यः । अस्मात् आभ्याम् एभ्यः । अस्य अनयोः एषाम् । अस्मिन् अनयोः एषु । ककारयोगे तु मो मः' इत्यतः इदम इति 'इदोऽय् पुंसि' इत्यतः इद इति चानुवर्तते । 'अष्टन आ विभक्ती' इत्यतो विभक्ता- विति । तदाह --- अक' तारस्येत्यादिना ॥ आपीत्यनेन टाप्डाप्चापां प्रहणं नेत्याह---आबित्यादिना ॥ टा इत्याकारमारभ्येत्यर्थः । विभक्तावित्यनुवृत्तिसामर्थ्यात् न टाबादिप्रहणमिति भावः ॥ अनेनेति ॥ इदम् आ इति स्थिते त्यदावत्वं परः ज्यत्वम् । इदः अनादेशः । अन आ इति स्थिते इनादेशे गुण इति भावः । भ्यामादौ त्यदाद्यत्वे पररूपे च कृते 'अनाप्यकः' इति प्राप्ते ॥ हलि लोपः ॥ आप्यक इति पूर्वसूतादनुवर्तते । 'इदमो मः' इत्यत इदम इति 'इदें।ऽयु पुंसि' इत्यत इद इति 'अष्टनः' इत्यतो विभक्ताविति चानवति । हलीति विभ- क्तिविशेषणम् । तदादिविधिः । तदाह ॥ अककारस्येत्यादिना ॥ अलोऽन्त्यपरिभाषया इदो दकारस्य लोप- माशङ्याह ॥ नानर्थक इ ति ॥ परिभाषेयमुपधासंज्ञासूत्रे भाष्ये स्थिता । इदम्शब्दे इद इत्यस्यानर्थकत्वात् तदन्तस्येति न लभ्यते। तत श्व इद इत्यस्य कृत्स्नस्यैव लोप इति भावः। अनभ्यासविकार इत्यनक्तौ बिभर्तीत्यादौ 'म्रजामित, अर्तिपिपत्यें श्व' इतीत्त्वं कृत्लस्याभ्यासस्य स्यात् । द्वित्वे सति समुदायस्यैवार्थवन्वात् । 'हलि लोपः' इत्यत लोपग्रहणमपनीय 'हाय्यश्' इत्येव सूत्रयितुमुचितम् । शिच्चात् इदः कृत्स्रस्याकोरे पररूपे 'सुपि च' इति दीई आभ्यामित्यादिसिद्धेः । नन् इदम् भ्याम् इति स्थिते त्यदावत्वे पररूपे इदो लोपे च कृते अ भ्याम् इति स्थिते अङ्गस्याकारात्मकत्वात् अदन्तत्वाभावात् कथं 'मुपि च' इति दार्घ इत्यत आह् ॥ आद्यन्तवदेकस्मि- न ॥ आदित्वान्तत्वयोर्नित्यमं यसोपक्षत्वादेकस्मिन् तत्प्रयुक्तकार्याणामप्राप्तां तत्प्राप्तवर्थमिदमारभ्यते । एकशब्दः असहायवाची । 'एके मुख्यान् प्रकेवलाः' इत्यमरः । सप्तम्यन्तात् 'तत्र तस्येव' इति वतिः । एकस्मिनित्युपमेथे सप्तमीदर्शनात । वतिश्व द्वन्द्वान्ते श्रयमाणत्वात् प्रत्येकं संबध्यते । तदाह ॥ एकस्मिन क्रियमाणमादा- विवान्त इव च स्यादिति ॥ तदादितदन्तयोः कियमाणं कार्यं तदादां तदन्त इव च असहायेऽपि स्यादि- त्यर्थः । एकस्मिन्निति किम् । ःरिद्रातेरेराजिति न । आदिवत्त्वफलम् औपगव इत्यादौ अण्प्रत्ययाग्रदात्तत्वम् । आभ्यामित्यादौ अन्तवत्त्वात् दी घीदिर्भवति । भाष्ये तु आद्यन्तवदित्यपनीय व्यपदेशिवदेकस्मिन् इति सूत्रपाठः शिक्षितः । तेन इयायेत्यादौ ‘एकाचो दे प्रथमस्य’ इति द्विर्भावः, धुक् इत्यत्र व्यपदेशिवर्त्वेन धात्ववयवत्वात् भष्भावश्च सिध्यति । विशिष्टः स्परदेशः व्यपदेशः मुझ्यो व्यवहारः सोऽस्यास्तीति व्यपदेशी मुख्य इति यावत् । एकस्मिन् तदादित्वतदन्तत्वतदव यवत्वादिप्रयुक्तकार्यं स्यादिति फलितम् । इदम् भिस् इति स्थिते त्यदाद्यत्वे पररूपे ‘हलि लोपः’ इति इदो लोपे अ भिस् इति स्थिते ‘अतो भिस ऐस्’ इति प्राप्ते ॥ नेदमदसोरकोः ॥ ‘अतो भिस ऐस' इत्यतो भिस ऐसित्यरुविते । अकोरिति षष्ठी । न विद्यते ककारो ययोरिति बहुवीहिः । तदाह ॥ अककारयोरित्यादिना ॥ एत्त्वमिति ॥ 'बहुवचने झलि' इत्यनेनेति शेषः । व्य विशेषमाह ॥ अत्य- मित्यादि ॥ अत्वं डेः स्मै इतयः वयः । इदम् ए इति स्थिते त्यदादात्वे पररूपे इद ए इति स्थिते डेर्यादेशं बा- धित्वा 'सर्वनाम्नः स्में' इति स्मैभावः इत्यर्थः । ननु इद ए इति स्थित स्मैभावात् परत्वादनादेशे 'विप्रतिषेधे यद्वाधितं तद्वाधितमेव' इति न्यायेल पुनः स्मैभावो न स्यादित्यत आह- नित्यत्वादिति ॥ कृते अकृतेऽ- प्यनादेशे प्रवृत्तियोग्यतया स्मैभावरय नित्यत्वादनादेशात् प्रागेव स्मैभावे कृते अनादेशस्य हाले लोपेन बाध इति भावः ॥ आभ्यामिति ॥ पूर्ववत् ॥ पभ्य इति ॥ त्यदाधत्वं, पररूपत्वं, इलि लोपः, 'बहुवचने झत्येत' इत्ये- अयकम् इमकौ इमके । इमकम् इमकौ इमकान । इमकेन इमकाभ्याम् इत्यादि ॥ ३५० । इदमोऽन्वादेशेऽशनुदात्तस्तृतीयादौ । ( २-४-३२ ) अन्वादेशविषयस्येदमोऽनु- दात्तोऽशादेशः स्यातृतीयादौ । अशवचनं साकच्कार्थम् ॥ ३५१ । द्वितीयाटौस्स्वेनः । ( २-४-३४ ) द्वितीयायां टौसोश्च परतः इतमेतदोरेनादेशः स्यादन्वादेशे । किञ्चित्कार्यं विधातुमुपात्तस्य कार्यान्तरं विधातुं पुनरुपादानमन्वादेशः । यथा ‘अनेन व्याकरणमधीतम् एनं छन्दोऽध्यापय' इति । ‘अनयोः पवित्रं कुलम् एनयोः प्रभूतं</p>
+<p>।। इति मान्ताः ॥ स्वम्' इति । एनम् एनौ एनान् । एनेन । एनयोः ॥</p>
+<p>॥ अथ णकारान्तप्रकरणम् ॥ गणयतेर्विच् । सुगण् सुगणौ सुगणः । सुगण्ठ्सु-सुगण्ट्सु-सुगण्सु । किप्। 'अनुनासिकस्य रवं चेति भावः ॥ अस्मादिति ॥ त्यदाद्यत्वं, परस्पत्वं, हॉल लोपः. 'र्डासङ्गेः' इति स्मादिति भावः ॥ अस्येति ॥ त्यदाद्यत्वं, पररूपत्वं, म्यादेशः, हलि लापश्चेति भावः ॥ अनयोति ॥ त्यदाद्यत्वं, पररूपत्वम्, अनाष्यकः, 'ओसि च' इत्यत्त्वम्, अयादेशश्चेति भावः ॥ एपामिति ॥ आमि, त्यदायत्वं, पररूपत्वं, सुट, हाठे लोपः, एत्त्वषत्वे ॥ अस्मिनिति ॥ अत्वं, पररूपत्वं, स्मिन्, हाठे लापश्चेति भावः ॥ एषि- ति ॥ अत्वं, पररूपत्वं, हुळि लोपः, एत्वपत्वे इति भावः ॥ ककारयोगे तित्रति ॥ 'अव्ययसर्वनाम्रा- मकच प्राक टेः' इत्यनेन इदंशब्दस्य अकचि सर्तात्यर्थः ॥ अयकमिति ॥ अकचि सति निष्पन्नस्य इदर्कशब्दस्य तन्मध्यपतितन्यायेन 'इदमा मः' इत्यादाविदंग्रहणन ग्रहणान्मत्वादिकमिति भावः । 'अना- प्यकः' इति, 'हलि लोपः' इति, 'नेदमदसौरकाः' हति च नेह प्रवर्तते । ककारयोगे तनिषेधादित्याशयेनाह--- इमकेन इमकाभ्यामिति ॥ इत्यादीति ॥ इमकैः । इमकर्से । इमकेभ्यः । इमकस्मात् । इमकस्य इमकयोः इमकेषाम् । इमकस्मिन् इमकेषु ॥ इदमोऽन्यादेशे ॥ अन्वादेशे अश् इति च्छेदः । अन्वादेशे इदमः अश स्यात् तृतीयादिविभक्तां, स चानुदात्त इति स्पष्टार्थिः । 'आशास्ते यं यजमानाऽसौ । आयुराशास्ते' इति प्रस्तुत्य ‘तदस्मै देवा राधन्ताम्’ इत्युदाहरणम् । तत् आयुरादि अंभ यजमानाय देवाः साधर्यान्त्वत्यर्थः । अत्र अस्मै इत्यदाहरणम् । इद स्मैं इति स्थिते प्रकृतेरशादेशे अनुदात्ते सति 'अनुदात्तें सुप्पितो' इति स्मै इत्य- कारः अनुदातः । तथाच अस्मै इति सर्वानुदात्तः । एवमाभ्यामित्यादावपि हलादावुदाहरणम् । द्वितीयादावचि टाँसा- रेनादेशस्य विशिष्य विधानात्। नन् अनुदात्तत्वमेवात्र विधीयताम्। न त्वशादेशोऽपि । त्यदाचत्वे हलि लोपे च अस्में, आभ्याम् इत्यादिरूपस्यान्वादेशेऽपि सिद्धेरत आह-अश्वचनं साकच्कार्थमिति ॥ 'इमकाभ्यां रातावर्धातम् आभ्यामधीतम्' इत्यत्रान्वादेशे इमकाभ्याम् इति न भवति । अत्र अ अ इति प्रश्निष्ठष्टनिर्देशात् अनेकाल्त्वात् सर्वदिशत्वासिद्धेः शित्करणं न कर्तव्यमिति भाष्ये स्पष्टम् ॥ द्वितीया टौस्स्वेनः ॥ द्वितीया च टाश्व आश्व द्विती- याटौसः, तेष्विति द्वन्द्वः । 'इदमोऽन्वादेश' इत्यतः इदम इति, अन्वादेश इति चानुवर्तते । 'एतदस्त्रतसोः' इत्यत एतद इति च । तदाह-द्वितीयायामित्यादिना ॥ अन्वादेशशब्दं व्याचष्ट-किझिदिति ॥ वि- धातमिति ॥ अपूर्व बोधयितुमित्धर्थः । अन्वादेशमुदाहृत्य दर्शयति-यथाति ॥ उदाहरणप्रदर्शने यथाश- ब्दः । ‘ईषदर्थे कियायोगे मर्यादाभिविधां च यः । एतमातं डितं विद्याद्वाक्यस्मरणयोराङित् ॥’ इत्यत्र तु एनोदेशो न, पूर्वार्धस्य यच्छब्दयोगेन अनुवादत्वात् । किथित् कार्यं विधातुमुपात्तस्य इत्यल च पूर्ववाक्ये यथाकथंचित्तद्पा दानं विवक्षितम्, न त्विद्मैवेत्याग्रह इति भाष्ये स्पष्टम् ॥ इति मान्ताः ॥</p>
+<p>अध णकारान्ता निरूप्यन्ते ॥ गणयतेर्धिजिति ॥ 'गण संख्याने' इति चुरादिः अदन्तः । ततः सुपूर्वात् स्वार्थे णिच् । अल्लेपस्य स्थानिवत्त्वात् नोपधावृद्धिः । तस्माद्विच् , 'अन्येभ्योऽपि दृश्यते' इति वच- नात् । णिलोपः, अप्रक्तलोपः, ततः सुबुत्पत्तिः, हल्डधादिनां सुलोपः । सुगण् इति रूपम् । सुगणौ, सुगणः इत्यादाविक्वतमेव । सुपि 'इगोः कुकटुक्शरि' इति दुग्विकल्पः । 'चयो द्वितीयाः' इति टस्य ठः इत्याभिप्रेत्याह ॥ किझलोः---' ( सू २६६६ ) इति दीर्घः । सुगाण् सुगाणौ सुगाणः । सुगाण्ठ्सु-सुगा-</p>
+<p>॥ इति णान्ताः ॥ ण्टस-सुगाण्सु ॥</p>
+<p>॥ अथ नकारान्तप्रकरणम् ॥ परत्वादुपधादीर्घः, हल्ङचादिलोपः, ततो नलोपः । राजा ॥ ३५२ न डिसंबुद्ध चो: । ( ८-२-८ ) नस्य लोपो न स्यात् डो संबुद्धी च । हे राजन् । डो तु छन्दस्युदाहरणम् । 'सुपां सुलुक्---' ( सू ३५६१ ) इति डेर्लुक् । निषेध- सामर्थ्यात्प्रत्ययलक्षणम् । ‘परमे व्योमन्’ । ङावुत्तरपदे प्रतिषेधो वक्तव्यः ( वा ४७८५ ) । डो विषये उत्तरपदे परे 'न डिसंबुद्धयोः' इत्यस्य निषेधो वाच्य इत्यर्थः । चर्मणि तिला अस्य चर्मतिलः । ब्रह्मनिष्टः । राजानौ राजानः । राजानम् राजानौ । ‘अल्लोपोऽनः’ ( सू स्रगण्ठस इति ॥ दितीयाभावे रूपमाह- स्रगण्टस इति ॥ दुगभावे प्पमाह- स्रगण्स इति ॥ सगाणिति ॥ गणधातोरदन्तात् णिच, अल्लोपः ॥ तस्य स्थानिवत्त्वात् नेापधावृद्धिः । तस्मात् किप्, णिलोपः, अप्रक्तलेपः । 'अनुनासिकस्य क्रिझलोः' इति दार्घः । सुगाण् इति रूपम् । सुगाणां सुगाणः इत्यादि । नच दीर्घे कर्तन्ये णिलोपाल्लोपयोः स्थानिवत्त्वं शङ्कयम् , दीर्घविधां तन्निषेधात् कों विधि प्रति तन्निषेधाच ॥ इति णान्ताः ॥</p>
+<p>अध नकारान्ता निरूप्यन्ते ॥ अथ राजन्शब्दे विशेषमाह --- परत्वादिति ॥ हल्ङयादिलेपा- पेक्षया परत्वात् पूर्वमेव ‘सर्वनामस्थाने चासंबुद्धौ’ इति दीर्घः । तते। हल्ङयादिलोप इत्यर्थः । नच ‘विप्रतिषेधे यद्वाधितं तद्वाधितमेव’ इति न्यायात् कथमिह हल्ङयादिलोप इति वाच्यम् , ‘पुनः प्रसङ्गविज्ञानात् सिद्धम् ’ इति ‘वि- प्रतिषेधे यद्वाधितम् ' इत्यस्य असार्वत्रिकत्वादिति भावः ॥ नलोप इति ॥ 'न लोपः प्रातिपदिकान्तस्य' इति नकारस्य लोप इत्यर्थः । हे राजन् म् इति स्थिते हुल्ङचादिना मुलोपे सति नकारस्य पदान्तत्वात् प्रातिपदिका- न्तत्वाच लोभे प्राप्ते ॥ न डिसंव क्वोः ॥ 'न लोभः प्रातिपदिकान्तस्य' इत्यतः न लोप इत्यत्वर्वते । तत्र नेति लुप्तषष्ठीकम्। तदाह--- नस्येत्यादिना ॥ हे राजन्निति ॥ 'सर्वनामस्थाने च' इति दीर्घस्तु न, असंबुद्धावित्यु- क्तेः । नन्वत्र डिग्रहणं व्यर्थम् , राजनीत्यत्र भत्वात्पदत्वाभावान्नलेपस्याप्रसक्तेरित्यत आह—की त छन्दसी- ति ॥ छन्दस्येवेत्यर्थः । ननु छन्दस्याप कौ परते। भत्वात् पदत्वाभावात् कथं नकारस्य लोपप्रसङ्गः, येन तजि- षेधोऽर्थवान् स्यादित्यत आह— सुपामिति ॥ ननु 'परमे व्योमन् ' इत्यादौ डेर्छका लुप्तत्वात् प्रत्ययलक्षणा- भावात् कथं तत्र 'न डिसंवुद्ध्योः' इत्यस्य प्रवृत्तिरित्यत आह- निषेधसामर्थ्यादिति ॥ छन्दस्यपि किनु- कि प्रत्ययलक्षणाभावे सति ‘न डिसंबुद्धयोः’ इत्यप्रवृत्तौ तद्वैयर्थ्यादिति भावः । नन् यदि छन्दसि ‘परमे व्योम- न् ' इत्यादौ डेर्लुका लुप्तत्वेऽपि प्रत्ययलक्षणमाश्रित्य 'न डिसंबुद्धयोः' इत्यस्य प्रवृत्तिरभ्युपगम्यते, तर्हि चर्मणि तिला अस्य चर्मतिलः, ब्रह्मणि निष्ठा अस्य ब्रह्मनिष्ठः इत्यत्रापि समासे डिलुकः प्रत्ययलक्षणमाश्रित्य 'न डिसंबु- द्वयोः' इति नकारस्य लोपनिषेधः स्यादित्यत आह— ङावुत्तरपदे प्रतिषेधो वक्तव्य इति ॥ उत्तरपदे परतो यः डिः तस्मिन् परे 'न डिसंबुद्धगेः' इति निषेधस्य प्रतिषेधो वक्तव्य इत्यर्थः । एवंच चर्मतिलः इत्यत्र उत्तरपदे परतः ‘न हिसंबुद्धयोः’ इति प्रतिषेधाभावात् नकारस्य लोपो निर्बाध इति भावः । भाष्ये तु छन्दसि ‘परमे व्योमन्' इत्यत्र 'अयस्मयादीनि छन्दसि' इति भत्वात्, पदत्वाभावान्नकारलेापस्याप्रसक्तेहैं। प्रतिषेधो न कर्तव्य इति डिग्रहणं प्रत्याख्यातम् । नच राजन्यतीत्यत्र लोके राजनीवाचरतीत्यर्थे ‘अधिकरणाच्च’इति क्यचि ‘सनाद्यन्ताः’ इति धात्ववयवत्वात् सुपो धातुप्रातिपदिकयोः इति डेर्न्जुकि राजन्य इत्यस्मात् तिपि राजन्यतीत्यत्राप्यन्तर्वतिंविभक्तया पदत्वमाश्रित्य नकारस्य लोपप्राप्तौ तक्षिषेधार्थं ङिग्रहणस्यावश्यकत्वात्तत्प्रत्याख्यानभाष्यमनुपपन्नमिति वाच्यम् . एत- द्राष्यप्रामाण्यादेव राजनीवाचरतीत्यर्थे 'अधिकरणाच' इति क्यचोऽनभिधानाभ्युपगमादित्यलम् । राजानमित्यादौ सुटि 'सर्वनामस्थाने च' इति दीर्घः । शसि विशेषमाह --- अछोपोऽन इति ॥ अनेन सूत्रेण जकारादकारस्य लोप इत्यर्थः । राज्न् अस् इति स्थिते ॥ इखुत्वमिति ॥ ततश्व नकारस्य अकारे राज्ञ इति सिद्धम् । नदु २३४) । रचुत्वम् । न चाह्रोपः स्थानिवत् । पूर्वत्रासिद्धे तन्निषेधात् । नापि बहिरङ्गतया असिद्धः । (यथोद्देशपक्षे षार्छां परिभाषां प्रति इचुत्वस्यासिद्धतयान्तरङ्गाभावे परिभाषाया अप्रवृत्तेः । जन्मोर्ज्ञः । राज्ञः । राज्ञा ॥ ३५३ । नलोपः सुप्स्वरसंज्ञातुग्विधिषु कृति । ( ८-२-२ ) सुब्विधौ खरविधौ संज्ञा- विधौ कृतितुग्विधा च नलोपोऽसिद्धः, नान्यत 'राजाश्वः' इत्यादौ । इत्यसिद्धत्वादात्वमेत्त्व- 'अचः परस्मिन्' इत्यल्ले।पस्य पूर्वस्मादपि विधां स्थानिव स्वात् कथमिह रचुत्वमित्यत आह--- न चाल्लोपः स्थानिवदिति ॥ कुत इत्यत आह— पूर्वत्रति ॥ 'पूर्वत्रासिदे' इति रुचुत्वे कर्तव्ये स्थानिवन्वनिषेधादि- त्यर्थः । ननु अल्लोपो भसंज्ञापको बहिर्भतस्वादिप्रन्ययापक्षो बहिरङ्गः । रच्तवं तु रच्योगमात्रापेक्षत्वादन्तरङ्गम । ततथ 'असिदं बहिरङ्गमन्तरङ्गे' इति परिभाषया रचुले कर्तव्ये बहिरङ्गस्याहोपस्यांसिद्धत्वादकारेण व्यवधानात कथ- मिह रचुत्वमित्यत आह— नापीति ॥ यथोद्देशेति ॥ यथोदेशं संज्ञापरिभाषमित्येकः पक्षः । उद्देशाः उत्पत्तिप्रदे- शाः ताननतिकम्य यथोदेशम् । यत्र प्रदेशे संज्ञापरिभाषयोरुत्पत्तिः तत्रैव ते स्थिते प्रतिविधि व्याप्रियेते इत्यर्थः । असिदं बहिरङ्गमन्तरङ्ग ३ति परिभाषेयं षष्टाध्याये 'वाह ऊट्' इति सूत्रे ज्ञापितेति तत्रैव भाष्ये स्पष्टम् । ततश्व इयं षाष्ठी परिभाषा त्रैपादिकरचले कर्तव्ये अन्तरहेऽपि न प्रवर्तते । तां प्रति रचुलवस अन्तरहस्यासिद्धतया तदृष्ट्या रचुत्वस्यैवाभावेन तद्विषेय तस्याः परिभाषायाः प्रवृत्त्यसंभवात । तथा च रचुत्वं कर्तव्ये बहिरङ्गस्याप्यल्लेषस्यासिद- त्वाभावादिह रचुत्वं निर्वाधमिति भावः । 'कार्यकालं संज्ञापरिभाषम्' इत्यप्यस्ति पक्षान्तरम् । प्रतिविधिप्रदेशं प्राप्य संज्ञापरिभाषे व्याप्रिथेते इत्यर्थः । अस्मिन् पक्षे यद्यांप रचुत्वमन्तरङ्गं पुरस्कृत्य 'असिद्धं बहिरङ्गमन्तरङ्गे' इति परि- भाषात्र प्रवत्तिमर्हति । तथापि लक्ष्यानुरोधात कार्यकालपक्षां नेहाश्रीयत इत्यलम् ॥ जन्त्रोर्क्त इति ॥ जन्त्रयोगे तादश- ध्वनेर्लोकवेदसिद्धत्वादिति भावः । नत्विदं वर्णान्तरम् शिक्षादावदर्शनात् । अत् एतज्ज्ञानमिति रच्धविदिरित्याहः ॥ राज्ञ: राज्जेति ॥ शसादावचि भत्वादछोपे नकारस्य रचत्वेन अकार इति भावः । नन् राजन् भ्यामिति स्थिते 'स्वादिष' इति पदत्वात कृते नलेपे 'सुपि च' इति दीर्घः प्राप्नोति । तथा राजन् भिस इति स्थिते नलेपे. 'अतो भिसः' इत्यैस प्राप्नोति । तथा राजन् भ्यस् इति स्थिते नलोपे 'बहुवचने झल्येत्' इत्येत्त्वं प्राप्नोति । नच नलोप- स्यासिद्धत्वादिह दीर्घः ऐस एत्त्वं च नेति वाच्यम् , नलोपविषये 'पूर्वत्रासिद्धम्' इलस्य प्रवृत्तौ राजाश्वो दण्डश- श्व इत्यादावपि नलोपस्यासिद्धत्वात सवर्णदीर्घयणाद्यनापत्तेरित्यत आह— नलोपः सुए ॥ नस्य लोपो नलोपः । विधिशब्दो भावसाधनः । विधानं धिधिः सुप्च स्वरश्व संज्ञा च तुक्च तेषां विधय इति संबन्धसामान्यषष्ठया समासः । कृर्ताति तु तुकैंव संबध्यते । अन्यत्रासंभवात् । तदाह- सुबिवधाधित्यादिना ॥ सुपो विधिः सुब्विधिः । संबन्धसामान्यं विवक्षितम् । सुबाश्चर्यावधाविति यावत् । स्वरस्य विधिः । कर्मणः शेषत्वविवक्षया षष्ठी । खरे विधेथे इति यावत् । एवं संज्ञाविधावित्यपि कर्मणः शेषत्वविवक्षया षष्ठी । संज्ञायां विधेयायामिति यावत् । कृति परतो यस्तुक् तस्य विधिः कृतितुग्विधिः । इहापि कर्मणः शेषत्वविवक्षया षष्ठी । कृति परे यस्तुक तस्मिन् विधेये इति यावत् । 'पूर्वत्रासिद्धम्' इत्येव सिद्धे अन्यनिवृत्तिफलकनियमार्थमेतदित्याह - नान्यन्नेति ॥ अन्यत्रेखेतददाहत्य दर्शयति -- राजाश्व इत्यादाविति ॥ आदिना दण्डगश्व इत्यादिसंग्रहः । अत्र सवर्ण- दर्षियणादिविधीनां सुब्विध्याद्यनन्तर्भावात् तेषु कर्तव्येषु नलोपस्यासिद्धत्वाभावे सति नकारलोपस्य सरवात् सव- र्णदीर्घादिकं निर्बाधमिति भावः । प्रकृते राजभ्याम् राजभिः राजभ्यः इत्यत्र दीर्घादि न भवत्येवेत्याह--- इत्य- सिद्धत्वादिति ॥ सुपि परतो दीर्घावधिः, भिसः ऐस्विधिः, भ्यसि एत्त्वविधिश्व सुबाश्रयविधय इति तेष कर्तव्येषु परिसंख्याविधिलभ्यासिद्धत्वनिषेधाभावे सति ‘पूर्वत्रासिद्धम्’ इति नलोपस्यासिद्धत्वान्न दीर्घादिकमित्यर्थः । वस्तुतस्तु अन्यनिवत्तिफलकसिद्धविषयकविधित्वमेव नियमविधित्वम् । अत एव ‘पश्च पश्चनखा भक्ष्याः’ इत्यस पश्चानां पश्चनखप्राणिनां भक्षणनियमे तदितरेषां पत्रनखानां भक्षणप्रतिषेधो गम्यते इति परपशाहिकभाष्ये प्रप- वितम् । तदाह - त्यसिद्ध स्वादिति ॥ ननु दण्डिष्वित्यत्र नलोपे कृत इणः परत्वात् सस्य क्लामिति स्थितिः । तत्र धत्वविधेः सबाश्रयविधित्वात् तत्र कर्तव्ये न लेगपस्यासिद्धत्वात् कथं धत्वमिति चेत् . मैवम---- १६४ मैस्त्वं च न राजभ्याम् राजभिः । राह्रे राजभ्यः । राह्रः राह्रोः राह्राम् । राह्रि-राजनि । प्रतिदीव्यतीति प्रतिदिवा प्रतिदिवानौ प्रतिदिवानः । अस्य भविषयेऽहोपे कृते ॥ ३५४ । हलि च । ( ८-२-७७ ) रेफवान्तस्य धातोरुपधाया इको दीर्घः स्याद्धलि । न चाल्लोपस्य स्थानिवत्त्वम् । दीर्घविधौ तन्निषेधात् । बहिरङ्गपरिभाषा तूक्तन्यायेन न प्रवर्तते । प्रतिदीन्नः । प्रतिदीन्ना इत्यादि । यज्वा यज्वानौ यज्वानः ॥ हि षत्वविधिः मुब्विधिः । सुप्त्वं तद्याप्यधमं व। पुरस्कृत्य प्रवर्तमानो विधिहिं मुब्विधिरिह विवाक्षितः । नच पत्व- विधिस्तथा । अतस्तत्र नलोपस्य सिद्धत्वमस्त्येवेति पत्वं निर्बाधम् । अस्तु वा षत्वविधिरपि सुब्विधिः । तथापि तस्मिन कर्तव्ये नलोपस्यासिद्धत्वं न भवत्येव । तदसिद्धत्वं हि किं 'पूर्वत्रासिद्धम्' इत्यनेनापायते, उत्त 'नलो- पः सुप्स्वर' इत्यनेनैव । न तावदाद्यः, नलोपविधेः पत्वविध्यपेक्षया पूर्वत्वेन तस्य पत्वे कर्तन्ये असिद्धत्वासंभवात् । न द्वितीयः, 'नलोपः सुप्स्वर' इत्यनेन हि राजभ्यामित्यादौ नलोपस्यासिद्धत्वमपूर्वं न विधीयते । किंतु 'पूर्वतासि- द्रम्' इत्यनेन प्राप्तमेव नियमार्थं पुनर्विधीयते राजाश्व इत्यादौ सुप्त्वरसंज्ञातुग्विधिभिन्नसवर्णदीर्घादिविधिसिद्धये । दण्डिप्वित्यत त नलोपस्यासिद्धत्वं 'पूर्वत्रासिद्धम्' इत्यनेन प्राप्तं न भवतीति तस्य 'नलोपः सुप्स्वर' इति सुत्रवि- षयत्वं न संभवति । अन्यथा सुब्विधावित्यनेन दण्डिष्वित्यादौ षत्वे कर्तव्ये नत्योपामिद्धत्वमपूर्वं विधीयेत । राज- भ्यामित्यादौ त दोर्घादौ कर्तव्ये सिद्धमेव नियमार्थं विधीयत इति विधिवैंरूप्यमापद्येत । तस्माद्दण्डिष्वित्यादौ षत्वे कर्तन्ये नलोपस्यासिद्धत्वाभावात् नलोपस्य मत्त्वादिणः परत्वानपायात् पत्वं निर्वाधमिति शब्देन्दुशेखरे प्रपश्चि- तम् । प्रकृतमनुसरामः । स्वरविधौ यथा-पञ्चार्मम् । अत्र नलोपस्यासिद्धत्वादकारान्तत्वाभावात् 'अर्मे चावर्ण द्यच्त्रयच्' इति पूर्वपदायुदात्तत्वं न भवति । संज्ञाविधौ यथा--दण्डित्तौ दत्तदण्डिनौ । अत्र 'द्वन्द्वे घि' इति पूर्वनिपातनियमेः न भवति धिसंज्ञाविधौ नलोपस्यासिद्धत्वेन इदन्तत्वविरहात् । कृतितुग्विधौ यथा--वुत्रहभ्याम् ब्त्रहभिः । अत्र 'ब्रह्मभ्रणवृत्रेषु किप्' इति विहितं किपमाश्रित्य 'हस्वस्य पिति इति तुक्' इति न तुक् , नलो- पस्यासिद्धत्वेन हस्वस्य नकारव्यवहितत्वात् । कृतीति विशेषणात् 'छे च' इति तुभिवर्थां नलोपस्य नासिद्धत्वम् । ततश्च वुत्रहच्छत्रम् । इह स्यादेव 'छे च' इति तुक । भाष्ये तु वृत्रहभ्यामित्यादौं नलोपस्य सत्त्वेऽपि संनिपात- परिभाषया 'हस्वस्य पिति' इति तुक् न भविष्यतीति तुग्विधिग्रहणं प्रत्याख्यातम् । 'स्वादिपु' इति पदत्वद्वारा भ्यांसंनिपातनिमित्तको नलोपस्तद्विघातकं न प्रवर्तयतीत्याशयः । नन् वृत्तहधनमित्यत्र तुग्व्यावृत्त्यर्थं तुग्विधिग्रह- णमावस्यकम् , तत्र नलोपस्यान्तर्वतिनां विभक्तिमाश्रित्य प्रवृत्तं पदत्वमादाय प्रवृत्तस्य नलोपस्य संनिपातानीमित्त- कत्वाभावादिति चेत् न तुम्विधिग्रहणप्रत्याख्यानपरभाष्यप्रामाण्येन तादृशसंनिपातानिमित्तकनलोपविषयाणां युत्रहध- नमित्यादीनां अनभिधानकल्पनादित्यास्तां तावत् ॥ राझि राजनीति ॥ ‘विभाषा डिरयोः’ इत्यलेपविकल्प इति भावः ॥ प्रतिदिवेति ॥ दिवु कीडादौ । तम्मात् 'कनिन्यु रुषितक्षि' इत्युणादिस्त्रेण कनिन्प्रत्ययः । कना- वितौ । इकार उचारणार्थः । प्रतिदिवन्शब्दात् सुवृत्पत्तिः । 'सर्वनामस्याने च' इति दीर्घः । हल्ङयादिना सुलोपे प्रतिदिवा इति रूपम् । सुटि राजवत् ॥ अस्येति ॥ प्रतिदिवन्शब्दस्य शसादावचि अल्लेणेऽन इत्यल्लेपे सतीत्यर्थः ॥ हल्लि च॥ ‘वींरपधाया दीर्घ इकः’ इत्यनुवर्तते । ‘सिपि धातोः’ इत्यतो धातोरिति च । तच वींः इत्यनेन विशेष्यते । तदन्तविधिः । विधिः । प्रकृते च प्रतिदिव न् अस् इति स्थिते नकोर हलि पर वान्तस्य दिवधातोरुपधाया इकारस्य दीर्घ इति भावः । ननु 'अचः परस्मिन् ' इत्यल्लोपस्य स्थानिवत्त्वादकारेण व्यवधानात् इल्परत्वाभावात् कथमिह दार्घ धादिति ॥ 'न पदान्त' इति सूत्रेण दीर्घविधौ स्थानिवत्त्वनिषेधादित्यर्थः । नन्वेवमपि भसंज्ञापेक्षस्याल्लोपस्य बहिर्भुतप्रत्ययापेक्षत्वेन बहिरङ्गतया तस्यान्तरङ्गे दीर्धे कर्तव्ये असिद्धत्वादकारेण व्यवधानात् हल्परत्वाभावात् कथामेह दीर्घ इत्यत आह---बहिरङ्गेति ॥ यथोदेशपक्षे षाष्ठीं पारंभाषां प्रति रचुत्वस्यासिद्धतया अन्तरङ्गा- भावे परिभाषाया अप्रवृत्तेः इति राजन्शब्दोक्तन्यायेन दीर्घस्यासिद्धतया तद्विषये 'असिद्धं बहिरङ्गम् ' इति पारे- प्रकरणम् ]</p>
+<p>बालमनोरमासतिता ।</p>
+<p>284 ३५५ । न संयोगाद्वमन्तात् । ( ६-४-१३७ ) वकारमकारान्तसंयोगात्परस्यानोऽकारस्य लोपो न स्यान् । यज्वनः । यज्वना यज्वभ्याम् इत्यादि । ब्रह्मणाः । ब्रह्मणा ब्रह्मभ्याम् इत्यादि ॥ ३५६ । इन्हन्पूषार्यमणां शो । ( ६-४-१२ ) एषां शावेवोपधाया दीर्घः, नान्यत्र । इति तिषेधे प्राप्ते ॥ ३५७ । सौ च । ( ६-४-१३ ) इन्नादीनामुपधाया दीर्घः स्यादसंबुद्धौ सौ परे । वृत्रहा । हे वृत्रहन् । ‘एकाजुत्तरपदे —’ ( सू ३०७ ) इति णत्वम । वृत्रहणौ वृत्रहणः । वृत्रहणम वृत्रहणौ ॥ ३५८ हो हन्तेर्डिंणन्नेषु ( ७-३-५४ ) त्रिति णिति च प्रत्यये नकारे च परे हन्ते- ईकारस्य कुत्वं म्यान ॥ ३५९ । हन्तेः --- उपसर्गस्थान्निमित्तात्परम्य हन्तेर्नम्य णत्वं म्यात् । प्रहण्यात् ॥ भाषा न प्रवर्धत इति भावः ॥ प्रतिदीटन इति ॥ 'न भकुर्वुराम् ' इति निषेधस्तु वान्तस्याभत्वान्नेति भावः ॥ इत्यादीति ॥ प्रतिदीते । प्रतिदीतः । प्रतिदीताः । भ्यामादौ हलि राजवदित्यर्थः । यज्वन्शब्दः यस्याते विग्रहः । 'अल्लोपोऽनः' इत्यन्वतेने । तदाह- वकारे त्यादिना ॥ अन्तग्रहणं रपप्टार्थम् , वमयाः संयो- गविशेषणत्वादेव तदन्तलाभात ॥ इत्यादीति ॥ राज्यने यज्वनः यज्वनोः । भ्यामादौ हलि राजवदित्यर्थः । मान्त- संयोगस्योदाहरणमाह----ब्रह्मण इति ॥ शसादावचि नाह्येपः । शेषं राजवदिति भावः । ‘वेदस्तत्त्वं तपे। ब्रह्म ब्रह्म विप्रः प्रजापतिः । ’ इत्यमरः । वृत्रो नाम असुरः , तं हतवानित्यर्थे ब्रह्मभ्रणवृत्वेषु क्रिप इति क्रिप । कपावितौ । अष्टक्त- लोपः । उपपदसमासः । 'सुपो धातू' इत्यमा लुक, इत्रहन्शब्दः, तम्मात् सुवत्पत्तिः । सौ विशेषमाह - इन्हुन् ॥ ‘दुलोपे’ इत्यतो दांघ इत्यनुवर्तते । ‘नोपथायाः’ इत्यत् उपथाया इति । तदाह--- एषामिति ॥ इन् हन् पूषन अर्थमन् इत्यन्तानामित्यर्थः । अङ्गविशेषणत्वेन तदन्तांवधिः । 'सर्वनामस्थाने च ' इति सिद्धे नियमार्थ- मित्याह-- शावेचेति ॥ नान्यत्रेति ॥ शेरन्यवत्थर्थः ॥ इति निषेधे प्राप्त इति ॥ वत्रहन्शव्दे हन् इत्यस्यापि शावेव दीर्घ इति नियमात साँ परतः 'सर्वनामस्थाने' इति दांघें अप्राप्ते सतीत्यर्थः ॥ सौ च ॥ पूर्वस्त्रमनुवर्तते । तत यदनुवृत्तं तच । तदाह--- इन्नादीनामिति ॥ असंवद्धाविति ॥ ‘सर्वनामस्थाने च' इत्यतः तदनुवत्तार्रति भाषः । 'इन्हन्पूप' इत्यस्यायमगवादः ॥ हे व्रत्रहान्निति ॥ असंवुद्धावित्यनुवृत्तेर्न दीर्घः । भिन्नपदत्वादाह-एकाजिति ॥ व्रजहणावित्यादि ॥ शावेवेति नियमान्न दीर्घः । शसादावचि अहोपे कृते ॥ हो हन्तेः ॥ हः इति स्थानषष्ठी, हन्तेरित्यवयवषष्ठी । ञ् च ण् च ज्णौ इतौ ययोस्तौ ञ्णितौ । इच्छन्दः प्रत्येकं संबध्यते । जिणतां च नश्च जिणत्राः तेष्विति विप्रहः । अङ्गाधिकारात् प्रत्ययत्वं जिणतोर्रुभ्यते । ‘चजोः कु घिण्ण्यतोः’ इत्यतः कुग्रहणमनुवर्तते । तदाह - जितीत्यादिनाः ॥ हन्तेरिति श्तिपा निर्देशः । हन् · धातो।रित्यर्थः । प्रकृते हकारस्य नकारपरत्वात् कृत्वम् । तत् बोषवतो नादवतो महाप्राणस्य संवृत्तकण्ठस्य हस्य तादशवर्गचतुर्थो घकारः । वत्रघ्नः वत्रघ्ना इत्यादि सिद्धम् । नन्विह कथं न णत्वम् निन्नपदस्थत्वेऽपि ‘एकाजुत्तरपदे णः’ इति णत्वस्य दुर्वारत्वात् क्रुतेऽप्यल्लेपि तस्य पूर्वरमाहियां स्थानिवत्त्वादुत्तरपदस्य एकाच्त्वात् स्थानिवत्त्वाभावेऽपि ‘प्रातिपदिकान्तनुम्विभक्तिषु च’ इत्यस्य ‘कुमति च’ इत्यस्य वा दुर्वारत्वादिति प्राप्ते तद्वारणार्थम् ‘हन्ते- रत्पूर्वस्य' इति सूत्रं विभज्य व्याचष्टे-हन्तेः ॥ 'रषाभ्यां ना णः' इत्यनुवर्तते । 'उपसर्गादसमासेऽपि' इत्यतः उपसर्गादित्यनुवर्तते । तात्स्थ्यात्ताच्छब्द्यम् । उपसर्गस्थादिति लभ्यते । तच रषयोः प्रत्येकमन्वेति । तदाह---- उपसर्गस्थाः क्रिमित्तादित्यादिना ॥ निमित्तशब्देन रेफः षकारश्च विवक्षितः ॥ प्रहण्यादिति ॥ अत्र भि- -अत्पूर्वस्य । ( ८-४-२२ ) हन्तेरत्पूर्वस्यैव नस्य णत्वम् , नान्यस्य । प्रघ्नन्ति । योगचि- भागसामर्थ्यात् ‘अनन्तरस्य विधिर्वा भवति प्रतिषेधो वा’ ( प ६२ ) इति न्यायं बाधित्वा ‘एकाजुत्तरपदे—’ ( सू ३०७ ) इति णत्वमपि निवर्तते। नकारे परे कुत्वविधिसामर्थ्यादल्लो- पो न स्थानिवत् । वृत्तन्नः । वृत्रन्ना इत्यादि । यत्तु वृत्तन्नः इत्यादौ वैकल्पिकं णत्वं माधवे- नोक्तं, तद्भाष्यवार्तिकविरुद्धम् । एवं शार्ङ्गिन् , यशस्विन् , अर्यमन् , पूषन् । यशस्वित्रिति विन्प्रत्यये इनोऽनर्थकत्वेऽपि ‘इन्हन्--' ( सू ३५६ ) इत्यत्र प्रहणं भवत्येव । 'अनिनस्म- न्यहणान्यर्थवता चानर्थकेन च तदन्ताविधिं प्रयोजयन्ति' ( प १७ ) इति वचनात् । अर्थ- म्ण-अर्यमणि । पृष्णि-पृषणि ॥ न्नपदस्थत्वादप्राप्ते णत्वे वचनम् । प्रकृतोपयुक्तमाह ॥ अत्पूर्वस्य ॥ हन्तेरित्यनुर्वतते । ‘रषाभ्यां नो णः’ इति च । उपसगादिति तु निवृत्तम् । हन्तेरत्पूर्वस्य नस्य णः स्यादिति लभ्यते । सिद्धे सत्यारम्भो नियमार्थः ।तदाह--हन्ते- रत्पूर्वस्यैचेत्यादिना ॥ प्रग्नन्तीति ॥ हन्तेर्लट, झिः, झोऽन्तः, शप्, छक्, 'गमहन' इत्युपधाले.पः । ‘हो हुन्तेः’ इति कुत्वम् । प्रघ्नन्ताति रूपम् । अत्र उपसर्गस्थरेफान् परत्वात् ‘हन्तेः’ इत्यनेन प्राप्तं णत्वम् ‘अत्पूर्वस्य’ इति नियमात्र भवति । वृत्रघ्न इत्यत 'प्रातिपदिकान्त' इत्यादिणत्वं निवर्तते । ननु प्रातिपदिकान्तनुम्विभक्तिषु च. एकाजुत्तरपदे णः, कुमति च, हन्तेरत्पुर्वस्य इति सत्रपाठकमः । ततश्च 'अनन्तरस्य विधिः' इति न्यायेन 'अत्पूर्वस्य' इति नियमेन प्रज्ञन्तीत्यत्र हन्तेरित्यव्यवहितणत्वमेव निवर्तेत । नत्वन्यदित्यत आह— योगेति ॥ यदि 'अत्पूर्वस्य' इत्यनेन 'हन्तेः' इति णत्वमेव व्यावत्येत, तर्हि हन्तेरत्पूर्वस्य इत्येकमेव सूत्रं स्यात् । उपसर्ग- स्थान्निमित्तात् परस्य हन्तेरत्पूर्वस्य नस्य णत्वम् इत्येतावतेव प्रघ्नन्तांत्यत्र णत्वनिवृत्तिसंभवात् । अतो योगविभाग- सामर्थ्यात् णत्वमात्रस्यायं नियम इति विज्ञायत इत्यर्थः ॥ एकाज़ूत्तरेति ॥ 'कुमति च' इत्यस्य 'प्रातिपदि- कान्त' इत्यस्य चोपलक्षणम् । अल्लोपस्य पूर्वस्मादपि विधौ स्थानिवत्त्वादेकान्त्रवमुत्तरपदस्य बोध्यम् । नच 'पूर्वत्रा- सिद्धे न स्थानिवत्' इति वाच्यम् , 'तस्य दोषः संयोगादिलोपलत्वणत्वेषु' इत्युक्तेः । ननु वृत्रघ्नः इत्यत्र 'हो हन्तेः' इति कथं कुल्वम् । पूर्वस्य विधावल्लोपस्य स्थानिवत्त्वादित्यत आह- नकारे पर इति ॥ माधवमतं दूषयितु- मनुबदति - यरिवति ॥ तुः पूर्ववेषम्ये ॥ वैकल्पिकमिति ॥ 'प्रातिपदिकान्त' इति विहितमित्यर्थः ॥ तद्भाष्येति ॥ 'कुव्यवाये हादेशेषु प्रतिषेधो वक्तव्यः । किं प्रयोजनम् । वत्रघ्नः । स्रघ्नः । प्राधानि । 'हन्तेर- त्पूर्वस्य' इति सूत्रे अत्पूर्वग्रहणं न कर्तव्यम्' इति 'अट्कुप्वाइ' इति सूत्रे भाष्यम् । अत्र णत्वप्रकरणे हादेशकु- ब्यवाये प्रतिषेधविज्ञानात् 'प्रातिपदिकान्त' इति णत्वमपि आदेशकुव्यवाये न भवतीति विज्ञायते । तद्विरोधात् माधवमतमुपेक्ष्यामित्यर्थः ॥ एवमिति ॥ वृत्रहन्शब्दवदित्यर्थः । इन्हन्पूषार्यम्णां शौ, सौ च इति दीर्घनियममात्रे रष्टान्तः न तु कुत्वादा, असंभवात् । शार्ङ्गमस्यास्तीत्यर्थे 'अत् इनिठनौ' इति मत्वर्थाय इनिः । यशोऽस्यास्तीत्यर्थे ‘अस्मायामेधास्रजः’ इति विनिः । ‘तसाँ मत्वर्थे’ इति भत्वान्न रुत्वम् । नन्वर्थवत्परिभाषया ‘इन्हन्’ इत्यत्रार्थवत एव इनो ग्रहणम् । ततश्च विन्प्रत्यये इनोऽनर्थकत्वात् तस्य कथं ग्रहणमित्याशङ्कर परिहरति--- यशस्विक्तित्या- दिना ॥ अनिनस्मान्निति ॥ एतच 'येन विधिः' इति सूत्रे भाष्ये स्थितम् । राज्ञः इत्यल अन् अर्थवान्, दाम्रः इत्यत तु अनर्थकः । शार्झी इत्यत्र इन् अर्थवान् यशस्त्री इत्यत्र तु अनर्थकः । सुपया इत्यत्रास अर्थवान्, सुस्रोता इत्यत्र तु अनर्थकः । असन्तत्वाद्दीर्घः । सुशमेत्यल मन् अर्थवान् , सुप्रथिमा इत्यत्न तु अनर्थकः । 'मनः' इति न डीप्। अर्यमन्शब्दे पूषन्शब्दे च अल्लेपे विशेष इत्याह- अर्यमिण इत्यादि॥ ‘विभाषा हिश्योः’ इत्यल्ले- पविकल्पः । शसादावचि तु नित्यमल्लोपः उक्तशय इति भावः । मह्यते पूज्यत इत्यर्थे कनिप्रत्ययः । इकार उच्चारणार्थः । ककार इत् । अन् इति प्रत्ययः शिष्यते । धातोरचुगागमः । तत्र ककार इत् । उकार उचारणार्थः । कित्त्वादन्ता- वयवः । महधातोईस्य घश्च इति त्रयं निपात्यते । श्वनुक्षन् पृषन् श्रीहन् झेदन् झेदन् मूर्धन्मजमयीमन् विश्व- प्सनपरिज्मन्मातरिश्वन्मधवन्नित्युणादिस्त्रेण निष्पन्ने तस्मिन् मधवन्शब्दे विशेषमाह---मधधा यह- ३६० । मधवा बहुळम् । ( ६-४-१२८ ) मधवनशब्दस्य वा तृ इत्यन्तादेशः स्यात् । ऋ इत् ॥ ३६१ । उगिदचां सर्वनामस्थानेऽधातोः । ( ७-१-७० ) अधातोक्तितो नलेपिनोऽ- क्वतेश्च नुमागमः स्यात्सर्वनामस्थाने परे । उपधादीर्घः । मघवान् । इह दीर्घे कर्तव्ये संयोगा- न्तलोपस्यासिद्धत्वं न भवति । वहुलग्रहणात् । तथा च 'श्वन्नक्षन--' ( उ १५७ ) इति निपातनान्मघशब्दान्मतुषा च भाषायामपि शब्दुद्वयसिद्धिमाश्रित्यैतत्सूत्रं प्रत्याख्यातमाक- रे। 'हविर्जश्चिति निःशङ्को मखेपु मघवानसौ' इति भट्टिः । मघवन्तौ मघवन्तः । हे मघ- वन् । मधवन्तम् मधवन्तौ मधवतः । मधवता मधवद्भवाम इत्यादि । तृत्वाभावे मधवा । लम् ॥ 'अर्वणस्त्रसां' इत्यत नृ इत्यनुवर्तने । नच लुप्तप्रथमाकम् । मघवेति तु पष्ठवर्धे प्रथमा । तदाह--- मघवन्शब्दस्थेत्यादिना ॥ ऋ इदिति ॥ उपदेशेऽजनुनासिक इत् इति ऋकार इत्संत्रक इत्यर्थः । ऋ इत्यविभक्तिको निर्देशः प्रक्रियासमये न दुध्यति । 'अले। Sन्त्यस्य' इति नकारस्य तकारः । सर्वादेशस्तु न, नानु- बन्धकृतमनेकाल्त्वम् इति वचनात् । मधवत् स् इति स्थिते ॥ उगिदचाम् ॥ अधातोार्रति छेदः । उक् इत्, येषां ते उगितः । अच् इति लुप्तनकारस्य ‘अञ्चु गतिवृज्ञनयोः’ इति धातोर्घ्रहणम् । अधाते।रित्युगिद्विशेषणम् । न त्वचतेः, असंभवात् । 'इदिते। नुम् धाताः' इखता नुमिखनुवर्तते । तदाह--- अधातोरुगितः इत्यादि- ना ॥ नुमि मकार इत् । उकार उचारणार्थः । मित्त्वादन्त्यादचः परः । अजिति अच्छत्याहारो न गृह्यते, व्या- ख्यानात्, ‘नपुंसकस्य झलचः’ इत्य ज्यहणाच् । अन्यथा ‘उगिदचाम्’ इत्येव सिद्धे तद्वैयर्थ्यात् । वृद्धिः गुणः इत्यादिनिर्देशाच । अधातोरित्थेतत्त अग्र गेमच्छब्दनिरूपणावसरे मूल एव व्याख्यास्यते । तत्प्रयोजनं च तलैंव वक्ष्यते ॥ उपधादीर्ध इति ॥ मधवन् त् स् इति स्थिते हल्ङथादिना सुलेपे संयोगान्तलोपे च साते 'सर्वनाम- स्थाने च' इति दीर्घ इत्यर्थः । नन्विह दीर्घे कर्तव्ये संयोगान्तलेषस्यासिद्धत्वात् नान्तत्वाभावात् पचन्नित्यादाविव दीर्घो न संभवतीत्यत आह—दीर्घे कर्तव्य इति ॥ वहुलग्रहणादिति ॥ 'कचित्प्रवृत्तिः कचिदप्रवृत्तिः क- चिद्रिभाषा कचिदन्यदेव । शिष्टप्रयोगाननुस्तय लोके विज्ञेयमतद्वहुळयहे तु ॥' इति स्थितिः । अत्र दीर्घे कर्त- व्ये संयोगान्तलोपस्य नासिद्धत्वम् । पचनित्यादौ तु आंसद्धत्वमेवेति बहुलग्रहणात्रभ्यत इत्यर्थः । ननु त्रादेश- पक्षे मघवन्निखेवास्तु, बहुलग्रहणेन संयोगान्तले।पस्यासिद्धत्वाभावकल्पनायां प्रमाणाभावात् । वेदे तु यज्ञेन मघ- वानित्यादौ दीर्घः छान्दसों भविष्यतीत्यत आह—तथा चेति ॥ त्रादेशपक्षे संयोगान्तले।पस्यासिद्धत्वाभावम - भ्युपगम्यैवेत्यर्थः ॥ निपातनादिति ॥ कनिप्रत्ययस्य, अवुगागमस्य, घत्वस्य इति त्रयाणां निपातनादित्य- र्थः । तथा च नान्तो मधवन्दाब्दः सिध्यतीति भावः ॥ मधराब्दादिति ॥ धनपर्यायादित्यर्थः । मधः धनम- स्यास्तीत्यर्थे मतुपि 'मादुपधायाश्व' इति वत्वे तान्तो मववच्छब्दः सिद्ध इति भावः ॥ भाषायामपीति ॥ लोके छन्दसि च इत्यर्थ: ॥ शब्दद्वयेति ॥ मववन्शब्दे मधवच्छब्दश्वेति शब्दद्वयम् 'मधवा बहुलम् ' इत्य- स्य फलम् । तस्य सिद्धिमाश्रित्येत्यर्थः ॥ आकर इति ॥ 'केशाद्वः' इति सूत्रे कैयटग्रन्थ इत्यर्थः । तत्र ह्येव- मुक्तम्--- 'मघवा बहुलम् इत्येतन्न कर्तव्यम् । 'श्वन्नुक्षन् ' इति निपातनात् मघशब्दान्मतुपा च भाषायामपि शब्दद्वयस्य सिद्धत्वात् ' इति । त्रादेशपक्षे संयोगान्तलोपस्यासिद्धत्वात् दीर्घाभावाश्रयणे मघवाझिति रूपम् । म- तुपि तु 'अत्वसन्तस्य' इति दीर्घे मधवानिति रूपमिति रूपभेदापन्या तदसगतिः स्पष्टवेति भावः । वस्तुतस्तु क- न्यन्तस्य प्रत्ययस्वरेणान्तोदात्तत्वम् , मतुपि तु ‘हूरवनुड्भ्यां मतुप् ’ इति मतुबुदात्तत्वस्य ‘न गोश्वन् ’ इति प्रति- षेधे सति पिग्वादनुदात्तत्वे धकारादकारस्य फिट्स्वरेण उदात्तत्वमिति फलभेदात् कैयटग्रन्थश्चिन्त्य एव । मघवानि- ति दीर्घः शिष्टसंमतश्वेत्याह---हविरिति ॥ मखेषु यज्ञेषु निश्श हः असौ मघवान् हविर्जक्षिति भक्षयतीत्यर्थः ॥ मघवन्तावित्यादि ॥ सुटि त्रादेशो तुम्चेति भावः । शसादौ त्रादेशः नतु तुम् , असर्वनामस्थानत्वादित्यभिप्रेत्या- ह--- मघखतः इति ॥ मघवद्भ्रधामित्यादि ॥ त्रादेशे 'स्वादिषु' इति पदत्वाज्वस्त्वम् । सुपि त्रादेशे ‘छन्दसीवनिपौ च’ इति वनिबन्तं मध्योदात्तं छन्दुस्येव । अन्तोदात्तं तु लोकेऽपीति विशेषः । मघवानौ मघवानः । सुटि राजवत् ॥ ३६२ । श्वयुवमघोनामतद्धिते । ( ६-४-१३३ ) अन्नन्तानां भसंज्ञकानामेषामतद्धिते परे संप्रसारणं स्यात् । 'संप्रसारणाच' ( सू ३३० ) । 'आद्रुणः' ( सू ६९ ) । मघोनः । अन्नन्तानाम् किम् । मघवतः । मघवता । स्नियां मघवती । अतद्धिते किम् । माघवनम् । मघोना । मघवभ्याम् इत्यादि । शुनः । शुना अभ्यामित्यादि । युवन्शब्दे वस्योत्वे कृते ॥ जरते चत्वें मघवत्सु ॥ तत्वाभावे मघवेति ॥ नान्तान् सौं राजवद्रपमिति भावः । ननु ‘मघवा बहुलम्’ इति सूत्रे 'अर्वणस्त मधानश्च न शिष्यं छान्दसं हि तत्' इति वार्तिकभाष्यकेयटेषु मधवन्शब्दस्य छन्दोमात्रविषय- त्वावगमात कथं तस्य लोके प्रयोग इत्यत आह------------------------------------ इत्यधिकारे 'केशाद्वोऽन्यतरस्याम् ' इति स्त्रे 'छन्दसीवनिपौं च' इति वार्तिकम् । छन्दसि ईवनिपौ च वक्तव्यौ वश्व मतुष्च । 'रथीरभून्मुद्रलानी गविष्टौं, सुमङ्गलीरियं वधुः, ऋतवानं मपवानमीमहे' इति तत्र भाष्यम् । तत्र वनिष्प्रत्ययान्ते मघवन्शब्दे प्रत्ययस्वरेण वकारादकार उदात्तः । मघशब्दः फिट्स्वरेणान्तोदात्तः । ‘अनुदात्तं पदमे- कवर्जम्' इति शिष्टस्वरेण मकारादकारः वकारादकारश्वानुदात्तः । 'उदानादनुदात्तस्य स्वारतः' इति वकारादकारः स्व- रितः । तथाच मघर्वान्नति रूपं मध्योदात्तं संपद्यते । एतादृशमधवन्शव्दविषयकं छान्दसत्वाभिधानम् । कन्यन्ते तु मघवन्शब्दे वकारादकारः प्रत्ययस्वरेणोदात्तः । शिष्टस्वरेण मकारादकारः ध झरादकारश्व अनुदात्तां । तथाच मघवन्निति रूपमन्तोदात्तमिति स्थितिः । एतादृशमघवन्शब्दस्तु ठेकधेदसाधारणः, तस्य छन्दोमात्रविषयत्वे प्रमाणाभावात् । किं च ‘वनो र च’ इति सूत्रे भाष्यम्—मधवन्दाध्दः अव्युन्पन्नप्रातिपदिकमिति । अयमपि मघ- बन्शब्दः फिट्स्वरेणान्तोदात्तः लोकवेदसाधारण एव, छन्दामात्रलिपयले प्रमाणाभावादिति भावः । शब्दरले तु ‘न शिष्यं छान्दसं हि तत्’ इत्युदाहतमाध्यवातिकयोाः सामान्वप्रवृत्तवोाः मध्योदात्तमात्रविषयसंकोचे प्रमाणं न किञ्चिदस्ति । कविप्रयोगाणां तु 'तं तस्थिवांसं नगरे।पकण्ठे' इत्यादिविषये बहुशः प्रमाददर्शनात् तेषामपि नार्षव- चनसंकोचकता । अता मघवन्बन्दस्य सर्वस्यापि लोके असाधुल्वमेवेति प्रपश्चितम् ॥ सुटि राजवदिति ॥ तृत्वाभावपक्षे नान्तत्वाद्दीर्घ इति भावः । शसादावनि मघवन् अम् इत्यादि स्थिते ‘अल्लोपोऽनः’ इति प्राप्ते ॥ श्वयवमघोनामतद्धिते ॥ श्वा च, युवा च, मधवा च इति द्वन्द्वः । 'वंसोः संप्रसारणम्' इत्यतः संप्रसारण- मित्यनुवर्तते । 'भस्य' इत्यधिकृतम् । 'अँहोपोऽनः' इत्यतः अन इत्यपकृष्यते । तच श्वयवमघोनां प्रत्येकं विशे- षणं, तदन्तविधिः । फलितमाह--- अन्नन्तानामित्यादि ॥ 'इग्यणः संप्रसारणम्' इति वकारस्य संप्रसारण- मुकारः । मघ उ अन् इति स्थिते पूर्वरूपमुक्तं स्मारयति --- संप्रसारणाचेति ॥ मघ उ न् इति स्थिते गुणं स्मारयति --- आहुण इति ॥ अन्नन्तानां किमिति ॥ श्वयुवमघोनामन्नतत्वाव्याभिचारात् किमर्थमन्नन्त- त्वविशेषणम् । मघवन्श्राब्दे नकारस्य त्रादेशपक्षेऽपि एकदेशविकृतस्यानन्यतया अन्नन्तत्वसत्त्वादिति प्रश्नः ॥ मघवतः इति ॥ त्रादेशपक्षे मघवन्शब्दे संप्रसारणनिष्टत्त्यर्थम् अन्नन्तत्वविशेषणम् । यद्यप्येकदेशविक्रतस्या- नन्यतया अन्नन्तमस्येव । तथापि विशेषणसामर्थ्यात् श्रूयमाणनकारान्तस्यंव संप्रसारणमित्साहुः ॥ स्त्रियां मध- वतीति ॥ मघवतः स्ती मघवती, पुंथोगेन स्नियां वृत्ती 'उगितथ' इति डीप् । अत्राप्यनन्तत्वविशेषणात् न संप्रसारणमिति भावः । अत्र 'उगिदचाम्' इति नुम् तु न, डीपा व्यवधानेन तान्तस्य उगितः सर्वनामस्थानपर- कत्वाभावात् । लिङ्गविशिष्टपरिभाषा तु नेह प्रवर्तते, विभक्तौ लिङ्गविशिष्टाग्रहणमित्युक्तेरिति भावः ॥ माधवन- मिति ॥ 'सास्य देवता' इति मघवन्शब्दात् अणि आदिवृद्धिः । अत्राणस्तद्धितत्वात् तस्मिन् परे न संप्र- सारणमिति भावः ॥ मधवभ्यामिति ॥ भ्यामादौ हति नलोप इति भावः ॥ इत्यादीति ॥ मधोने । मधोनः मघोनोः मघोनाम् । मघोनि । श्वन्शब्दः प्रायेण राजवत् । शसादावचि ‘श्वयुव’ इति संप्रसारणं वकारस्य उकारः । शु अन् इति स्थिते 'संप्रसारणाच' इति पूर्वरूपमिति मत्वाह- शुनः शुनेति ॥ इत्यादी- ३६३ न संप्रसारणे संप्रसारणम् । ( ६-१-३७ ) संप्रसारणे परतः पूर्वस्य यणः संप्रसारणं न स्यात् । इति यकारस्य नेत्वम् । अत एव ज्ञापकादन्त्यस्य यणः पूर्वं संप्र- सारणम् । यूनः । यूना युवभ्यामित्यादि । अर्वा । हे अर्वन् ॥ ३६४ । अर्वणस्त्रसावनञः । ( ६-४-१२७ ) नजा रहितस्यावैत्रित्यस्याङ्गस्य तृ इत्य- न्तादेशः स्यात् , न तु सौ । उगित्त्वान्नम् । अर्वन्तौ अर्वन्तः । अर्वन्तम् अर्वन्तौ अर्वतः । अर्वता अर्वद्भयाम् इत्यादि । अनञः किम् । अनर्वा यज्ववत् ॥ ३६५ । पथिमध्यृभुक्षामात् । ( ७-१-८५ ), एपामाकारोऽन्तादेशः स्यात्सौ परे । आ ति ॥ शुने । शुनः शुनेाः शुनाम् । शुनि । युवन्शब्दांऽपि प्रायेण राजवत् । शसादावचि विशेषमाह ॥ युव- न्शब्द इति ॥ युवन् अम् इत्यादिस्थितं 'श्रुयुव' इति वकारस्य संप्रसारणे उकारे यु उ अन इति स्थिते 'संप्र- सारणाच' इति पूर्वरूपे यु उ न इति स्थित रावर्णदांधें चन इत्यादिरूपेषु सिद्धेषु यकारस्यापि संप्रसारणे प्राप्त इत्यर्थः । लक्ष्ये लक्षणस्य सकृदेव प्रवृत्तिः त्यस्य तु नायं विषयः, कार्याश्रयवर्णभेदेन लक्ष्यभेदात् । अन्यथा संस्कर्तेत्यादें। 'अनचि च' इत्यादेग्सळत्प्रवृत्त्यनुभपत्तार्शत भावः ॥ न संप्रसारणे ॥ इति यकारस्येति ॥ सवर्णदीर्घनिष्यन्नस्य अन्नारस्य 'अचः पर्रास्मन्' इति स्थानिवत्त्वेन संप्रसारणतया यकारस्य संप्रसारणपरकत्वात न संप्रसारणमिकार इत्यर्थः । नन् उकारद्वयस्थानिकस्य ऊकारस्य स्थानिवत्त्वे सति तस्य उकारद्वयात्मकतया प्रथमेन उकारेण व्यवधानात संत्रसारणपरत्वाभावात कर्धामह निपेधः । ‘थेन नाव्यवधानम’ इति न्यायस्य तु नायं विषयः, विच्यायेत्यादां 'व्यथा लिटि' इति वकारस्याव्यवहितसंप्रसारणपरत्वे निषेधस्य चरितार्थत्वात् इति चेन्मैवम् । एवं हि सति 'न संप्रसारणे संप्रैसारणम्' इति निषेधस्य 'व्यथे। किंटि' इति संप्रसारणमात्रविषय- कत्वमापर्यतः । एवंच सति ‘व्यथो ये। लिटि’ इति यकारग्रहणेनैव सिद्धे ‘न संवसारणे संप्रसारणम्’ इति सूत्रम- नर्थकमेव स्यात् । अतः ‘श्वयूव’ इति संप्रसारणनिषेधकत्वमस्यावश्यकमिति व्यवहितेऽपि संप्रसारणे परे यून इलादौ निषेधे निर्बाधः । 'यूर्नास्तः' इल्पादिनिर्देशाचेललम् । ननु सकृत्प्रवृत्यैव युवन्शब्दे यवयोः संप्रसारणे जाते निषेधो व्यर्थः । निमित्तत्वानुपपतिथः । यदा प्रथमं यकारस्य संप्रसारणमस्तुः । तदानीं संप्रसारणपरत्वाभा- वन निषेधाप्रवृत्तिः । अनन्तरं त वकारस्यापि संप्रसारणमस्त । तलाह-अत एव ज्ञापकादिति ॥ अन्यथा एतन्निषेधारम्भवयर्थ्यापातादिति भावः ॥ इत्यादीति ॥ यूने । यूनः यूनोः । यूनि । आतो मनिन्कनिब्वनि- पश्च, अन्येभ्योऽपि दृइयते इति ऋधाताः वनिपि गुणे रपरत्वे अर्वन्शब्दः अश्वे योगरूढः । तस्य सौ राजवद्रपं मत्वाह- अर्वा ॥ हे अर्धन्निति ॥ अर्वणस्त्रसावनञः ॥ तृ असां इति छेदः । न विद्यते नज यस्येति बहुवीहिः । अङ्गस्येत्यधिकृतम् अर्वणा विशेष्यते । तदाह ॥ नञा रहितस्यत्यादिना ॥ ऋकार इत् । 'अलेंऽन्सस्य' इति नस्य तः ॥ उगिरवान्त्रमिति ॥ 'उगिदचाम्' इसनेनेति भावः ॥ अर्वन्ताविति ॥ नमो नस्य 'नश्चापदान्तस्य' इति अनुस्वारः, परसवर्ण इति भावः । शसादावचि असर्वनामस्थानत्वान्नुम् नेति मलाह- अर्वत इति ॥ अर्वद्भधामिति ॥ 'स्वादिषु' इति पदत्वाज्वरत्वभिति भावः ॥ इत्यादीति ॥ अवीदः । अर्वते । अर्गच्यः । अर्वतः अर्वतोः अर्वताम् । अर्वति । अर्वत्मु ॥ अनञः किमिति ॥ अनञः इत्यस्य किं प्रयोजनमित्यर्थः ॥ अनर्वा यज्ववदिति ॥ अनर्वन्शब्दो यज्ववदित्यर्थः । शसादावाचि ‘न संयोगा- द्वमन्तात' इल्राह्रोपो नेति भावः । पथिन्, मथिन्, ऋभुक्षिन्, एते नकारान्ताः । तेषु विशेषमाह ॥ पश्चिम- ध्यभुक्षामात् ॥ पन्थाश्व, मन्थाश्व, ऋभुक्षाश्व, पथिमध्यभुक्षाणः तेषामिति विग्रहः । 'सावनद्धहः' इत्यतः सावित्यनुवर्तते । आदिति तपरकरणम् । आकार एव विधेयः । तदाह- एषामित्यादिना ॥ 'अलोऽन्त्यस्य' इति नकारस्य आकारः। ननु नकारस्य आन्तरतम्यात् अनुनासिक एव आकारः प्राप्नोति । नच निरनुनासिकस्यै- वाकारस्योचारणात् छुद्ध एव आकार इति वाच्यम् , गुणानामभेदकत्वात् भेदकत्वेऽपि तपरकरणेन अनुनासिक- स्याप्याकारस्य प्रहणात् व्यक्तिपक्षे तपरस्त्रस्य अनण्सु दीर्घप्खुतेषु बिध्यर्थत्वात् । नच प्रहणकस् ते वार्णसमाम्राथिक-</p>
+<p>सिद्धान्तकौमुदी 200 आत इति प्रऋेषेण शुद्धाया एव व्यक्तेर्विधानान्नानुनासिकः ॥ ३६६ । इतोऽत्सर्वनामस्थाने । ( ७-१-८६ ) पथ्यादेरिकारस्याकारः स्यात्सर्वनामस्थाने परे ॥ ३६७ । थो न्थः । ( ७-१-८७ ) पथिमथोस्थत्य न्थादेशः स्यात्सर्वनामस्थाने परे ! पन्थाः पन्थानौ पन्थानः । पन्थानम् पन्थानौ ॥ ३६८ । भस्य टेलोंपः । ( ७-१-८८ ) भलंज्ञकस्य पथ्यादेष्टेलोंपः स्यात् । पथः । पथा पथिभ्यामित्यादि । एवं मन्धाः ऋभुक्षाः । स्नियां नान्तलक्षणे झीपे भत्वाट्टिलोपः । सुप- त्वेन निश्चितस्याण्प्रहणस्य अप्रत्यय इत्यस्य च तपरस्त्रे अनुवृत्तेराकारस्यहानण्त्वात् विधीयमानत्वाच न तत्काल इति वाच्यम् , तपरस्त्रे अण्यहणस्य अप्रत्ययग्रहणस्य चानुवत्तां मानाभावादित्यत आह— आ आदिति ॥ सवर्णदीर्धेणाकारान्तरं प्रश्ठिष्यते । ततश्वाननुनासिकरूप आकारों भवतीति लभ्यते । नच सर्वादेशत्वं शङ्ख्यम् । नहात्र वर्णद्वयं विधीयते, विशेषणविशेष्यमावेनान्वयाभ्युपगमेन अननुनासिकाकारस्यॅकस्यैव विधानादिति भावः । भाष्ये तु अनुनासिकविधेः संमतत्वे प्रतिपत्तिलाघवाय अनुनासिकस्यैव 'उञः, ऊँ' इत्यत्रेव उचार्य विधानसंभवा- त्तदनुचारणाच्छद्ध एव आकार इह विधेय इत्युक्तम् । तपरकरणं तु उच्चारणार्थमेव । वस्तुतस्तु 'भाव्यमानेन सव- र्णानां ग्रहणं न' इति परिभाषयैव अनुनासिकाकारानिराससंभवादाकारप्रश्लेषद्वेशो व्यर्थः । 'भाव्यमानोऽण् सवर्णान्न गृह्णति'इति पाठस्तु प्रामादिकः, 'ज्यादादीयसः' इति सूत्रे आदिति तपरनिर्देशेनेयं परिभाषा जाप्यते---'भाव्यमा- नेन सवर्णानां ग्रहणं न' इत्येव भाष्ये पाठात् अणुदित्सुत्रभाष्येऽप्यण्प्रहणरहिताया एवास्याः पार्रभाषायाः पाठदर्श- नाचेत्यास्तां तावत् । नकारस्य आत्त्वे पथि आ स् इति स्थिते ॥ इतोऽत् ॥ पथिमथ्युभुक्षाम् इत्यनुवर्तते । इत इति तपरकरणं स्पष्टार्थम् , पथ्यादिषु त्रिषु दार्धण्छतयोरसंभवात् । भाव्यमानत्वादेव सवर्णाम्राहकत्वे सिद्धे अदिति तपरकरणमपि स्पष्टार्थमेव। तदाह-पथ्यादे रित्यादिना ॥ पथ आ म् इति स्थिते ॥ थो न्धः ॥ थः न्थः इति छेदः । थः इति षष्ठी । आदेशे अकार उचारणार्थः । पथिमथिप्रहणमनुवर्तते । ऋभुक्षिप्रहणं निवृत्तम् , तल थकारा भावात् । ‘इतोऽत्सर्वनामस्थाने’ इत्यतः सर्वनामस्थानग्रहणमनुवर्तते । तदाह--पथिमथोरित्यादिना ॥ पन्थाः हति ॥ नकारस्य आत्त्वे इकारस्य अत्त्वे थकारस्य न्थादेशे पन्थ आ स् इति स्थिते सवर्णदीर्घे रुत्वविसर्गाविति भावः ॥ पन्धानाविति ॥ पथिन् औं इति स्थिते सावित्युक्तेनीत्त्वम् ‘इतोऽत् ’ इति इकारस्यात्त्वे थकारस्य न्थादेशे 'सर्वनामस्थाने च' इति दीर्घे रूपमिति भावः । एवं पन्थानः । पन्थानम् पन्थानौ । शसादावचि विशे- षमाह ॥ अस्य टेलोंपः ॥ पथ्यादेरिति ॥ पथिमथ्यभुक्षाम् इत्यनुवर्तत इति भावः ॥ पथः पर्धति ॥ पार्थन् अस् पार्थन् आ इति स्थिते इने। लोपे रूपद्वयमिति भावः ॥ पश्चिभ्यामिति ॥ नलोपे रूपम् ॥ इत्यादीति ॥ पथिभिः । पथे । पथिभ्यः । पथः पथोः पथाम् । पथि, पथोः पश्चिषु ॥ एव मन्धाः ऋभुक्ताः इति ॥ मन्थदण्डवाची मथिन्शब्दः । तस्य आत्त्वम् , अत्वं, न्थादेशः, टिलोपश्च । मन्थाः मन्थानौ मन्थानः । मन्धानम् मन्थानां मथः । मथा मधिभ्याम् । मथे । मथः मधोः मधाम् । मथि । मथिष । ऋभुक्षिन्शब्दस्तु इन्द्रवाची । तत्र 'थो न्थः' इतिवर्जमात्त्वादि भवति । षात्परत्वाण्णत्वं च । ऋभुक्षाः ऋभुक्षाणौ इत्यादि । यत्तु अन्न पन्थानमात्मनः इच्छति पथीयति सुप आत्मनः क्यच् , नः क्ये इति पदत्वात् नलोपः ‘अकृत्सार्वधातुकयोः’ इति दीर्घः । ‘सनाद्यन्ताः’ इति धातुत्वम् । ततः क्रिप् । अल्लोप- यलोपों । एकदेशविकृतस्य मिन्यत्वात् ‘पथिमथि’ इत्याक्त्वं, ‘थो न्थः’ इतोऽत् इत्यत्त्वं तु तपरकरणान्न भवति । पन्धाः । एरनेकाचः इति यणं बाधित्वा परत्वान्नित्यत्वाच 'थो न्थः' । ततः संयोगपूर्वत्वान्न यण् । किन्त्वियडेव । पन्थियौ । ‘भस्य टेर्लोपः’ पथः इत्यादि प्रांढमनोरमातत्त्वबोधिन्यादावुक्तम् । तदेतदनुनासिकविधौ सति प्रतिपालिलाघवायानुनासिकस्यैव उचारणे कार्ये तदनुचारणाच्छुद्धस्यैव विधानमिति भाष्यविरोधादुपेक्ष्यम् । पर्यायतेः किपि हि ईकारस्य छुद्धाकारार्थं अनुनासिकानुचारणस्यावश्यकत्वे तदसंगतिः स्पष्टेव । तस्मात् पर्यायतेः थी नगरी । अनृभुक्षी सेना । आत्त्वं नपुंसके न भवति ‘न लुमता--' ( सू २६३ ) इति प्रत्ययलक्षणानिषेधात् । सुपथि वनम् । ‘संबुद्धौ नपुंसकानां नलोपो वा वाच्यः’ ( वा ४७८६)। हे सुपथिन्-हे सुपथि । ‘नलोपः सुप्स्वर---’ ( सू ३५३) इति नलोपस्या- सिद्धत्वाद्धस्वस्य गुणो न । द्विवचने भत्वाद्विलोपः । सुपथी । शौ सर्वनामस्थानत्वात्सुपन्था- नि । पुनरपि सुपथि सुपथी सुपन्थानि । सुपथा । सुपथे सुपथिभ्यामित्यादि ॥ ३६९ ज्णान्ता षट् । ( १-१-२४ ) षान्ता नान्ता च संख्या षट्संज्ञा स्यात् । 'षड्- भ्यो छक्’ (सू २६१) । पद्ध । पद्ध । संख्या किम् । विप्रुषः । पामानः । ज्ञतानि सहस्राणि इत्यत्र संनिपातपरिभाषया न छक् । सर्वनामस्थानसंनिपातेन कृतस्य नुमस्तद- विघातकत्वात् । पख्रभिः । पख्रभ्यः । पख्रभ्यः । ‘षट्चतुर्भ्यंश्च’ ( सू ३३८ ) इति नुट् ॥ किपः अनभिधानमेवोचितमिति शब्देन्दुरेखिरे स्पष्टम् । प्रसङ्गादाह - स्त्रियामिति ॥ सु शोभनः पन्थाः अस्या इति बहुवीहिः ।'ऋन्नेभ्यः' इति र्हाप् । 'भस्य टेळोंपः' इति इनो लोपः । सुपथीति रूपम् । 'भूक्पः' इत्यप्तु न । ‘न पूजनात् ’ इति निषेधात् । नचैवमपि ‘न पूजनात् ’ इति निषेधस्य पत्तः प्रागेव प्रवृत्तेर्वक्ष्यमाण- त्वात् ‘इनः स्त्रियाम् ’ इति कप् दुर्वार एवेति वाच्यम् , ‘युवोरनाकौं’ इत्यन्न सुपथीति भाष्यप्रयोगेण तस्य। अनिखत्वन्नापनात् । नच लिङ्गविशिष्टपारंभाषया ‘पथिमथि’ इत्यात्त्वं थो न्थश्व कुतो नेति वाच्यम् , विभक्ती लिङ्गविशिष्टाग्रहणात् ॥ सुपर्था इति ॥ सु शोभनः पन्थाः यस्या इति विग्रहः । डीबादि पूर्ववत् ॥ अनृभु- क्शी सेनेति ॥ अविद्यमानः ऋभुक्षाः यस्या इति विग्रहः । ‘नजोऽस्त्यर्थानाम् ’ इति समासः । अथ सु शोभनः पन्थाः अस्य वनस्येति बहुवीहौ सुपथिन्राब्दान्नपुंसकात् 'स्वमोर्नपुंसकात् ' इति सोर्छकि प्रत्ययलक्षणमाश्रित्य सुप्परत्वसत्त्वात् ‘पथिमथि’ इत्यात्त्वमाशङ्कयाह--आत्त्वं नपूंसके इति ॥ संयुद्धाविति ॥ यद्यपि भाष्ये नपुंसकानामित्येव पठितम् । तथापि हे चर्मन् हे चर्मति भाष्ये संवुद्धावेव उदाहतत्वात् तन्मात्रविषयत्वम- स्येति भावः । संबुद्धेर्द्धेका छप्तत्वात् संबुद्धिपरत्वाभावात् 'न हिसंबुद्ध्योः' इति निषेधाप्रवृत्तेः नित्यं नलोपप्राप्तौ वि- कल्पार्थोऽयमारम्भः । ननु नलोपपक्षे ‘हस्वस्य गुणः’ इति संवुद्धौ परतः गुणे कर्तव्ये ‘न छमता’ इति निषेधस्या- निखत्वात् हे वारे हे वारं इतिवत् गुणविकल्पः स्यादिलन आह— नलोपः सुविति ॥ द्विचचने इति ॥ सुपथिन्शब्दात् औडः शीभावे सति अगर्वनामस्थानत्वेन भत्वात् 'भस्य टेलॉपः' इति इनो लोपे सुपर्था इति रूपमित्यर्थः ॥ शाविति ॥ सुपथिन्शब्दात् जस्शासोः शिभावे सति तस्य सर्वनामस्थानत्वात् ‘इतोऽत्’ इलत्त्वे, 'थो न्थः' इति थस्य न्यादेशे नान्तत्वात् दीर्घे मुगन्थानि इति रूपमित्यर्थः । पञ्चन्शब्दो नित्यं बहुवचनान्तः । तस्य षट्संज्ञाकार्थं छकं विधास्यन् षट्गंज्ञामाह ॥ ष्णान्ता षट् ॥ ष्च नश्च ष्णौ ष्ट्रत्वेन णः । ष्णौ अन्ता यस्याः सा ष्णान्ता । 'बहुगणवतुडति संख्या' इत्यतः संख्येत्यनुवर्तते । तत्र पूर्व- सूत्रे बहुगणवतुडतिपरमपि शब्दाधिकारादिह पश्च षडित्यादिप्रसिद्धसंख्याबोधकशब्दपरमाश्रीयते, बहुगणवतुडति- षु ष्णान्तत्वासंभवात् । तदाह --- षान्तत्यादिना ॥ षड्भ्यो छक् इति ॥ अनेन जरशसोर्छगिति शेषः ॥ पञ्च पद्धति ॥ जरशसोर्छकि नलोप इति भावः ॥ संख्या किमिति ॥ संख्याप्रहणानुशत्तेः किं फलमिति प्रश्नः ॥ विष्ठुषः पामानः इति ॥ विग्रुष्शब्दस्य पामन्शब्दस्य च ष्णान्तत्वेऽपि संख्यावाचकत्वाभावेन षट्- संज्ञाविरहात् ततः परस्य जसो न छगिति भावः । ननु शतशब्दात् जश्शसोः शिभावे ‘नपुंसकस्य झलचः’ इति रुमि 'सर्वनामस्थाने च' इति दीर्घे शतानीति रूपम् । एवं सहस्राणीखपि रूपम् । तत्र 'अट्कुप्वाङ्' इति णत्वं विशेषः । इह 'तदागमाः' इति न्यायेन नुमः अङ्गभक्तत्वात् शतन्शब्दसहस्रन्शब्दयोः नान्तसंख्याशब्दत्वात् षट्संबायां सत्यां 'षड्भ्यो छक्' इति जरशसोर्छक् स्यादत आह- रातानीत्यादि ॥ सर्वनामेति ॥ सर्व- नामस्थानं परत्वेन उपजीव्य प्रवृत्तस्य नुमः संनिपातपरिभाषया सर्वनामस्थानभूतजरुशसोर्छ्वकं प्रति निमित्तत्वा- भाषादित्यर्थः ॥ पद्मसिः ॥ पद्भभ्यः १ति ॥ नलेपे रूपम् । पष्ठन् आम् इति स्थिते ‘षट्चतुभ्र्येश्व’ इति</p>
+<p>ि हलन्तपुंलिज</p>
+<p>सिद्धान्तका: ती 962 ३७० । नोपधायाः । ( ६-४-७ ) नान्तस्योपधाया दीर्घः स्यान्नामि परे । नलोपः । पञ्चानाम् । पञ्चसु । परमपञ्च । परमपञ्चानाम् । गोणत्वे तु न छङ्नुटौ । प्रियपञ्चा प्रिय- पञ्चानौ प्रियपञ्चानः । प्रियपञ्च्ञाम् । एवं सप्तन् नवन् दुशन् ॥ ३७१। अष्टन आ विभक्तों । ( ७-२-८४ ) अष्टन आत्वं स्याद्धलादौ विभक्तौ ॥ ३७२ । अष्टाभ्य औञ् । ( ७-१-२१ ) क्रताकारादष्टनः परयोर्जददसोरौश् स्यात् । 'अष्टभ्यः' इति वक्तव्ये कृतात्वनिर्देशो जद्रशस्तार्विषये आत्वं ज्ञापयति । वैकल्पिकं चेदम- ष्टन आत्वम् । अष्टनो दीर्घात्’ ( सू ३७१८ ) इति सूत्रे दीर्घप्रहणाज्ज्ञापकात् । अष्टौ । अष्टौ । परमाष्टौ । अष्टाभिः । अष्टाभ्यः । अष्टाभ्यः । अष्टानाम् । अष्टासु । आत्वाभावे नटि नलोपे तस्यासिद्धत्वात् 'नामि' इति दीर्घे अप्राप्ते आह - नोपधायाः ॥ नेति लुप्तषष्टीकम् अङ्गस्येलधि- -क्रनस्य विशेषणम् । तदन्तविधिः । 'ढुलेपे' इखतो र्दार्घ इखनुवर्तते, 'नामि' इति सूलं च । तदाह--- नान्त- म्येत्यादिना ॥ नलोप इति ॥ नलोपस्यासिद्धत्वात् प्रथमं दीर्घे तते। नलाप इल्पर्थः ॥ परमेति ॥ पर- माश्च ते पद्य चेति विग्रहः । 'षडभ्यो लुकु' इत्यस्य 'षट्नतुभ्रंथ' इत्यस्य चाङ्गलात् तदन्तेऽपि प्रवृत्तिरिति भावः । प्रियाः पद्य यस्थेति बहर्त्राहौं प्रियपधन्शब्दो विशेष्यनिष्ठः त्रिलिङ्गः । तस्य पुंग्ले विशेषमाह--- गौण- त्वे तिवति ॥ 'पटभ्यो छक्' इति 'पटचतुभ्रंथ' इति च बहुवचननिर्देशेन पटचतुर्थप्राधान्यावगमादिति भावः ॥ प्रियपञ्चति ॥ सुटि हलादौं च राजवत् । शमादावाचि तु ‘अल्लोपोऽनः’ इत्यकारलोपे नस्य इचुत्वेन अकारः । चकारे तु परे अनुस्वारस्य परसवर्णे अकारः स्थित एव । तथाच अकारद्वयमध्ये चकारः । अष्टन्श- बदो नित्यं बहवचनान्तः । तस्य विशेषमाह ॥ अप्टन आ विभक्ती ॥ 'राये। हलि' इलतः हलि इलपक्र- घ्यते । तच विभक्तेविंशेषणम् । तदादिविधिः । तदाह - अप्रन आत्वमित्यादिना ॥ अटणक्स्रे अण्प्रह- णेन वार्णसमाम्रायिकानामेव प्रहणादाकारस्यानण्वात् भाव्यमानत्वाच राद्ध एव नकारस्य आकारः ॥ अष्टाभ्य औश ॥ 'जरशसोः शिः' इत्यनः जरशगोरित्यनुवर्तते । अष्टाभ्य इति पत्रमा । तस्मादित्युत्तरस्येत्युपतिष्ठते । अष्टा इत्याकारान्तराब्दो विवक्षितः । तदाह- छताकारादित्थादिना ॥ नकारस्याखे क्रुते सति यः अष्टा- शब्दः तस्मादित्यर्थः । शित्त्वात् सर्वादेशः । 'आदेः परस्य' इति तु नात्र प्रवर्तने, 'अनेकाल्शित्' इति परेण तस्य बाधात् । औशादेशोऽयं 'षड्भ्यो छक' इखस्यापवादः । ननु जरशर्माः परतः अष्टन्शष्दस्यात्वं नास्त्येव. 'अ- ष्ट्रन आ विभक्तों' इति आखविधों हलीत्यपकर्षस्य उक्तत्वान् । ततथ जरशसोरीहिवधौं कृताकागत् अणन इत्यत्- लाघवादेष्ट्रभ्य इत्येव निर्देश उचितः आकारनिर्देशान् जरशर्मोगचि परताऽप्यात्वं विज्ञायत इत्यर्थः। ननु ‘अप्टन आ वि- भक्तें' इति हलादिविभक्तों अष्टनो नित्यमात्वविधानात्. अष्टाभ्य इत्येव निर्देष्टव्यम् , प्रामाणिकगौरवस्यादे।पत्वात् । ततश्व औचिवधीं अष्टाभ्य इति निर्देशः जरशसोरएनः कथमात्वं ज्ञापयेदित्यत आह- चैकलिपकं चढामिति ॥ झापकादिति ॥ 'अष्टनो दीर्घात्' इति सूत्रम् । दीर्घान्तादष्टन्शब्दान् परा असर्वनामस्थानावभक्तिरुदात्ता स्यादिति तदर्थः । अष्टाभिविकर्षतात्यत्र भकारादिकार उदात्तः । 'अनुदात्तं पदमकवर्जम् ' इति ािण्टमनुदात्तम् । दी- र्घादिति विशेषणात् अर्षाभारत्यत्र आत्वाभावस्थले भिस उदात्तत्वं न भवति । किंतु मध्योदात्तत्वमव, 'झल्यपोत्त- मम 'इत्यस्य प्रवृत्तेः । षट्चतुभ्यों या झलादिविभक्तिः तदन्ते पदे विद्यमानमुपोत्तममुदात्तं स्यादिति तदर्थः । यदि त अष्टन आत्वं नित्यं स्यात् तर्हि अष्टभिरिति हस्वान्तव्यावृत्तये क्रियमाणं दीर्घप्रहणमनर्थकं स्यात् . व्यावर्त्याभावात । आ- त्वस्य विकलिपतत्वे तु तदभावपक्षे अष्टभिरिति व्यावर्त्यस्य सत्त्वात् दीर्घग्रहणमर्थवत् । अतो दार्घग्रहणमष्टन आत्वस्य वैकल्पिकले ज्ञापकमित्यर्थः ॥ अष्टाचिति ॥ अष्टन्शःदात् जरशसोर्राश् । शित्त्वात् सर्वादेशः । अष्टाभ्य इति ानेर्देशात् नकारस्यात्वं, सवर्णदीर्घः, वृद्धिरीत भावः ॥ परमाष्टाविति ॥ 'अष्टाभ्य औरु 'इत्यस्य आङ्गत्वातदन्तऽपि प्र- वनिरित्यर्थः ॥ अष्टाभिरिति ॥ हलादै। आत्वे सवर्णदोर्घः ॥ अष्टाना मति ॥ आदौ तुटि कृते सति हला- अष्ट अष्ट इत्यादि पञ्चवत् । गौणत्वे त्वात्वाभावे राजवत् । शांस प्रियाष्ट्रनः । इह पूर्व- स्मादपि विधावस्नोपस्य स्थानिवद्भावान्न पुत्वम् । कार्यकालपक्षे वहिरङ्गस्यास्नोपस्यासिद्धत्वा- द्वा । प्रियाष्ट्रना इत्यादि । जञ्ज्ञसोरनुमीयमानमात्वं प्राधान्य एव । न तु गौणतायाम् । तेन प्रियाष्ट्रनो इलादावेव वैकल्पिकमात्वम् । प्रियाष्टाः । प्रियाष्टाभ्याम् । प्रियाष्टाभिः । प्रियाष्टा- भ्यः । प्रियाष्टाभ्यः । प्रियाष्टास् ॥ दित्वादात्वम् । नच नान्तत्वप्रयुक्तषट्संज्ञकशब्दसंनिपातमुपर्जाव्य प्रवृत्तस्य नुटः तद्विघातकमात्वं प्रति कथं निमि- त्तत्वमिति वाच्यम् , नहि पट्मंनिपातेन जातस्य नुटः आत्वेऽपि तद्विघातकत्वम् कृतात्वेऽपि स्थानिवत्त्वेन षट्त्वसत्त्वात् ‘शमामधानां दीर्घः इयनि’ इत्यादिनिर्देशेन अत्र संनिपातपरिभाषायाः अनित्यत्वाश्रयणादिति भावः ॥ आत्वाभावे sति ॥ 'अष्टना दीर्घात्' इति दीर्घग्रहणनात्वविकल्पस्य ज्ञापितत्वादिति भावः । यद्यपि 'अष्टने दीर्घात्' इति सुत्रे शसादिविभक्तिषु परतः स्वरविधायके दीर्घप्रहणं शसादिष्वेवात्वविकल्पं ज्ञापयितुं शकोति नतुः जसि । तथा- .पि जापकस्य सामान्यापेक्षत्वाज्ञस्यप्यात्वविकल्प इति भावः । प्रियाः अष्टीं यस्यति बहुवीहौं प्रियःष्टन्शब्दो विशेष्य- नियः एकदिबहवचनान्तः । तल विशेषमाह ॥ राणस्वे त्विति ॥ अप्टन्शब्दार्थस्याप्राधान्ये सर्तात्यर्थः ॥ आत्वाभावे इति ॥ 'अष्टना दीर्घात्' इति दीर्धग्रहणेनात्वस्य वैकल्पिकत्वज्ञापनादिति भाषः ॥ राजवदिति ॥ प्रायेणेति देषः । प्रियाष्टा प्रियाशनां प्रियाशनः । विकाशनम् , विसारानं ॥ इस्ति वियापनः इति ॥ 'अन होपोडनः' इत्यकारलेपः । ननु कृते अहेपि नकाग्स्य एत्वेन णत्यं कृते। न म्याहित्यत आह—इहेति ॥ इहाहो- पस्य स्थानिवद्भावान एत्वमित्यन्वयः । अक्षेपस्य स्थानिवत्त्वे सांत अकारव्यवहितत्वास प्रत्वमिति भावः । ननु स्थानिनि सति यस्कार्थ निदेवादेशेऽनिदित्यने । स्थानिनि सति यस्कार्थ न भवति तदादेशे न भवति इत्येवं कार्याभावस्त नातिदिश्यते । अन्ययाः नायकः दैत्यार्थं। आयात्र नायप्रसङ्घादिति स्थानिवत्मुत्रे स्थितम् । तस्मादहो- पस्य स्थानिवत्त्वान् न ष्ट्रत्वांमत्यनुपपनम् । 'अचः परस्मिन्' इति भूत्रं तु यद्यपि स्थानिनि सति यत्कार्यं न भवति त-- दादेशेऽपि न भवतीत्यवं कार्याभावस्यातिदेशकम् । तथापि न तस्यात्र प्रवृत्तिरस्ति । स्थानिभुतादचः पूर्वस्यैव वि धां तत्प्रवृत्तेः । इह च स्थानिमृतादचः परस्यैव धृत्वप्रवृत्तेरित्यत आह— पूर्वस्मादपि विधाधिति ॥ स्था- निभूतादचः पूर्वस्मात् परस्थापि विधा स्थानिवत्त्वाभ्युपगमादित्यर्श्वः । न द 'पूर्वत्रासिद्धांथे न स्थानिवत् ' इति नि- षेधः शङ्खः । 'तरय दोषः संयोगादिलोपलम्भणन्वेष्' इति तन्निषेधात् । 'अट्कुप्वाङ् ' इति णग्वं तु न शङ्क्षम् , टका- रेण व्यवधानात । शब्दकौस्तुभे तावत 'तस्य दोषः' इत्यज्ञ णत्वग्रहणं मास्त्वित्युक्तम् । तद्रात्याण्याह---वहिर- इस्याछोपस्यासिद्धत्वाद्वेति ॥ अल्रेषः अङ्गगंज्ञानरंज्ञांपक्षत्वाद्वाहरुः । एत्वं तु तदपेक्षयात्पापे- क्षत्वादन्तरङ्गम् । तस्मिन् कर्तव्ये बांहरङ्गस्यालेषस्यासिद्धत्वादकारव्यवहितत्वात् न पृत्वमित्यर्थः । ननु यथोद्देशपक्षे 'अमिद्धं बहिरङ्गम् ' इति पार्धं परिभाषां प्रति पुत्वस्थामिद्धतया अन्तरङ्गाभावन परिभषाया अप्रवृत्तेः कथमिहाल्लो- पस्यामिद्धत्वमित्यत आह- कार्यकाल्य क्षे इति ॥ लक्ष्यानुरोधादिह यथोदेशण्क्षे नाश्रीयते इत्यन्यत्र विस्तरः । अथ प्रियाष्ट्रन्शब्दस्यात्वपक्षे विशेषमाह-- जदशासीरिति ॥ 'अष्टाभ्य औशु ' इति जदशसोर्राशा- देशविधौ क्रतात्वनिर्देशात झाप्यमानमात्वमप्टन्शब्दस्य श्राधान्ये सत्येव भवति । न तुपसर्जनत्वेऽपि, अष्टाभ्य इति बहुवचर्नानर्देशात् । अन्यथा हाह् इति पजम्यन्तवन् 'अष्ट आँश् ' इति निर्दिशेत् इति 'ष्णान्ता षट् ' इति सुत्रे भाष्ये स्पष्टम । ततः किमित्यत आह ॥ तेनति ॥ अष्टन्शञ्दस्य गौणतायां जरशसोर्विषये आत्वाभावेनत्य- र्थः ॥ हलादाईवेति ॥ ‘अष्टन आ विभक्ती’ इत्यत्र अष्टन इत्येकवचननिर्देशन अष्टन्शब्दार्थस्य प्राधान्याश्र- यणे मानाभावादिति भावः । 'गौणमुख्ययोर्मुख्ये कार्यसंप्रत्ययः' इत्यपि नात्र प्रवर्तते, तथा सति 'अष्टाभ्य औश् ' इत्यत्र बहुबचनवैयर्थ्यादिति बोध्यम् । हलादावेवेत्येवकारेण जदशसोरप्यात्वस्य पक्षेऽपि व्यायृत्तिरुक्तैवानू राते । औड़ादौ तु हर्लादत्वाभावादेव आत्वस्य न प्रसक्तिः ॥ प्रियाष्टाः इति ॥ सै हलि 'अष्टन आ विभक्तौ' इत्या- ले रत्नविसगौं इति भावः । ‘षड्भ्यो लुक् ’ इति ‘पटचतुर्भ्यः’ इति च गौणतायां न प्रवर्तत इति च प्रागुक्तं न विस्मतेम्यम् । तथा च अजादौ सर्वत्र राजवदेव रूपाणि । हलादिषु पक्षे आत्वर्मित स्थितम् । तदेतत्संगुह्णाति ॥</p>
+<p><em>Scan pages 164–186 of the <a href="https://archive.org/details/dli.ernet.424486">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p171-1">
+<p>दीति ॥ प्रशान्भिः । प्रशामे । प्रशान्भ्यः । प्रशामः । प्रशामः प्रशामोः प्रशामाम् । प्रशामि । प्रशान्त्यु-प्रशा- न्सु । 'नश्व' इति धुट्टिकल्पः । अथ कायतैर्डिमिरिति निष्पन्नः किंशब्दः प्रष्ठव्ये वर्तते । तस्य विशेषमाह ॥ किसः&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-17.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. अथ उदन्तप्रकरणम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. अथ उदन्तप्रकरणम्
+</div>
+</div>
+</a>
+<a href="chapter-19.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. अथ जकारान्तप्रकरणम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. अथ जकारान्तप्रकरणम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,831 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. तृतीयोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: तृतीयोऽध्यायः<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 तृतीयोऽध्यायः<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>१. वामकसंस्थिता मु॰ B. C. I २. अमन्तः मु॰ C. I ३. विकिताः मु॰ C. I ४. द्वीपिश्वान मु० । ५, गदानिभाः मु० । ६, शशमार्जारसदृशाः पच्चकोदग्रसन्निभाः, मु० ।</p>
+<p>भेषाजमहिषाकाराः काकाऽकृतिवृकोपमाः ।</p>
+<p>शशमार्जार-सदृशाः पच्यकोदग्रसन्निभाः ॥६॥</p>
+<p>ऋत्त-वानरसंस्थानाः कवन्धसदशाश्च याः ।</p>
+<p>अलातचक्रसदृशा वक्राचप्रतिमाश्च याः ॥१०॥</p>
+<p>शक्तिलाङ्गृलसंस्थानां यस्याश्चोभयतः शिरः ।</p>
+<p>स्रास्तन्यमाना नागाभाः प्रपतन्तिं स्वभावतः ॥११॥</p>
+<p>सिंह, व्याघ्र, चीता, शुकर, ऊँट, कुत्ता, तेंदुआ, गदहा, त्रिशूल, पट्रिश-एक प्रकारका आयुध, धनुष, बाण, गदा, फरसा, वज्र, तलवार, फरसा-अर्द्धचन्द्राकार कुल्हाड़ी, गोह, सर्प, श्रमाल, भाला, मेढा, बकरा, भेँसा, कौआ, भेड़िया, खरगोश, विल्ली, अत्यन्त ऊँचे उड़नेवाले पत्ती-गृद्ध आदि, रीछ, बन्दर, सिर कटे हुए धड़, कुम्हारका चाक, टेढ़ी आँखवाला, शक्ति- आयुध विशेष, हल इन सबके आकारवाली और दो सिरवाली तथा हाथीके आकारवाली उल्काएँ स्वभावसे गिरती हैं ॥७-११॥</p>
+<p>उल्काऽशनिश्र विद्युच सम्पूर्णं कुरुते फलम् ।</p>
+<p>पतन्ती जनपदान् त्रीणि उल्का तीत्रं प्रबाधते ॥१२॥</p>
+<p>उल्का, अशनि और विद्युत् ये तीनों पूर्ण फल देती हैं और इन तीनोंके गिरनेसे देश- वासियोंको पूर्ण बाधा होती है ॥१२॥</p>
+<p>यथावदनुपूर्वेण तत् प्रवच्यामि तत्त्वतः ।</p>
+<p>अग्रतो देशमार्गेण मध्येनानन्तरं ततः ॥१३॥</p>
+<p>पुच्छेन पृष्ठतो देशं पतन्त्युल्का विनाशयेत् ।</p>
+<p>मध्यमा न प्रशस्यन्ते नभस्युल्काः पतन्ति याः ॥१४॥</p>
+<p>पूर्व परम्पराके अनुसार फलादेशका निरूपण करता हूँ। यदि उल्का अयभागसे गिरे तो देशके मार्गका नाश करती है। यदि मध्यभागसे गिरे तो देशके मध्यभाग का और पूँछ भागसे गिरे तो देशके पृष्ठ भागके विनाशकी सूचना देती है। मध्यम-समान साधारण अवस्थावाळी उल्काका पतन भी प्रशस्त नहीं होता है ॥१३-१४॥</p>
+<p>स्नेहवत्योऽन्यगामिन्यो प्रशस्ताः स्युः प्रदत्तिणाः ।</p>
+<p>उल्का यदि पतेचित्रा "पचिणामहिताय" सा ॥१४॥</p>
+<p>मध्यम उल्का स्नेहयुक्त होती हुई द्चिण मार्गसे गमन करे तो वह प्रशस्त है और चित्र- विचित्र रंगकी मध्यम उल्काएँ वाम मार्गसे गमन करें तो पचियोंके छिए अहित कारक होती हैं ॥१५॥</p>
+<p>श्याम-लोहितवर्णां च सद्यः कुर्याद् महद् भयम् ।</p>
+<p>उल्कायां भस्मवर्णायां परचक्राऽऽगमो भवेत् ॥१६॥</p>
+<p>१. गोधासर्पश्चगालाभ्याम् मु० । २. आलान मु० A. । ३. कव्यादा मु० C. D. । ४. सहशाः मु॰ C. 1 ५. भ्रु याः मु॰ C. 1 ६. सङ्घाशा आ॰ 1 ७. प्रयतन्ति मु॰ 1 ८. प्रयोधते मु॰ A. B. 1 8. स्नेहवन्तो आ० । १०. दचिणा मु० A. D. । ११. महताय मु० C. ।</p>
+<p>काली और लाल वर्णकी उल्का गिरे तो वह शीघ्र ही महाभयकी सूचना देती है। तथा भस्मवर्णकी उल्का परचक्रका आना सुचित करती है ॥१६॥</p>
+<p>अग्निमग्निप्रभा कुर्याद् व्याधिमव्जिष्ठसन्निमा ।</p>
+<p>नीला ऋष्णा च धृम्रा च शुक्ला वार्जससमद्यतिः' ॥१७॥</p>
+<p>उल्का नीचैः समा स्निग्धा पतन्ति भयमादिशेत ॥१७१॥</p>
+<p>शुक्ला रक्ता च पीता च कृष्णा चापि यथाक्रमम् ।</p>
+<p>चातुर्वर्णा विभक्तव्या साधुनोक्ता यथाक्रमम् ॥१=॥</p>
+<p>अग्निको प्रभावाळी उल्का अग्निका भय करती है । मंजिष्ठके समान रंगवाळी उल्का व्याधि की सूचना देती है। नोल, कृष्ण, धूम्र और तलवारके समान गुतिवाली उल्का नोच प्रकृति-अधम होती है। स्निग्ध उल्का सम प्रकृतिवाली होती है। शुक्ल, रक्त, पोत और कृष्ण इन वर्णीवाली उल्का कमशाः ब्राह्मण, चत्रिय, वैश्य और शूद्र वर्णमें विभाजित सममतनी चाहिए। ये चारों वर्णवाली उल्काएँ क्रमशः ब्राह्मणादि चारों वर्णोंको भयकी सूचना देती हैं, ऐसा पूर्वाचार्योंने कहा है। अभिप्राय यह है कि रवेत वर्णकी उल्का बाह्यण संज्ञक है, इसका फलादेश बाह्यण वर्णके लिए विशेषरूप से और सामान्यतः अन्य वर्णवालोंको भी फल प्राप्त होता है । इसी प्रकार रक्तसे चत्रिय, पीतसे वैश्य और कृष्णसे शू द्रवर्णके लिए प्रधानतः फल और गौणरूपसे अन्य वर्णवालोंको भी फलादेश प्राप्त होता है ॥१७-१८॥</p>
+<p>उदीच्यां त्राझणान् हन्ति प्राच्यामपि च चत्रियान् ।</p>
+<p>वैश्यान् निहन्ति याम्यायां प्रतीच्यां शुद्रधातिनी ॥१६॥</p>
+<p>यदि उल्का उत्तर दिशामें गिरे तो त्राह्मणोंका घात करती है, पूर्व दिशामें गिरे तो चत्रियोंका, दत्तिण दिशामें गिरे तो वैश्योंका और पश्चिम दिशामें गिरे तो शू द्रोंका घात करती है ॥१६॥</p>
+<p>उल्का रूच्चेण वर्णेन स्वं स्वं वर्णं प्रवाधते ।</p>
+<p>स्निग्धा चैवानुलोमा च प्रसन्ना च न बाधते ॥२०॥</p>
+<p>उल्का रूज्ञ वर्णसे अपने-अपने वर्णको वाधा देती है-श्वेत वर्णको होकर रूज्ञ हो तो त्राझणोंके लिए वाधासुचक, रक्तवर्णकी होकर रुज्ञ हो तो ज्ञत्रियोंको वाधासूचक, पीत वर्णकी होकर रूच हो तो वैश्योंको वाधासूचक और इष्णवर्ण की होकर रूच हो तो शुद्रोंको वाधासूचक होती है। स्निग्ध और अनुलोम-सन्यमार्ग तथा प्रसन्न उल्का हो तो शुभ होनेसे अपने-अपने वर्णको बाधा नहीं देती है ॥२०॥</p>
+<p>या चादित्यात् अतेदुल्का वर्णतो वा दिशोऽपि वा।</p>
+<p>तं तं वर्णं निहन्त्याशु वैश्वानर इवाचिंभिः ॥२१॥</p>
+<p>जो उल्का सूर्यसे निकलकर जिस वर्णकी होकर जिस दिशामें गिरे उस वर्ण और दिशा परसे उसी-उसी वर्णवालेको अग्निकी ज्वालाके समान शीघ्र नाश करती है ॥२१॥</p>
+<p>१. एतहण तदादिशेत् मु०, B. पतेत् वर्षं तदाऽऽदिशेत्, मु० D. । २. रूपेण वर्णेन मु०। ३. या स्वादिब्यात् आ० ।</p>
+<p>अनन्तरां दिशं दीप्ता येषाम्रुल्काऽग्रतः पतेत् ।</p>
+<p>तेषां स्नियश्च गर्भाश्च भयमिच्छन्ति दारुणम् ॥२२॥</p>
+<p>यदि उल्का अव्यवहित दिशाको दीप्त करती हुई अग्रभागसे गिरे तो स्त्रियों और गर्भोंको भयानक भय करती है अर्थात् गर्भपातकी सृचिका है ॥२२॥</p>
+<p>कृष्णा नीला च रूचाथ प्रतिलोमाथ' गहिंताः ।</p>
+<p>पशुपचिसुसंस्थाना भैरवाश्व भयावहाः ॥२३॥</p>
+<p>कृष्ण अथवा नील वर्णकी रूच उल्का प्रतिलोम—उलटे मार्गसे अर्थात् अपसव्यमार्ग— वायेंसे गिरे तो निन्दित है। यदि पशु-पत्तीकी आकारवाळी हो तो भयोत्पादक होती है ॥२३॥</p>
+<p>अनुगच्छन्ति याश्रोल्का बाह्यास्तृल्का समन्ततः</p>
+<p>वत्सानुसारिणी नाम सा तु राष्ट्रं विनाशयेत् ॥२४॥</p>
+<p>जो उल्का मार्गमें गमन करती हुई आस-पासमें दूसरी उल्काओंसे भिड़ जाय, वह वत्सानुसारिणी-बच्चेकी आकारवाली उल्का कही जाती है और ऐसी उल्का राष्ट्रका नाश सूचित करती है ॥२४॥</p>
+<p>रक्ता पीता नभस्युल्काश्चेभ-नक्रेण संत्रिभाः ।</p>
+<p>अन्येषां गहिंतानां च सत्त्वानां सदृशास्तुं याः ॥२५॥</p>
+<p>उल्कास्ता न प्रशस्यन्ते निपतन्त्यः सुदारुणाः ।</p>
+<p>यासु प्रपतमानासु° मृगा विविधमानुषाः ॥२६॥</p>
+<p>आकाशमें उत्पन्न होती हुई जो उल्का हाथी और नक्र-मगरके आकार तथा निन्दित प्राणियोंके आकारवाली होती है, वह जहाँ गिरे वहाँ दारुण अशुभ फलकी सूचना करती है और मुगों तथा विविध मनुष्योंको घोर कष्ट देती है ॥२५-२६॥</p>
+<p>शब्दं मुश्चन्ति दीप्तासु दिचु चासन्न काम्यया।</p>
+<p>कव्यादाश्वाऽशु दृश्यन्ते या खरा विकृताश्व याः ॥२७॥</p>
+<p>सधुम्रा या सनिर्धाता उल्कायाभ्रमवाप्नुयः"।</p>
+<p>सभूमिकम्पा परुषा रजस्विन्योऽपसव्यगाः" ॥२८॥</p>
+<p>गृहानादित्यचन्द्रौ च याः स्पृशन्ति दहन्ति वा।</p>
+<p>परचक्रभयं धोरं चुधाव्याधिजनच्यम् ॥२९॥</p>
+<p>जो उल्का अपने द्वारा प्रदीप्त दिशाओंमें निकटकामनासे शब्द करती-गड्गड़ाती हुई मांसभत्ती जीवोंके समान शीघ्रतासे दिखाई पड़े अथवा जो उल्का रूत्त विकृतरूप धारण करती हुई धूमवाली, शब्दसहित, अश्वके समान वेगवाली, भूमिको कॅपाती हुई, कठोर, धूल उड़ाती हुई, बायें मार्गसे गति करती हुई, प्रहों तथा सूर्य और चन्द्रमाको स्पर्श करती हुई या जलाती हुई दीख पड़े-गिरे तो वह पर चक्रका घोर भय उपस्थित करती है तथा चुधा रोग-अकाल, महामारी और मनुष्योंके नाश होने की सूचना देती है ॥२७-२६॥</p>
+<p>१-२. सुगर्भिता मु० C. 1 ३. वर्णांनुसारिणां मु० 1 8. श्येनपाङ्गेन मु० 1 अ-६. स्रयः मु० A. 1 ७. पतत् आ० । म. दिक्षमासन० मु० । १. भाषन्ते आ० । १०. उल्काश्चावाप्नुयुः मु० । ११. ससव्यगाः मु॰ C. I १२ नृषभयं आ॰ I</p>
+<p>एवं लचणसंयुक्ताः कुर्वन्त्युल्का महाभयम् ।</p>
+<p>अष्टापदवदुल्काभिर्दिशं पश्येद् ेयदाऽवृतम् ॥३०॥</p>
+<p>युगान्त इति विख्यातः</p>
+<p>पद्मश्रीवृत्तचन्द्रार्कनंद्यावर्तघटोपमाः ॥३१॥</p>
+<p>वर्द्धमानध्वजाकाराः पताकामत्स्यकुर्मवत् ।</p>
+<p>वाजिवारणरूपारच शङ्खवादित्रछत्रवत् ॥३२॥</p>
+<p>ँसिंहासनरथाकारा रूपपिण्डव्यवस्थिताः ।</p>
+<p>रूपेरेतैः प्रशस्यन्ते सुखग्रुल्काः समाहिताः ॥३३॥</p>
+<p>उपर्युक्त छत्तणयुक्त उल्का महान् भय उत्पन्न करती है। यदि अष्टापदके समान उल्का दृष्टिगोचर हो तो छह मासमें युगान्तकी सूचिका समझनी चाहिए। यदि पद्म, श्रीवृत्त, चन्द्र, सुर्य, नन्यावर्त, कलश, वृद्धिंगत होनेवाले ध्वजा, पताका, मछली, कच्छप, अश्व, हस्ती, शंख, बादित्र, छत्र, सिंहासन, रथ और चांदीके पिण्ड गोलाकार रूप और आकारोंमें उल्का गिरे तो उसे उत्तम अवगत करना चाहिए। यह उल्का सभीको सुख देनेवाली है ॥३०-३३॥</p>
+<p>नचत्राणि विमुखन्त्यः स्निग्धाः प्रत्युत्तमाः शुभाः ।</p>
+<p>सुदृष्टिं चेममारोग्यं शस्यसम्पत्तिरुत्तमाः ॥३४॥</p>
+<p>यदि उल्का नचत्रोंको छोड़कर गमन करनेवाली स्निग्ध और उत्तम शुभ लच्चणवाली दिखलाई दे तो सुवृष्टि, क्षेम, आरोग्य और धान्यकी उत्पत्ति उत्तम होती है ॥३४॥</p>
+<p>सोमो राहुश्च शुक्रश्च केतुमौंमश्च यायिनः ।</p>
+<p>बहस्पतिर्बधः सर्यः "सौरिश्चाऽपीहर्ं नागराः" ॥३४॥</p>
+<p>यायी-युद्धके लिए अन्य देश या नृपतिपर आक्रमण करनेवाले व्यक्तिके लिए चन्द्र, राहु, शुक्र, केतु और मंगलका वल आवश्यक होता है और स्थावर-आकमण किया गया देश, नृपति या अन्य व्यक्ति आक्रमितके लिए बृहस्पति, बुध, सूर्य और शनिका बल आव- रयक होता है। इन प्रहोंके बलाबलपरसे यायी और स्थायीके बलका विचार करना चाहिए ॥३५॥</p>
+<p>हन्युर्मध्येन याँ उल्का ग्रहाणां नाम विद्युता ।</p>
+<p>सनिर्घाता सधुम्रा वा तत्र विन्दादिदं फलम् ॥३६॥</p>
+<p>जो उल्का मध्य भागसे प्रहको हने-प्रताडित करे, वह विद्युत संज्ञक है। यह उल्का निर्घात सहित और धूम सहित हो तो उसका फल निम्न प्रकार होता है ॥३६॥</p>
+<p>१. दिन आ० । २. यदावृताम् मु० । ३. विन्ध्यात् मु० । ४. भद्रवाहुवचो यथा मु० । ५. स्वस्था- सन॰ मु॰ A. स्वस्त्यासन् मु. B. D. I ६. प्रकाश्यन्ते मु॰ I ७. स्वं स्वं मु॰ A, सम्यक् मु॰ C. I म. विमुख्यन्ते आ० । १. प्रत्युन्नता मु० D. । १०. योऽपि नः मु० A. योगिनः मु० C. । ११. शौरि मु॰ A. सौर मु॰ D. 1 १२-१३, श्वाचलथावराः मु॰ A.1 १४. सा॰ मु॰।</p>
+<p>नगरेष्ट्रपसृष्टेषु नागराणां महद्भयम् ।</p>
+<p>यायिषु चोपसृष्टेषु यायिनां तद्भयं भवेत् ॥३७॥</p>
+<p>स्थायीके नगरको व्युह रचनापर पूर्वोक्त प्रकारकी उल्का गिरे तो उस स्थायीके नगर- वासियोंको महान् भय होता है। यदि यायीके सैन्य-शिविर पर गिरे तो यायी पत्तवालोंको महान भय होता है ॥३७॥</p>
+<p>सन्ध्यानां रोहिणी पौष्ण्यं चित्रा त्रीण्यत्तराणि च।</p>
+<p>मैत्रं चोल्कां यदा हन्यात् तदा स्यात् पार्थिवं भयम् ॥३=॥</p>
+<p>यदि सन्ध्या काळीन उल्का रोहिणी, रेवती, चित्रा, उत्तराफाल्ग्नी, उत्तरापाढ़ा, उत्तरा- भाद्रपदा और अनुराधा नक्षत्रोंको हने-प्रताड़ित करे तो राजाको भय होता है अर्थात् सन्ध्या- कालीन उल्का इन नच्नत्रोंसे टकराकर गिरे तो देश और नृपति पर विपत्ति आती है ॥३८॥</p>
+<p>वायव्यं वैष्णवं पुष्यं यद्युल्काभिः प्रताडयेत् ।</p>
+<p>ब्रह्मचत्रभयं विन्दादु राज्ञरच भयमादिशेत ॥३६॥</p>
+<p>स्वाती, अवण और पुष्य नज्ञत्रोंको यदि उल्का प्रताड़ित करे तो त्राह्मण, ज्ञिय और राजाको भयकी सूचना देती है ॥३१॥</p>
+<p>यथा गृहं तथा ऋचं चातुर्वर्ण्यं विभावयेतु ।</p>
+<p>अतः परं प्रवच्यामि सेनासल्का यथाविधि ॥४०॥</p>
+<p>जैसे यह अथवा नज्ञत्र हों, उन्हींके अनुसार चारों वर्णोंके लिए शुभाशुभ अवगत करना चाहिए । अब इससे आगे सेनाके सम्बन्धमें उल्काका शुभाशुभ फल निरूपित करते हैं ॥ ४०॥</p>
+<p>सेनायास्तु समुद्योगे राज्ञों विविधं मानवाः ।</p>
+<p>उल्का यदा पतन्तीति तदा वच्यामि लच्णम् ॥४१॥</p>
+<p>युद्धके उद्योगके समय सेनाके समज्ञ जो उल्का गिरती है, उसका लक्षण, फलादि राजाओं और विविध मनुष्योंके लिए वर्णित किया जाता है ॥४१॥</p>
+<p>ँउद्गच्छत् सोममकँ वा यद्युल्का संविदारयेत् ।</p>
+<p>स्थावराणां विपर्यासं तस्मिन्नुत्पातदर्शने ॥४२॥</p>
+<p>यदि ऊपरको गमन करती हुई उल्का चन्द्र और सूर्यको विदारण करे तो स्थावर- स्थायी नगरवासियोंके लिए विपरीत उत्पातोंकी सूचना देती है ॥४२॥</p>
+<p>अस्तं यातमथादित्यं सोममुल्का लिखेद यदा।</p>
+<p>आगन्तर्बध्यते सेनां यथा चोशं यथागमम् ॥४३॥</p>
+<p>सूर्य और चन्द्रमाके अस्त होनेपर यदि उल्का दिखलाई दे तो आनेवाले यायीकी दिशामें आगन्तुक सेनाके वधका निर्देश करती है ॥४३॥<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">1</a></sup></p>
+<p>उद्गच्छेत् सोममर्कं वा यद्युल्का प्रतिलोमतः ।</p>
+<p>प्रविशेत्रागराणां स्याट् विषयांस स्तथागते ॥४४॥</p>
+<p>प्रतिलोम मार्गसे गमन करती हुई उल्का उदय होते हुए सूर्य और चक-मण्डलमें प्रवेश करे तो स्थायी और यायी दोनोंके लिए विपरीत फलदायक-अश्म होती है ॥४४॥</p>
+<p>एपैवास्तगते उल्का आगन्तूनां भयं भवेत् ।</p>
+<p>प्रतिलोमा भयं कुर्याद् यथास्तं चन्द्रसूर्ययोः ॥४४॥</p>
+<p>उपर्युक्त योगमें सूर्य-चन्द्रके अस्त समय प्रतिलोम मार्गसे गमन करती हुई सूर्य-चन्द्रके मण्डलमें आकर उक्का अस्त हो जाय तो स्थायी और यायी दोनोंके लिए भयोत्पादक है ॥४४॥</p>
+<p>उदये भास्करस्योल्का याऽतोऽभिन्नसर्पति ।</p>
+<p>सोमस्यापि जयं कुर्यादेषां पुरस्सरा इत्तिः ॥४६॥</p>
+<p>यदि उल्का सुर्योदय होते हुए सुर्यके आगे और चन्द्रके उदय होते हुए चन्द्रमाके आगे गमन करे तथा वाणोंकी आधृत्ति रूप हो तो उसे जयसूचक समभाना चाहिए ॥४६॥</p>
+<p>सेनामभिम्रखी भृत्वा यद्युल्का प्रतिग्रस्यते"।</p>
+<p>प्रतिसेनावधं विन्दात् तस्मिन्नुत्पातदर्शने ॥४७॥</p>
+<p>यदि उल्का सेनाके सामने होकर गिरती हुई दिखलायी पड़े तो प्रतिसेना-प्रतिद्वन्द्वी सेनाके वधकी सचिका समभानी चाहिए॥४७॥</p>
+<p>अथ यद्यभयां सेनामेकैकं प्रतिलोमतः ।</p>
+<p>उल्का तूणें प्रपद्येत उभयत्र भयं भवेत् ॥४=॥</p>
+<p>यदि दोनों सेनाओंको ओर एक-एक सेनामें प्रतिलोम-अपसव्य मार्गसे उल्का शीव्रतासे गिरे तो दोनों सेनाओंको भय होता है ॥४८॥</p>
+<p>येषां सेनासु निपतेदुल्का नीलमहाप्रभाँ।</p>
+<p>सेनापतिवधस्तेषामचिरात् सम्प्रजायते ॥४६॥</p>
+<p>यदि नीळे रंगकी महाप्रभावशाली उल्का जिस सेनामें गिरे उस सेनाका सेनापति शीघ्र ही मरणको प्राप्त होता है ॥४१॥</p>
+<p>उल्कास्तु लोहिताः सूचमाः पतन्त्यः पृतनां प्रति ।</p>
+<p>यस्य राज्ञः प्रपद्यन्तं कुमारो हन्ति तं नृपम् ॥४०॥</p>
+<p>लोहित वर्णकी सूच्म उल्का जिस राजाकी सेनाके प्रति गिरे, उस सेनाके राजाको राजकुमार मारता है ॥५०॥</p>
+<p>उल्कास्तु वहवः पीताः पतन्त्यः पृतनां प्रति ।</p>
+<p>प्रतनां व्याधितां प्राहुस्तस्मिनुत्पातदर्शने ॥४१॥</p>
+<p>पीत वर्णकी बहुत उल्काएँ सेनाके समय या सेनामें गिरें तो इस उत्पातका फल सेनामें रोग फैलना है ॥ ५१॥</p>
+<p>तृतीयोऽध्यायः</p>
+<p>सङ्घशास्त्रानुपद्येत् (?) उल्काः श्वेताः समन्ततः ।</p>
+<p>त्राह्मणेम्यो भयं घोरं तस्य सैन्यस्य निर्दिशेत् ॥५२॥</p>
+<p>यदि श्वेत रंगकी उल्का सेनामें चारों तरफ गिरे तो वह उस सेनाको और बाह्यगोंको घोर भयकी सूचना देतो है ॥५२॥</p>
+<p>उल्का व्युहेष्वनीकेषु या पतेत्तिर्यमागता ।</p>
+<p>न तदा जायते युद्धं परिधा नाम सा भवेत् ॥ ५३॥</p>
+<p>बाण या खड्गरूप तिरछो उल्का सेनाकी व्यूह रचनामें गिरे तो कुटिल युद्ध नहीं होता है, इसको परिधा नामसे स्मरण करते हैं-कहते हैं ॥ १२॥</p>
+<p>उल्का व्यूहेष्वनीकेषु पृष्ठतोऽपि पतन्ति याः ।</p>
+<p>चयव्ययेन पीड्येरन्तुभयोः सेनयोर्नुपान् ॥५४॥</p>
+<p>सेनाको व्यूह रचनाके पोछेके भागमें उल्का गिरे तो दोनों सेनाओंके राजाओंको वह नाश और खर्च द्वारा कष्टकी सूचना करती है ॥५४॥</p>
+<p>उल्का व्युहेष्वनीकेषु प्रतिलोमाः पतन्ति याः।</p>
+<p>संग्रामेषु निपतन्तिं जायन्ते किंशुका वनाः ॥ १४॥</p>
+<p>सेनाकी व्यूह रचनामें अपसव्य मार्गसे उल्का गिरे तो संग्राममें योद्धा गिर पड़ते हैं-मारे जाते हैं, जिससे रणभूमि रक्तरंजित हो जाती है ॥५४॥</p>
+<p>उल्का यत्र समायान्ति यथाभावे तथास च ।</p>
+<p>येषां मध्यान्तिकं यान्ति तेषां स्याद्विजयो ध्रवम् ॥ १६॥</p>
+<p>जहाँ उल्का जिस रूपमें और जब गिरती है तथा जिनके बीचसे या निकटसे निकलती है, उनकी निश्चय ही विजय होती है ॥५६॥</p>
+<p>चतुर्दिच यदा पृतना उल्का गच्छन्ति सन्ततम् ।</p>
+<p>चत्रदिंशं तदा यान्ति भयात्रमसंघशः ॥४७॥</p>
+<p>यदि उल्का गिरती हुई निरन्तर चारों दिशाओंमें गमन करे तो छोग या सेनाका समूह भयातुर होकर चारों दिशाओंमें तितर-वितर हो जाता है ॥४७॥</p>
+<p>अग्रतो या पतेदुल्का सा सेनां तु प्रशस्यते।</p>
+<p>तिर्यगाचरते मार्गं प्रतिलोमा भयावहा ॥४८॥</p>
+<p>सेनाके आगे भागमें यदि उल्का गिरे तो अच्छी है। यदि तिरछी होकर प्रतिछोम गतिसे गिरे तो सेनाको भय देनेवाली अवगत करनी चाहिए॥१८-॥</p>
+<p>१. बहुशाम्ब प्रवर्धरन् मु० २. पतन्ति आ० । ३. च सायका आ० । ४. प्रष्ठतः आ० । भ. निपतन्ति आ०। ६. नृपाः आ०। ७. निपतता आ०। म.-१. अनुकूठा मधुवंसा, मु०। १०. भयान्युव्राणि संघशः मु० । ११. सेना मु० । १२. तिर्यंक संचरते मु० ।</p>
+<p>यतः सेनामभिषतेत् तस्य सेनां प्रवाधयेत् ।</p>
+<p>तं विजयं कुर्यात् येषां पतेत्सोल्का यदा पुरा ॥५६॥</p>
+<p>जिस राजाकी सेनामें उल्का बीचो-बीच गिरे तो उस सेनाको कष्ट होता है और आगे गिरे तो विजय होती है ॥५१॥</p>
+<p>डिम्भरूपा नृपतये वन्धमुल्का प्रताडयेत् ।</p>
+<p>प्रतिलोमा विलोमा च प्रतिराज्ञो भयं सृजेत् ॥६०॥</p>
+<p>डिम्भ रूप उल्का गिरनेसे राजाके बन्दी होनेकी सूचना मिलती है और प्रतिलोम तथा अनुलोम उल्का शत्रुराजाओंको भयोत्पादिका है ॥६०॥</p>
+<p>यस्यापि जन्मनचत्रं उल्का गच्छेच्छरोपमा ।</p>
+<p>विदारणा तस्य वाच्या व्याधिना वर्णसङ्करैः ॥६१॥</p>
+<p>जिसके जन्म-नज्ञमें बाणसदृश उल्का गिरे तो उस व्यक्तिके लिए विदारण-घाव लगने, चीरे जानेका फल मिलता है और नाना वर्णरूप हो तो व्याधि प्राप्त होनेकी सूचना समझनी चाहिए ।।६१।।</p>
+<p>उल्का येषां यथारूपा दृश्यते प्रतिलोमतः ।</p>
+<p>तेषां ततो भयं विन्दादनुलोमा शुभागमम् ॥६२॥</p>
+<p>विलोम मार्गसे जैसे रूपको उल्का जिसे दिखलायी दे तो उसको भय होगा, ऐसा जानना चाहिए और अनुलोम गतिसे दिखाई दे तो शुभरूप जानना चाहिए ॥६२॥</p>
+<p>उल्का यत्र प्रसर्पन्ति आजमाना दिशो दिशम् ।</p>
+<p>सप्तरात्रान्तरं वर्षं दशाहादुत्तरं भयम् ॥६३॥</p>
+<p>जिस स्थानपर उल्का फैलतो हुई दिखाई दे तो वहाँ भी जनताको दसों दिशाओं में भागना पड़ता है-- उपद्रवके कारण दुःखी हो इधर-उधर जाना पड़ता है। यदि सात रात्रिके मध्यमें वर्षी हो जाय तो इस दोषका उपशम हो जाता है, अन्यथा दस दिनके पश्चात उपर्युक्त फलादेश घटित होता है ॥६३॥</p>
+<p>पापासल्कासु यद्यस्तु यदा देवः प्रवर्षति ।</p>
+<p>प्रशान्तं तद्भयं विन्द्याद् भद्रवाहुवचो यथा ॥६४॥</p>
+<p>पापरूप उल्कापातके पश्चात् मेध वर्ष जावे-वर्षा हो जाय तो भयको शान्त हुआ सम- मना चाहिए, इस प्रकार भद्रबाहु स्वामीका कथन है ॥६४॥</p>
+<p>"यथाभिवृष्याः स्निग्धा यदि शान्ता निपतन्ति याः ।</p>
+<p>उल्कास्वाशु भवेत् चेमं सुभिन्नं मन्द्रोगवान् ॥६४॥</p>
+<p>दुष्ट, स्निग्ध और शान्त उल्का जिस दिशामें गिरती है, उस दिशामें वह शीघ्र क्षेम-कुशल सुभित्त करती है, परन्तु थोड़ा-सा रोग अवश्य होता है ॥६४॥<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">2</a></sup></p>
+<p>त्तीयोऽध्यायः</p>
+<p>यथामार्गं यथाद्दद्धिं यथाद्वारं यथाऽऽगमम् ।</p>
+<p>यथाविकारं विज्ञेयं ततो त्रूयाच्छुभाऽशुभम् ॥६६॥</p>
+<p>जिस मार्ग, वृद्धि, द्वार, आगमन प्रकार और विकारके अनुसार शुभाशुभ रूप उल्कापात हो उसीके समान शुभाशुभ फल अवगत करना चाहिए ।।३६।।</p>
+<p>तिथिश्व करणं चैव नचत्राश्व मुहूर्ततः ।</p>
+<p>ग्रहाश्व शकुनञ्चेव दिशो वर्णाः प्रमाणतः ॥६७॥</p>
+<p>उल्कापातका शुभाशुभ फल तिथि, करण, नचत्र, मुहुत्ते, प्रह, शकुन, दिशा, वर्ण, प्रमाण- लम्बाई-चौड़ाई परसे बतलाना चाहिए ॥ ६७॥</p>
+<p>निमित्तादनुपूर्वाच पुरुषः कालतो बलात् ।</p>
+<p>प्रभावाच गतेश्चैवम्रुल्काया फलमादिशेत् ।।६८।।</p>
+<p>निमित्तानुसार कम पूर्वक उपर्युक्त प्रकारसे निरूपित चाल, बल, प्रभाव और गति परसे उल्काके फलको अवगत करना चाहिए ॥६८॥</p>
+<p>एतावदुक्तमुल्कानां लचणं जिनभाषितम् ।</p>
+<p>परिवेषान् प्रवक्ष्यामि तान्निबोधत तत्त्वतः ॥६६॥</p>
+<p>जिस प्रकार जिनेन्द्र भगवानने उल्काओंका लद्य और फल निरूपित किया है, उसी प्रकार यहाँ वर्णित किया गया है। अब परिवेषके सम्बन्धमें वर्णन किया जाता है, उसे यथार्थरूपसे अवगत करना चाहिए ॥६८॥</p>
+<p>इति भद्रबाहुसंहितायां (भद्रबाहुनिमित्तशास्त्रे ) तृतीयोऽप्यायः।</p>
+<p>विवेचन-उल्कापातका फलादेश संहिता प्रन्थोंमें विस्तारपूर्वक वर्णित है । यहाँ सवसाधा- रणको जानकारीके लिए थोड़ा-सा फलादेश निरूपित किया जाता है। उल्कापातसे व्यक्ति, समाज, देश, राष्ट्र आदिका फलादेश ज्ञात किया जाता है। सर्वप्रथम व्यक्तिके लिए, हानि, लाभ, जीवन, मरण, सन्तान-सुख, हर्ष-विपाद एवं विशेष अवसरोंपर घटित होनेवाली विभिन्न घटनाओंका निरूपण किया जाता है। आकाशका निरीज्ञण कर टूटते हुए ताराओंको देखनेसे व्यक्ति अपने सम्बन्धमें अनेक प्रकारकी जानकारी प्राप्त कर सकता है।</p>
+<p>रक्त वर्णकी टेढ़ी, टूटी हुई उल्काओंको पतित होते देखनेसे व्यक्तिको भय, पाँच महीनेमें परिवारके व्यक्तिको मृत्यु, धन-हानि और दो महीने के बाद किये गये व्यापारमें लाभ, राज्यसे भगड़ा, मुकरमा एवं अनेक प्रकारकी चिन्ताओंके कारण परेशानी होती है। कृष्णवर्णकी टूटी हुई, छिन्न-भिन्न उल्काओंका पतन होते देखनेसे व्यक्तिके आत्मीयकी सात महीनेमें मृत्यु, हानि, मगड़ा, अशान्ति और परेशानी उठानी पड़ती है। कृष्ण वर्णकी उल्काका पात सन्ध्या समय देखनेसे भय, विद्रोह और अशान्ति; सन्ध्याके तीन घटी उपरान्त देखनेसे विवाह, कलह, परि- वारमें भगड़ा एवं किसी आत्मीय व्यक्तिको कष्ट; मध्यरात्रिके समय उक्त प्रकारकी उल्काका पतन रेखनेसे स्वयंको महाकष्ट, अपनी या किसी आत्मीयकी मृत्यु, आर्थिक कष्ट एवं नाना प्रकारकी अशान्ति प्राप्त होती है। श्वेतवर्णकी उल्काका पतन सन्ध्या समयमें दिखलायी पड़े तो धनलाभ, आत्मसन्तोष, सुख और मित्रोंसे मिळाप होता है। यह उल्का दण्डाकार हो तो सामान्य लाभ, मुसलाकार हो तो अत्यल्प लाभ और शकटाकार-गाड़ीके आकार या हाथीके आकार हो तो पुष्कल लाभ एवं अश्वके आकार प्रकाशमान हो तो विशेष लाभ होता है। मध्यरात्रिमें उक्त प्रकारकी उल्का दिखलायी पड़े तो पुत्रलाम, खोलाभ, धनलाम एवं अमोष्ट कार्यकी सिद्धि होती है। उपर्युक्त प्रकारकी उल्का रोहिणो, पुनर्वसु, धनिष्ठा और तीनों उत्तराओं में पतित होती हुई दिखलायी पड़े तो व्यक्तिको पूर्णफलादेश मिलता है तथा सभी प्रकारसे धन धान्यादिकी प्राप्ति के साथ, पुत्र-स्त्रीलाभ भी होता है । आरलेपा, भरणी, तीनों पूर्वा-पूर्वाषाढ़ा, पूर्वाफाल्गुनी और पूर्वाभाद्रपद-और रेवती इन नच्त्रोंमें उपयुक्त प्रकारका उल्कापतन दिखलाई पड़े तो सामान्य लाभ ही होता है। इन नक्षत्रोंमें उल्कापतन देखनेपर विशेष लाभ या पुष्कल लाभकी आशा नहीं करनी चाहिए, लाभ होते-होते ज्ञीण हो जाता है। आर्ट्रा, पुष्य, मधा, धनिष्ठा, अवण और हस्त इन नक्षत्रोंमें उपर्युक्त प्रकार—श्वेतवर्णकी प्रकाशमान उत्का पतित होती हुई दिखलाई पड़े तो प्राय: पुष्कल लाभ होता है। मधा, रोहिणी, तीनों उत्तरा-उत्तरा फाल्गुनी, उत्तराषाड़ा और उत्तरा- भाद्रपद, मूल, मृगशिर और अनुराधा इन नज्त्रोंमें उक्त प्रकारका उल्कापात दिखलाई पड़े तो स्त्रीलाभ और सन्तानलाभ सममना चाहिए। कार्यसिद्धिके लिए चिकनी, प्रकाशमान, रवेतवर्णकी उल्काका रात्रिके मध्यभागमें पुनर्वसु और रोहिणी नज्ञत्रमें पतन होना आवश्यक माना गया है। इस प्रकारके उल्कापतनको देखनेसे अभीष्ट कार्योंकी सिद्धि होती है। अल्प आभाससे भी कार्य सफल हो जाते हैं। पीतवर्णकी उल्का सामान्यतया शभप्रद है। सन्ध्या होनेके तीन घटी पीछे छत्तिका नज्ञमें पीतवर्णका उल्कापात दिखठाई पड़े तो मुकदमेमें विजय, वड़ी-चड़ी परीज्ञाओंमें उत्तीर्णता एवं राज्यकर्मचारियोंसे मैत्रो बढ़ती है। आर्ट्रो, पुनर्वसु, पुष्य और अवण में पीतवर्णकी उल्का पतित होती हुई दिखलाई पड़े तो स्वजाति और स्वदेशमें सम्मान बढ़ता है। मध्यरात्रिके समय उक्त प्रकारकी उल्का दिखलाई पड़े तो हर्ष, मध्यरात्रिके पश्चात् एक वजे रातमें उक्त प्रकारका उल्कापात दिखलाई पड़े तो सामान्य पीड़ा, आर्थिक लाभ और प्रतिष्ठित व्यक्तियोंसे प्रशंसा प्राप्त होती है । प्रायः सभी प्रकारकी उल्काओंका फल सन्ध्याकालमें चतुर्थांश, दस बजे पष्ठांश, ग्यारह बजे तृतीयांश, बारह बजे अर्ध, एक बजे अर्धाधिक और दो बजेसे चार बजे रात तक किञ्चित् न्यून उपलब्ध होता है। सम्पूर्ण फलादेश बारह बजेके उपरान्त और एक बजेके पहलेके समयमें ही घटित होता है। उल्कापात भट्रा-विष्टिकालमें हो तो विपरीत फलादेश मिलता है।</p>
+<p>प्रतनुपुच्छा उल्का सिरभागसे गिरनेपर व्यक्तिके लिए अरिष्ठसूचक, मध्यभागसे गिरनेपर विपत्ति सूचक और पूछ भागसे गिरनेपर रोगसूचक मानी गई है। साँपके आकारका उल्कापात व्यक्तिके जीवनमें भय, आतङ्क, रोग, शोक आदि उत्पन्न करता है। इस प्रकारका उल्कापात भरणी और आश्लेषा नत्त्रजोंका घात करता हुआ दिखलाई पड़े तो महान विपत्ति और अशास्ति मिलती है। पूर्वाफाल्गुनी, पुनर्वसु, धनिष्ठा और मूल नज्ञत्रके योग तारेको उल्का हनन करे तो युवतियोंको कष्ट होता है। नारी जातिके लिए इस प्रकारका उल्कापात अनिष्टका सूचक है। शुकर और चमगीदड़के समान आकारकी उल्का कुत्तिका, विशाखा, अभिजित्, भरणी और आएलेपा नज्ञत्रको प्रताड़ित करती हुई पतित हो तो युवक-युवतियोंके लिए रोगकी सूचना देती है। इन्द्रध्वजके आकारकी उल्का आकाशमें प्रकाशमान होकर पतित हो तथा पृथ्वीपर आते- आते चिनगारियाँ उड़ने छगें तो इस प्रकारकी उल्काएँ कारागार जानेकी सूचना व्यक्तिको देती हैं। सिरके ऊपर पतित हुई उल्का चन्द्रमा या नज्ञत्रोंका घात करती हुई दिखलायी पड़े तो आगामो एक महीनेमें किसी आत्मीयकी मृत्यु या परदेशगमन होता है। सामने कृष्णवर्णकी</p>
+<p>नतीयोऽध्यायः उल्का गिरनेसे महान कष्ट, धनचय, विवाद, कलह और मगड़े होनेकी सूचना मिलती है। अश्विनी, कृत्तिका, आर्ट्रा, आश्लेषा, मघा, विशाखा, अनुराधा, मूल, पूर्वाफाल्गुनी, पूर्वाषाढ़ा और पूर्वाभाद्रपद इन नच्नत्रोंसे पूर्वोक्त प्रकारकी उल्काका अभिघात हो तो व्यक्तिके भावी जीवनके लिए महान कष्ट होता है। पीछेकी ओर कृष्णवर्णकी उल्का व्यक्तिको असाध्य रोगकी सूचना देती है। विचित्र वर्णको उल्का मध्यरात्रिमें च्युत होती हुई दिखलाई पड़े तो निश्चयतः अर्थहानि होतो है। धुम्रवर्णकी उल्काओंका पतन व्यक्तिगत जीवनमें हानिका सुचक है। अग्निके समान प्रभावशाली, वृषभाकार उल्कापात व्यक्तिकी उन्नतिका सुचक है। तलवारकी द्यति समान उल्काएँ व्यक्तिको अवनति सचित करती हैं। सुरम आकारवाळो उल्काएँ अच्छा फल देती हैं और स्थूल आकारवाली उल्काओंका फलादेश अश्भ होता है। हाथी, घोड़ा, बैल आदि शुपओंके आकारवाळी उल्काएँ शान्ति और सुखकी सूचिकाएँ हैं। प्रहोंका स्पर्श कर पतित होने- वाली उल्काएँ भयप्रद हैं और स्वतन्त्र रूपसे पतित होनेवाली उल्काएँ सामान्य फलवाली होती हैं। उत्तर और पूर्व दिशाकी ओर पतित होनेवाली उल्काएँ सभी प्रकारका मुख देती हैं; किन्तु इस फलकी प्राप्ति रातके मध्य समयमें दर्शन करनेसे ही होती है।</p>
+<p>कमल, वृत्त, चन्द्र, सूर्य, स्वस्तिक, कलश, ध्वजा, शंख, वाद्य—ढोल, मंजीरा, तानपूरा और गोलाकार रूपमें उल्काएँ रविवार, भौमवार और गुरुवारको पतित होती हुई दिखलाई पड़े तो व्यक्तिको अपार लाभ, अकल्पित धनकी प्राप्ति, घरमें सन्तान लाभ एवं आगामी मांगलिकोंकी सूचना समभानी चाहिए। इस प्रकारका उल्कापतन उक्त दिनोंकी सन्ध्यामें हो तो अर्धफल, नौ-द्स बजे रातमें हो तो तृतीयांश फल और ठीक मध्यरात्रिमें हो तो पूर्ण फल प्राप्त होता है। मध्य रात्रिके पश्चान् पतन दिखलाई पड़े तो पष्ठांश फल और बाह्यमुहूर्तमं दिखलाई पड़े तो चतुर्थांश फल प्राप्त होता है। दिनमें उल्काओंका पतन देखनेवालेको असाधारण लाभ या असा- धारण हानि होती है। उक्त प्रकारकी उल्काएँ सूर्य, चन्द्रमा नज्ञहोंका भेदन करें तो साधारण लाभ और भविष्यमें घटित होनेवाली असाधारण घटनाओंकी सूचना समभनी चाहिए । रोहिणी, सुगशिरा और अवण नक्त्रके साथ योग करानेवाली उल्काएँ उत्तम भविष्यकी सूचिका हैं। कच्छप और मछलीके आकारकी उल्काएँ व्यक्तिके जीवनमें शभ फलोंकी सूचना देती हैं। उक्त प्रकारकी उल्काओंका पतन मध्यरात्रिके उपरान्त और एक बजेके भीतर दिखलाई पड़े तो व्यक्तिको धरतीके नीचे रखी हई निधि मिलती है। इस निधिके लिए प्रयास नहीं करना पड़ता, कोई भी व्यक्ति उक्त प्रकार की उल्काओंका पतन देखकर चिन्तामणि पार्श्वनाथ स्वामीकी पूजाकर तीन महीनेमें स्वयं ही निधि प्राप्त करता है। व्यन्तर देव उसे स्वप्नमें निधिके स्थानकी सूचना देते हैं और वह अनायास इस स्वप्नके अनुसार निधि प्राप्न करता है। उक्त प्रकारकी उल्काओंका पतन सन्ध्याकाल अथवा रातमें आठ या नौ बजे हो तो व्यक्तिके जीवनमें विषम प्रकारकी स्थिति होती है। सफलता मिल जाने पर भी असफलता ही दिखलाई पड़तो है। नौ-दस बजेका उल्कापात सभीके लिए अनिष्टकर होता है।</p>
+<p>सन्ध्याकालमें गोलाकार उल्का दिखलाई पड़े और यह उल्का पतनसमयमें छिन्न-भिन्न होती हुई दृष्टिगोचर हो तो व्यक्तिके लिए रोग-शोककी सूचक है । आपसमें टकराती हुई उल्काएँ व्यक्तिके लिए गुप्त रोगोंकी सूचना देती हैं। जिन उल्काओंकों शुभ वतलाया गया है, उनका पतन भी शनि, बुध और शुक्रको दिखलाई पड़े तो जीवनमें आनेवाले अनेक कष्टोंकी सूचना समझनी चाहिए। शनि, राहु और केतुसे टकराकर उल्काओंका पतन दिखलाई पड़े तो महान अनिष्टकर है, इससे जोवनमें अनेक प्रकारकी विपत्तियोंकी सूचना समझनी चाहिए । सोई हुई, भूली हुई या चोरी गई वस्तुके समयमें गुरुवारकी मध्यरात्रिमें दण्डाकार उल्का पतित होती हुई दिखलाई पड़े तो उस वस्तुकी प्राप्तिकों तीन मासके भीतरकी सूचना सममनी चाहिए। मंगलवार, सोमवार और शनिवार उल्कापात दर्शनके लिए अशुभ हैं; इन दिनोंकी संध्याका उल्कापात दर्शन अधिक अनिष्टकर समभा जाता है। मंगळवार और आश्लेपा नच्चत्रमें शुभ उल्कापात भी अशुभ होता है, इससे आगामी छः मासोंमें कष्टोंकी सूचना समभानी चाहिए। अनिष्ट उल्कापातके दर्शनके पश्चात् चिन्तामणि पार्श्वनाथका पूजन करनेसे आगामी अशुभकी शान्ति होती है।</p>
+<p>राष्ट्रधातक उल्कापात-जब उल्काएँ चन्द्र और सूर्य का स्पर्श कर अमण करती हुई पतित हों, और उस समय पृथ्वी कम्पायमान हो तो राष्ट्र दूसरे देशके अधीन होता है। सूर्य और चन्द्रमाके दाहिनी ओर उल्कापात हो तो राष्ट्रमें रोग फैलते हैं तथा राष्ट्रकी वनसम्पत्ति विशेष- रूपसे नष्ट होती है। चन्द्रमासे मिलकर उल्का सामने आवे तो राष्ट्रके लिए विजय और लाभकी सूचना देती है। श्याम, अरुण, नीछ, रक्त, दहन, असित और भरमके समान रून्न उल्का देशके शत्रुओंके लिए बाधक होती है। रोहिणी, उत्तराफाल्गुनी, उत्तराषाढ़ा, उत्तरा भाद्रपद, मृगशिरा, चित्रा और अनुराधा नच्नत्रको उल्का धातित करे तो राष्ट्रको पीड़ा होती है। मंगल और रविवारको अनेक व्यक्ति मध्यरात्रिमें उल्कापात देखें तो राष्ट्रके लिए भयसूचक समझना चाहिए। पूर्वा फाल्गुनी, पूर्वापाढ़ा और पूर्वा भाद्रपद, मघा, आर्द्रा, आश्लेपा, ज्येष्ठा और मूळ नज्ञको उल्का ताडित करे तो देशके व्यापारी वर्गको कष्ट होता है तथा अश्विनी, पुष्य, अभिजित्, कृत्तिका और विशाखा नज्ञको उल्का ताडित करे तो कलाविदोंको कष्ट होता है। देवमन्दिर या देवमूर्तिको उल्कापात हो तो राष्ट्रमें बड़े-बड़े परिवर्त्तन होते हैं, आन्तरिक संघर्षोंके साथ विदेशीय शक्तिका भी मुकाबिला करना पड़ता है। इस प्रकार उल्कापतन देशके लिए महान् अनिष्टकारक है। श्मशान भूमिमें पतित उल्का प्रशासकोंमें भयका संचार करती है तथा देश या राज्यमें नवीन परिवर्तन उत्पन्न करती है। न्यायालयोंपर उल्कापात हो तो किसी बड़े नेताकी मृत्युकी सूचना अवगत करनी चाहिए। वृत्त, धर्मशाला, तालाव और अन्य पवित्र भूमियोंपर उल्कापात हो तो राज्यमें आन्तरिक विद्रोह, वस्तुओंकी मँहगाई एवं देशके नेताओंमें फूट होती है। संगठनके अभाव होनेसे देश या राष्ट्रको महान् चति होती है। श्वेत और पीत वर्गकी सूच्या- कार अनेक उल्काएँ किसी रिक्त स्थानपर पतित हों तो देश या राष्ट्रके लिए शुभकारक समभला चाहिए। राष्ट्रके नेताओंके वीच मेळ-मिळाप को सूचना भी उक्त प्रकारके उल्कापातमें ही समभनी चाहिए। मन्दिरके निकटवर्ती वृत्त पर उल्कापात हो तो प्रशासकोंके वीच मतभेद होता है, जिससे देश या राष्ट्रमें अनेक प्रकारकी अशान्ति फैलती है। पुष्य नज्ञमें श्वेतवर्णकी चमकती हुई उल्का राजप्रासाद या देवप्रासादके किनारेपर गिरती हुई दिखलाई पड़े तो देश या राष्ट्रकी शक्तिका विकास होता है, अन्य देशांसे व्यापारिक सम्बन्ध स्थापित होता है तथा देशकी आर्थिक स्थिति सुरुढ़ होती है। इस प्रकारका उल्कापात राष्ट्र या देशके लिए शुभकारक है। मघा और अवण नज्ञमें पूर्वोक्त प्रकारका उल्कापात हो तो भी देश या राष्ट्रकी उन्नति होती है। खलिहान और बगीचेमें मध्यरात्रिके समय उक्त प्रकारकी उल्का पतित हो तो निश्चय ही देशमें अन्नाभाव होता है तथा अन्नका भाव दिगुणित हो जाता है।</p>
+<p>शनिवार और मंगळवारको ऋष्णवर्णकी मन्द प्रकाशवाली उल्काएँ रमशान भूमि या निर्जन वन-भूमिमें पतित होती हुई देखी जायँ तो देशमें कलह होता है। पारस्परिक अशान्तिके कारण देशकी आर्थिक और सामाजिक व्यवस्था विगड़ जाती है। राष्ट्रके लिए इस प्रकारकी उल्काएँ भयोत्पादक एवं घातक होती हैं। आरळेषा नज्ञमें कृष्णवर्णकी उल्का पतित हो तो निश्चय ही देशके किसी उच्चकोटिके नेताकी मृत्यु होती है। राष्ट्रकी शक्ति और बलको बढ़ा रे- वाली श्वेत, पीत और रक्तवर्ण की उल्काएँ शकवार और गुरुवारको पतित होती हैं।</p>
+<p>तृतीयोऽध्यायः</p>
+<p>कृषिफलादेश सम्बन्धी उल्कापात-प्रकाशित होकर चमक उत्पन्न करती हुई उल्का यदि पतनके पहले ही आकाशमें विलीन हो जाय तो कृषिके लिए हानिकारक है। मोर पूँछके समान आकारवाली उल्का मंगलवारकी मध्यरात्रिमें पतित हो तो कृषिमें एक प्रकारका रोग उत्पन्न होता है, जिससे फसल नष्ट हो जाती है। मण्डलाकार होती हुई उल्का शुक्रवारकी सन्ध्याको गर्जनके साथ पतित हो तो कृषिमें वृद्धि होती है। फसल ठीक उत्पन्न होती है और कृषिमें कीड़े नहीं लगते । इन्द्रध्वजके रूपमें आरलेपा, विशाखा, भरणी और रेवती नच्त्रमें तथा रवि, गुरु, सोम और शनि इन वारोंमें उल्कापात हो तो कृषिमें फसल पकनेके समय रोग लगता है। इस प्रकारके उल्कापातमें गेहूँ, जौ, धान और चनेकी फसल अच्छी होती है तथा अवरोष धान्य को फसल बिगड़ती है। वृष्टिका भी अभाव रहता है। शनिवारको दन्तिगकी ओर बिजली चमके तथा तत्काल ही पश्चिम दिशाकी ओर उल्का पतित हो तो देशके पूर्वीय भागमें बाढ, तूफान, अतिवृष्टि आदिके कारण फसलको हानि पहुँचती है तथा इसी दिन पश्चिमकी ओर विजली चमके और दक्षिण दिशाकी ओर उल्कापात हो तो देशके पश्चिमीय भागमें सुभिन्न होता है। इस प्रकारका उल्कापात कृषिके लिए अनिष्टकर ही होता है। संहिताकारोंने कृषिके सम्बन्धमें विचार करते समय समय-समयपर पतित होनेवाली उल्काओंके शुभाशुभत्वका विचार किया है। वराहमिहिरके मतानुसार पुष्य, मधा, तीनों उत्तरा इन नचत्रोंमें गुरुवोरकी सल्या या इस दिनकी मध्यरात्रिमें चनेके खेतपर उल्कापात हो तो आगामी वर्षकी कृषिके लिए शुभदायक है। ज्येष्ठ महीनेकी पूर्णमासीके दिन रातको होनेवाळे उल्कापातसे आगामी वर्षके शुभाशुभ फलको ज्ञात करना चाहिए । इस दिन अश्विनी, कृत्तिका, रोहिणी, सुगशिरा, पुनर्वस, आश्लेषा, पूर्वाफाल्गुनी और ज्येष्टा नच्चत्रको प्रताड़ित करता हुआ उल्कापात हो तो फसलके लिए खरावी होती है। यह उल्कापात कृषिके लिए अनिष्टका सूचक है । शुक्रवारको अनुराधा नज्ञत्रमें मध्यरात्रिमें प्रकाशमान उल्कापात हो तो कृषिके लिए उत्तम होता है । इस प्रकारके उल्कापात द्वारा श्रेष्ठ फसलकी सूचना समझनी चाहिए । अवण नज्ञका स्पर्श करता हुआ उदकापात सोमवारकी मध्यरात्रिमें हो तो गेहूँ और धानकी फसल उत्तम होती है। अवण नज्ञत्रमें मंगलवारको उल्कापात हो तो गन्ना अच्छा उत्पन्न होता है, और चनेकी फसलमें रोग लगता है। सोमवार, गुरुवार और शुक्रवारको मध्यरात्रिमें कड़कके साथ उल्कापात हो तथा इस उल्काका आकार ध्वजाके समान चौकोर हो तो आगामी वर्षमें कृषि अच्छी होती है; विशेषतः चावल और गेहूँकी फसल उत्तम होती है। ज्येष्ठ मासकी शुक्ळपत्तकी एकादशी, द्वादशी और त्रयोदशीको पश्चिम दिशाकी ओर उल्कापात हो तो फसलके लिए अशुभ समझना चाहिए। यहाँ इतनी विशेषता है कि उल्काका आकार त्रिकोण होनेसे यह फल यथार्थ घटित होता है। यदि इन दिनोंका उल्कापात दण्डेके समान हो तो आरम्भमें सुखा पश्चान समयानुकूल वर्षा होती है। द्त्तिण दिशामें अनिष्ट फल घटता है। शुक्छपत्तकी चतुर्दशीकी समाप्ति और पूर्णिमाके आरम्भ कालमें उल्कापात ही तो आगामी वर्षके लिए साधारणतः अनिष्ट होता है । पूर्णिमाविद्ध प्रतिपदामें उल्कापात हो तो फसल कई गुनी अधिक होती है। पशुओंमें एक प्रकारका रोग फैलता है, जिससे पशुओंकी हानि होती है।</p>
+<p>आपाड़ महीनेके आरम्भमें निरभ्र आकाशमें काली और लाल रंगकी उल्काएँ पतित होती हुई दिखलाई पड़ें तो आगामी तथा वर्तमान दोनों वर्षमें कृषि अच्छी नहीं होती। वर्षा भी समय पर नहीं होती है। अतिवृष्टि और अनावृष्टिका योग रहता है। आषाढ़ कृष्ण प्रतिपदा शनिवार और मंगलवारको हो और इस दिन गोलाकार काले रंगकी उल्काएँ टूटती हुई दिखलाई पड़ें तो महान् भय होता है और कृषि अच्छी नहीं होती ! इन दिनोंमें मध्यरात्रिके बाद श्वेत रंगकी उल्काएँ पतित होती हुई दिखलाई पड़ें तो फसल बहुत अच्छी होती है। यदि इन पतित होनेवाली उल्काओंका आकार मगर और सिंहके समान हो तथा पतित होते समय शब्द हो रहा हो तो फसलमें रोग लगता है और अच्छी होने पर भी कम ही अनाज उत्पन्न होता है। आपाद ऋष्ण तृतीया, पञ्चमी, पष्ठी, एकादशी, द्वादशी और चतुर्दशीको मध्यरात्रिके बाद उल्कापात हो तो निश्चयसे फसल खराब होती है। इस वर्षमें ओले गिरते हैं तथा पाला पड़नेका भी भय रहता है। कृष्णपत्तकी दशमी और अष्टमीको मध्यरात्रिके पूर्व ही उल्कापात दिखलाई पड़े तो उस प्रदेशमें कृषि अच्छी होती है। इन्हीं दिनोंमें मध्यरात्रिके बाद उल्कापात दिखलाई पड़े तो गुड़, गेहूँकी फसल अच्छी और अन्य वस्तुओंकी फसलमें कमी आती है। सन्ध्या समय चन्द्रोदयके पूर्व या चन्द्रास्तके उपरान्त उल्कापात दिखछाई पड़े तो फसछ अच्छी नहीं होती। अन्य समयमें सुन्दर और शुभ आकारका उल्कापात दिखलाई पड़े तो फसल अच्छी होती है। शुक्लपत्तमें तृतीया, दशमी और त्रयोदशीको आकाश गर्जनके साथ पश्चिम दिशाकी ओर उल्कापात दिखलाई पड़े तो फसलमें कुछ कमी रहती है। तिल, तिलहन और दालवाले अनाजको फसल अच्छी होती है। केवल चावल और गेहूँकी फसलमें कुछ वृटि रहती है।</p>
+<p>फसलकी अच्छाई और बुराईके लिए कार्त्तिक, पौष और माघ इन तीन महीनोंके उल्कापातका विचार करना चाहिए। चैत्र और वैशाखका उल्कापात केवल वृष्टिकी सूचना देता है। कार्तिक मासके कृष्णपत्तकी प्रतिपदा, चतुर्थी, पष्ठी, अष्टमी, द्वादशी और चतुर्दशीको धुम्रवर्णका उल्कापात दक्तिण और पश्चिम दिशाकी ओर दिखलाई पड़े तो आगामी फसलके लिए अत्यन्त अनिष्टकारक और पशुओंकी महँगीका सूचक है। चौपायोंमें मरीके रोगकी सूचना भी इसी उल्कापातसे सममनो चाहिए। यदि उक्त तिथियाँ शनिवार, मंगलवार और रविवारको पड़ें तो समस्त फल और सोमवार, बुधवार, गुरुवार और शुकवारको पड़ें तो अनिष्ट चतुर्थांश ही मिळता है। कार्तिककी पूर्णिमाको उल्कापातका विशेष निरीच्चण करना चाहिए। इस दिन सूर्यास्तके उपरान्त ही उल्कापात हो तो आगामा वर्षकी फसलकी बरबादी प्रकट करता है। मध्यरात्रिके पहले उल्कापात हो तो श्रेष्ठ फसलका सूचक है, मध्यरात्रिके उपरान्त उल्कापात हो तो फसलमें साधारण गड़वड़ी रहनेपर भी अच्छी ही होती है। मोटा धान्य खूब उत्पन्न होता है। पौप मासमें पूर्णिमाको उल्कापात हो तो फसल अच्छी, अमावास्याको हो तो खराव, शुक्ल या कृष्ण पत्तकी त्रयोदशीको हो तो श्रेष्ठ, द्वादशीको हो तो साधारण अनिष्ट, एकादशीको हो तो धान्यकी फसल बहुत अच्छी और गेहूँकी साधारण, दशमीको हो तो साधारण एवं तृतीया, चतुर्थी और सप्तमोको हो तो फसलमें रोग लगने पर भी अच्छी ही होती है। पौष मासमें कृष्णपत्तको प्रतिपदाको यदि मंगळवार हो और उस दिन उल्कापात हो तो निश्चय ही फसल चौपट हो जाती है। वराहमिहिरने इस योगको अत्यन्त अनिष्टकारक माना है।</p>
+<p>द्वितीया विद्ध माघ मासकी कृष्ण प्रतिपदाको उल्कापात हो तो आगामी वर्ष फसल बहुत अच्छी उत्पन्न होती है और अनाजका भाव भी सस्ता हो जाता है। तृतीया विद्व द्वितीयाको रात्रिके पूर्वभागमें उल्कापात हो तो सुभिन्न और अन्नकी उत्पत्ति प्रचुर मात्रामें होती है। चतुर्थी विद्ध तृतीयाको कभी भी उल्कापात हो तो कृषिमें अनेक रोग, अवृष्टि और अनावर्षणसे भी फसलको चति पहुँचती है। पल्लमी विद्व चतुर्थीको उल्कापात हो तो साधारणतया फसल अच्छी होती है। दालोंकी उपज कम होती है, अवशेष अनाज अधिक उत्पन्न होते हैं। तिलहन, गुड़का भाव भी कुछ महँगा रहता है। इन वस्तुओंकी फसल भी कमजोर ही रहती है। पष्टी विद्ध पद्धमीको उल्कापात हो तो फसल अच्छी उत्पन्न होती है। सप्तमी विद्व पद्योको मध्यरात्रिके कुछ हो बाद उल्कापात हो तो फसल हल्की होती है। दाल, गेहूँ, बाजरा, और ज्वारकी उपज कम ही होती है। अष्टमी विद्ध सप्तमीको रात्रिके प्रथम प्रहरमें उल्कापात हो तो अतिवृष्टिसे फसलको हानि, द्वितीय प्रहरमें उल्कापात हो तो साधारणतया अच्छी वर्षा, तृतीय प्रहरमें उल्कापात हो तो फसलमें कमी, और चतुर्थ प्रहरमें उल्कापात हो तो गेहूँ, गुड़, तिलहनकी खूब उत्पत्ति होती है। नवमी विद्ध अष्टमीको शनिवार या रविवार हो और इस दिन उल्कापात दिखलाई पड़े तो निश्चयतः चनेकी फसलमें चति होती है। दशमी, एकादशी और द्वादशी तिथियाँ शुक्रवार या गुरुवारको हों और इनमें उल्कापात दिखलाई पड़े तो अच्छी फसल उत्पन्न होती है। पूर्णमासीको छाछ रंग या काले रंगका उल्कापात दिखलाई पड़े तो फसलकी हानि; पीत और रवेत रंगका उल्कापात दिखलाई पड़े तो श्रेष्ठ फसल एवं चित्र-विचित्र वर्णका उल्कापात दिखलाई पड़े तो सामान्यरूपसे अच्छी फसल उत्पन्न होती है। होलीके दिन होलिकादाहसे पूर्व उल्कापात दिखलाई पड़े तो आगामी वर्ष फसलकी कमी और होलिकादाहके पश्चात् उल्कापात नीले रंगका या विचित्र वर्णका दिखलाई पड़े तो अनेक प्रकारसे फसलको हानि पहुँचती है।</p>
+<p>वैयक्तिक फलादेश-सर्प और शुकरके समान आकारयुक्त शब्द सहित उल्कापात दिखलाई पड़े तो दर्शकको तीन महीनेके भीतर सत्यु या मृत्युतुल्य कष्ट प्राप्त होता है। इस प्रकारका उल्कापात आर्थिक हानि भी सुचित करता है । इन्द्रधनुषके आकार समान उल्कापात किसो भी व्यक्तिको सोमवारकी रात्रिमें दिखलाई पड़े तो धन हानि, रोग वृद्धि, सम्मानकी वृद्धि तथा मित्रों द्वारा किसी प्रकारकी सहायताकी सूचक; बुधवारकी रात्रिमें उल्कापात दिखलाई पड़े तो वस्त्राभूषणोंका लाभ, व्यापारमें लाभ और मन प्रसन्न होता है; गुरुवारकी रात्रिमें उल्कापात इन्द्रधनुषके आकारका दिखलाई पड़े तो व्यक्तिको तीन मासमें आर्थिक लाभ, किसी स्वजनको कष्ट, सन्तानकी वृद्धि एवं कुटुम्वियों द्वारा यशकी प्राप्ति होती है; शुक्रवारको उल्कापात उस आकारका दिखलाई पड़े तो राज-सम्मान, यश, धन एवं मधुर पदार्थ भोजनके लिए प्राप्त होते हैं तथा शनिकी रात्रिमें उस प्रकारके आकारका उल्कापात दिखलाई पड़े तो आर्थिक संकट, धनको चति तथा आत्मीयोंमें भी संघर्ष होता है। रविवारकी रात्रिमें इन्द्रधनुषके आकारकी उल्काका पतन देखना अनिष्टकारक बताया गया है। रोहिणी, तीनों उत्तरा- उत्तरापाढ़ा, उत्तराफाल्ग्रानी और उत्तराभाद्रपदा, चित्रा, अनुराधा और रेवती नज्ञत्रमें इन्हीं नज्ञ्त्रोंमें उत्पन्न हुए व्यक्तियोंको उल्कापात दिखठाई पड़े तो वैयक्तिक दृष्टिसे अभ्यूदय सूचक और इन नच्नत्रोंसे भिन्न नज्ञत्रोंमें जन्मे व्यक्तियोंको उल्कापात दिखलाई पड़े तो कष्ट सूचक होता है। तोनों पूर्वा- पूर्वाफाल्गुनी, पूर्वा पाड़ा और पूर्वाभाद्रपदा, आश्लेषा, मघा, ज्येष्ठा और मूलनज्ञमें जन्मे व्यक्तियोंको इन्हीं नज्ञोंमें शब्द करता हुआ उल्कापात दिखलाई पड़े तो मृत्यु सूचक और भिन्न नत्त्रोंमें जन्मे व्यक्तियोंको इन्हीं नक्ष्त्रोंमें उल्कापात सशव्द दिखलाई पड़े तो किसी आत्मीयकी मृत्यु और शब्द रहित दिखलाई पड़े तो आरोग्यलाभ प्राप्त होता है। विपरीत आकारवाली उल्का दिखलाई पड़े-जहाँसे निकली हो, पुनः उसी स्थानकी ओर गमन करती हुई दिखलाई पड़े तो भय कारक, विपत्ति सूचक तथा किसी भयंकर रोगकी सूचक अवगत करना चाहिए। पवनकी प्रतिकूल दिशामें उल्का कुटिल भावसे गमन करती हुई दिखलाई पड़े तो दर्शनको पत्नीको भय, रोग और विपत्तिकी सूचक समझना चाहिए।</p>
+<p>व्यापारिक फल-श्याम और असितवर्श्वकी उल्का रविवारकी रात्रिके पूर्वार्धमें दिखलाई पड़े तो काले रंगकी वस्तुओंकी महँगाई, पीतवर्णकी उल्का इसी रात्रिमें दिखलाई पड़े तो गेहूँ और चनेके व्यापारमें अधिक घटा बढ़ी, ख़ेतवर्णकी उल्का इसी रात्रिमें दिखलाई पड़ेतो चाँदीके भावमें गिरावट और लालवर्णकी उल्का दिखलाई पड़े तो सुवर्णके व्यापारमें गिरावट रहती है। मङ्गलवार शनिवार और रविवारकी रात्रिमें सट्टेवाज व्यक्ति पूर्व दिशामें गिरती हुई उल्का देखें तो उन्हें माल बेचनेमें लाभ होता है, बाजारका भाव गिरता है और खरीदनेवालेको हानि होती है। यदि इन्हीं रात्रियोंमें पश्चिम दिशाकी ओरसे गिरती हुई उल्का उन्हें दिखलाई पड़े तो भाव कुछ ऊँचे उठते हैं और सट्टेवालॉको खरीदनेमें लाभ होता है। दत्तिणसे उत्तरकी ओर गमन करती हुई उल्का दिखलाई पड़े तो मोती, होरा, पन्ना, माणिक्य आदिके व्यापारमें लाम होता है। इन रत्नोंके मूल्यमें आठ महीने तक घटा-बढ़ी होती रहती है। जवाहरातका वाजार स्थिर नहीं रहता है। यदि सूर्यास्त या चन्द्रास्त कालमें उल्कापात हरे और लाल रङ्गका वृत्ताकार दिखलाई पड़े तो सुवर्ण और चाँदीके भाव स्थिर नहीं रहते। तीन महीनों तक लगातार घटा-बढ़ी चलती रहती है। कृष्ण सर्पके आकार और रङ्ग वाली उल्का उत्तर दिशासे निकलती हुई दिखलाई पड़े तो लोहा, उड़र और तिलहनका भाव ऊँचा उठता है। व्यापारियोंको खरीदनेसे लाभ होता है। पतली और छोटी पूँछवाली उल्का मङ्गलवारकी रात्रिमें चमकती हुई दिखलाई पड़े तो गेहूँ, छाछ कपड़ा एवं अन्य ढाल रङ्गकी वस्तुओंके भावमें घटा-बढ़ी होती है। मनुष्य, गज और अश्वके आकारकी उल्का यदि रात्रिके मध्यभागमें शब्द सहित गिरे तो तिलहनके भावमें अस्थिरता रहती है। मृग, अश्व और वृत्तके आकारकी उल्का मन्द-मन्द चमकती हुई दिखलाई पड़े और इसका पतन किसी वृत्त या घरके ऊपर हो तो पशुओंके भाव ऊँचे उठते हैं साथ ही साथ तृणके दाम भी मँहगे हो जाते हैं। चन्द्रमा या सूर्यके दाहिनी ओर उल्का गिरे तो सभी वस्तुओंके मूल्यमें वृद्धि होती है । यह स्थिति तीन महीने तक रहती है, पश्चात् मूल्य पुनः नीचे गिर जाता है। वन या श्मशान भूमिमें उल्कापात हो तो दाल वाले अनाज महँगे होते हैं और अवशेष अनाज सस्ते होते हैं। पिण्डाकार, चिनगारी फूटती हुई उल्का आकाशमें अमण करती हुई दिखलाई पड़े और इसका पतन किसी नदी या तालावके किनारे पर हो तो कपड़ेका भाव सरता होता है। रूई, कपास, सूत आदिके भावमें भी गिरावट आ जाती है। चित्रा, मृगशिर, रेवती, पूर्वापाढ़, पूर्वाभाद्रपद, पूर्वाफाल्गुनी और ज्येष्ठा इन नच्नत्रोंमें पश्चिम दिशासे चलकर पूर्व या दक्षिणकी ओर उल्कापात हो तो सभी वस्तुओंके मूल्यमें वृद्धि होती है तथा विशेष रूपसे अनाजका मूल्य बढ़ता है। रोहिणी, धनिष्ठा, उत्तराफाल्गुनी, उत्तराषाढ़, उत्तराभाद्रपद, श्रवण और पुष्य इन नक्षत्रोंमें दक्षिणकी ओर जाज्वल्यमान उल्कापात हो तो अन्नका भाव सस्ता, सुवर्ण और चाँदीके भावमें भी गिरावट, जवाहरातके भावमें कुछ महँगी, तृण और लकड़ीके मूल्यमें बुद्धि एवं लोहा, इस्पात आदिके मूल्यमें भी गिरावट होती है। अन्य धातुओंके मूल्यमें वृद्धि होती है।</p>
+<p>दहन और भस्मके समान रङ्ग और आकारवाली उल्काएँ आकाशमें गमन करती हुई रविवार, भौमवार और शनिवारकी रात्रिको अकस्मात् किसी कुँए पर पतित होती हुई दिखलाई पड़ें तो प्रायः अन्नका भाव आगामी आठ महीनोंसे महँगा होता है और इस प्रकार उल्कापात दुर्भिचका सूचक भी है। अन्न संग्रह करनेवालोंको विशेष लाभ होता है। शुक्रवार और गुरुवार को पुष्य या पुनर्वसु नक्षत्र हों और इन दोनों की रात्रिके पूर्वार्धमें श्वेत या पोत वर्णका उल्कापात दिखलाई पड़े तो साधारणतया भाव सम रहते हैं। माणिक्य, मूँगा, मोती, हीरा, पद्मराग आदि रत्नोंकी क्रीमतमें वृद्धि होती है। सुवर्ण और चाँदीका भाव भी कुछ ऊँचा रहता है। गुरु-पुष्य योगमें उल्कापात दिखलाई पड़े तो यह सोने, चाँदीके भावोंमें विशेष घटा-बढ़ीका सूचक है। जूट, बादाम, घृत और तैलके भाव भी इस प्रकारके उल्कापातमें घटा-बढ़ीको प्राप्त करते हैं। रवि-पुष्य योगमें दन्तिणोत्तर आकाशमें जाज्वल्यमान उल्कापात दिखलाई पड़े तो सोनेका भाव प्रथम तीन महीने तक नीचे गिरता है फिर ऊँचा चढ़ता है। घी और तैलके भावमें भी पहले गिरावट, पश्चान् तेजी आती है। यह योग व्यापारके लिए भी उत्तम है। नये व्यापारियोंको इस प्रकारके उल्कापातके पश्चात् अपने व्यापारिक कार्योंमें अधिक प्रगति करनी चाहिए । रोहिणी नज्ञ यदि सोमवारको हो और उस दिन सुन्दर और श्रेष्ठ आकारमें उल्का पूर्व दिशासे गमन करती हुई किसी हरे-भरे खेत या वृत्तके ऊपर गिरे तो समस्त वस्तुओंके मूल्यमें घटा-वढ़ी</p>
+<p>ततीयोऽध्यायः रहती है व्यापारियोंके लिए यह समय विशेष महत्त्वपूर्ण है, जो व्यापारी इस समयका सदुपयोग करते हैं, वे शीघ्र ही धनिक हो जाते हैं।</p>
+<p>रोग और स्वास्थ्य सम्बन्धो फलादेश-सल्लिद्र, इष्णवर्ण या नोलवर्णकी उल्काएँ ताराओं का स्पर्श करती हुई पश्चिम दिशामें गिरें तो मनुष्य और पशुओंमें संकामक रोग फैलते हैं तथा इन रोगोंके कारण सहस्रों प्राणियों को मृत्यु होती है। आरलेपा नज्ञमें मगर या सर्पकी आकृति की उल्का नील या रक्तवर्णकी अमण करती हुई गिरे तो जिस स्थानपर उल्कापात होता है, उस स्थानके चारों ओर पचास कोस की दूरी तक महामारी फैलती है। यह फल उल्कापातसे तीन महीनेके अन्दर ही उपलब्ध हो जाता है। श्वेतवर्णकी दण्डाकार उल्का रोहिणी नच्चत्रमें पतित हो तो पतन स्थानके चारों ओर सौ कोश तक सुभिन्न, सुख, शान्ति और स्वास्थ्य लाभ होता है। जिस स्थानपर यह उल्कापात होता है, उससे दन्तिण दिशामें दो सौ कोशकी दूरीपर रोग, कष्ट एवं नाना प्रकारकी शारीरिक बीमारियाँ प्राप्त होती हैं। इस प्रकारके प्रदेशका त्याग कर देना ही श्रेयस्कर होता है। गोपुच्छके आकारकी उल्का मंगलवारको आश्लेषा नक्षत्रमें पतित होती हुई दिखलाई पड़े तो यह नाना प्रकारके रोगोंकी सूचना देती है। हैजा, चेचक आदि रोगोंका प्रकोप विशेष रहता है। वचों और स्नियोंके स्वास्थ्यके लिए विशेष हानिकारक है। किसी भी दिन प्रातःकालके समय उल्कापात किसी भी वर्ण और किसी भी आकृतिका हो तो भी यह रोगों की सूचना देता है। इस समयका उल्कापात प्रकृति विपरीत है, अतः इसके द्वारा अनेक रोगोंकी सूचना समझ लेनी चाहिये । इन्द्रधनुष या इन्द्र की ध्वजाके आकारमें उल्कापात पूर्वकी ओर दिखलाई पड़े तो उस दिशामें रोगकी सूचना सममती चाहिए। किवाड़, बन्दूक और तलवारके आकारकी उल्का धूमिल वर्णको पश्चिम दिशामें दिखलाई पड़े तो अनिष्टकारक सममतना चाहिये। इस प्रकारका अल्कापात व्यापी रोग और महामारियोंका सूचक है। स्निग्ध, श्वेत, प्रकाशमान और सीधे आकारका उल्कापात शान्ति, सुख और नीरोगताका सूचक है। उल्कापात द्वारपर हो तो विशेष वीमारियाँ सामृहिकरूपसे होती हैं।</p>
+<p>THE THEFT AND AND AND AND AND AND AND AND AND AND ereins finft menn affen ander an ene alle fen gereits fielte en dite יין איין איין איין איין איין איין איין</p>
+<p>कोरहतालिय कर महिये हता में यहा न</p>
+<p>ात्रम कर्मने म माला विजयकातिले अग्रा र राज है के लिए रहे मध्यप्र कर में पर परि पर की गिर के मध्य कुल्ल मोग होता थे थे। ह mus ermint fong diet fe fille</p>
+<p>वार्षित क्रियान पर्वत नहा स्वत</p>
+<p>गरा सर्म जिल्लागांव में जामना के जान ह कार्त कर और देखके प्रयोश मन्त्रसामा यापटाव थे। कार्य वह कार्यले रचेत क रोकर (कोलिन ben i fein me reput ib firme to an addition in the state of the movement of the state of the state of the And the second state of the second second second second second second second second second second second second the same being and and a state of these out to a dia the tits of the</p>
+<p>चतुर्थोऽध्यायः</p>
+<p>अथातः सम्प्रवच्त्यामि परिवेषान् यथाक्रमम् ।</p>
+<p>प्रशस्तानप्रशस्तांश्च यथावदनुपूर्वतः' ॥१॥</p>
+<p>उल्काध्यायके पश्चात् अब परिवेषोंका पूर्व परम्परानुसार यथाकमसे कथन करता हूँ। परिवेष दो प्रकारके होते हैं-प्रशस्त-शुभ और अप्रशस्त-अशुभ ॥१॥</p>
+<p>पञ्च प्रकारा विज्ञेयाः पञ्चवर्णाश्च भौतिकाः ।</p>
+<p>ग्रहनचत्रयोः कालं परिवेषाः सम्रुत्थिताः ॥२॥</p>
+<p>पाँच वर्ण और पाँच भूतों-पृथ्वी, जल, वायु, अग्नि और आकाश-को अपेचासे परिवेष पाँच प्रकार के जानने चाहिये। ये परिवेष प्रह और नचत्रोंके कालको पाकर होते हैं ॥२॥</p>
+<p>रूचाः खण्डाश्च वामाश्च क्रव्यादायधसन्निमाः ।</p>
+<p>अप्रशस्ताः प्रकीर्त्यन्ते विंपरीतगुणान्विताः ॥३॥</p>
+<p>जो चन्द्रमा, सूर्य, प्रह और नज्ञत्रोंके परिवेष-मण्डल-कुण्डल रूज्, खण्डित-अपूर्ण, टेढ़े, कव्याद-मांसमज्ञी जीव अथवा चिताको अग्नि और आयुध-तलवार, घनुष आदि अस्तोंके समान होते हैं, वे अशुभ और इनसे विपरीत छत्तणवाळे शुभ माने गये हैं ॥ ३॥</p>
+<p>रात्रौ तु सम्प्रवच्यामि प्रथमं तेषु लच्चणम् ।</p>
+<p>ततः पश्चादिवा भूयो तन्निबोर्घं यथाक्रमम् ॥४॥</p>
+<p>आगे हम रात्रिमें होनेवाले परिवेषोंके लज्ञण और फलको कहेंगे; परचात् दिनमें होनेवाले परिवेषोंके छत्तण और फलका निरूपण करेंगे । क्रमशः उन्हें अवगत करना चाहिए ॥४॥</p>
+<p>चीरशङ्खनिभश्रन्द्रे परिवेषों यदाः भवेत् ।</p>
+<p>तदा चेमं सुभित्तं च राज्ञो विजयमादिशेत ॥४॥</p>
+<p>चन्द्रमाके इर्द-गिर्द दूध अथवा शाक्षके सहश परिवेष हो तो क्षेम-कुशल और सुभिज्ञ होता है तथा राजाकी विजय होती है ॥ ५॥</p>
+<p>सर्पिस्तैलनिकाशस्तु परिवेषो यदा भवेत् ।</p>
+<p>न चाऽऽेकुष्टोऽतिमात्रं च महामेघस्तदा भवेत् ।।६।।</p>
+<p>यदि घृत और तैलके वर्णका चन्द्रमाका मण्डल हो और वह अत्यन्त श्वेत न होकर किञ्चित् मन्द हो तो अत्यन्त वर्षा होती है ।।६॥</p>
+<p>१. अनुपूर्वशः मु० । २. समुपस्थिताः आ० । ३. प्रशस्ता मु० C. । ४. न प्रशस्यन्ते मु० C. । भ. विपरीता आ० । ६, तन्निवोधत मु० C. । ७. यरनतः मु० D. । इ. परिवेपे आ० । १. यथा आ० । १०. आकृष्ट मु० ।</p>
+<p>रूप्यपारापतामँश्र परिवेषो यदा भवेत ।</p>
+<p>महामें धास्तदाभीच्णं तर्पयन्ति जलैर्महीम् ॥७॥</p>
+<p>चाँदी और कवृतरके समान आभावाला चन्द्रमाका परिवेष हो तो निरन्तर जल-वर्षा द्वारा प्रथ्वी जलप्लावित हो जाती है। अर्थान् कई दिनों तक मड़ी लगी रहती है।।।।।</p>
+<p>इन्द्रायुध सवर्णस्तु परिवेषो यदा भवेत् ।</p>
+<p>सङ्ग्रामं तत्र जानीयाद् वर्षं चापि जलागमँम् ॥=॥</p>
+<p>यदि पूर्वादि दिशाओंमें इन्द्रधनुषके समान वर्णवाला चन्द्रमाका परिवेष हो तो उस दिशा में संयामका होना और जलका बरसना जानना चाहिए ॥५॥</p>
+<p>कृष्णे नीले धुवं वर्षं पीते तुर्वव्याधिमादिशेत् ।</p>
+<p>क्त्रे भस्मनिभे चापि दुईष्टिभयमादिशेत् ॥ १॥</p>
+<p>काले और नीले वर्णका चन्द्रमण्डल हो तो निश्चय ही वर्षा होती है। यदि पीले रंगका हो तो व्याधिका प्रकोप होता है। चन्द्रमण्डलके रूच और भस्म सदृश होने पर वर्षाका अभाव रहता है और उससे भय होता है। तात्पर्य यह है कि जलकी वर्षा न होकर बायु तेज चलती है, जिससे फूलकी वर्षा दिखलाई पड़ती है ॥१॥</p>
+<p>यदा तु सोममुद्तिं परिवेषो रुणद्धि हि ।</p>
+<p>जीमृतवर्णस्निग्धश्र महामेघस्तदा भवेत् ॥१०॥</p>
+<p>यदि चन्द्रमाका परिवेष उदयप्राप्त चन्द्रमाको अवरुद्ध करता है---ढक लेता है और वह मेचके समान तथा स्निग्ध हो तो उत्तम वृष्टि होती है ॥१०॥</p>
+<p>अभ्युन्नतो यदा श्वेतो रूचः सन्ध्यानिशाकरः ।</p>
+<p>अचिरेणैव कालेन राष्ट्रं चौरैविंछप्यते ॥११॥</p>
+<p>उदय होता हुआ सन्ध्याके समयका चन्द्रमा यदि श्वेत और रूज्ञ वर्णके परिवेषसे युक्त हो तो देशको चोरोंके उपद्रवका भय होता है ॥११॥</p>
+<p>चन्द्रस्य परिवेषस्तु सर्वरात्रं यदा भवेत् ।</p>
+<p>शस्त्रं जनचयं चैव तस्मिन् देशे विनिद्शित् ॥१२॥</p>
+<p>यदि सारी रात-उद्यसे अस्त तक चन्द्रमाका परिवेष रहे तो उस प्रदेशमें परस्पर कलह- 111111 मारपीट और जनताका नाश सुचित होता है ॥१२॥</p>
+<p>भास्करं त यदा रूचः परिवेषो रुणदि हि।</p>
+<p>तदा मरणमाख्याति नगगरस्य महीपतेः ॥१३॥</p>
+<p>यदि सूर्यका परिवेष रूक्ष हो और वह उसे ढक छे तो उसके द्वारा नागरिक एवं प्रशासकों की मृत्य की सूचना मिलती है ॥१३॥</p>
+<p><em>Scan pages 95–113 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p100-1">
+<p>१. याम्येध्वनुपसृष्टेषु मु०। २. वोल्का मु०। ३. पार्थिवाद् मु०। ४. राज्ञा मु०। ५. विवद- मानया मु० । ६. उद्गच्छेत मु० । ७. अस्मिन्नुपादेऽदर्शने मु० । म. यथादेशं मु०, निग्रेन्थवचनं यथा, मु॰ C. I १. तदागते मु० । २. यथैवास्तमने मु० A., एपैवास्तमनं मु० C । ३. योऽग्रतोऽभिसर्पति मु० । ४. पुरुसरावृत्ति आ० । ५. प्रतिदृश्यते मु० । ६. उभयं आ० । ७. महत्प्रभा मु० ।&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>१. विजयं तु समाख्याति, येषां सोल्का पुरस्सराः मु० । २. प्रदापयेत् मु० । ३. यह पाठ मु० प्रतिमें नहीं है। ४. सप्ताहाम्यन्तरे मु० C. । ५ वयातिवृष्टिः रिनग्धा च दिशि शान्ता पतन्ति या मु० । १. शकुनाश्चेव मु० । २. निमित्तार्तुपूर्वाश्च, पुरुषो कालतो बलात् मु० । ३ प्रभावाश्च गतिश्चेव- मुल्कानां मु॰।&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. द्वितीयोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. चतुर्थोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

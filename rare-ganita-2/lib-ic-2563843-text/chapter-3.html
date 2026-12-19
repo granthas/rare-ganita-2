@@ -1,0 +1,1686 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>विषय-सूची - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#-_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="-">विषय-सूची<a class="headerlink" href="#-" title="Permanent link">&para;</a></h1>
+<h2 id="-_1">विषय-सूची<a class="headerlink" href="#-_1" title="Permanent link">&para;</a></h2>
+<p>नचत्रोंके अनुसार परिवेपोंका फल</p>
+<p>भाला, बहा, त्रिश्ल आदि अस्रोंकी आकृतिके वर्षां और कृषि सम्बन्धी परिवेषोंका फलादेश</p>
+<p>बादलोंका फल सुयं परिवेषका विशेष फल</p>
+<p>धनुप, कवच, बाल आदि आकृतियोंके बादलोंका परिवेषोंका राष्ट्र सम्बन्धी फलादेश परिवेषांका ब्यापारिक फलादेश</p>
+<p>वृचोंकी आकृतियोंमें बादलका फल</p>
+<p>तियँक् गमनके अनुसार बादलोंका फल पञ्चम अध्याय</p>
+<p>8--22</p>
+<p>रुधिरके समान जलकी वर्षा करनेवाली बादलोंका विद्युत्के भेद और उनका स्वरूप स्निग्धा, अस्निग्धा आदि विद्यत्का स्वरूप</p>
+<p>गर्जना सहित और गर्जना रहित बादलोंका फल ५६ वर्षांकी सूचना देनेवाली विद्यत</p>
+<p>मलिन तथा वर्णरहित बादलोंका दीप्ति दिशामें वर्षाके अभावकी सचना देनेवाली विद्यत अनिष्ट सूचक और जलवर्षक विद्यत् निमित्त</p>
+<p>नचत्र, ग्रह आदिके निमित्तोंके संयोगसे वादलों विद्युत् वर्णीका निरूपण</p>
+<p>का फल विद्युत् वर्णोंका फलादेश</p>
+<p>शीधगामी बादलोंका फल ताडित विद्यत्का फल</p>
+<p>जलके समान वर्णवाले बादलोंका फल नील, ताम्र, गौर आदि वर्णकी विद्यत्का विशेष</p>
+<p>विरागी, प्रतिलोम गति, अनुलोम गतिके बादलां कथन</p>
+<p>का फल आकाशके मार्गानुसार विद्यत्का कथन</p>
+<p>नागरिकोंके लिए फल विद्यत् मार्गोंका कथन</p>
+<p>आक्रमकके लिए फल विचत्के रूप-रंग, आकार तथा शब्द द्वारा</p>
+<p>वादलोंका अनेक इष्टियोंसे सामान्य फल वर्षांका निर्देश</p>
+<p>बादलोंका अनेक दृष्टियोंसे विशेष फल ऋतुओंके अनुसार विद्युत् निमित्तका फल</p>
+<p>तिथियोंके अनुसार बादलोंका फल वसन्त ऋतुका फल ग्रीष्म ऋतुका फल</p>
+<p>84-92</p>
+<p>सप्तम अध्याय शरद् ऋतुका फल</p>
+<p>सन्ध्याओंके भेद हेमन्त ऋतुका फल</p>
+<p>स्योंदय और स्यांस्तकी सन्ध्याका फल</p>
+<p>स्योंद्य कालीन सन्ध्याका वर्णके अनुसार फल</p>
+<p>48-88 षष्ठ अध्याय</p>
+<p>दिशाओंके अनुसार सन्ध्याका फल बादलोंकी आकृतिके वर्णनकी प्रतिज्ञा</p>
+<p>सन्ध्याकी परिभाषा स्निग्ध बादलोंका फल</p>
+<p>स्निग्ध वर्णकी समध्याका फल दिशाओंके अनुसार बादलोंका फल</p>
+<p>तत्काल वर्षा सुचक सन्ध्याकी स्थिति बादलोंके वर्णोंका फल</p>
+<p>उदय-अन्तकी सन्ध्यामें सुर्यरश्मियोंका फल गमन द्वारा वादलोंका फल</p>
+<p>सन्ध्यामें सुर्यं परिवेषका फल शुभ चिह्नांवाले बादलोंका फल</p>
+<p>सन्ध्यामें स्यंके मण्डलोंका फल सौम्यवची, सौम्य द्विपद और सौम्य चतुष्पदांकी</p>
+<p>सन्ध्याके सरोवर, तालाव, प्रतिमा आदिकी आकृतिवाले वादलोंका फल</p>
+<p>आकृतिका फल रथ, ध्वजा, पताका, घंटा, तोरण आदि आकृति</p>
+<p>राजाको भयोत्पादक सन्ध्याका स्वरूप के बादलोंका फल</p>
+<p>सन्ध्या काल बादलोंकी आकृतिका फल श्वेत और चिकने बादलोंका फल</p>
+<p>सन्ध्यामें विद्यत् दर्शनका फल चौपायों और पचियोंकी आकृतिक बादलोंका</p>
+<p>सन्ध्याका अन्य फलादेश দ্দন্ত सन्ध्याकी परिभाषा और उसका स्थिति काल</p>
+<p>बलवान् वायुका कथन सन्ध्या समयके विभिन्न शकन</p>
+<p>दिशाके अनुसार वायुका फल सन्ध्याके समय सुयंकी किरणोंका फल</p>
+<p>पाचन और मारुत वायुओंका फल अञ्चतरुका फल</p>
+<p>आपाड़ी पुणिमाके दिन पूर्व दिशाकी वायुका फल = 9 सन्ध्याकी विभिन्न स्थितिके अनुसार उसका</p>
+<p>आपाड़ी पूर्णिमाकी द्त्तिण दिशाकी वायुका फल =२ विशेष फलादेश</p>
+<p>पश्चिम दिशाकी वायुका फल =३ सयोंदय कालकी दिशाओंके वर्णके अनुसार फल</p>
+<p>उत्तर दिशाकी वायुका फल तिथि और मासके अनुसार सन्ध्याका फल</p>
+<p>अग्निकोणकी वायुका फल मास और नचत्रके अनुसार सन्ध्याका फल</p>
+<p>नैर्ऋत्य कोणके वायुका फल</p>
+<p>वायव्य कोणकी वायुका फल अष्टम अध्याय</p>
+<p>193-50</p>
+<p>ईशान कोणकी वायुका फल मेघोंके भेद</p>
+<p>दिशा और विदिशाओंके वायुका संचिप्त फल अंजन आकृतिके मेचोंका पश्चिम दिशाका फल</p>
+<p>एक दिशाके वायुके दूसरे दिशाके वायुके टकराने- पीतवर्णके मेघका पश्चिम दिशाके अनुसार फल</p>
+<p>193</p>
+<p>का फछादेश जाति और वर्णके अनुसार मेघोंका फल</p>
+<p>सब्य और अपसब्य भागोंके अनुसार फल अच्छी वर्षांकी सचना देनेवाले मेघोंका स्वरूप</p>
+<p>प्रदत्तिणा करते हुए पवनॉका फल युद्ध और सन्धिकी सुचना देनेवाले मेघ</p>
+<p>परस्पर एक दूसरेसे टकरानेवाळे पवनका फल सेनापति और युद्धकी सफलता और असफलता</p>
+<p>प्रद्चिणा करते हुए पवनका फल सचक मेघ</p>
+<p>194</p>
+<p>मध्याह और अर्धरात्रिके वायुका फल च्याधि सुचक मेध</p>
+<p>194</p>
+<p>राजाके प्रयाणके समय प्रतिलोम और अनुलोम सिंह, श्रगालादिकी आकृतियोंके मेघका फल</p>
+<p>वायुओंका फल मांसभद्ती पद्तियोंकी आकृतिके मेघका फल</p>
+<p>अधुभ वायुके १० या १२ दिन तक चलनेका फल ८७ तिथि, नचत्र, मुहूर्च आदिके अनुसार मेघांका फल ७५</p>
+<p>अकालके उत्पात वायुका फल धुलि, धुम्र और रक्तवर्णके मेघांका वर्षा-फल</p>
+<p>ऊर्ध्वगामी और कर वायुका फल देश नाशक सेघ</p>
+<p>सब ओरसे चलनेवाले शीझगामी पवनका फल त्रासयुक्त मेघ</p>
+<p>राजाकी सेनामें दुर्गन्धित प्रतिलोम वायुका फल सुभिच सचक मेव</p>
+<p>पश्चिम दिशाकी सेनाका वध सूचक वायु उल्का तथा बादलके समान फलादेश</p>
+<p>सन्ध्याकी सपरिधा वायुका फल मेघोंकी आकृति, उनका काल, वर्ण, दिशा</p>
+<p>प्रतिलोम वायुका फल आदिका फलादेश</p>
+<p>दिशा और विदिशाके अनुसार वायुओंका फल ऋतुके अनुसार मेवांका फल</p>
+<p>वर्षाभाव सूचक वायु तिथियोंके अनुसार मेघोंका फल</p>
+<p>वायुके द्वारा वर्षां सम्बन्धी फलादेश विशेष-विशेष महीनोंकी तिथियोंके</p>
+<p>अनुसार</p>
+<p>श्रावण आदि महीनोंमें वायुके चलनेका फल सेघोंका फल</p>
+<p>वायु द्वारा राष्ट्र, नगर सम्बन्धी फलादेश नचत्रोंके अनुसार मेघोंका फल</p>
+<p>ब्यापारिक फलादेश नवम अध्याय</p>
+<p>53-82</p>
+<p>दशम अध्याय</p>
+<p>67-850 वायके भेद</p>
+<p>प्रवर्षणके वर्णन करनेकी प्रतिज्ञा वाय द्वारा वर्षण, भय, क्षेम और जय-पराजयका</p>
+<p>ज्येष्ठ मासमें मूल नचत्रको विताकर वर्षा होते कथन</p>
+<p>ही फलादेशके विचार करनेका कथन</p>
+<p>वर्षांका प्रमाण निकालनेका विशेष विचार</p>
+<p>108 आपाड शुक्ला प्रतिपदाको पूर्वापाढा नचत्रमें</p>
+<p>रोहिणी चक्रद्वारा वर्षांका विचार प्रथम प्रवयंगका फल</p>
+<p>900</p>
+<p>वर्षांका विशेष विचार एवं अन्य फलादेश</p>
+<p>900 उत्तरापाड़ा नचन्नके प्रथम प्रवर्षणका फल</p>
+<p>रोडिणी चक्र</p>
+<p>105 अवण नचत्रके प्रथम प्रवर्षणका फल</p>
+<p>प्रश्नलग्नानुसार वर्षांका विचार</p>
+<p>308 धनिष्ठा नचन्नके प्रथम प्रवर्षणका फल शतभिषा नचत्रके प्रथम प्रवर्षणका फल</p>
+<p>एकादश अध्याय</p>
+<p>229-228 पूर्वामाद्रपद नचत्रके प्रथम प्रवर्षणका फल</p>
+<p>गन्धर्व नगरका फलादेश कहनेकी प्रतिज्ञा</p>
+<p>999 उत्तराभाद्रपदके प्रथम प्रवर्षगका फल</p>
+<p>स्योंदय कालीन गन्धवंनगरका फल</p>
+<p>999 रेवती नचत्रके प्रथम प्रवर्षणका फल</p>
+<p>वर्णोंके अनुसार पूर्वदिशाके गन्धर्वनगरकाफल</p>
+<p>999 अश्विनी नचत्रके प्रथम प्रवर्षणका फल</p>
+<p>819</p>
+<p>सभी दिशाओंके गन्धवनगरका फल</p>
+<p>992 भरणो नचत्रके प्रथम प्रवर्षणका फल</p>
+<p>819</p>
+<p>कपिल वर्णके गन्धवनगरका फल</p>
+<p>992 कुत्तिका नचत्रके प्रथम प्रवर्षणका फल</p>
+<p>राजभय सूचक गन्धवनगर</p>
+<p>588 रोडिणी नचणके प्रथम प्रवर्षणका लफ</p>
+<p>कठोर गन्धवनगरका फल</p>
+<p>992 सगशिर नचत्रके प्रथम प्रवर्षणका फल</p>
+<p>इन्द्रधनुषके समान वर्णवाछे गन्धर्वनगरका आर्द्रा नच्चत्रके प्रथम प्रवर्षणका फल</p>
+<p>992 पुनर्वसु नचत्रके अनुसार प्रथम वर्षाका फल</p>
+<p>परकोटा सहित गन्धर्वनगरका फल</p>
+<p>992 पुष्य नचत्रके अनुसार प्रथम वर्षाका फल</p>
+<p>पर आक्रमणको स्चना देनेवाले गन्धवनगर</p>
+<p>992 आरलेपा नचन्नमें होनेवाली प्रथम वर्षांका फल</p>
+<p>द्त्तिणकी ओर गमन करते हुए गन्धवनगरका मधा नचत्रमें होनेवाली वर्षांका फल</p>
+<p>593 पूर्वाफाल्गुनी नचत्रमें होनेवाली वर्षांका फल</p>
+<p>जलते हुए गन्धवनगर दिखलायी पड़नेका फल ११३ उत्तराफाल्गुनी नचन्नकी प्रथम वर्षांका फल</p>
+<p>900</p>
+<p>राष्ट्रविप्लवस्चक गन्धर्वनगर</p>
+<p>112 हस्त नचत्रकी प्रथम वर्षाका फल</p>
+<p>900</p>
+<p>ध्वजा-पताकायुक्त गम्धर्वनगरका फल</p>
+<p>193 चित्रा नचत्रकी प्रथम वर्षाका फल</p>
+<p>900</p>
+<p>सभी दिशाओंके गन्धवनगरका फल</p>
+<p>593 स्वाति नचत्रकी प्रथम वर्षांका फल</p>
+<p>909</p>
+<p>कई वर्णके गन्धवनगरका फल</p>
+<p>998 विशाखा नचत्रकी अथम वर्षाका फल</p>
+<p>909</p>
+<p>अनेक वर्ण और आकारके गन्धवनगरका फल</p>
+<p>198 अनुराधा नचत्रकी प्रथम वर्षांका फल</p>
+<p>909</p>
+<p>रक्तान्धवनगरका फल</p>
+<p>338 ज्येष्ठा नचत्रकी प्रथम वर्षांका फल</p>
+<p>909</p>
+<p>अरण्यमें गन्धवनगर दिखलायी देनेका फल मुल नचत्रको प्रथम वर्षाका फल</p>
+<p>909</p>
+<p>स्वच्छ आकाशमें गन्धवनगर दिखलायी देनेका श्रावण मासकी प्रथम वर्षांका फल</p>
+<p>902</p>
+<p>998 ऋषिपुत्रके अनुसार विभिन्न महीनोंकी वर्षां</p>
+<p>ब्राह्मण, चत्रिय आदि वर्णोंके लिए गन्धवनगर द्वारा फलादेश</p>
+<p>902</p>
+<p>का फल</p>
+<p>866 मघा और पूर्वाफाल्गुनीकी प्रथम वर्षाका फल</p>
+<p>902</p>
+<p>वराहमिहिरके अनुसार गन्धवनगरका फल</p>
+<p>994 उत्तराफाल्गुनी, हस्त, चित्रा, स्वाति, विशाखा</p>
+<p>ऋषिपुत्रके अनुसार गन्धवनगरका फल</p>
+<p>994 और अनुराधा नचत्रांकी वर्षाका फलादेश</p>
+<p>202</p>
+<p>पंचवणंके गन्ववंनगरका फल</p>
+<p>338 अनुराधा नचत्रकी वर्षांका फलादेश</p>
+<p>गन्धवनगरका स्थानके अनुसार फल</p>
+<p>903</p>
+<p>398</p>
+<p>मास और वारके अनुसार गन्धवनगरका फला- ज्येष्ठा, सूल, प्रांपाड़ा, उत्तरापाड़ा, अवण, धनिष्ठा, शतभिषा नचत्रोंकी वर्षाका फल</p>
+<p>908</p>
+<p>देश</p>
+<p>990</p>
+<p>ज्येष्ठ और आपाड़ मासके गन्धवनगरका फल पूर्वाभाइपद, उत्तराभाइपद और रेवती नचत्रों</p>
+<p>995 की वर्षांका फलादेश</p>
+<p>आवण मासके गन्धवनगरका फल</p>
+<p>904 भाइपद मासके गन्धवनगरका फल</p>
+<p>वैशाख मासके गर्भका फल</p>
+<p>998</p>
+<p>398 आश्विन मासके गन्धवनगरका फल</p>
+<p>दिशा और विदिशाओंमें गर्भ धारणका फल</p>
+<p>398</p>
+<p>398 कासिक मासके अनुसार गन्ववंनगरका फल</p>
+<p>398</p>
+<p>वायव्यकोण और पश्चिमके गर्मका फल</p>
+<p>1928 मागँशोपँके गन्धवनगरका फल</p>
+<p>920</p>
+<p>दचिण दिशाके गर्भका फल</p>
+<p>130 पौष मासके गन्धवनगरका फल</p>
+<p>नील, पीतादि गर्भका फल</p>
+<p>320</p>
+<p>120 माध मासके गन्धवनगरका फल</p>
+<p>920</p>
+<p>देवाइनादिके आकारके गर्भका फल</p>
+<p>330 फाल्गून सासके गन्धवनगरका फल</p>
+<p>990</p>
+<p>स्निग्ध गर्भका फल</p>
+<p>130 चैत्र मासके अनुसार गन्धव नगरका फल</p>
+<p>190</p>
+<p>सुन्दर वर्ण और आकारके गर्भका फल</p>
+<p>930 वैशाख सासके गन्धवनगरका फल</p>
+<p>929</p>
+<p>कृष्ण, रूच और विकृत आकृतिके गर्भका फल</p>
+<p>930 तरकाल वर्षां होनेके निमित्त</p>
+<p>1989</p>
+<p>कृष्ण पचके गर्भका फल</p>
+<p>121 वर्षाज्ञानके लिए अत्युपयोगी सप्तनाडीका चक</p>
+<p>मेघ गर्भोंसे जलबृष्टिका विचार</p>
+<p>592</p>
+<p>131 सप्तनाडी चक द्वारा वर्षाज्ञान करनेकी विधि</p>
+<p>मेघ गर्भोंका विशेष विचार</p>
+<p>192</p>
+<p>121 चकका विशेष फल</p>
+<p>मेघ गमके अभावका फल</p>
+<p>1923</p>
+<p>932 अचरानुसार प्रामनचत्र निकालनेका नियम</p>
+<p>वराइमिहिरके अनुसार मेघ गर्भका फल</p>
+<p>898</p>
+<p>932 ब्रहोंके प्रदेश, स्यूके प्रदेश</p>
+<p>मेघ गर्भके समयका विशेष विचार</p>
+<p>858</p>
+<p>932</p>
+<p>चारो दिशाओंमें गर्भ धारणका परिज्ञान चन्द्रमाके प्रदेश</p>
+<p>358</p>
+<p>133</p>
+<p>मेवविजय गणितके अनुसार मेघ गर्भका विचार १३३ मंगलके प्रदेश</p>
+<p>358</p>
+<p>तिथि और नचत्रोंके अनुसार मेघगर्भका विचार १३४ बुधके प्रदेश</p>
+<p>898 बहस्पतिके प्रदेश</p>
+<p>128</p>
+<p>त्रयोदश अध्याय</p>
+<p>830-803 शुक्रके प्रदेश</p>
+<p>324</p>
+<p>राजयात्राके वर्णनकी प्रतिज्ञा</p>
+<p>120 शनिके प्रदेश</p>
+<p>224</p>
+<p>सफलयात्रिकका लचग</p>
+<p>930 केतुके प्रदेश</p>
+<p>924</p>
+<p>असफल यात्रिक</p>
+<p>220 वृष्टिकारक अन्य योग</p>
+<p>924</p>
+<p>यात्रा करनेकी विधि</p>
+<p>930 सुभिच-दुर्भिच का परिज्ञान</p>
+<p>194</p>
+<p>यात्रामें विचारणीय निमित्त</p>
+<p>320</p>
+<p>224 अन्य नियम</p>
+<p>यात्रामें निमित्त विचारको आवश्यकता</p>
+<p>935 संवरसर निकालनेकी प्रतिज्ञा</p>
+<p>124</p>
+<p>राजाकी चतुरङ्ग सेना और उसके लिए निमित्त १३= प्रभवादि संवरसर बोधक चक</p>
+<p>398</p>
+<p>शनिश्वरकी यात्राका फल ब्रह्मवीसी, रुद्रवीसी और विष्णुवीसीका कथन १२६</p>
+<p>सेनापतिके वधस्चक यात्रा शकुन</p>
+<p>935</p>
+<p>नैमित्त, राजा, वैद्य और पुरोहितरूप विष्कम्भ</p>
+<p>259-059 द्वादश अध्याय</p>
+<p>338</p>
+<p>नेमित्तिक के लचण गमके कथनकी प्रतिज्ञा</p>
+<p>338</p>
+<p>120</p>
+<p>राजाका लचण</p>
+<p>338 मेघोंके गर्भ धारण करनेका समय</p>
+<p>120</p>
+<p>वैद्यका स्वरूप</p>
+<p>358 रात्रि और दिनके गर्भका फल</p>
+<p>920</p>
+<p>पुरोहितका लच्ण गर्भकी परिपकावस्थाका फल</p>
+<p>338</p>
+<p>120</p>
+<p>पुरोहितादिके योग्य होनेकी बात</p>
+<p>180 पूर्व सन्ध्या और पश्चिम सन्ध्याके गर्भका फल १२७</p>
+<p>नैमित्तिकके विना राजाकी दुरवस्थाका कथन</p>
+<p>289 मेघोंके गर्भ धारणके चिहांका कथन</p>
+<p>125</p>
+<p>यात्राके लिए शुभ योग</p>
+<p>982 सेघ गर्मके सेद और लचण</p>
+<p>325</p>
+<p>शुभमुहूत्तंकी यात्राका फल सेवके सास गर्भका फल</p>
+<p>125</p>
+<p>985</p>
+<p>भूत, भविष्य और वर्तमानका ज्ञान निमित्तोंसे सौम्य गर्भके मास और उनका फल</p>
+<p>378</p>
+<p>करना चाहिए नचत्रोंके अनुसार गर्भका फल</p>
+<p>398</p>
+<p>183 निमित्तोंकी आवश्यकतापर जोर १४३</p>
+<p>गमनकालमें पचियोंके शब्दोंका विचार</p>
+<p>944 तीन प्रकार भौम, अन्तरिच और दिव्य निमित्तों</p>
+<p>गमनकालमें घोडोंका घास खाना छोड टेनेका का कथन</p>
+<p>183</p>
+<p>944 गमनकालके अध्रभ निमित्त</p>
+<p>188</p>
+<p>गमनसमयमें घोड़ेके शब्दका विशेष विचार</p>
+<p>948 श्रम निमित्तोंका कथन</p>
+<p>गमनकालमें घोड़ोंके रहू, आकृति आदिका फल १५७</p>
+<p>Section Party.</p>
+<p>388 गमन समयमें अग्निका फल</p>
+<p>गमनकालमें घोड़ेके शयनका फल</p>
+<p>388</p>
+<p>945 गमन समयमें हवनका फल</p>
+<p>188</p>
+<p>गमनकालमें हाथीके स्वरका फल</p>
+<p>348 धूम युक्त अग्तिका फुल १४५</p>
+<p>गमनकालमें हाथी और घोडोंके विभिन्न प्रकारके हवनके विशेष रूपके अनुसार फल १४५</p>
+<p>दर्शनोंका फल</p>
+<p>948 गमन समयमें न्योला, मूपक और शुकरके</p>
+<p>विशेष स्थानके अनुसार फलादेश</p>
+<p>348 देखनेका फल</p>
+<p>यात्राकालमें अनेक प्रकारके वृत्तींका फल</p>
+<p>984</p>
+<p>990 स्थानविशेष और हवनमें प्रयुक्त होनेवाली</p>
+<p>कुवेशधारी और रोगी व्यक्तिके दर्शनके अनुसार वस्तओंके अनुसार हवनका फल</p>
+<p>386</p>
+<p>फलादेश</p>
+<p>989 सेनाके गमन समयमें भूकम्प आदिका फल</p>
+<p>386</p>
+<p>राज्य, धर्मोत्सव, कार्यसिद्धि आदिके निमित्तों यात्राके समयके विशेष शकनोंका फल</p>
+<p>388</p>
+<p>का निरूपण</p>
+<p>181 सेना प्रयाणके समय उठ्का या उठ्कापातका फल १४६</p>
+<p>यात्राके लिए विचारणीय वातें</p>
+<p>982 जय, पराजय और विजयसूचक यात्रा निमित्त १४७</p>
+<p>यात्राके लिए शुभ नचुत्र</p>
+<p>582 निन्दित यात्रासूचक निमित्त</p>
+<p>185</p>
+<p>दिकश्चल और नचत्रशल तथा प्रत्येक दिशाके प्रयाणकालमें पोहित आदि व्यक्तियोंके दशनका</p>
+<p>यात्रा-दिन</p>
+<p>538</p>
+<p>দ্দন্ত</p>
+<p>185</p>
+<p>योगिनीवास विचार</p>
+<p>982 बहिमांगकी पताकाके विकृत होनेका फल</p>
+<p>चन्द्रमाका निवास</p>
+<p>185</p>
+<p>999 पश-पचियोंके आक्रमणका फल</p>
+<p>185</p>
+<p>चन्द्रमाका फल</p>
+<p>983 पचियोंकी विकृत आवाजका फल</p>
+<p>राहविचार</p>
+<p>182</p>
+<p>983 मोटरगाड़ी आदिके टटने या बिगडनेका फल</p>
+<p>यात्राके लिए राह आदिका विचार</p>
+<p>985</p>
+<p>183 प्रयाणकालकी स्वयंकिरणोंका फल</p>
+<p>यात्राके लिए उपयोगी तिथिचक</p>
+<p>185</p>
+<p>142</p>
+<p>यात्रामुहत्तंचक प्रयाणके समय होनेवाले श्रभाशभ निमित्त</p>
+<p>838</p>
+<p>183 प्रयाणके समयमें राजाके विपरीत कार्य करनेका</p>
+<p>चन्द्रवास, समयशुल, दिक और योगिनी चक १६४</p>
+<p>यात्राके लिए शुभाशुभत्वका गणित द्वारा ज्ञान</p>
+<p>838</p>
+<p>940 सूर्य और चन्द्र नच्त्रोंके अनुसार यात्राका फल १५०</p>
+<p>धातक चन्द्रविचार</p>
+<p>984 यात्राकालकी वायुका विचार</p>
+<p>घातक नचत्र</p>
+<p>940</p>
+<p>954 यात्राकालमें विद्यत्पात आदिका फल</p>
+<p>धातक तिथिविचार</p>
+<p>984</p>
+<p>949 यात्राकालमें शख, पक्कास, घृत आदिके दर्शनका</p>
+<p>घातक वार, घातक लग्न</p>
+<p>984</p>
+<p>949</p>
+<p>राशिज्ञान करनेकी विधि</p>
+<p>984 प्रयाणकालमं द्विपद,</p>
+<p>संचिप्त विधि</p>
+<p>चतुष्पदकी आवाजका</p>
+<p>1988</p>
+<p>यात्राकालीन शकुन</p>
+<p>988 विचार</p>
+<p>942</p>
+<p>यात्राके समयमें काकविचार</p>
+<p>950 द्विपदादिके गर्जनोंका फल</p>
+<p>943</p>
+<p>यात्रामें उल्लुका विचार</p>
+<p>985 प्रयाणकालमें सेनाके अख-शखका फल</p>
+<p>943</p>
+<p>नीलकण्ठविचार</p>
+<p>388</p>
+<p>943 अतिथिसकारकी आवश्यकतापर जोर</p>
+<p>खलनविचार</p>
+<p>358 द्विपदादि पचियांकी दिशा, वार आदिके फल</p>
+<p>143</p>
+<p>राजाके उपकरणोंके भंग होनेका फल</p>
+<p>959 तोताविचार</p>
+<p>988</p>
+<p>हायी, घोड़ा आदि सवारियोंके अचानक भंग चिडियाविचार</p>
+<p>900 मयरविचार</p>
+<p>होनेका फल</p>
+<p>252</p>
+<p>900</p>
+<p>असमयमें पीपलके पेड्के पुष्पित होनेका फल हार्थीविचार</p>
+<p>152</p>
+<p>900 अश्वविचार</p>
+<p>इन्द्रधनुषके रंगों द्वारा फल कथन</p>
+<p>922</p>
+<p>900</p>
+<p>चन्द्रोत्पातोंका फलादेश</p>
+<p>953 गधाविचार</p>
+<p>900</p>
+<p>शिव और वरुणकी प्रतिमाओंके उत्पातींका फल १म३ वयभविचार</p>
+<p>9.00</p>
+<p>बलदेवकी प्रतिमाके छत्र भंगका फल</p>
+<p>953 महिपविचार</p>
+<p>100</p>
+<p>वास्देव, प्रदाग्न और स्पर्यकी प्रतिमाके उत्पातों- गायविचार</p>
+<p>909</p>
+<p>का क्थन</p>
+<p>353 विडालविचार</p>
+<p>909</p>
+<p>लब्मीकी मूर्ति और श्मशान भूमिके उत्पात</p>
+<p>958 कत्ताविचार</p>
+<p>909</p>
+<p>विश्वकर्मा, भद्रकाली, इन्द्राणीकी प्रतिमामें श्चगाळविचार</p>
+<p>902</p>
+<p>उत्पातोंका फल</p>
+<p>358 यात्रामें छींकविचार</p>
+<p>902</p>
+<p>धन्वन्तरि और परशरामको प्रतिमाके विकारों- आठों दिशाओंमें प्रहरानुसार छींकफलबोधक</p>
+<p>358</p>
+<p>का फल</p>
+<p>903</p>
+<p>सन्ध्याकालमें कवन्ध निमित्तका फल</p>
+<p>954 चतुर्दश अध्याय</p>
+<p>208-208</p>
+<p>सुलसा और सुत मुत्तिके विकारोंका फल</p>
+<p>954 उत्पातोंके वर्णनकी प्रतिज्ञा</p>
+<p>308</p>
+<p>अहँन्त प्रतिमाके विकारोंका फल</p>
+<p>354 उत्पातका लचण और भेद</p>
+<p>308</p>
+<p>रति प्रतिमाके उत्पातका फल</p>
+<p>954 ऋतओंके उत्पातों द्वारा फल कथन</p>
+<p>308</p>
+<p>सुर्यंके दणके अनुसार फल कथन</p>
+<p>154 पद्य और पचियांके विपरीताचरणका फल</p>
+<p>908</p>
+<p>325</p>
+<p>चन्द्रोत्पातका विचार विक्रत सन्तानोखतिका फल</p>
+<p>904</p>
+<p>ग्रहोंके परस्पर भेदनका विचार</p>
+<p>150 मद्य, रुधिरादिके बरसनेका फल</p>
+<p>904</p>
+<p>ग्रहोंके वर्णात्पातका कथन</p>
+<p>950 सरीसप और मेडक आदिके बरसनेका फल</p>
+<p>305</p>
+<p>ग्रहयुद्ध और प्रहोत्पातका कथन</p>
+<p>955 बिना इँधनके अग्निके प्रज्वलित होनेका फल</p>
+<p>904</p>
+<p>देवोंके हँसने, रोने आदि उत्पातोंका कथन</p>
+<p>955 वचौंसे रस चुनेका फल</p>
+<p>906</p>
+<p>प्रथिवीके नीचे धँसनेका फल</p>
+<p>355 वचौंके गिरनेका फल</p>
+<p>900</p>
+<p>घछि और राख बरसनेका फल</p>
+<p>955</p>
+<p>प्राओंको हड़ी और मांसादिके बरसनेका फल बचोंके वखवेष्टित होनेका फल</p>
+<p>900</p>
+<p>358 वर्चांके रसका फलादेश</p>
+<p>900</p>
+<p>विकृत और विचित्र आकारके मनुष्योंका फल</p>
+<p>328 वचांके आकार-प्रकार द्वारा अनेक प्रकारका फल १७८</p>
+<p>सियारिनॉके नगरमें प्रवेश करनेका फल</p>
+<p>358</p>
+<p>विभिन्न प्रहांके प्रताहित मार्गमें विभिन्न प्रहांके देवोंके हँसने, रोने, नृत्य करने आदिका फल</p>
+<p>308 नदियोंके हँसने रोनेका फल</p>
+<p>गमनका फल</p>
+<p>308</p>
+<p>980 विना बजाये बाजा वजनेका फल</p>
+<p>308</p>
+<p>निर्जीव पदार्थोंके विकृत होनेका फल</p>
+<p>980 नदियोंके जल, उनकी धारा आदिका फल</p>
+<p>150</p>
+<p>पूजादिके स्वयमेव बन्द होनेका फल</p>
+<p>232 अख-शखोंके शब्दोंका फल</p>
+<p>वर्चोंकी छाया तथा अन्य प्रकारसे उनकी</p>
+<p>150 विना बजाये बजनेवाले वादित्रोंका फल</p>
+<p>950</p>
+<p>विक्रतिका फल</p>
+<p>181 आकाशसे अकारण घोर शब्द सुननेका फल</p>
+<p>353</p>
+<p>चन्द्रमाके शंगोंका फल</p>
+<p>289 भूमिके कंपित तथा वृद्योंके अकारण हरे होने-</p>
+<p>चन्द्रश्रंग एवं अन्य चन्द्रोत्पातां द्वारा फल</p>
+<p>538</p>
+<p>शिवलिंगोंके विवाह और सवारियोंके वातालाप- का फल</p>
+<p>959 चीटियोंके निमित्त द्वारा फलकथन</p>
+<p>353</p>
+<p>কা দত</p>
+<p>982</p>
+<p>विषय-सूची</p>
+<p>803 मंगलकलशके अकारण विध्वंसका फल</p>
+<p>द्वितीय और तृतीय मंडलके शुक्रका विचार</p>
+<p>588</p>
+<p>210 नवान वस्तोंके अकारण जलनेका फल</p>
+<p>चतुर्थ मंडलके शुक्रका फल</p>
+<p>588</p>
+<p>290 मांसभन्नी पन्नियोंकी विकृतिका कथन</p>
+<p>पञ्चम संढलके शक्का फल</p>
+<p>299</p>
+<p>531</p>
+<p>चुठवें मंडलके शुक्रका फल जिस सवारी पर जा रहे हों, उनके विकृत</p>
+<p>595</p>
+<p>श्रककी नाग आदि वीथियोंके नचत्र डोनेका फल</p>
+<p>212</p>
+<p>588 दाहिनी ओर, बायों ओर तथा मध्यमें सवारीके</p>
+<p>शकके वीथि गमनका फल</p>
+<p>293</p>
+<p>कृत्तिकादि नचत्रोंके उत्तरकी ओरसे शकके गमन भंग होनेका फल</p>
+<p>838</p>
+<p>কা দত</p>
+<p>818 घोड़ोंके उत्पातों द्वारा फलका कथन</p>
+<p>988</p>
+<p>कृत्तिकादि नचत्रोंके दचिणकी ओरसे</p>
+<p>হারক नचत्रोंके उत्पातका फलादेश</p>
+<p>180</p>
+<p>गमनका फल</p>
+<p>538 सवारी, सेना आदिके विनाश सूचक उत्पात</p>
+<p>980</p>
+<p>ऐरावण पचके गमनका फल</p>
+<p>294 उत्पातोंके विचारकी अत्यावश्यकता</p>
+<p>185</p>
+<p>नागवीथि. वैश्वानरवीथियोंको</p>
+<p>বিয়াসাঁকা उत्पातांके भेदों और स्वरूपोंका विवेचन</p>
+<p>985</p>
+<p>কথন</p>
+<p>294 प्रतिमाओंके उत्पातोंका विचार</p>
+<p>388</p>
+<p>वार और नचत्रांके संयोगसे शुक्रगमनका फल २१६ इन्द्रधनुषके उत्पातका फल</p>
+<p>200</p>
+<p>शकके स्यमें विचरण करनेका फल</p>
+<p>325 आकाश सम्बन्धी उत्पात</p>
+<p>200</p>
+<p>शकके तृतीय मण्डलमें उसकी शयनावस्थाका भूमि पर प्रकृति विषयंय</p>
+<p>200</p>
+<p>500</p>
+<p>298 प्रसव विकार, सवारी विकार आदिका कथन</p>
+<p>209</p>
+<p>चीण और विलम्बी शुकका पद्मम मंडलमें फल २१७ रोग सुचक उत्पात</p>
+<p>505</p>
+<p>लम्बायमान शक्तका फल</p>
+<p>290 धन-धान्य नाशसूचक उत्पात</p>
+<p>505</p>
+<p>शुकके हीन-चारका फल</p>
+<p>290 वर्षांभाव सूचक उत्पात</p>
+<p>205</p>
+<p>कृत्तिकादि नचत्र, दचिणादि दिशाओंमें शुकके अग्निभय सुचक उरपात</p>
+<p>205</p>
+<p>गमनका फल</p>
+<p>290 राजनैतिक उपद्रव सूचक उत्पात</p>
+<p>203</p>
+<p>मधा और विशाखामें मध्यम गतिसे शुक्रके वैयक्तिक हानिलाभ-सुचक उत्पात</p>
+<p>805</p>
+<p>चलनेका फल</p>
+<p>290 नेत्र स्फुरण</p>
+<p>808</p>
+<p>पुनवस, पूर्वापाड़ा, उत्तराषाड़ा और रोहिणीमें अंगस्फरण-अंग फडकनेका फल</p>
+<p>204</p>
+<p>शुक्रकी मध्यम गतिका फल</p>
+<p>295 पर्व्छी पतन और गिरगिट आरोहणका फल-</p>
+<p>वर्षांस्चक शुक्रका गमन</p>
+<p>215 बोधक चक्र</p>
+<p>204</p>
+<p>प्रातःकालमें पूर्वमें शुक और पांछेकी ओर गणित द्वारा छिपकली-परलीके गिरनेका फल</p>
+<p>205</p>
+<p>ब्रहस्पतिके रहनेका फल</p>
+<p>295 पञ्चदश अध्याय</p>
+<p>209-280</p>
+<p>विभिन्न आकारके शुक्रका कृत्तिकादि नचत्रोंमें</p>
+<p>गमन करनेका फल</p>
+<p>385 श्रकवारका वर्णन करनेकी प्रतिज्ञा</p>
+<p>200</p>
+<p>शकके बायों ओरसे गमन करनेका फल</p>
+<p>315 राजका महत्त्व</p>
+<p>2019 शुकके अस्त और उदयका सामान्य कथन</p>
+<p>शकके दचिण ओरसे गमन करनेका फल</p>
+<p>385</p>
+<p>209 शुक, बृहस्पति और चन्द्रमाकी किरणोंके घातित</p>
+<p>शुक्रके घातका फल</p>
+<p>220 होनेका फल</p>
+<p>शुक्रके आरोइणका फल</p>
+<p>220</p>
+<p>205 शुकके छुः मण्डलोंका कथन</p>
+<p>नचत्रोंके भेदन करनेका शुक्रका फल</p>
+<p>223</p>
+<p>2019 शुकके मण्डलोंके नचत्र और उनके नाम</p>
+<p>उत्तराफालगूनी आदि नचत्रोंमें शुकके बायीं</p>
+<p>205 मण्डलोंमें शुक्रके गमनका फल</p>
+<p>और दायीं ओरसे आरूड होनेका फल</p>
+<p>205</p>
+<p>999</p>
+<p>विभिन्न नचत्रोंमें विभिन्न प्रकारसे शुकके गमन शुकके उदय और अस्त द्वारा विभिन्न देशोंके शुभाशुभत्वका विचार</p>
+<p>करनेका फल</p>
+<p>305</p>
+<p>223</p>
+<p>भद्रबाहसंहिता शुक्रके अस्तदिनोंकी संख्या</p>
+<p>मध्यमार्गमें शनिके उदयास्तका फल</p>
+<p>220</p>
+<p>285 शुकके मागोंका फलादेश</p>
+<p>शनिके दचिण सार्गमें गमन करनेका फल</p>
+<p>220</p>
+<p>285 गज, ऐरावण, जरदगव, अजवीथि और वैश्वानर</p>
+<p>शनिकी प्रदक्तिणाका फल</p>
+<p>285 वीथिका फल</p>
+<p>225</p>
+<p>शनिके अपसब्य मार्गमें गमन करनेका फल</p>
+<p>283 शकके विभिन्न वर्णोंका फल</p>
+<p>399</p>
+<p>शनि पर चन्द्र परिवेषका फल</p>
+<p>283 एक नचत्र पर शुकके विचार करनेकी दिन-</p>
+<p>चन्द्रमा और शनिके एक साथ होनेका फल</p>
+<p>285 संख्या</p>
+<p>399</p>
+<p>शनिके वेधका फल</p>
+<p>285 शुकके प्रवास और वक होनेका कथन</p>
+<p>230</p>
+<p>शनिके कृत्तिका और गुरुके विशाखा नचत्र पर पूर्वदिशामें एक नचत्र पर कुछ दिनों तक शुक</p>
+<p>रहनेका फल</p>
+<p>588 के रहनेका फल</p>
+<p>२३१</p>
+<p>श्वेत रंगके शनिका फल</p>
+<p>588 अस्तकालमें शुककी स्थितिका कथन</p>
+<p>239</p>
+<p>शनिके क्रणवर्णका फल</p>
+<p>885 दीप्तवकका कथन</p>
+<p>229</p>
+<p>शनिके युद्धका फल</p>
+<p>588 तीनों बक्रोंका कथन</p>
+<p>२३२</p>
+<p>शनिके अस्तोदयका फल</p>
+<p>288 वायव्यवकका स्वरूप और फल</p>
+<p>232</p>
+<p>द्वादश राशियोंमें शनिकी स्थितिका फल</p>
+<p>284 शुक्रके अतिचारोंका कथन</p>
+<p>235</p>
+<p>शनिके उदयका विचार</p>
+<p>385 शकके अतिचारोंका फल</p>
+<p>२३२</p>
+<p>शनिके अस्तका विचार</p>
+<p>285 द्वारा शुक्रके सृगवीथिमें पहुँचनेका फल</p>
+<p>233</p>
+<p>नचत्रानुसार शनिका फल</p>
+<p>280 अजवीथिकी पुनः प्राप्तिका कथन</p>
+<p>538</p>
+<p>240-250</p>
+<p>सप्तदश अध्याय जरद्गव, गोवीथि, ऐरावणवीथि, नागवीथिकी पुनः प्राप्तिका कथन</p>
+<p>538</p>
+<p>गुरुके उदयास्तके कथनकी प्रतिज्ञा</p>
+<p>240 वीथियोंमें शुकके अस्त होनेके पश्चात् पुनः</p>
+<p>बृहस्पतिके मंडलका अशुभत्व</p>
+<p>240</p>
+<p>11 33 प्राप्तिका समय</p>
+<p>234</p>
+<p>बहस्पतिके मेचकवर्णके मंडलका फल</p>
+<p>240 शुकके वर्णोंका फल</p>
+<p>२३६</p>
+<p>बहस्पतिके तीन-चार नचत्रोंके बीचके गमनin the शुक्रके चार, वक्र, उदय, अतिचार आदिका</p>
+<p>का फल</p>
+<p>240 कधन</p>
+<p>२३६</p>
+<p>बहस्पतिके मध्यम मागेका कथन</p>
+<p>240 शकोदयका विचार</p>
+<p>230</p>
+<p>बुहस्पतिके दक्षिण मार्गके नचत्र</p>
+<p>240 श्रकास्तका विशेष विचार</p>
+<p>220</p>
+<p>बहस्पतिका दचिणोत्तर मार्ग</p>
+<p>249 शककी वीथियोंका विस्तृत कथन</p>
+<p>230</p>
+<p>बहस्पति और केतके दलिण मार्गका कथन</p>
+<p>249 शुकके छहां मण्डलोंका कथन तथा उनका</p>
+<p>ब्रहस्पति और केतुके दचिण मार्गका फल</p>
+<p>249 विस्तृत फल</p>
+<p>235</p>
+<p>बहस्पतिमें दीष्ठ होकर उत्तरकी ओरसे स्वाति शकके उदयास्तका विशेष फल</p>
+<p>355</p>
+<p>नचत्रके गमनका फल</p>
+<p>249 षोडश अध्याय</p>
+<p>288-283</p>
+<p>बहस्पतिके हस्वमार्ग, प्रतिलोम और अनुलोम- शनिचारके वर्णनकी प्रतिज्ञा</p>
+<p>मार्गका कथन</p>
+<p>281</p>
+<p>249 दचिण मार्गमें शनिके अस्त होनेका समय</p>
+<p>बहस्पतिके संवरसर वर्षका फल</p>
+<p>242</p>
+<p>बुहस्पतिके पुष्यादि दो नचत्रोंके गमनका फल २५२ प्रमाण</p>
+<p>583 शनिके दो नचन्न प्रमाण गमन करनेका फड</p>
+<p>बृहस्पतिके गुरुपुच्य योगके समान योग करने-</p>
+<p>583</p>
+<p>वाळे नचत्र शनिके तीन या चार नचत्र प्रमाण गमनका</p>
+<p>242</p>
+<p>बुहस्पतिके नचत्रांके अनुसार अंग-प्रत्यंगोंका</p>
+<p>285 দান্ত उत्तरमार्गमें वर्णके अनुसार शनिका फल</p>
+<p>विवेचन</p>
+<p>285 बृहस्पति द्वारा कृत्तिका और रोहिणीके घातका</p>
+<p>द्चिण मार्गमें बुध द्वारा नचत्र अस्तका फल</p>
+<p>839</p>
+<p>उयेष्ठा और स्वातिमें बुधके रहनेका फल</p>
+<p>284</p>
+<p>243 দ্দন্ত</p>
+<p>शुकके सम्मुख वुधके रहनेका फल</p>
+<p>२६५</p>
+<p>201 1012</p>
+<p>243 पुष्यनचत्रके घातका फल</p>
+<p>विवर्ण और अशुभ आकृतिके बुधका द्चिण</p>
+<p>1112 सौम्यायन संवत्सरमें विशाखा नचत्र पर वृह-</p>
+<p>मार्गका फल</p>
+<p>284 स्वतिके गमनका फल</p>
+<p>२५३</p>
+<p>बुधके उदयका विशेष फल माध, फाल्गुन, चैत्र आदि बृहस्पतिके वयाँ-</p>
+<p>284</p>
+<p>388</p>
+<p>243</p>
+<p>पाराशरके अनुसार बुधका फलादेश का फल वेशाख वर्षका फल</p>
+<p>248</p>
+<p>देवलके मतसे फलादेश</p>
+<p>290 आपाइ वर्षका फल</p>
+<p>248</p>
+<p>उन्नीसवाँ अध्याय</p>
+<p>285-292 आवण, भाद्रपद, आश्विन वर्षीका फल</p>
+<p>548</p>
+<p>मंगलके चार, प्रवासादिके कथनकी प्रतिज्ञा</p>
+<p>285 बृहस्पतिके नचत्रोंका फल</p>
+<p>548</p>
+<p>मंगलके चार और प्रवासकी समय गणना</p>
+<p>255 स्वाति, अनुराधा, मूल, विशाखा और शत-</p>
+<p>मंगलके शुभ और अशुभका विचार</p>
+<p>255 भिषामें बुहस्पतिके अभिघातित होनेका फल २५५</p>
+<p>प्रजापति मंगलका कथन</p>
+<p>245 ब्रहस्पति द्वारा बायीं और दाहिनी ओर नचत्रों-</p>
+<p>ताम्रवर्णके मंगलका फल</p>
+<p>२६८</p>
+<p>244 का अभिधातित होनेका फल</p>
+<p>रोहिणी नचत्र पर मंगलकी कुचेष्टाका वर्णन</p>
+<p>258 बुहस्पतिके चन्द्रमाकी प्रद्चिणाका फल</p>
+<p>244</p>
+<p>335</p>
+<p>दन्तिण मंगलके सभी द्वारोंके अवलोकनका फल</p>
+<p>२५६ चन्द्र द्वारा बृहस्पतिके आच्छादनका फल</p>
+<p>मंगलका पाँच प्रधान वक</p>
+<p>339 मासके अनुसार गुरुके राशि परिवर्तनका फल</p>
+<p>244</p>
+<p>उध्यावकका स्वरूप और फल</p>
+<p>335</p>
+<p>240 द्वादश राशि स्थित गुरुफल</p>
+<p>शोषमुख वक्रका स्वरूप और फल</p>
+<p>335</p>
+<p>345 बुहस्पतिके वक्री होनेका विचार</p>
+<p>200</p>
+<p>ब्याल वक्रका स्वरूप और फल</p>
+<p>389 गुरुका नच्चत्र भोग विचार</p>
+<p>लोहित वक्रका स्वरूप और फल</p>
+<p>2005</p>
+<p>280 गुरुके उदयका फलादेश</p>
+<p>लोहमुद्गर वक्रका स्वरूप और फल</p>
+<p>200</p>
+<p>280 गुरुके अस्तका विचार</p>
+<p>मंगलके वकानुवकका फल</p>
+<p>200</p>
+<p>335-235</p>
+<p>संगलके वकगति द्वारा गमन और नचत्र घात- अष्टादश अध्याय बुधके प्रवासादिके वर्णनकी प्रतिज्ञा</p>
+<p>209</p>
+<p>249</p>
+<p>का फल</p>
+<p>अपगतिसे गमन करनेका फल सात प्रकारकी बुधकी गतियोंके नाम</p>
+<p>709</p>
+<p>289 बुधकी शुभ और पाप गतियोंका विवेचन</p>
+<p>वकगतिसे धनिष्टादि सात नचत्रोंके भोगका फल २७१</p>
+<p>289</p>
+<p>कर, कुद्ध और ब्रह्मधाती होकर मंगलके गमन-</p>
+<p>289 बुधका नियतचार</p>
+<p>205</p>
+<p>का फल बुधकी गतियोंका कथन</p>
+<p>282</p>
+<p>संगलके वर्ण, कान्ति और स्परांका फल</p>
+<p>202</p>
+<p>245 वर्णानुसार बुधका फल</p>
+<p>भौमका द्वादश राशियोंमें स्थित होनेका फल</p>
+<p>202</p>
+<p>242 वुधकी वीथियोंका कथन</p>
+<p>नच्चोंके अनुसार मंगलका फल</p>
+<p>508</p>
+<p>२६३ बुधकी कान्तिका फल अन्य प्रह द्वारा बुधकी दक्षिण वीथिकाके भेदन</p>
+<p>बीसवाँ अध्याय</p>
+<p>295-255</p>
+<p>राहु-चारके कथनको प्रतिज्ञा</p>
+<p>305</p>
+<p>२६३ का फल</p>
+<p>राहकी प्रकृति, विकृति आदिके अनुसार फल बुध द्वारा अन्य प्रहोंके भेदनका फल</p>
+<p>२६३</p>
+<p>प्राप्तिका काल</p>
+<p>208 कृत्तिका नचत्रमें लालवणके बुधका फल</p>
+<p>२६४</p>
+<p>चन्द्रमाकी विकृतिका फल</p>
+<p>२७६ विशाखामें विवर्ण बुधका फल</p>
+<p>288</p>
+<p>राहुके आगमनके चिह्न और फल</p>
+<p>200 मासोदित बुधका अनुराधामें फल</p>
+<p>885</p>
+<p>205 विकृत वर्णके बुधका अवण नचत्रमें रहनेका फल २६४</p>
+<p>चन्द्रप्रहणके संकेतका कथन चन्द्रप्रहण लगनेके चिह्न और पहिचान</p>
+<p>305</p>
+<p>जमि शीतकेतुका स्वरूप और फल</p>
+<p>239 चन्द्रमाके परिवेषके अनुसार राहुका कथन</p>
+<p>भटकेतु और भवकेतुका स्वरूप और फल</p>
+<p>305</p>
+<p>255 चन्द्रमा द्वारा ग्रहणके रंगका वर्णन</p>
+<p>250</p>
+<p>औहालककेत का स्वरूप और फल</p>
+<p>335 ग्रहणके आगमके चिह्न</p>
+<p>काश्यप श्वेतकेतका स्वरूप और फल</p>
+<p>250</p>
+<p>339 चन्द्रप्रहणके अन्य चिह्र</p>
+<p>आवतंकेत, रशिमकेत, वसाकेत,</p>
+<p>259</p>
+<p>कुमुद्केतु, चन्द्रसाकी आभाका फल</p>
+<p>259</p>
+<p>कपाल किरन, मणिकेत और</p>
+<p>रीद्रकेतुका राशि तथा समयके अनुसार प्रहणका फल</p>
+<p>स्वरूप और फलादेश</p>
+<p>259</p>
+<p>235 चन्द्रग्रहणके दिन यात्राका निषेध</p>
+<p>259</p>
+<p>संवर्त बेतुका स्वरूप और फल</p>
+<p>300 चन्द्रग्रहणका विभिन्न इष्टियांसे फल</p>
+<p>252</p>
+<p>ध्वकेतुका स्वरूप और फल</p>
+<p>300 चन्द्रप्रहणके रंग द्वारा फल</p>
+<p>252</p>
+<p>अमृतकेतु का स्वरूप और फल</p>
+<p>300 चन्द्रप्रहग सम्बन्धी अन्य शकुनोंका वर्णन</p>
+<p>253</p>
+<p>दुष्टकेतुका फल</p>
+<p>300 द्वादश राशियोंके अनुसार राह फल</p>
+<p>328</p>
+<p>२७ नचत्रोंके अनुसार हुष्ट केंगुओंका घातक फल ३०० राहु द्वारा होनेवाले चन्द्रप्रहणका फल</p>
+<p>225</p>
+<p>बाईसवाँ अध्याय</p>
+<p>302-308 नचत्रानुसार चन्द्रप्रहणका फल</p>
+<p>250</p>
+<p>सुर्य-चारके कथनकी प्रतिज्ञा</p>
+<p>505 नचत्रोंका सिद्ध फल</p>
+<p>255</p>
+<p>उदयकालीन सूर्यके उदयका फल</p>
+<p>505 इकीसवाँ अध्याय</p>
+<p>258-308</p>
+<p>दिशाओंके अनुसार सुर्यके उदय</p>
+<p>कालकी केतुओंके वर्णनकी प्रतिज्ञा</p>
+<p>258</p>
+<p>आकृतिका फलादेश</p>
+<p>203 केतुओंके चिह्नांका कथन</p>
+<p>258</p>
+<p>श्रंगी वर्णके सर्यंका फलादेश</p>
+<p>308 केतुवर्णका फल</p>
+<p>258</p>
+<p>अस्तकालीन सुर्यंका फल</p>
+<p>308 तीन सिरके केतु फल</p>
+<p>280</p>
+<p>चन्द्रमा और सुर्यंके पर्वकालका फल</p>
+<p>308 खिद्र रहित केतुका फल</p>
+<p>035</p>
+<p>सुर्य और चन्द्र नचत्रोंका कथन</p>
+<p>308 ध्रमवर्णके केत्का फल</p>
+<p>सुर्यंका संक्रान्तियोंके अनुसार फडादेश</p>
+<p>250</p>
+<p>204 केतुकी शिखाका फल</p>
+<p>280</p>
+<p>तेईसवाँ अध्याय</p>
+<p>395-005 गोलकेतुका स्वरूप और फल</p>
+<p>035 विकान्त केतुका स्वरूप और फल</p>
+<p>रात्रिमें प्रत्येक महानेके चन्द्रमाका विचार</p>
+<p>289</p>
+<p>200 कबन्ध केतुका स्वरूप और फल</p>
+<p>चन्द्रमाकी श्रङ्गोन्नति का विचार</p>
+<p>289</p>
+<p>200 मंडली और मयूरपत्नी केतु</p>
+<p>चन्द्रमाकी आभाका कथन</p>
+<p>289</p>
+<p>200 धूमकेतु समान केतका फल</p>
+<p>चन्द्रमाके वर्णका विचार</p>
+<p>135</p>
+<p>300 धूमकेतुका विशेष फल</p>
+<p>चत्र्थी, पंचमी और पष्ठी तिथिमें चन्द्रमाकी</p>
+<p>939 केत्दयका फल</p>
+<p>विक्रतिका फल</p>
+<p>285</p>
+<p>305 विषथ केतुका फल</p>
+<p>सप्तमी और अष्टमीकी चन्द्र विकृतिका फल ३०८</p>
+<p>285 स्वाति नचत्रमें उदित केतका फल</p>
+<p>नवमी और दशमीको होनेवाली चन्द्रमाकी</p>
+<p>535 सदश केतुका फल</p>
+<p>835</p>
+<p>विक्रतिका फल</p>
+<p>305 भय उत्पन्न करनेवाले केतुओंकी नामावली</p>
+<p>एकादशी और द्वादशीकी चन्द्रविकृतिका फल ३०=</p>
+<p>839</p>
+<p>त्रयोदशी और चतुर्दशीको चन्द्रमाकी विकृति- उत्पात नहीं करनेवाले केत्</p>
+<p>284 केत शान्तिके लिए पूजा विधानकी आवश्यकता २१५</p>
+<p>কা দত</p>
+<p>305 केतुओंके भेद और स्वरूप</p>
+<p>पूर्णिमाको चन्द्रविकृतिका फल</p>
+<p>285</p>
+<p>305</p>
+<p>प्रतिपदादि तिथियोंमें चन्द्रमामें अन्यग्रहोंके १८८० केतओंकी संख्या और फल</p>
+<p>835 केतुओंका विशेषफल</p>
+<p>प्रविष्ट होनेका फल</p>
+<p>285</p>
+<p>305 चन्द्रमाके विपर्यंय होनेका फल</p>
+<p>चन्द्रमाकी आरोहण स्थितिका फल</p>
+<p>305</p>
+<p>320 विवर्ण चन्द्रमाके विभिन्न वीथियों और नचत्रोंमें</p>
+<p>राहु, केतु, चन्द्रमा, शुक और मंगलके उत्तरसे गमन करनेका फल</p>
+<p>290</p>
+<p>उत्तर द्वारके सेवन करनेका फल</p>
+<p>३२म चन्द्रमाके वैश्वानर आदि मागोंमें</p>
+<p>विभिन्न</p>
+<p>चन्द्रमाकी विशेष स्थिति द्वारा सोना, चाँदी प्रकारका फल</p>
+<p>399</p>
+<p>आदिकी तेजी-मन्दीको जाननेकी प्रक्रिया</p>
+<p>३२८ विभिन्न नचत्रोंमें चन्द्रमाके घातित होनेका फल ३१२</p>
+<p>कमजोर प्रहोंके गमनका फल</p>
+<p>328 सूर्यधातका फल</p>
+<p>292</p>
+<p>चन्द्रमाकी विभिन्न कांति, उद्य, अस्त द्वारा केतुचातका फल</p>
+<p>292</p>
+<p>तेजी-मन्दीका विचार</p>
+<p>378 चीण चन्द्रमाका फल</p>
+<p>393</p>
+<p>नचत्रांके सम्बन्धसे प्रहोंकी विशेष स्थिति हारा चन्द्रमाके रूपवीथि, मार्ग, मंडल आदिका</p>
+<p>फलादेश</p>
+<p>330 कथन</p>
+<p>338</p>
+<p>द्वादश पूर्णमासियोंका विचार</p>
+<p>229 विभिन्न इष्टियोंसे चन्द्रमाका फल</p>
+<p>भौमग्रहकी स्थितिके अनुसार तेजी-मन्दीका द्वादश राशियोंके अनुसार चन्द्र फल</p>
+<p>294</p>
+<p>विचार</p>
+<p>222 चौवीसवाँ अध्याय</p>
+<p>380-328</p>
+<p>बुधप्रहकी स्थितिके अनुसार तेजी मन्दी विचार ३३३</p>
+<p>गुरुग्रहको स्थितिका फलादेश प्रहयुद्धका वर्णन</p>
+<p>290</p>
+<p>338 यायी संज्ञक प्रह</p>
+<p>शुक्रकी स्थितिका फलादेश</p>
+<p>390</p>
+<p>338</p>
+<p>शुक्रके उदय दिनका नचत्रानुसार फल ग्रह युद्धके साथ अन्य बातोंका विचार</p>
+<p>290</p>
+<p>234 यायीकी परिभाषा</p>
+<p>शनिका फछादेश</p>
+<p>290</p>
+<p>३३५</p>
+<p>तेजी-मन्दीके लिए उपयोगी पंचवारका कथन ३३५ जय-पराजय सूचक प्रहोंके स्वरूप</p>
+<p>295</p>
+<p>संक्रान्तिके वारोंका फल चन्द्रधात और राहधातका कथन</p>
+<p>294</p>
+<p>३३५</p>
+<p>मकर संकान्तिका फल शुक्रधातका कथन</p>
+<p>398</p>
+<p>३३६ प्रहयुद्धके समय होनेवाले प्रहवणोंके अनुसार</p>
+<p>संकान्तिके गणित द्वारा तेजी-मन्दीका परिज्ञान ३३६</p>
+<p>वारानुसार संकान्तिका फलावबोधक चक फलादेश</p>
+<p>330</p>
+<p>398 युद्ध करनेवाले प्रहके वर्णके अनुसार फल</p>
+<p>धव, चर, उग्र, मिश्र, लघु, सृदु, तीचण</p>
+<p>320 प्रहों द्वारा परस्पर युद्धका वर्णन</p>
+<p>संज्ञक नचत्र</p>
+<p>230</p>
+<p>320 रोहिणी नचत्रके घातित होनेका फल</p>
+<p>353</p>
+<p>दग्ध संज्ञक नचत्र</p>
+<p>330 प्रहोंकी वात, पित्तादि प्रकृतियोंका विचार</p>
+<p>333</p>
+<p>मास शून्य नचत्र</p>
+<p>३३७ ग्रहोंके नचत्रोंका कथन</p>
+<p>322</p>
+<p>संक्रान्तिवाहन फलावबोधक चक</p>
+<p>335 ग्रहयुद्धके भेद और उनका स्वरूप</p>
+<p>325</p>
+<p>रविनचत्र फल</p>
+<p>338 ग्रहयुद्धके अनुसार देश, विदेशका फल</p>
+<p>ज्ञात</p>
+<p>शकाब्द परसे चैत्रादिमासोंमें समम्त वस्तुओं</p>
+<p>328</p>
+<p>की तेजी-मन्दी अवगत करनेके लिए अवाङ्क करना</p>
+<p>380</p>
+<p>उक्त चक्र द्वारा तेजी-मन्दी निकालनेकी विधि</p>
+<p>389</p>
+<p>328-183 पचोसवाँ अध्याय</p>
+<p>दैनिक तेजी-मन्दी जाननेका नियम</p>
+<p>289</p>
+<p>324 ग्रह निमित्तकी आवश्यकता पर जोर</p>
+<p>देश तथा नगरोंके ध्रवा</p>
+<p>383 प्रहोंकी आकृति, वर्ण तथा विभिन्न प्रकारके</p>
+<p>मासध्रवा, सूर्यराशिध्रवा, तिथिध्रवा तथा वार</p>
+<p>395 चिह्नों द्वारा तेजी मंदीका विचार</p>
+<p>ध्रवाका कथन</p>
+<p>383 शक और चन्द्रमाके नचन्नों द्वारा तेजी-मन्दोका</p>
+<p>नचत्रोंकी धुवा</p>
+<p>395</p>
+<p>383 विचार</p>
+<p>पदार्थोंकी धुवा</p>
+<p>389 नज्त्रोंके सम्बन्धानुसार विभिन्न प्रहों द्वारा तेजी-</p>
+<p>दैनिक तेजी-मन्दी निकालनेकी अन्य रीति</p>
+<p>320</p>
+<p>383 मन्दीका विचार वस्तु विंशोपक, नचत्रविंशोपक, संकान्तिविंशो-</p>
+<p>नचत्रोंमें चन्द्रमाकी स्थितिका विचार</p>
+<p>3 5 8 पक और तिथि विंशोपक</p>
+<p>नचत्रोंके अनुसार नवीन वस्त्र धारणका फल</p>
+<p>285</p>
+<p>344 तेजी-मन्दी निकालनेकी विधि</p>
+<p>शान्ति गृह, वाटिका विधायक नचन्न</p>
+<p>388</p>
+<p>585</p>
+<p>घोडेकी सवारी विधायक नचत्र</p>
+<p>3 4 4 तेज्ञी-सन्दी निकालनेके अन्य नियम</p>
+<p>383</p>
+<p>विष शस्तादि विधायक नचन्न</p>
+<p>335 छञ्बीसवाँ अध्याय</p>
+<p>388-382</p>
+<p>आभूषणादि विधायक नचत्र</p>
+<p>388</p>
+<p>मित्रकर्मादि विधायक नचत्र</p>
+<p>388 संगळाचरण</p>
+<p>388</p>
+<p>ग्रहोंका विकार</p>
+<p>350 स्वर्गांके आनेके कारण और उनके भेद</p>
+<p>388</p>
+<p>तीसवाँ अध्याय [परिशिष्टाध्याय] ३६६-३६४ वात, पित्त और कफ प्रकृतिवालोंके द्वारा दृश्य स्वप्न</p>
+<p>388</p>
+<p>निमित्त कथनकी प्रतिज्ञा</p>
+<p>375 राज्य प्राप्ति सुचक स्वप्न</p>
+<p>384</p>
+<p>भोम, अन्तरिच आदि आठ प्रकारके निमित्त</p>
+<p>395 लाभ सुचक स्वप्न</p>
+<p>385</p>
+<p>रोगोंकी संख्याका कथन</p>
+<p>385 जय सूचक स्वप्न</p>
+<p>384</p>
+<p>द्विधा सल्लेखनाका वर्णन</p>
+<p>348 विपत्ति मोचन सुचक स्वप्न</p>
+<p>386</p>
+<p>अरिष्टोंका कथन</p>
+<p>300 धन-धान्य वृद्धि सूचक स्वप्न</p>
+<p>380</p>
+<p>'ॐ णमो अरिरंताणं "'पुलिन्दिनी स्वाहा' इस शखघात, पीड़ा तथा कष्ट सचक स्वम</p>
+<p>385</p>
+<p>मन्त्रको पड़कर अरिष्टोंके निरीचगका उपदेश ३७३ स्ती-प्राप्ति सूचक स्वप्न</p>
+<p>385</p>
+<p>'ॐ हीं रक्ते रक्ते "हीं स्वाहा' इस मन्त्रसे स्रयुस् वक स्वग्न</p>
+<p>385 कल्याण-अकल्याण सूचक स्वप्न</p>
+<p>385</p>
+<p>अभिमन्त्रित होकर छायादर्शनका उख्छेख</p>
+<p>304 शोकसूचक अशुभ स्वप्न</p>
+<p>340</p>
+<p>कृष्माण्डिनादेवीके जाप पूर्वक छायाको देखनेका लदमीप्राप्ति सूचक स्वप्न</p>
+<p>340</p>
+<p>विधान</p>
+<p>395 धनवृद्धिसचक स्वप्न</p>
+<p>349</p>
+<p>छायापुरुषके दर्शन द्वारा अरिष्टका कथन</p>
+<p>305 निश्चयमृत्यु सूचक स्वप्न</p>
+<p>249</p>
+<p>स्वप्नफलका कथन</p>
+<p>308 शीधमृत्य सुचक स्वप्न</p>
+<p>दोपज, इष्ट आदि आठ प्रकारके स्वप्नोंका कथन ३ ८ ७</p>
+<p>342 सामूहिक भय सुचक स्वध्न</p>
+<p>342</p>
+<p>सफल तथा निष्फल प्रश्नका निरूपण</p>
+<p>350 शरीरके विनाशक स्वप्न</p>
+<p>342</p>
+<p>स्वप्नका गुरुके अतिरिक्त अन्य व्यक्तिके समज्ञ एक सप्ताहमें फल देनेवाले स्वप्न</p>
+<p>३५२</p>
+<p>प्रकाशित न करनेका विधान</p>
+<p>350 लाभ करानेवाले स्वप्न</p>
+<p>343 स्वप्नांके सात भेदांका वणन</p>
+<p>अभिमन्त्रित तैलमें मुखकी झाया द्वारा अरिष्ट</p>
+<p>344</p>
+<p>का विचार</p>
+<p>358 अवगके स्वर्णांका फल</p>
+<p>344</p>
+<p>शब्दश्रवण द्वारा शुभाशुभ फलका कथन</p>
+<p>380 कवगके स्वप्नोंका फल</p>
+<p>340</p>
+<p>शकुनविचार</p>
+<p>380 चवगके स्वप्नोंका फल</p>
+<p>345</p>
+<p>भूमिपर सुर्यकी छायाका दर्शनकर अरिष्टके कथन तवगंके स्वप्नोंका फल</p>
+<p>344</p>
+<p>का निरूपण</p>
+<p>389 पवर्गके स्वप्नोंका फल</p>
+<p>245</p>
+<p>रोगोके हाथ द्वारा रोगीके अरिष्टका संकेत</p>
+<p>582 यवगके स्वप्नोंका फल</p>
+<p>348</p>
+<p>षोडशदल कमलचक द्वारा आयुपरीचा</p>
+<p>282 तिथियोंके अनुसार स्वप्नोंके फल</p>
+<p>340</p>
+<p>अश्विनी आदि २७ नचत्रोंमें वस्त्रधारणका फल- धनप्राप्ति सुचक स्वप्न</p>
+<p>340</p>
+<p>कथन</p>
+<p>3 83 सन्तानोत्पादक स्वप्न</p>
+<p>340</p>
+<p>नूतन वस्तके कटने-फटने छिड़ आदिके फलका मरण सूचक स्वप्न</p>
+<p>249 पाश्चात्य विद्वानोंके मतानुसार स्वप्न</p>
+<p>389</p>
+<p>निरूपण</p>
+<p>835 अकारादिक्रमसे स्वर्णांका विचार</p>
+<p>389</p>
+<p>विवाह, राज्योत्सव आदि कालमें वच्च धारण सत्ताईसवाँ अध्याय</p>
+<p>368-365</p>
+<p>का शुभफल</p>
+<p>284 तुफान सुचक उत्पात</p>
+<p>348</p>
+<p>श्लोकानुकमणिका</p>
+<p>384</p>
+<p><em>Scan pages 68–79 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: प्रस्तावना">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+प्रस्तावना
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. प्रथमोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

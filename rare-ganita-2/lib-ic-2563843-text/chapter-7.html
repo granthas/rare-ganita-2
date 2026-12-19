@@ -1,0 +1,686 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. चतुर्थोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: चतुर्थोऽध्यायः<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 चतुर्थोऽध्यायः<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>१. धारा मु॰ C. I २. प्रभावस्तु मु॰ C. I ३. मेघः A. B. C. मु॰ I ४. भीचं मु॰ C. I भ. सुवर्ण आ०। ६. वर्ष आ०। ७. जलागमे आ०। म. पीतके आ०। १. मुद्रित C में इसके पूर्व ‘नचत्रप्रतिमानस्तु महामेघस्तदा भवेत्’ यह पाठ भी मिलता है। १०. सागरस्य आ०।</p>
+<p>आदित्यपरिवेषस्तु यदा सर्वदिनं भवेत् ।</p>
+<p>चुद्धयं जनमारिश्व शस्त्रकोपं च निदिंशेत ॥१४॥</p>
+<p>सूर्यका परिवेष सारे दिन उदयसे अस्त तक बना रहे तो जुधाका भय, मनुष्योंका महा- मारी द्वारा मरण एवं युद्धका प्रकोप होता है ॥१४॥</p>
+<p>हरते सर्वसस्यानामीतिर्भवति दारुणा ।</p>
+<p>वृत्तगुल्मलतानां च वर्त्तनीनां' तथैव च ॥१४॥</p>
+<p>उक्त प्रकारके परिवेषसे सभी प्रकारके धान्योंका नाश, घोर ईति-भीति और वृत्तों, गुल्मों- कुरमुटों, छताओं तथा पथिकोंको हानि पहुँचाती है ॥१४॥</p>
+<p>यतः खण्डस्तु हश्येत ततः प्रविशते परः ।</p>
+<p>ततः प्रयत्नं कुर्वीत रत्तणे पुरराष्ट्रयोः ॥१६॥</p>
+<p>उपर्युक्त समस्त दिनव्यापी सूर्य परिवेषका जिस ओरका भाग खण्डित दिखाई दे, उस दिशासे परचक का प्रवेश होता है, अतः नगर और देशकी रत्ताके लिए उस दिशामें प्रवन्ध करना चाहिए ॥१६॥</p>
+<p>रक्तों वा यथाभ्युदितं कृष्णपर्यन्त एव चं।</p>
+<p>परिवेषो रविं रुन्ध्याद् 'राजव्यसनमादिशत् ॥१७॥</p>
+<p>रक्त अथवा कृष्णवर्ण पर्यन्त चार वर्णवाला सूर्यका परिवेष हो और वह उदित सूर्यको आच्छादित करे तो कष्ट सचित होता है ॥१७॥</p>
+<p>यदा त्रिवर्णपर्यन्तं परिवेषो दिवाकरम् ।</p>
+<p>तद्राष्ट्रमचिरात् कालाद् दस्युभिः परिछप्यते ॥१=॥</p>
+<p>यदि तीन वर्णवाला परिवेष सूर्यमण्डलको ढक ले तो डाकुओं द्वारा देशमें उपद्रव होता है तथा दस्युवर्णकी उन्नति होती है ॥१=॥</p>
+<p>हरितो नीलपर्यन्तः परिवेषो यदा भवेत् ।</p>
+<p>आदित्ये यदि वा सोमे राजव्यसनमादिशेत् ॥१६॥</p>
+<p>यदि हरे रंग से लेकर नीलेरंग पर्यन्त परिवेष सूर्य अथवा चन्द्रमाका हो तो प्रशासक वर्गको कष्ट होता है ॥१६॥</p>
+<p>दिवाकरं बहुविधः परिवेषो रुणद्धि हि ।</p>
+<p>ेंभिद्यते बहुधा वापि गवां मरणमादिशेत् ॥२०॥</p>
+<p>यदि अनेक वर्णवाला परिवेष सूर्यमण्डलको अवरुद्ध कर ले अथवा खण्ड-खण्ड अनेक प्रकारका हो तथा सूर्यको ढक छे तो गायोंका मरण सूचित होता है ॥२०॥</p>
+<p>१. तस्मिन्तुत्पातदर्शने मु० C. । २. प्रयत्नं तत्र मु० । ३. रक्तं मु० A. । ४. अभ्युद्येत् मु० C. 1 ५ खे मु॰ D. 1 ६. रवि मु॰ D. 1 ७. विन्दात् आ० । म. राजा मु॰ A., राजा मु॰ C. 1 ह. बिलुप्यते, और परिताप्यते, ये दोनों ही पाठ मिलते हैं। आ० । १०. राष्ट्रचोभो भवेत् तस्य, मु० ।</p>
+<p>'यदाऽतिम्रुच्यते शीघं दिशश्वैवाभिवर्धते ।</p>
+<p>गवां विलोपमपि च तस्य राष्ट्रस्य निर्दिशेत् ॥२१॥ जिस दिशामें सूर्यका परिवेष शोध हटे और जिस दिशामें बढ़ता जाय उस दिशामें राष्ट्रकी गायोंका लोप होता है-गायोंका नाश होता है ॥२१॥</p>
+<p>अंशुमाली यदा तु स्यात् परिवेषः समन्ततः।</p>
+<p>तदा सपुरराष्ट्रस्य देशस्य रुजमादिशेत ॥२२॥</p>
+<p>सुर्यका परिवेष यदि सूर्यके चारों ओर हो तो नगर, राष्ट्र और देशके मनुष्य महामारीसे पीड़ित होते हैं ॥२२॥</p>
+<p>ग्रहनचत्रचन्द्राणां परिवेषः प्रगृह्यते ।</p>
+<p>अभीच्णं यत्र वर्तेत' तं देशं परिवर्जयेत् ॥२३॥</p>
+<p>ग्रह-सूर्यादि सात ग्रह, नज्ञ-अश्विनी, भरणी आदि २५ नज्ञ और चन्द्रमाका परिवेष निरन्तर बना रहे और वह उस रूपमें प्रहण किया जाय तो उस देशका परित्याग कर देना चाहिए, यतः वहाँ शीघ्र ही भय उपस्थित होता है ॥२३॥</p>
+<p>परिवेषो विरुद्धेषु नचत्रेषु गृहेषु च ।</p>
+<p>कालेषु दृष्टिविंज्ञेया भयमन्यत्र निदिशेत् ॥२४॥</p>
+<p>वर्षाकालमें यदि यहां और नज्ञत्रोंके जिस दिशामें परिवेष हों तो उस दिशामें वृष्टि होती है और अन्य प्रकारका भय होता है ॥२४॥</p>
+<p>अअशक्तिर्यतो गच्छेत् तां दिशं त्वभियोजयेत् ।</p>
+<p>रिक्तां वा विपुलां चाग्रे जयं कुर्वति शाश्वतम् ॥२४॥</p>
+<p>जलसे रिक्त अथवा जलसे परिपूर्ण बादलोंकी पंक्ति जिस दिशाकी ओर गमन करे तो उस दिशामें शाश्वत जय होता है ॥२४॥</p>
+<p>यदाऽअशक्तिर्दृश्येत परिवेषसमन्विता ।</p>
+<p>नागरान् यायिनों हन्युस्तदा यत्नेन संयुगे ॥२६॥</p>
+<p>यदि परिवेष सहित अभ्रशक्ति-बादल दिखलाई पड़ें तो आक्रमण करनेवाले शत्रु द्वारा नगरवासियोंका युद्धमें विनाश होता है, अतः यत्नपूर्वक रत्ता करनी चाहिए ॥२६॥</p>
+<p>नानारूपो यदा दण्डः परिवेषं प्रमर्दति ।</p>
+<p>नागरास्तत्र "बध्यन्ते यायिनो नात्र संशयः ॥२७॥</p>
+<p>यदि अनेक वर्णवाला दण्ड परिवेषको मर्दन करता हुआ दिखलाई पड़े तो आकमण-<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">1</a></sup></p>
+<p>त्रिकोटि' यदि दृश्येत परिवेषः कथञ्चन ।</p>
+<p>त्रिभागशस्त्रवध्योऽसाविति निर्ग्रन्थशासने ॥२=॥</p>
+<p>कदाचित् तीन कोनेवाला परिवेष देखनेमें आवे तो युद्धमें तीन भाग सेना मारी जाती है, ऐसा निर्मन्थ शासनमें बतलाया गया है ॥२८॥</p>
+<p>使用 相连 苦肉!</p>
+<p>चतुरसो यदा चापि परिवेषः प्रकाशते।</p>
+<p>जुधया व्याधिभिश्वापि चतुर्भागोऽवशिष्यते' ॥२६॥</p>
+<p>यदि चार कोनेवाला परिवेष दिखलाई दे तो चुधा-भूख और रोगोंसे पीड़ित होकर विनाशको प्राप्त हो जाती है, जिससे जन-संख्या चतुर्थांश रह जाती है ॥२६॥</p>
+<p>अर्द्धचन्द्रनिकाशस्तु परिवेषो रुणद्धि हि ।</p>
+<p>आदित्यं यदि वा सोम राष्ट्रं सङ्कुलतां वजेत् ॥३०॥</p>
+<p>अर्ध चन्द्राकार परिवेष चन्द्रमा अथवा सूर्यको आच्छादित करे तो देशमें व्याकुलता होती है ॥३०॥</p>
+<p>प्राकाराद्दालिकाप्रख्यः परिवेषो रुग्रद्धि हि ।</p>
+<p>आदित्यं यदि वा सोमं पुररोधं निवेदयेत् ॥३१॥</p>
+<p>यदि कोट और अट्टालिकाके सहश होकर परिवेष सूर्य और चन्द्रमाको अवरुद्ध करे तो नगरमें शत्रुके घेरे पड़ जाते हैं, ऐसा कहना चाहिए ॥३१॥</p>
+<p>समन्ताद् बध्यते यस्तु मुच्यते च मुहुमुंहुः ।</p>
+<p>सङ्ग्रामं तत्र जानीयाद् दारुणं पर्युपस्थितम् ॥३२॥</p>
+<p>सूर्य अथवा चन्द्रमाके चारों ओर परिवेष हो और वह वार-बार होवे और विखर जाये तो वहाँ पर कलह एवं संग्राम होता है ।।३२॥</p>
+<p>यदा गृहमवच्छाद्य परिवेषः प्रकाशते ।</p>
+<p>STATE THIS IS IN</p>
+<p>अचिरेणैव कालेन सङ्कुलं तत्र जायते ॥३३॥</p>
+<p>यदि परिवेप ग्रहको आच्छादित करके दिखाई दे तो वहाँ शीघ्र ही सब आकुलतासे व्याप्त हो जाते हैं ॥३३॥</p>
+<p>थदि राहुमपि प्राप्तं परिवेषो रुणद्धि चेत् ।</p>
+<p>तदा सुवृष्टिर्जानीयाद् व्याधिस्तत्र भयं भवेत् ॥३४॥</p>
+<p>यदि परिवेष राहुको भी ढक छे-घेरेके भीतर राहु यह भी आ जाय-तो अच्छी वर्षा होती है, परन्तु वहाँ व्याधिका भय बना रहता है ॥३४॥</p>
+<p>पूर्वसन्ध्यां नागराणामागतानां च पश्चिमा ।</p>
+<p>अर्द्धरात्रेषु राष्ट्रस्य मध्याह्ने राज्ञ उच्यते ॥३४॥</p>
+<p>1. त्रिकोणो मु०। २. विशिष्यते मु०। ३. आदित्ये मु०। ४. सोमे मु०। ५. भयमाख्याति दारुगम् मु॰ C. । ६. संग्रामं। ७. राहुणा वे यदा साई परिवेषो रुगदि हि । तदा अष्टं विजानीयात् व्याधिमत्र भयं भवेत् ॥३४॥ मु॰ C. । =, आगन्तूनां मु॰ । १. रात्रेषु मु॰ ।</p>
+<p>पूर्वकी सन्ध्याका फल स्थायी--नगरवासियोंको होता है और पश्चिमकी सन्ध्याका फल आगन्तुक-यायोको होता है, अर्धरात्रिका फल देशभरको और मध्याहुका फल राजाको प्राप्त होता है ॥३४॥</p>
+<p>धूमकेतुं च सोमं च नचत्रं च रुणद्धि हि।</p>
+<p>परिवेषो यदा राहुं तदा यात्रा न सिध्यति ॥३६॥</p>
+<p>यदि परिवेष धूमकेतु-पुच्छलतारा, चन्द्रमा, नत्तत्र और राहुको आच्छादित करे तो यायी-आक्रमण करनेवाळे राजाकी यात्राकी सिद्धि नहीं होती ॥३६॥</p>
+<p>ददा तु ग्रहनचत्रे परिवेषो रुणद्धि हि ।</p>
+<p>अभावस्तस्य देशस्य विज्ञेयः पर्युपस्थितः ॥३७॥</p>
+<p>यदि परिवेप मह और नज्ञत्रोंको रोके तो उस देशका अभाव हो जाता है-उस देशमें सङ्घट होता है ॥३७॥</p>
+<p>त्रीणि 'याऽत्रावरुद्ध्यन्ते नचत्र' चन्द्रमा ग्रहः ।</p>
+<p>व्यहार् वा जायते वर्षं मासार् वा जायते भयम् ॥३=॥</p>
+<p>नज़त्र, चन्द्रमा और मंगल, बुध, गुरु और शुक्र इन पाँच प्रहोंमें से किसी एकको एक साथ परिवेष अवरुद्ध करे तो तीन दिन में वर्षा होती है अथवा एक मासमें भय उत्पन्न होता है ॥३८॥</p>
+<p>उल्कावत् साधनं ज्ञेयं परिवेषेषु तत्त्वतः ।</p>
+<p>लचणं सम्प्रवच्यामि विद्युतां तजिवोधतः ॥३६॥</p>
+<p>परिवेषोंका फल उल्काके फलके समान ही अवगत करना चाहिए। अब आगे विद्युत्के लज्ञणादि निरूपण करते हैं ॥३६॥</p>
+<p>इति नैर्यन्थे भद्रवाहनिमित्तशास्त्रे परिवेषवर्णनो नाम चतथोंऽध्यायः।</p>
+<p>विवेचन-परिवेषोंके द्वारा शुभाशुभ अवगत करने की परम्परा निमित्तशास्त्रके अन्तर्गत है। परिवेषोंका विचार ऋग्वेदमें भी आया है। सूर्य अथवा चन्द्रमाकी किरणें पर्वतके ऊपर प्रतिविम्बित और पवनके द्वारा मंडलाकार होकर थोड़ेसे मेघवाले आकाशमें अनेक रंग और आकार की दिखलाई पड़ती हैं, इन्हींको परिवेप करते हैं। वर्षाऋतुमें सूर्य या चन्द्रमाके चारों ओर एक गोलाकार अथवा अन्य किसी आकारमें एक मंडल सा बनता है, इसीको परिवेष कहा जाता है।</p>
+<p>परिवेषोंका साधारण फलादेश-जो परिवेष नीलकंठ, मोर, चाँदी, तेल, दूध और जलके समान आभावाला हो, स्वकालसम्भूत हो, जिसका वृत्त खण्डित न हो और स्निग्ध हो, वह सुभिज्ञ और मंगल करनेवाला होता है। जो परिवेष समस्त आकाशमें गमन करे, अनेक प्रकार की आभावाला हो, रुधिरके समान हो, रूखा हो, खण्डित हो तथा धनुप और शृङ्गाटिकके समान हो तो वह पापकारी, भयप्रद और रोगसूचक होता है। मोरकी गर्दनके समान परिवेप हो तो अत्यन्त वर्षा, बहुत रंगोंवाला हो तो राजाका वध, धुमवर्णका होनेसे भय और इन्द्रधनपके</p>
+<p>१. त्रीणि यत्र विरुध्यन्ते, नचत्रं चन्द्मा ग्रहः । मु० । २. तन्निवोधतः मु० । समान या अशोकके फूलके समान कान्तिवाला हो तो युद्ध होता है। किसी भी ऋतुमें यदि परिषेक एक ही वर्णका हो, स्निग्ध हो तथा छोटे-छोटे मेघोंसे व्याप्त हो और सूर्यकी किरणें पीत वर्णकी हों तो इस प्रकारका परिषेक शोध ही वर्षाका सूचक है। यदि तीनों कालोंकी सन्ध्यामें परिवेष दिखलाई पड़े तथा परिवेषकी ओर मुख करके मृग या पत्ती शब्द करते हों तो इस प्रकार- का परिवेष अत्यन्त अनिष्टकारक होता है। यदि परिवेषका भेदन उल्का या विद्युत द्वारा हो तो इस प्रकारके परिवेष द्वारा किसी बड़े नेताकी मृत्युकी सूचना समझनी चाहिए। रक्तवर्णका परिवेष भी किसी नेताकी मृत्युका सूचक है। उद्यकाल, अस्तकाल और मध्याह या मध्यरात्रिकालमें लगातार परिवेष दिखलाई पड़े तो किसी नेताकी मृत्यु सममतनी चाहिए । दो मण्डलका परिवेष सेनापतिके लिए आतङ्ककारी, तीन मंडलवाला परिवेष शस्त्रकोपका सूचक, चार मंडलका परिवेष देशमें उपद्रव तथा महत्त्वपूर्ण युद्धका सूचक एवं पाँच मण्डलका परिवेष देश या राष्ट्रके लिए अत्यन्त अशुभ सूचक है। मंगल परिवेषमें हो तो सेना एवं सेनापतिको भय, बुध परिवेषमें हो तो कछाकार, कवि, लेखक एवं मन्त्रीको भय, बृहस्पति परिवेषमें हो तो पुरोहित, मन्त्री और राजाको भय, शुक्र परिवेषमें हो तो जत्रियोंको कप्ट एवं देशमें अशान्ति और शनि परिवेषमें हो तो देशमें चोर, डाकुओंका उपद्रव बुद्धिंगत हो तथा साधु, संन्यासियोंको अनेक प्रकारके कष्ट हों। केतु परिवेपमें हो तो अग्निका प्रकोप तथा शस्त्रादिका भय होता है। परिवेपमें दो मह हों तो कृषिके लिए हानि, वर्षाका अभाव, अशान्ति और साधारण जनताको कष्ट; तीन यह परिवेषमें हों तो दुर्भिक्ष, अन्नका भाव महंगा और धनिकवर्गको विशेष कष्ट; चार यह परिवेपमें हों तो मन्त्री, नेता एवं किसी धर्मात्माकी मृत्यु और पाँच यह परिवेषमें हों तो प्रलयतुल्य कष्ट होता है। यदि मंगल बुधादि पाँच यह परिवेषमें हों तो किसी बड़े भारी राष्ट्रनायककी मृत्यु तथा जगत्में अशान्ति होती है। शासन परिवर्तनका योग भी इसीके द्वारा बनता है। यदि प्रतिपदासे लेकर चतुर्थी तक परिवेष हो तो कमानुसार त्राह्मण, चत्रिय, वैश्य और शू ट्रोंको कष्टसूचक होता है। पख्रमीसे लेकर सप्तमी तक परिवेष हो तो नगर, कोष एवं धान्यके लिए अशुभकारक होता है। अष्टमीको परिवेष हो तो युवक, मन्त्री या किसी बड़े शासनाधिकारी की मृत्यु होती है। इस दिनका परिवेष गाँव और नगरोंकी उन्नतिमें रुकावटकी भी सूचना देता है। नवमी, दशमी और एकादशीमें होनेवाला परिवेष नागरिक जीवनमें अशान्ति और प्रशासक या मंडलाधिकारी की मृत्युकी सूचना देता है । द्वादशी तिथिमें परिवेष हो तो देश या नगरमें घरेछ उपद्रव; त्रयो- दशीमें परिवेप हो तो शस्त्रका चोभ, चतुर्दशीमें परिवेप हो तो नारियोंमें भयानक रोग, प्रशास- नाधिकारीकी रमणीको कष्ट एवं पूर्णमासीमें परिवेप हो तो साधारणतः शान्ति, समृद्धि एवं सुखकी सूचना मिलती है। यदि परिवेषके भीतर रेखा दिखलाई पड़े तो नगरवासियोंको कष्ट और परिवेषके बाहर रेखा दिखलाई पड़े तो देशमें शान्ति और सुखका विस्तार होता है। स्निम्ध, श्वेत और दीप्तिशाली परिवेष विजय, लद्मी, सुख और शान्तिकी सूचना देता है।</p>
+<p>रोहिणी, धनिष्ठा और श्रवण नज्ञमें परिवेष हो तो देशमें सुभिज्ञ, शान्ति, वर्षा एवं हर्षकी वृद्धि होती है। अश्विनी, कृत्तिका और मुगशिरामें परिवेष हो तो समयानुकूछ वर्षा, देशमें शान्ति, धन-धान्यकी बुद्धि एवं व्यापारियोंको लाभ; भरणी और आश्लेषामें परिवेष हो तो जनताको अनेक प्रकारका कष्ट, किसी महापुरुपकी मृत्यु, देशमें उपद्रव, अन्न कष्ट एवं महामारीका प्रकोप; आर्द्रा नचत्रमें परिवेष हो तो सुख-शान्ति कारक; पुनर्वसु नचत्रमें परिवेष हो तो देशका प्रभाव बढ़े, अन्तर्राष्ट्रिय ख्याति मिले, नेताओंको सभी प्रकारके सुख प्राप्त हों तथा देशकी उपज वृद्धिंगत हो; पुष्य नज्ञत्रमें परिवेष हो तो कल-कारखानोंकी वृद्धि हो; आश्लेषा नज्ञत्रमें परिवेष हो तो सब प्रकारसे भय, आतंक एवं महामारीकी सूचना, मघा नक्तत्रमें परिवेष हो तो श्रेष्ठ वर्षाकी सूचना तथा अनाज सस्ते होनेकी सूचना; तीनों पूर्वाओंमें परिवेष हो तो व्यापारियोंको भय,</p>
+<p>चतुर्थोऽध्यायः साधारण जनताको भी कष्ट और ऋषक वर्गको चिन्ताकी सूचना; तीनों उत्तराओंमें परिवेष हो तो साधारणतः शान्ति, चेचकका प्रकोप, फसलकी श्रेष्ठता और पर शासनसे भय; हस्त नज्ञमें परिवेष हो तो सुभित्त, धान्यकी अच्छी उपज और देशमें समृद्धि; चित्रा नत्तत्रमें परिवेष हो तो प्रशासकोंमें मतमेद, परस्पर कलह और देशको हानि; स्वाती नज्ञत्रमें परिवेष हो तो समयानुकूल वर्षा, प्रशासकोंको विजय और शान्ति; विशाखा नज्ञमें परिवेष हो तो अग्निभय, शस्त्रभय और रोगभय; अनुराधा नक्षत्रमें परिवेष हो तो व्यापारियोंको कष्ट, देशको आर्थिक क्षति और नगरमें उपद्रव; ज्येष्ठा नच्चत्रमें परिवेष हो तो अशान्ति, उपद्रव और अग्निभय; मूल नच्चत्रमें परिवेष हो तो देशमें घरेछ कलह, नेताओंमें मतभेद और अन्नकी चति; पूर्वापाढ़ा नचत्रमें परिवेष हो तो कृपकोंको लाभ, पशुओंकी वृद्धि और धन-धान्यकी वृद्धि; उत्तराषाढ़ा नक्षत्रमें परिवेष हो तो जनतामें प्रेम, नेताओंमें सहयोग, देशकी उन्नति और व्यापारमें लाभ; शतभिषामें परिवेष हो तो शत्रुभय, अग्निका विशेष प्रकोप और अन्नकी कमी; पूर्वाभाद्रपदमें परिवेष हो तो बाढ़से कष्ट, कलाकारोंका सम्मान और प्रायः शान्ति; उत्तराभाद्रपदनक्षत्रमें परिवेष हो तो जनतामें सहयोग, देशमें कलकारखानोंकी वृद्धि और शासनमें तरकी एवं रेवती नज्ञत्रमें परिवेप हो तो सर्वत्र शाग्तिको सूचना समभनी चाहिए। परिवेषके रंग, आकृति और मण्डलोंकी संख्याके अनुसार फलादेशमें न्यूनता या अधिकता हो जाती है। किसी भी नच्चत्रमें एक मंडलका परिवेष साधारणतः प्रतिपादित फलको ही सूचना देता है, दो मंडलका परिवेष निरूपित फलसे प्रायः डेढ़ गुने फलकी सूचना, तीन मंडलका परिवेष द्विगुणित फलकी सूचना, चार मंडलका परिवेप त्रिगुणित फलको सूचना और पाँच मंडलका परिवेष चौगुने फलकी सूचना देता है। परिवेषमें पाँच से अधिक मंडल नहीं होते हैं। साधारणतः एक मंडलका परिवेष शुभ ही माना जाता है। मंडलोंमें उनकी आकृति की स्पष्टताका भी विचार कर लेना उचित ही होगा।</p>
+<p>वर्षा और कृषि सम्बन्धी परिवेषका फलादेश-वर्षाका विचार प्रधान रूपसे चन्द्रमाके परिवेषसे किया जाता है और कृषि सम्बन्धी विचारके लिए सूर्य परिवेषका अवलम्बन लिया जाता है। यद्यपि दोनों ही परिवेष उभय प्रकारके फलकी सचना देते हैं, फिर भी विशेष विचारके लिए पृथक् परिवेषको ही लेना चाहिए।</p>
+<p>चन्द्रमाका परिवेष कपोत रंगका हो और उसमें अधिकसे अधिक दो मण्डल हों तो लगातार सातदिनों तक वर्षाकी सूचना समभनी चाहिए । इस प्रकारका परिवेष फसलको उत्तमता की सूचना भी देता है। वर्षा ऋतुमें समय पर वर्षा होती है। आहिवन और कार्त्तिकमें भी वर्षा होनेसे धान्यकी उत्पत्ति अच्छी होती है। यदि उक्त प्रकारके परिवेषके समय चन्द्रमाका रंग श्वेतवर्ण हो तो माघ मासमें भी वर्षा होनेकी सूचना समक छेनी चाहिए। कदाचित् चन्द्रमाका रंग नीछा या काला दिखलाई पड़े तो निश्चयसे अच्छी वर्षा होनेकी सूचना समऋनी चाहिए । चन्द्रमाके नीले या काले होनेसे सुभिन्न भी होता है। गेहूँ, धान और गुड़की फसल अच्छी उत्पन्न होती है। काले रंगके चन्द्रमाके होनेसे आश्विन मासमें वर्षाका दस दिनोंतक अवरोध रहता है, जिससे धानकी फसलमें कमी आती है। चन्द्रमा हरित वर्णका माऌम हो और परिवेष दो मंडलोंके घेरेमें हो तो वर्षा सामान्य ही होती है, पर फसल अच्छी ही उत्पन्न होती है। चन्द्रमा जिस समय रोहिणी नज्ञत्रके मध्यमें स्थित हो, उसी समय विचित्र वर्णका परिवेष रात्रिके मध्य भागमें दिखलाई पड़े तो इस प्रकारके परिवेषके द्वारा देशकी उन्नतिकी सूचना समझनी चाहिए। देशमें धन-धान्यकी उत्पत्ति प्रचुर रूपमें होती है, वर्षा भी समय पर होती है तथा देशमें सर्वत्र सुभित्त व्याप्त रहता है। चन्द्रमाका परिवेष रक्तवर्णका दिखलाई पड़े और चन्द्रमाका रंग श्वेत या कापोत हो तथा एक ही मंडल वाला परिवेष हो तो वर्षा आषाढ़ में नहीं होती, श्रावण,</p>
+<p>भद्रबाहसंहिता भाद्रपदमें अच्छी वर्षा और आश्विनमें वर्षाका अभाव ही रहता है। फसल भी उत्पन्न नहीं होती । यदि आषाढ मासमें चन्द्रमाका परिवेष सन्ध्या समय ही दिखलाई पड़े तो आवणमें धूप होती है, वर्षाका अभाव रहता है। आपाड कृष्ण प्रतिपदाको सन्ध्याकालमें चन्द्रमाका परिवेष दो मंडलोंमें दिखलाई पड़े तो वर्षाका अभाव, एक मंडलमें रक्तवर्णका परिवेप दिखलाई दे तो साधारण वर्षा, एक मंडलमें ही श्वेतवर्ण और हरित वर्ण मिश्रित परिवेप दिखलाई दे तो प्रचुर वर्षा, तीन मंडलमें परिवेष दिखलाई दें तो दुष्काल, वर्षाका अभाव और चार मंडलमें परिवेष दिखलाई पड़े तो फसलमें कमी और दुर्भित्त, वर्षा ऋतुके चारों महीनोंमें अल्पवृष्टि और अन्नकी कमी होती है। आषाढ़ कुष्ण द्वितीयाको चन्द्रोद्य होते हरित और रक्तवर्ण मिश्रित परिवेष दिखलाई प तोड़े पूरी वर्षी होती है। ततीयाको चन्द्रोदयके तीन घड़ी बाद यदि लाल वर्णका एक मंडलवाला परिवेष दिखलाई पड़े तो निश्चयतः अधिक वर्षा होती है। नदी-नाले जलसे भर जाते हैं। आवणके महीनोंमें वर्षाकी कुछ कमी रहती है, फिर भी फसल उत्तम होती है। यदि इसी तिथिको मध्य रात्रिके उपरान्त परिवेष दो मंडलवाला दिखलाई पड़े तो वर्षाका अभाव, कुषिमें गड़बड़ी और सभी प्रकारकी फसलोंमें रोगादि लग जाते हैं। चतुर्थी तिथिको चन्ट्रोद्यके साथ ही परिवेष दिखलाई पड़े तो फसल उत्तम होती है और वर्षों भी समयानुकूल होती है, यदि इसी दिन चन्द्रोदयके चार-पाँच घड़ी उपरान्त परिवेप दिखलाई पड़े तो वर्षाका भादों मास में अभाव ही सममना चाहिए। उपयुक्त प्रकारका परिवेप फसलके लिए भी अनिष्टकारक होता है।</p>
+<p>आपाढ कृष्ण पंचमी, पष्ठी और सप्तमीको चन्द्रास्त कालमें विचित्र वर्णका परिवेष दिखलाई पड़े तो निश्चयतः अल्पवर्षा होती है। अष्टमी तिथिको चन्द्रोदय कालमें ही परिवेष दिखलाई पड़े तो वर्षा प्रचुर परिमाणमें तथा फसल उत्तम होती है। अष्टमीके उपरान्त कृष्ण पत्तकी अन्य तिथियोंमें अस्त या उदय कालमें चन्द्रपरिवेप दिखलाई पड़े तो वर्षाकी कमी ही समभूती चाहिए। फसल भी सामान्य ही होती है।</p>
+<p>आपाड़ शुक्छा द्वितीयाको चन्द्रोदय होते ही परिवेष घेर छे तो अगछे दिन नियमतः वर्षा होती है। इस परिवेषका फल तीन दिनों तक लगातार वर्षा होना भी है। आषाढ़ शुक्ला तृतीया को चन्द्रोदयके तीन घड़ी भीतर ही विचित्र वर्णका परिवेष चन्द्रमाको घेर छे तो नियमतः अगले पाँच दिनों तक तेज घूप पड़ती है, पश्चात् हल्की वर्षा होती है। आपाड़ शुक्ला चतुर्थी को चन्द्रोदय कालमें ही परिवेष रक्तवर्णका हो तो आषाढ़ मासमें सूखा पड़ता है और श्रावणमें वर्षो होती है। आषाड़ी पूर्णिमाको लालवर्णका परिवेष दिखलाई पड़े तो यह सुभित्तका सुचक है, इस वर्ष वर्षा विशेष रूपसे होती है। फसल भी अच्छी होती है। अन्नका भाव भी सस्ता रहता है। आवण कृष्ण प्रतिपदाको मध्य रात्रिमें चन्द्रमाका परिवेष दिखलाई पड़े तो अगले आठ दिनोंमें वर्षांका अभाव समझना चाहिए । यदि यह परिवेष श्वेत वर्णका हो तो आवण भर वर्षा नहीं होती । कड़ाकेकी धूप पड़ती है, जिससे अनेक प्रकार की वीमारियाँ भी फैछती हैं। उदयकालीन चन्द्रमाको आवण कृष्ण द्वितीयाके दिन परिवेष वेष्टित करे तो वर्षा अच्छी होती है। किन्तु गुर्जर, द्राविड़ और महाराष्ट्रमें वर्षाका अभाव सुचित होता है। वर्षा ऋतुमें प्रहों और नज्ञत्रोंकी जिस दिशामें परिवेष हो उस दिशामें वर्षा अधिक होती है, फसल भी अच्छी होती है। आवण कृष्णा सप्तमीको उदय कालमें चन्द्र परिवेष दिखलाई पड़े तो वर्षा सामान्यतः अल्प समभानी चाहिए । यदि प्रातःकाल चन्द्रास्तके समय ही इस दिन परिवेष दिखलाई पड़े तो वर्षा अगले पाँच दिनोंमें खुव होती है। यदि त्रिकोण परिवेष आवण कृष्णा तृतीयाको दिखलाई पड़े तो वर्षाका अभाव, दुर्भिन्न और उपद्रव समझना चाहिए। नक्षत्रोंका परिवेष भी होता है। आवणमासमें नक्षत्रोंका परिवेष हो तो वर्षाका अभाव उस देशमें अवगत करना चाहिए । यदि</p>
+<p>चतुर्थोऽध्यायः श्रावण मासकी किसी भी तिथिमें चन्द्र परिवेष चन्द्रोदय से लेकर चन्द्रास्त तक बना रहे तो आवण और भाद्रपद इन दोनों ही महीनोंमें वर्षांका अभाव रहता है। आश्विन मासमें किसी भी तिथिको चन्द्रोदय काल या चन्द्रास्त कालमें चक्रपरिवेष दिखलाई पड़े तो वह फसल के लिए अच्छाईकी सूचना देता है। वर्षा कम होनेपर भी फसल अच्छी उत्पन्न होती है। ज्येष्ठ, वैशाख और चैत्र महीनेका परिवेष घोर दुर्भिन्न की सूचना देता है। इन तीनों महीनों में चन्द्रोदयकालमें या चन्द्रास्तकालमें परिवेप दिखलाई पड़े तो फसलके लिए अत्यन्त अनिष्टकारक समझना चाहिए। उक्त महीनोंकी प्रतिपदाविद्ध पूर्णिमाको परिवेष दिखलाई पड़े तो वर्षाके लिए उस वर्ष हाहाकार होता रहता है । बादल आकाशमें व्याप्त रहते हैं, पर वर्षा नहीं होती । तुण और घासकी भी कमी होती है जिससे पशुओंको भी कष्ट होता है। द्वितीयाविद्ध प्रतिपदाको परिवेष हो तो साधारण वर्षा होती है । द्वितीयाविद्ध पू र्णिमामें चन्द्रपरिवेष दिखलाई पड़े ती उस वर्ष निश्चयतः सुखा पड़ता है। कुँओंका पानी भी सुख जाता है। फसलका अभाव ही उस वर्ष रहता है। रणतः वर्षा होनेकी सूचना देता है। मध्याह्नमें परिवेप सूर्यको घेरकर मंडलाकार हो जाय तो आगामी चार दिनोंमें घोर वर्षाकी सूचना देता है। इस प्रकारके परिवेषसे फसल भी अच्छी होती है। सुर्यके परिवेष द्वारा प्रधान रूपसे फसलका विचार किया जाता है। यदि किसी भी दिन स्योंदयसे लेकर स्यांस्त तक परिवेष बना रह जाय तो घोर दुर्भिचका सूचक समझना चाहिए। दिनभर परिवेषका बना रह जाना वर्षाका अवरोधन भी करता है तथा अनेक प्रकार की विपत्तियोंकी भी सूचना देता है। वर्षा ऋतुमें सूर्यका परिवेष प्रायः वर्षा सूचक समभा जाता है। वैशाख और ज्येष्ठ इन महीनोंमें यदि सूर्यका परिवेष दिखलाई पड़े तो निश्चयतः फसल की बरबादोका सूचक होता है। उस वर्ष वर्षा भी नहीं होती और यदि वर्षा होती है तो इतनी अधिक और असामयिक होती है, जिससे फसल मारी जाती है। इन दोनों महीनोंका सूर्यका परिवेष मंगळवार, शनिवार और रविवार इन तीन दिनोंमें से किसी दिन हो तो संसार के लिए महान् भयकारक, उपद्रवसूचक और दुर्भिज्ञकी सूचना समझनी चाहिए। सूर्यका परिवेष यदि आश्लेषा, विशाखा और भरणी इन नत्तत्रोंमें हो तथा सूर्य भी इन नत्तत्रोंमें से किसी एक पर स्थित हो तो इस परिवेषका फल फसलके लिए अत्यन्त अशुभसूचक होता है। अनेक प्रकारके उपाय करने पर भी फसल अच्छी नहीं हो पाती । नाना वर्णका परिवेष सूर्य- मण्डलको अवरुद्ध करे अथवा अनेक टुकड़ोंमें विभक्त होकर सूर्यको आच्छादित करे तो उस वर्ष में वर्षाका अभाव एवं फसलकी बरवादी समझनी चाहिए। रक्त अथवा कृष्णवर्णका परिवेष उदय होते हए सूर्यको आच्छादित कर छे तो फसलका अभाव और वर्षाकी कमी सचित होती है। मध्याह्रमें सुर्यको कृष्णवर्णका परिवेष आच्छादित करे तो दाळवाले अनाजोंकी उत्पत्ति अधिक तथा अन्य प्रकारके अनाज कम उत्पन्न होते हैं। मवेशीको कष्ट भी इस प्रकारके परिवेष से समझना चाहिए । यदि रक्तवर्णका परिवेप सूर्यको आच्छादित करे और सूर्यमंडल श्वेतवर्णका हो जाय तो इस प्रकारका परिवेष श्रेष्ठ फसल होनेकी सूचना देता है। आषाढ़, आवण और भाइपद मासमें होनेवाले परिवेषोंका फलादेश विशेष रूपसे घटित होता है। यदि आषाढ़ शुक्ला प्रतिपदाको सन्ध्या समय सूर्यास्त कालमें परिवेष दिखलाई पड़े तो फसलका अभाव, प्रातः सूर्योदय कालमें परिवेष दिखलाई पड़े तो अच्छी फसल एवं मध्याह्न समयमें परिवेष दिखलाई पड़े तो साधारण फसल उत्पन्न होती है। इस तिथिको सोमवार पड़े तो पूर्णफल, मंगलवार पड़े तो प्रतिपादित फलसे कुछ अधिक फल, बुधवार हो तो अल्प फल, गुरुवार को तो पूर्णफल, शकवार हो तो सामान्यफल एवं शनिवार हो तो अधिक फल ही प्राप्त होता है। यदि आपाढ शुक्ला द्वितीया तिथिको पीतवर्णका मंडलाकार परिवेष सूर्य के चारों ओर दिखलाई पड़े तो समयपर वर्षा, श्रेष्ठ फसलकी उत्पत्ति, मनुष्य और पशुओंको सब प्रकारसे आनन्दकी प्राप्ति होती है। इस तिथिको त्रिकोणाकार, चौकोर या अनेक कोणाकार टेढ़ा-मेढ़ा परिवेष दिखलाई पड़े तो फसल में बहुत कमी रहती है। वर्षा भी समय पर नहीं होती तथा अनेक प्रकारके रोग भी फसलमें लग जाते हैं। सूर्य मंडलको दो या तीन वलयोंमें वेष्टित करनेवाला परिवेष मध्यम फलका सूचक है। आषाड़ शुक्छा चतुर्थी या पंचमीको कृष्णवर्णका परिवेष सूर्यको चार घड़ी तक वेष्टित किये रहे तो आगामी ग्यारह दिनों तक सखा पड़ता है, तेज घूप होती है, जिससे फसल के सभी पौधे सुख जाते हैं। इस प्रकारका परिवेष केवल वारह दिनों तक अपना फल देता है, इसके पश्चात् उसका फल ज्ञीण हो जाता है।</p>
+<p>आषाढ़ शुक्ला पष्ठी, अष्टमी और दशमीको सूर्योदय होते ही पीतवर्णका त्रिगुणाकार परिवेष चेष्टित करे तो उस वर्ष फसल अच्छी नहीं होती; वृत्ताकार आच्छादित करे तो फसल साधा- रणतः अच्छी; दीर्घ वृत्ताकार-अण्डाकार या दोलकके आकार आच्छादित करे तो फसल बहुत अच्छी, चावलकी उत्पत्ति विशेष रूपमें; चौकोर रूपमें आच्छादित करे तो तिलहनकी फसल और अन्य प्रकारकी फसलोंमें गड़वड़ी एवं पंच भुजाकार आच्छादित करे तो गन्ना, घी, मधु आदि की उत्पत्ति प्रचुर परिमाणमें तथा रूईकी फसलको विशेष ज्ञति होती है। दशमीको सूर्यास्त कालमें छण्ण वर्णका परिवेष दिखलाई पड़े तो वर्षाका अभाव, फसलकी चति और पशुओंमें रोग फैलता है। पष्ठी और अष्टमीका फल जो उदयकालका है, वही अस्तकालका भी है। विशेषता इतनी ही है कि उक्त तिथियों में अस्तकालीन परिवेष द्वारा प्रत्येक वस्तुकी उपज अवगत की जा सकती है। आषाड़ शुक्छा त्रयोदशी और पूर्णिमाको दोपहरके पश्चात् सूर्यके चारों ओर परिवेष दिखळाई पड़े तो सुभित्त, धान्य और तृणकी विशेष उत्पत्ति होती है। आवण मासका सुर्य परिवेष फसलके लिए हानिकारक माना गया है। भौमादि कोई प्रह और सूर्य नज्ञ यदि एक ही परिवेषमें हों तो तीन दिनमें वर्षा होती है। यदि शनि परिवेष मंडलमें हो तो छोटे धान्यको नष्ट करता है और कृषकोंके लिए अत्यन्त अनिष्टकारो होता है, तीव्र पवन चलता है। आवणी पूर्णिमाको मेघाच्छन्न आकाशमें सूर्यका परिवेप दृष्टिगोचर हो तो अत्यन्त अनिष्टकारक होता है।</p>
+<p>भाद्रपद मासमें सूर्यके परिवेष का फल केवल कृष्णपत्तकी शहाजाश्वाश्व और १३ तथा शुक्छ पक्षमें २१४।७। दा १३।१४।१४ तिथियों में मिलता है । कृष्णपत्तमें परिवेष दिखलाई दे तो साधारण वर्षाकी सूचनाके साथ ऋषिके जघन्य फलको सचित करता है । विशेषतः ऋष्णपत्त- की एकादशीको सर्यपरिवेष दिखलाई पड़े तो नाना प्रकारके धान्योंकी समृद्धि होती है, वर्षा समयपर होती है। अनाजका भाव भी सरता रहता है और जनतामें सुख शान्ति रहती है। शुक्लपक्षकी दितीया और पंचमी तिथिका परिवेष सुर्योदय या मध्याह कालमें दिखलाई पड़ तो साधारणतः फसल अच्छी और अपराह कालमें दिखलाई पड़े तो फसलमें कमी ही समझनी चाहिए। सप्तमी और अष्टमीको अपराहकालमें परिवेप दिखलाई पड़े तो वायुकी अधिकता सममनी चाहिए । वर्षांके साथ वायुका प्रावल्य रहनेसे वर्षाकी कमी रह जाती है और फसलमें भी न्यूनता रह जाती है। यदि चार कोनोंवाला परिवेष इसी महीनेमें स्यंके चारों ओर दिखलाई पड़े तो संसारमें अपकीर्तिके साथ फसलमें भी कमी रहती है। आश्विन मासका सर्य परिवेष केवल फसलमें ही कमी नहीं करता, बल्कि इसका प्रभाव अनेक व्यक्तियों पर भी पड़ता है। सुर्यका परिवेष यदि उदयकालमें हो और परिवेषके निकट बुध या शुक कोई यह हो तो शुभ फेसलकी सूचना समझनी चाहिए। रेवती, अश्विनी, भरणी, कृत्तिका और मृगशिरके नत्तत्र परिवेषकी परिधिमें आते हों तो पूर्णतया वर्षाका अभाव, धान्यकी कमी, पशुओंको कष्ट एवं विश्वके समस्त प्राणियोंको भयका संचार होता है । कार्त्तिक मासका परिवेष अत्यन्त अनिष्टकारी</p>
+<p>चतर्थोऽध्यायः और माघ मासका परिवेष समस्त आगामी वर्षका फलादेश सचित करता है । माघी पूर्णिमाको आकाशमें बादल छा जाने पर विचित्र वर्णका परिवेष सूर्यके चारों ओर वृत्ताकारमें दिखलाई पड़े तो पूर्णतया सुभिन्न आगामी वर्षमें होता है । इस दिनका परिवेष प्रायः शुभ होता है ।</p>
+<p>परिवेयोंका राष्ट्र सम्बन्धी फलादेश-चन्द्रमाका परिवेष मंगल, शनि और रविवारको आऋषा, विशाखा, भरणी, ज्येष्ठा, मूल और शतभिषा नज्ञमें काले वर्णका दिखलाई पड़े तो राष्ट्रके लिए अत्यन्त अशुभ सूचक होता है। इस प्रकारके परिवेषका फल राष्ट्रमें उपद्रव, घरेल् कलह, महामारी और नेताओंमें मतभेद तथा मगड़ोंके होनेसे राष्ट्रकी क्षति आदि सममना चाहिए। तीन मंडल और पाँच मंडलका परिवेष सभी प्रकारसे राष्ट्रकी ज्ञति करता है। यदि अनेक वर्णवाला दण्डाकार चन्द्र परिवेष मर्दन करता हुआ दिखलाई पड़े तो राष्ट्रके लिए अशुभ समझना चाहिए । इस प्रकारके परिवेषसे राष्ट्रके निवासियोंमें आपसी कलह एवं किसी विशेष प्रकारकी विपत्तिकी सूचना मिलती है। जिन देशों में पारस्परिक व्यापारिक सममौते होते हैं, वे भी इस प्रकारके परिवेषसे भंग हो जाते हैं अतः परराष्ट्रका भय और आतङ्क व्याप्त हो जाता है। आर्थिक चति भी देशकी होती है। देशमें चोर, डाकुओंका अधिक आतंक बढ़ता है और देश की व्यापारिक स्थिति असन्तुलित हो जाती है। रात्रिमें शुक्लपत्तके दिनोंमें जब मेघाच्छन्न आकाश हो, उन दिनों पूर्व दिशाकी ओरसे बढ़ता हुआ चन्द्रपरिवेष दिखलाई पड़े और इस परिवेषका दत्तिणका कोण अधिक वड़ा और उत्तरवाला कोण अधिक छोटा भी माऌम पड़े तो इस परिवेषका फल भी राष्ट्रके लिए घातक समझना चाहिए। इस प्रकारके परिवेषसे राष्ट्रकी प्रतिष्ठामें भी कमी आती है तथा राष्ट्रकी सम्पत्ति भी घटती हुई दिखलाई पड़ती है। अच्छे कार्य राष्ट्र हितके लिए नहीं हो पाते हैं, केवल ऐसे ही कार्य होते रहते हैं, जिनसे राष्ट्रमें अशान्ति होती है। राष्ट्रके किसी अच्छे कर्णधारकी मृत्यु होती है, जिससे राष्ट्रमें महान् अशान्ति छा जाती है। प्रशासकोंमें भी मतभेद होता है, देशके प्रमुख-प्रमुख शासक अपने अपने अहंभावकी पुष्टिके लिए विरोध करते हैं, जिससे राष्ट्रमें अशान्ति होती है। मध्यरात्रिमें निरभ्र आकाशमें द्त्तिण दिशाकी ओरसे विचित्र वर्णका परिवेष उत्पन्न होकर चन्द्रमाको वेष्टित करे तथा इस मंडलमें चन्द्रमाका उस दिनका नत्तत्त भी वेष्टित हो तो इस प्रकारका परिवेष राष्ट्र उत्थानका सूचक होता है। कलाकारोंके लिए यह परिवेष उन्नतिसूचक है। देशमें कल-कारखानोंकी उन्नति होती है। नदियों पर पुछ बाँधनेका कार्य विशेष रूपसे होता है। धन-धान्यकी उत्पत्ति विपुछ परिमाणमें होती है और राष्ट्रमें चारों ओर समृद्धि और शान्ति व्याप्त हो जाती है।</p>
+<p>सूर्य परिवेष द्वारा भी राष्ट्रके भविष्यका विचार किया जाता है। चैत्र और वैशाखमें बिना बादलोंके आकाशमें सूर्य-परिवेष दिखलाई पड़े और यह कमसे कम डेढ़ घण्टेतक बना रहे तो राष्ट्रके लिए अत्यन्त अशुभकी सूचना देता है। इस परिवेषका फल तीन वर्षांतक राष्ट्रको प्राप्त होता है। वर्षाका अभाव होनेसे तथा राष्ट्रके किसी हिस्सेमें अतिवृष्टिसे बाढ़, महामारी आदिका प्रकोप होता है। इस प्रकारका परिवेष राष्ट्रमें महान् उपद्रवका सूचक है। ऐसा परिवेष तभी दिखलाई पड़ेगा, जब देशके ऊपर महान् विपत्ति आयेगी। सिकन्दरके आक्रमणके समय भारतमें इस प्रकारका परिवेष देखा गया था। सूर्यके अस्तकालमें, जब नैर्ऋत्य दिशासे वायु बह रहा हो, इसी दिशासे वायुके साथ बढ़ता हुआ परिवेप सूर्यको आच्छादित कर छे तो राष्ट्रके लिए अत्यन्त शुभकारक होता है । देशमें धन-धान्यकी वृद्धि होतो है । सभी निवासियोंको सुख-शान्ति मिलती है। अच्छे व्यक्तियोंका जन्म होता है। परराष्ट्रोंसे सन्धियाँ होती हैं तथा राष्ट्रकी आर्थिक स्थिति इड़ होती है। देशमें कला-कौशलका प्रचार होता है, नैतिकता, ईमानदारी और सबाईकी वृद्धि होती है।</p>
+<p>भद्रबाहुसंहिता</p>
+<p>परिवेषोंका व्यापारिक फलादेश-रविवारको चन्द्र-परिवेष दिखलाई पड़े तो रूई, गुड़, कपास और चाँदीका भाव महँगा, तिल, तिलहन, घी और तैलका भाव सस्ता होता है। सोनेके भावमें अधिक घटा-वढ़ी रहती है तथा अनाजका भाव सम दिखलाई पड़ता है। फल और तरकारियोंके भाव ऊँचे रहते हैं। रविवारके चन्द्रपरिवेषका फल अगले दिनसे ही आरम्भ हो जाता है और दो महीनों तक प्राप्त होता है। जूट, मशाले एवं रत्नोंकी कीमत घटती है तथा इन वस्तुओंके मूल्योंमें निरन्तर घटा-वढ़ी होती रहती है। उक्त दिनको सूर्य-परिवेष दिखलाई पड़े तो प्रत्येक वस्तुकी मंहगाई होती है तथा विशेष रूपसे तृण, पशु, सोना, चाँदी और मशीनों के कल पुजौंके मूल्यमें वृद्धि होती है। व्यापारियोंके लिए रविवारका सर्य और चन्द्र-परिवेष विशेष महत्त्वपूर्ण होता है। इस परिवेष द्वारा सभी प्रकारके छोटे-बड़े व्यापारी लाभान्वित होते हैं। उन एवं उनी वस्त्रोंके व्यापारमें विशेष लाभ होता है। इनका मूल्य स्थिर नहीं रहता, उत्तरोत्तर मूल्यमें वृद्धि होती जाती है। सोमवारको सुन्दर आकार वाला चन्द्र-परिवेष निरभ्र आकाशमें दिखलाई पड़े तो प्रत्येक प्रकारको वस्तु सस्ती होती है। विशेष रूपसे घृत, दुग्ध, तैल, तिलहन और अन्नका मूल्य सस्ता हो जाता है। व्यापारिक दृष्टिसे इस प्रकारका परिवेध घाटे की ही सूचना देता है, सट्टेवाजोंको यह परिवेप विशेप हानिस्चक है। जो लोग चाँदी, सोना, रूई, सूत, कपास, जूट आदिका सट्टा करते हैं, उन्हें विशेष रूपसे घाटा लगता है। यदि इसी दिन सूय-परिवेप दिखलाई पड़े तो गेहूँ, गुड़, लाल वस्न, लाख, लाल रंग तथा लाल रंग की सभी वस्तुएँ मंहगी होती हैं और इस प्रकारके परिवेषसे उक्त प्रकारकी वस्तुओंके खरीददारों- को दुगुना लाभ होता है। यह परिवेष व्यापारिक जगत्के लिए अत्यन्त महत्त्वपूर्ण है, सीमेन्ट, चूना, रंग, पत्थर आदिके व्यापारमें भी विशेष लाभकी संभावना रहती है। सोमवारको सूर्य परिवेष देखनेवाले व्यापारियोंको सभी प्रकारकी वस्तुओंमें लाभ होता है। इंट, कोयला और अल्प प्रकारके इमारती सामानके मूल्यमें भी वृद्धि होती है। मंगलवारको चन्द्रपरिवेप दिखलाई पड़े तो लाल रंगकी वस्तुओंका मूल्य गिरता है और श्वेत रंगके पदार्थोंका मूल्य बढ़ता है। धातुओंके मूल्यमें प्रायः समता रहती है । सुवर्णके मूल्यमें परिवेषके एक महीने तक वृद्धि पश्चात् कमी होती है। चाँदीका मूल्य आरम्भमें गिरता है पश्चात् ऊँचा हो जाता है। श्वेत रंग का कपड़ा, सूत, कपास, रूई आदिका मूल्य तीन महीनों तक सरता होता रहता है। जवाहरातका मूल्य भी गिरता है। मंगलवारका चन्द्र-परिवेष तीन महीनों तक व्यापारिक स्थितिके क्षेत्रमें सस्ते भावों की सूचना ही देता है। यदि मंगलवारको ही स्पर्य-परिवेप दिखलाई पड़े तो प्रत्येक वस्तुका मूल्य सवाया बढ़ जाता है, यह स्थिति आरम्भसे एक महीने तक रहती है पश्चात् सोना, चाँदी, जवाहरात, रूई, चीनी, गुड़ आदि वस्तुओंके मूल्यमें गिरावट आ जाती है और बाजारकी स्थिति विगड़ने लगती है। मशाला, फल एवं मेवोंके मूल्यमें भी गिरावट आ जाती है। दो महीनेके पश्चात् कपड़ा तथा श्वेत रंगकी अन्य वस्तुओंकी स्थिति सुधर जाती है। अनाजका भाव कुछ सरता होता है, पर कालान्तरमें उसमें भी मंहगाई आ जाती है। यदि मंगलवारको पुष्य नज्ञत्र हो और उस दिन सूर्य-परिवेष दिखलाई पड़ा हो तथा वह कमसे कम दो घण्टेतक बना रहा हो तो सभी प्रकारकी वस्तुओंके मूल्यमें वृद्धि होती है। व्यापारियोंके लिए यह परिवेष कई गुने लाभकी सूचना देती है। प्रत्येक वस्तुके व्यापारमें लाभ होता है। लगभग चार महीने तक इस प्रकारकी व्यापारिक स्थिति अवस्थित रहती है। उक्त प्रकारके परिवेषसे सट्टेके व्यापारियोंको अपने लिए घाटेकी ही सचना समझनी चाहिए।</p>
+<p>वुधवारको चन्द्र-परिवेष स्वच्छ रूपमें दिखलाई पड़े और इस परिवेषकी स्थिति कमसे कम आध घण्टे तक रहे तो मशाला, तैल, घी, तिलह्न, अनाज, सोना, चाँदी, रूई, जूट, वस्त, मेवा, फल, गुड़ आदिका मूल्य गिरता है और यह मूल्यकी गिरावट कमसे कम तीन महीनों तक बनी रहती है। केवल रेशमी वस्त्रका मूल्य वढ़ता है और इसके व्यापारियोंको अच्छा लाभ होता है। यदि इसी दिन सूर्य-परिवेष दिखलाई पड़े और यह एक घण्टे तक स्थित रहे तो सभी प्रकारकी वस्तुओंके मुल्यकी स्थिरताका सुचक समऋना चाहिए। बुधवारको सूर्य-परिवेष सुर्योदय कालमें ही दिखलाई पड़े तो श्वेत, लाल और काले रहाकी वस्तुओंके भाव बढ़ते हैं। यदि परिवेष कालमें आकाशका रंग गायको आँखके समान हो जाय तो इस परिवेषका फल लाल रंगकी वस्तओंके व्यापारमें लाभ एवं अन्य रंगकी वस्तओंके व्यापारमें हानिकी सूचना समझनी चाहिए। इस प्रकारकी व्यापारिक स्थिति एक महीने तक ही रहती है। गुरुवारको चन्द्र-परिवेष चन्द्रोदय काल या चन्द्रास्तकालमें दिखलाई पड़े तो इसका फल महर्घता होता है। रसादि पदार्थोंमें विशेषरूपसे महँगी आती है । औषधियोंके मूल्यमें भी वृद्धि होती है । घृत, तैल आदि स्निग्ध पदार्थौंका मूल्य अनुपाततः ही बढता है । गुरुवारको सूर्य-परिवेष मंडलाकारमें दिखलाई पड़े तो लाल, पीले और हरे रंगकी वस्तुएँ सस्ती होती हैं, अनाजका मूल्य भी घटता है । वस्त्र, चीनी, गुड़ आदि उपभोगकी वस्तुओंमें मी सामान्यतः कभी आती है। सट्टेवाजोंके लिए यह परिवेष अनिष्टसूचक है; यतः उन्हें हानि ही होती है, लाभ होनेकी संभावना बिल्कुल नहीं। यदि उक्त प्रकारका सर्य-परिवेष दो घण्टेसे अधिक समय तक ठहर जाय तो पशुआंके व्यापारियोंको विशेष लाभ होता है। श्वेत रंगके सभी पदार्थ महँगे होते हैं और उपभोगकी वस्तुओंका मूल्य बढ़ता है । वाजारमें यह स्थिति चार महीनों तक रह सकती है । शुक्रवारको चन्द्र-परिवेप लाल या पीले रंगका दिखलाई पड़े तो दूसरे दिनसे ही सोना, पीतल आदि पीतवर्णकी धातुओंकी कीमत वढ जाती है। चाँदीके भावमें थोड़ी गिरावटके पश्चात् बढ़ती होती है। मशाला, फल और तरकारियोंके मूल्यमें वृद्धि होती है। हरे रंगकी सभी वस्तुएँ सस्ती होती हैं। पर तीन महीनोंके पश्चात् हरे रंगकी वस्तुओंके भावमें भी महँगी आ जाती है। रुई, कपास और सुतके व्यापारमें सामान्य लाभ होता है। काले रंगकी वस्तुओंमें अधिक लाभकी संभावना है। यदि शुकवारको सूर्य-परिवेष दिखलाई पड़े तो आरम्भमें वस्तुओंके भाव तटस्थ रहते हैं, परन्त औषधियों, बिदेशसे आनेवाली बस्तएँ और पशओंकी कीमतमें वृद्धि हो जाती है । श्वेत रंगकी वस्तुओंका मूल्य सम रहता है, लाल और नीले रंगके पदार्थीका मूल्य बढ़ जाता है। शनिवारको चन्द्र-परिवेप दिखलाई पड़े तो काले रंगके सभी पदार्थ तीन महीनों तक सस्ते रहते हैं। लाल और श्वेत रंगके पदार्थ तीन महानों तक महँगे रहते हैं। जवाहरात विशेषरूपसे महँगे होते हैं। सोना, चाँदी आदि खनिज पदार्थोंके मूल्यमें असाधारणरूपसे वृद्धि होती है। यदि इसी दिन सर्य-परिवेष दिखलाई पड़े तो सभी प्रकारकी वस्तुओंके मूल्यमें वृद्धि होती है। विशेषरूपसे जूट, सीमेन्ट, कागज एवं विदेशसे आनेवाली वस्तुएँ अधिक महँगी होती हैं। चीनी, गुड़, शहद आदि मिष्ट पदार्थों के मूल्य गिरते हैं। यदि उक्त प्रकारका सूर्यपरिवेष दिन भर रह जाय तो इसका फल व्यापारके लिए अत्यन्त लाभप्रद है। वस्तुओंके मूल्य चौगुने वढ़ जाते हैं और व्यापारियोंको अपरिमित लाभ होता है। बाजारमें यह स्थिति अधिकसे अधिक पाँच महीनों तक रह सकती है। आरम्भके तीन माह विशेष महँगाईके और अवशेष दो महीने साधारण महँगाईके होते हैं।</p>
+<p>NAMES AND A DESCRIPTION OF AN ADDRESS OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTION OF A DESCRIPTI</p>
+<p>A starting of a start flat a starting and and an and the first the ser</p>
+<p><em>Scan pages 114–126 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p116-1">
+<p>कारियों द्वारा नागरिकोंका नाश होता है, इसमें सन्देह नहीं ॥२७॥</p>
+<p>१. यथाभिमुच्यते मु० । २. दिवसश्चैवाभिवर्धते मु० । ३. अर्थमाली आ० । ४. वर्तेत् मु० । भ. आदिशेत् मु॰ B. D. I ६. रक्तां मु॰ I ७. विपुलां मु॰ I म. कुर्वीत मु॰ I ६. समुखिता मू॰ C. I १०. गायिनो, याविनः मु० A. D. याविनं मु० C. 1 ११. बाध्यन्ते मु० 1&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. तृतीयोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. पञ्चमोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

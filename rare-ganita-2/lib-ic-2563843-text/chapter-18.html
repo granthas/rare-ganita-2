@@ -1,0 +1,1342 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-18.html">
+<link rel="prev" href="chapter-17.html">
+<link rel="next" href="chapter-19.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. चतर्दशोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-18.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15">Chapter 15: चतर्दशोऽध्यायः<a class="headerlink" href="#chapter-15" title="Permanent link">&para;</a></h1>
+<h2 id="151">15.1 चतर्दशोऽध्यायः<a class="headerlink" href="#151" title="Permanent link">&para;</a></h2>
+<p>St north HER IP 2 19 21</p>
+<p>स्थिराणां कम्पसरणे चलानां 'गमने तथा ।</p>
+<p>त्र्यात् तत्र वधं राज्ञः पण्मासात् पुत्रमन्त्रिणः ॥=॥</p>
+<p>स्थिर पदार्थ-जड़-चेतनात्मक स्थिर पदार्थ कॉपने लगें-चंचल हो जायें और चंचल पदार्थोंकी गति रुक जाय-स्थिर हो जायँ तो इस घटनाके छः महीनेके उपरान्त राजा एवं मंत्री-पुत्रका वध होता है ॥ = ॥</p>
+<p>सर्पणे हसने चापि कन्दने युद्धसम्भवे।</p>
+<p>计上方标识量</p>
+<p>स्थावराणां वधं विन्द्यात्त्रिमासं 'नात्र संशयः ॥६॥</p>
+<p>युद्धकालमें अकारण चलने, हँसने और रोने-कल्पने से तीन महीनेके उपरान्त स्थावर- वहाँके निवासियोंका निस्सन्देह वध होता है ॥६॥</p>
+<p>पचिणः पशवो मर्त्याः प्रसूयन्ति विपर्ययात् । राम जीवन महा कहा</p>
+<p>यदा तदा तु पण्मासाद् भ्यात् राजवधो धुवम् ॥१०॥</p>
+<p>यदि पत्ती, पशु और मतुष्य विपर्यय-विपरीत सन्तान उत्पन्न करें अर्थात् पत्तियोंके पश या मनुष्यकी आकृतिकी सन्तान उत्पन्न हो, पश्ओंके पत्ती या मनुष्यकी आकृतिकी सन्तान उत्पन्न हो और मनुष्योंके पशु या पत्नीकी आकृतिकी सन्तान उत्पन्न हो तो इस घटनाके छ: महीनेके उपरान्त राजाका वध होता है और उस जनपदमें भय--आतङ्क व्याप्त हो जाता है ॥१०॥</p>
+<p>विकृतैः पाणिपादाद्यैन्यूनैश्वाप्यधिकैस्तथा । NIPP (11) - 500 ाजी आगसन प्रमान</p>
+<p>यदा त्वेते प्रस्यन्ति चुद्भयानि तदादिशेत् ॥११॥</p>
+<p>विकृत हाथ, पैर वाली अथवा न्यून या अधिक हाथ, पैर, सिर, आँख वाली सन्तान पशु-पक्षी और मनुष्योंके उत्पन्न हो तो चुधाकी पीड़ा और भय-आतंक आदि होनेकी सूचना अवगत करनी चाहिए ॥११॥</p>
+<p>षण्मासं द्विगुणं चापि परं वाथ चतुर्गुणम् ।</p>
+<p>राजा च म्रियते तत्र भयानि च न संशयः ॥१२॥</p>
+<p>जहाँ उक्त प्रकारकी घटना घटित होती है, वहाँ छः महीना, एक वर्ष और दो वर्षके उपरान्त राजाकी मृत्यु एवं निस्सन्देह भय होता है ॥१२॥</p>
+<p>मद्यानि रुधिराऽस्थीनि धान्याऽङ्गारवसास्तथा ।</p>
+<p>मघवान् वर्षते यत्र तत्र विन्द्यात् महद्भयम् ॥१३॥ PPA INTER</p>
+<p>जहाँ मेघ मदा, रुधिर, हड्डी, अग्नि चिनगारियाँ और चर्वाकी वर्षा करते हैं वहाँ चार प्रकारका भय होता है ॥१३॥ १. गमने हि सु० । २. दर्पेण सु० । ३. क्रन्दनं सु० । ४. स्थावरात्मकम् सु० । ५. विपर्यंयैः सु० । ६, भयं राजवधस्तदा मु० । ७. मेघो वा वर्षते यत्र भयं विद्यारचतुर्विधम् ।</p>
+<p>भद्रबाहसंहिता 305 सरीसपा जलचराः पत्तिणो द्विपदास्तथा । 3वर्षमाणा जलधरात् तदाख्याति महाभयम् ॥१४॥</p>
+<p>जहाँ मेघोंसे सरीसप-रीढवाले सर्पादि जन्त, जलचर-मेढक, मछली आदि एवं दिपद पचियोंकी वर्षा हो, वहाँ घोर भयकी सूचना समझनी चाहिए ॥१४॥</p>
+<p>निरिन्धनो यदा चाग्निं रीच्यते सततं पुरे ।</p>
+<p>स राजा नश्यते देशाच्छण्मासात् परतस्तदा ॥१४॥ RIFT INTO MILE</p>
+<p>यदि राजा नगरमें निरन्तर विना ईंधनके अग्निको प्रज्वलित होते हुए देखे तो वह राजा छः महीनेके उपरान्त-उक्त घटनाके देखनेके छः महीने पश्चात् विनाशको प्राप्त हो जाता 중 112411</p>
+<p>दीप्यन्ते यत्र शस्ताणि वस्ताण्यश्वा नरा गजाः ।</p>
+<p>वर्षे च म्रियते राजा देशस्य च महद्भयम् ॥१६॥</p>
+<p>जहाँ शस्त्र, वस्त्र, अश्व-धोड़ा, मनुष्य और हाथी आदि जलते हुए दिखलाई पड़े वहाँ इस घटनाके पश्चात् एक वर्षमें राजाका मरण हो जाता है और देशके लिए महान भय होता है ॥१६॥ चैत्य वृत्ता रसान् यद्वत् प्रस्रवन्ति विपर्ययात् । 35 PHEST 133</p>
+<p>समस्ता यदि वा व्यस्तास्तदा देशे भयं वदेतु ॥१७॥</p>
+<p>यदि चैत्य वृत्त-गूलरके वृत्तोंसे विपर्यय रस टपके अथवा चैत्यालयके समज्ञ स्थित वृत्तोंमेंसे सभीसे या पृथक-पृथक् वृक्षसे विपरीत रस टपके अर्थात् जिस वृत्तसे जिस प्रकारका रस निकलता है, उससे भिन्न प्रकारका रस निकले तो जनपदके लिए भयका आगमन समझना चाहिए ॥१७॥ दधि चौद्रं घृतं तोयं दुग्धं रेतविमिश्रितम् ।</p>
+<p>°प्रस्नवन्ति यदा इच्चास्तदा व्याधिभयं भवेत् ॥१=॥</p>
+<p>जब वृत्तोंसे दही, शहद, घी, जल, दूध और बीर्य मिश्रित रस निकले तब जनपदके लिए व्याधि और भय समझना चाहिए ॥१८॥</p>
+<p>रक्ते पुत्रभयं 'विन्दात् नीले श्रेष्ठिभयं 'तथा।</p>
+<p>अन्येष्वेषु विचित्रेषु वृत्तेषु तु भयं विदुः ॥१६॥</p>
+<p>यदि लाल रंगका रस निकले तो पुत्रको भय, नील रंगका रस निकले तो सेठोंको भय. और अन्य विचित्र प्रकारका रस निकले तो जनपदको भय होता है ॥१६॥</p>
+<p>१. सरीख्पाः मु० । २. वर्षमाणे जलं हन्याद् भयमाख्याति दारुणम् म० । ३. भिचयते म० । ४. वृत्तरसा मु० । ५. प्रभवन्ति मु० । ६. विन्ध्यादभयागमम् मु० । ७. निस्तवन्ति मु० । म. विदः मु० । ह. शत्रु मु० । १०. विमध्यात् मु० । ११. विदुः मु० ।</p>
+<p>300</p>
+<p>विस्वरं रवमानस्तु चैत्यवृत्तो ंयदा पतेत् ।</p>
+<p>सततो भयमाख्याति देशजं पश्चमासिकम् ॥२०॥ यदि चैत्य वृत्त-चैत्यालयके समक्ष स्थित वृत्त अथवा गूलरका वृक्ष विकृत आवाज करता हुआ गिरे तो देश-निवासियोंके लिए पद्धमासिक-पाँच महीनोंके लिए भय होता है ॥२०॥</p>
+<p>नानावस्त्रैः समाच्छन्ना हश्यन्ते चैव यदु द्रमाः ।</p>
+<p>राष्ट्रजं तदुभयं विन्द्यादु विशेषेण तदा विषे ॥२१॥ यदि नाना प्रकारके वस्त्रोंसे युक्त वृत्त दिखलाई पड़ें तो राष्ट्रके निवासियोंको भय होता है तथा विशेष रूपसे देशके लिए भय सममना चाहिए ॥२१॥</p>
+<p>शुक्लवस्त्रो द्विजान् हन्ति रक्तः चत्रं तदाश्रयम् ।</p>
+<p>पीतवस्त्रो यदा व्याधिं तदा च वैश्यघातकः ॥२२॥</p>
+<p>यदि युद्ध श्वेत वस्त्रसे युक्त दिखलाई पड़े तो त्राझणोंका विनाश, रक्त वस्त्रसे युक्त दिखलाई पड़े तो चत्रियोंका विनाश और पीत वस्त्रसे यक्त दिखलाई पड़े तो व्याधि उत्पन्न होती है और वैश्योंके लिए विनाशक हैं ॥२२॥</p>
+<p>*नीलवस्नैस्तथा श्रेणीन् कपिलैम्लेंच्छमण्डलम् ।</p>
+<p>धुम्रैनिंहन्ति श्वपचान् चाण्डालानप्यसंशयः ॥२३॥ नील वर्णके वस्त्रसे युक्त वृत्त दिखलाई पड़े तो अश्रेणी-शू द्रादि निम्न वर्गके व्यक्तियोंका विनाश, कपिछ वर्णके वस्त्रसे युक्त दिखलाई पड़ें तो म्लेच्छ-यवनादिका विनाश, धूम्रवर्णके वस्त्रसे यक्त दिखलाई पड़े तो श्वपच--चाण्डाल डोमादिका विनाश होता है ॥२३॥</p>
+<p>मधुराः चीरवृत्ताश्च "श्वेतपुष्पफलाश्च ये ।</p>
+<p>सौम्यायां दिशि यज्ञार्थं जानीयात् प्रतिपुद्गलाः ॥२४॥</p>
+<p>जो मधुर, क्षीरवृत्त, रवेत पुष्प और फलोंसे युक्त उत्तर दिशामें होते हैं, वे यज्ञके लिए उत्पातके फलकी सूचना देते हैं । अर्थात्, दक्तिण दिशामें मधुर, ज्ञीर वृत्त श्वेत पुष्प और फलोंसे युक्त बाह्यणोंके लिए उत्पातकी सूचना देते हैं ॥२४॥</p>
+<p>कपायमधुरास्तिका उष्णवीर्यविलासिनः ।</p>
+<p>रक्तपुष्पफलाः प्राच्यां सदीर्घनृपचत्रयोः ॥२५॥</p>
+<p>कपाय, मधुर, तिक्त, उष्णवीर्य, विळासी, ठाठ पुष्प और फळवाळे वृत्त पूर्व दिशामें वलवान राजा और चत्रियोंके लिए प्रतिपुदल-उत्पात सूचक हैं ॥२४॥</p>
+<p>अम्लाः सलवणाः स्निग्धाः पीतपुष्पफलाश्च ये ।</p>
+<p>दत्तिण दिशि विज्ञेया वैश्यानां प्रतिपुद्गलाः ॥२६॥</p>
+<p>आम्छ, छवणयुक्त, स्निग्ध, पीत पुष्प और फछवाछे वृत्त दत्तिण दिशामें वैश्योंके छिए उत्पात सचक हैं ॥२६॥</p>
+<p>१. यतः मू० । २. ततो भयं समाख्याति मु० । ३. यदा इश्यन्ते वैदगुमाः मु० । ४. नीलवस्त्रो निहल्याशु शूद्राश्च प्रसृतिनाशनम् । पशुपत्तिभयं चित्रं विवणः स्ताभयहरः ॥ मु० । ५. फलाश्च स्त मु० । ६. दचिणां मु०।</p>
+<p>भद्रबाहसंहिता 905</p>
+<p>कटुकण्टकिनो रूचाः कृष्णपुष्पफलाश्च ये ।</p>
+<p>वारुण्यां दिशि वृत्ताः स्यः शूद्राणां प्रतिपुद्गलाः ॥२७॥</p>
+<p>कटु, काँटोंवाले, रूझ, काले रंगके फूल-फलवाले वृत्त पश्चिम दिशा शर्द्रोंके लिए उत्पात सचक हैं ॥२७॥</p>
+<p>AUX III ATA THUT</p>
+<p>महान्तश्चत्रसारच गाढाश्चापि विशेषिणः।</p>
+<p>वनमध्ये स्थिताः सन्तः स्थावगाः प्रतिपुद्गलाः ॥२=॥</p>
+<p>महान चौकोर, और विशेषरूपसे गाड़-मजबूत और वनके मध्यमें स्थित वृत्त स्थावरों- वहाँके निवासियोंके लिए उत्पात सूचक होते हैं ॥२८॥</p>
+<p>हस्वाश्च तरवो येऽन्ये अन्त्ये जाता वनस्य च।</p>
+<p>अचिरोद्धवकारा ये यायिनां प्रतिपुद्गलाः ॥२६॥</p>
+<p>छोटे बुच और जो अन्य वृत्त वनके अन्तमें उत्पन्न हुए हैं एवं शीघ ही उत्पन्न हुए वृत्तों का जिनका आकार है अर्थात जो छोटे-छोटे हैं, वे यायी--आक्रमण करनेवालोंके लिए उत्पात स चक हैं ॥२१॥</p>
+<p>ये विदिन्ज विमिश्राश्च विकर्मस्था विजातिषु।</p>
+<p>ंप्रतिपुद्गलाश्च येषां तेषामुत्पातजं फलम् ॥३०॥</p>
+<p>जो विदिशाओंमें अलग-अलग हों तथा विजाति-भिन्न-भिन्न जातिके वृत्तोमें विकर्मस्थ- जिनके कार्य प्रथक प्रथक हों वे जनपर के लिए उत्पात सूचक होते हैं। प्रति पुद्गलका तात्पर्य उत्पातसे होनेवाले फलकी सचना देते हैं ॥३०॥</p>
+<p>श्वेतो रसो दिजान हन्ति रक्तः चत्रनृपान वदेत ।</p>
+<p>पीता वैश्यविनाशाय कृष्णः शू द्रनिषदये ॥३१॥</p>
+<p>यदि वृत्तांसे श्वेतरसका चरण हो तो द्विज-त्राह्मणोंका विनाश, लाल रस चरित हो तो ज्ञत्रिय और राजाओंका विनाश, पीला रस चरित हो तो वैश्योंका विनाश और कृष्ण-काला रस च्रित हो तो शू द्रोंका विनाश होता है ॥३१॥</p>
+<p>परचकं नृपभयं जुधाव्याधिधनचयम् ।</p>
+<p>एवं लच्चणसंयुक्ताः स्नावाः कुर्युमेहद्भयम् ॥३२॥</p>
+<p>यदि श्वेत, रक्त, पीत और ऊष्ण वर्णका मिश्रित रस चरित हो तो परशासन और नृपति का भय, चुघा, रोग, धनका नाश और महान भय होता है ॥३२॥</p>
+<p>कीटदष्टस्य वृत्तस्य व्याधितस्य च यो रसः।</p>
+<p>विवर्णः स्रवते गन्धं न दोषाय स कल्पते ॥३३॥</p>
+<p>यदि कीड़ों द्वारा खाये गए रोगी वृत्तका विकृत और दुर्गन्धित रस ज्ञरित होता है, तो उनका दोष नहीं माना जाता । अर्थात् रोगी वृत्तके रस च्रणका विचार नहीं किया जाता ॥३६॥<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">1</a></sup></p>
+<p>चतर्दशोऽध्यायः</p>
+<p>9.08</p>
+<p>इद्धा दुमा सवन्त्याशु मरणे पर्युपस्थिताः ।</p>
+<p>ऊर्ध्वाः शुष्का भवन्त्येते तस्मात् तांल्लचयेद् बुधः ॥३४॥</p>
+<p>मरणके लिए उपस्थित-जर्जरित टूटकर गिरनेवाले पुराने वृत्त शीघ्र ही रसका जरण करते हैं। उपरकी ओर ये सूखे होते हैं। अतएव बुढिमान् व्यक्तियोंको इनका लच्य करना चाहिए ॥३४॥</p>
+<p>यथा बुद्धो नरः कश्चित प्राप्य हेतुं विनश्यति ।</p>
+<p>तथा बद्धो हुमः कश्चित प्राप्य हेतुं विनश्यति ॥३४॥</p>
+<p>जैसे कोई बुद्ध पुरुष किसी निमित्तके मिळते ही मरणको प्राप्त हो जाता है, उसी प्रकार पराना वृत्त भी किसी निमित्तको प्राप्त होते ही विनाशको प्राप्त हो जाता है ।।३४॥</p>
+<p>इतरेतरयोगास्त वचादिवर्णनामभिः।</p>
+<p>बद्धावलोग्रमुलाश्च चलच्छैर्यांश्च साधयेत् ॥३६॥</p>
+<p>वृद्ध पुरुष और पुराने वृत्तका परस्परमें इतरेतर-अन्योन्याश्रय सम्बन्ध है । अत: पुराने वृत्तके उत्पातोंसे वृद्धका फल तथा नवीन युवक वृक्षोंसे युवक और शिशुओंका उत्पात निमित्तक फल ज्ञात करना चाहिए। तथा उल्कापात आदिके द्वारा भी निमित्तोंका परिज्ञान करना चाहिए ॥३६॥</p>
+<p>LAND THE CAP</p>
+<p>हसने रोदने नृत्ये देवतानां प्रसर्पणे ।</p>
+<p>महद्भयं विजानीयात् वण्मासाद्द्रिगुणात्परम् ॥३७॥</p>
+<p>देवताओं के हँसने, रोने, नृत्य करने और चलनेसे छः महीनेसे टेकर एक वर्षतक जनपद के लिए महान भय अवगत करना चाहिए ॥३७॥ चित्राश्चर्यसुलिङ्गानि निमीलन्ति वदन्ति वा ।</p>
+<p>ज्वलन्ति च विगन्धीनि भयं राजवधोद्भवम् ॥३८॥</p>
+<p>विचित्र, आश्चर्य कार्य चिह्न छप्न हों या प्रकट हों और हिंगुट वृत्त सहसा जलने लगे तो जनपदके लिए भय और राजाका मरण होता है ।। ३८॥</p>
+<p>तोयावहानि सहसा रुद्दित च हसन्ति च।</p>
+<p>103313</p>
+<p>मार्जारवच वासन्ति तत्र विन्दाद् महद्भयम् ॥३६॥</p>
+<p>तोयावहानि--नदियाँ सहसा रोती और हँसती हुई दिखलाई पड़ें तथा मार्जार-बिल्लीके समान गन्ध आती हो तो महान भय समझना चाहिए ।।३६।। वादित्रशब्दाः अयन्ते देशे यस्मिन्न मानुषैः । ाककार्यन्त्र (म) जाल्ह</p>
+<p>स देशो राजदण्डेन पीड्यते नात्र संशयः ॥४०॥</p>
+<p>IN SERI</p>
+<p>जिस देशमें मनुष्य विना किसीके वजाये भी वाजेकी आवाज सुनते हैं, वह देश राजाके दण्डसे पीड़ित होता है, इसमें सन्देह नहीं है ॥४०॥</p>
+<p>IN THE PARTY OF</p>
+<p>१ निहन्त्याशु मु० १२. पण्मासात्रिगुणो परान् । ३. तोयधान्यानि मु० ।</p>
+<p>भद्रबाहसंहिता 150</p>
+<p>तोयावहानि सर्वाणि वहन्ति रुधिरं यदा ।</p>
+<p>षष्ठे मासे सम्रद्भृते सङ्ग्रामः शोणिताकुलः ॥४१॥</p>
+<p>जिस देशमें नदियोंमें रक्त की सी धारा प्रवाहित होती है, उस देशमें इस घटनाके छठवें महीनेमें संप्राम होता है और पृथ्वी जलसे प्लावित हो जाती है ॥४१॥</p>
+<p>चिरस्थायीनि तोयानि पृवं यान्ति पयः चयम् ।</p>
+<p>गच्छन्ति वा प्रतिस्रोतः परचक्रागमस्तदा ॥४२॥</p>
+<p>चिरस्थायी नदियोंका जल जब पूर्ण चय हो जाय-सूख जाय अथवा विपरीत धारा प्रवाहित होने लगे तो परशासनका आगमन होता है ॥४२॥</p>
+<p>वर्धन्ते चापि शीर्यन्ते चलन्ते वा तदाश्रयात ।</p>
+<p>सशोणितानि दृश्यन्ते यत्र तत्र महद्भयम् ॥४३॥</p>
+<p>जहाँ नदियाँ बढती हों, विशीण होती हों अथवा चलती हों और रक्त युक्त दिखलाई पडती हों, वहाँ सहान भय समझना चाहिए ॥४३॥</p>
+<p>शस्त्रकोपात् प्रधावन्ते नदन्ति विचरन्ति वा ।</p>
+<p>यदा रुदन्ति दीप्यन्ति संग्रामस्तेषु निर्दिशेतु ॥४४॥</p>
+<p>जहाँ अस्त्र अपने कोशसे वाहर निकलते हों, शब्द करते हों, विचरण करते हों, रोते हों और दीन-चमकते हों, वहाँ संग्रामकी सूचना सममनी चाहिए ॥४४॥</p>
+<p>यानानि वृत्तवेश्मानि धुमायन्ति ज्वलन्ति वा । AVDIN (CDI)</p>
+<p>अकालजं फलं पुष्पं तत्र मुख्यो विनश्यति ॥४४॥</p>
+<p>जहाँ सवारी, वृत्त और घर धुमायमान-धुँआ युक्त या जलते हुए दिखलाई पड़ें अथवा वत्तोंमें असमयमें फल, पूष्प उत्पन्न हों, वहाँ मुख्य-प्रधानका नाश होता है ॥४५॥</p>
+<p>भवने यदि अयन्ते गीतवादित्रनिस्वनाः ।</p>
+<p>यस्य तद्भवनं तस्य शारीरं जायते भयम् ॥४६॥</p>
+<p>जिसके घरमें बिना किसी व्यक्तिके द्वारा गाये बजाये जाने पर भी गीत, वादित्रका शब्द सनाई पड़ता हो, उसके शारीरिक भय होता है ॥४६॥</p>
+<p>3पुष्पं पुष्पे निवध्येत फलेन च यदा फलम्।</p>
+<p>वितथं च तदा विन्दात महअनपदच यम् ॥४७॥</p>
+<p>TALLEY ALLEYS</p>
+<p>जब पुष्पमें पुष्प निबद्ध हो अर्थात् पुष्पमें पुष्पकी ही उत्पत्ति हुई हो अथवा फलमें फल निवद्ध हो अर्थात् फलसे फलकी उत्पत्ति हुई हो तो सर्वत्र वितण्डावादका प्रचार एवं जनपदका महान विनाश होता है ॥४७॥</p>
+<p>१. तोयधाम्यानि सु०। २. तूणं सु०। २. पुष्पे पुष्पं फले पुष्पं फले वा विफलं यदा, सु०। ४. वध्यते वितथं विन्ध्यात्तथा जनपदे भयम्, मु० ।</p>
+<p>चतुर्दशोऽध्यायः</p>
+<p>959</p>
+<p>चतुःपदानां सर्वेषां मनुजानां यदाऽम्बरे ।</p>
+<p>अयते व्याहतं घोरं तदा मुख्यो विषद्यते ॥४८॥ जब आकाशमें समस्त पशुओं और मनुष्योंका व्यवहार किया गया घोर शब्द सुनाई पड़ तो मुखियाकी मृत्यु होती है अथवा मुखिया विपत्तिको प्राप्त होता है ।।४८॥</p>
+<p>निर्घाते कम्पने भूमौ 'शुष्कवृत्तप्ररोहणे ।</p>
+<p>देशपीडां विजानीयान्मुख्यरचात्र न जीवति ॥४६॥</p>
+<p>भूमिके अकारण निर्घातित और कम्पित होने तथा सूखे वृत्तके पुनः हरे हो जानेसे देशको पोड़ा सममती चाहिए तथा वहाँके मुखियाकी मृत्यु होती है ॥४६॥</p>
+<p>IIINSII &amp; IBTS</p>
+<p>थ्यदा भूधरश्रङ्गाणि निपतन्ति महीतले।</p>
+<p>तदा राष्ट्रभयं विन्दात् भद्रवाहुवचो यथा ॥४०॥</p>
+<p>जब अकारण ही पर्वतोंकी चोटियाँ पृथ्वीतल पर आकर गिर जायँ, तब राष्ट्रभय समझना चाहिए, ऐसा भद्रवाहु स्वामीका वचन है ॥५०॥ the structure of the</p>
+<p>वल्मीकस्याशु जनने मनुजस्य निवेशने ।</p>
+<p>अरण्यं विशतरचेव तत्र विन्दान्महद्भयम् ॥५१॥</p>
+<p>मनुष्योंके निवासस्थानमें चींटियाँ जल्दी ही अपना विल बनावें और नगरोंसे निकलकर जंगलमें प्रवेश करें तो राष्ट्रके लिए महान भय जानना चाहिए ॥ १॥</p>
+<p>संस्थित सार मार्ट किंग ह</p>
+<p>महापिपीलिकावृन्दं सन्द्रकाभृत्यविप्छतम् ।</p>
+<p>तत्र तत्र च सर्वं तद्राष्ट्रभङ्गस्य चादिशेत् ॥ १ २॥</p>
+<p>जहाँ-जहाँ अत्यधिक चींटियाँ एकत्रित होकर मुण्ड-के-मुण्ड बनाकर भाग रही हों, वहाँ- वहाँ सर्वत्र राष्ट्र भंगका निर्देश सममतना चाहिए ॥४२॥</p>
+<p>अवजी हो लिया हा महिन्द्र</p>
+<p>महापिपीलिकाराशिविंस्फरन्तो विपद्यते ।</p>
+<p>उह्यानुत्तिष्ठते यत्र तत्र विन्द्यान्महद्भयम् ॥ ५३॥</p>
+<p>जहाँ अत्यधिक चीटियोंका समूह विस्फुरित-काँपते हुए मृत्युको प्राप्त हो और उहा- ज्ञत-विज्ञत-घायल होकर स्थित हो, वहाँ महान् भय होता है ॥४२॥ um ries i ferte fert</p>
+<p>श्वश्वपिपीलिकावृन्दं निम्नमृद्धं विसर्पति ।</p>
+<p>वर्षं तत्र विजानीयाट्भद्रवाहुवचो यथा ॥५४॥</p>
+<p>जहाँ चीटियाँ रूप बदल कर-पंखवाली होकर नीचेसे ऊपरको जाती हैं, वहाँ वर्षा होती है, ऐसा भद्रवाह स्वामीका वचन है ॥५४॥</p>
+<p>लाह के महार कि महार कि</p>
+<p>राजोपकरणे भग्ने चलिते पतितेऽपि वा।</p>
+<p>हि कव्यादसेवने चैव राजपीडां समादिशेत् ॥ ५५॥</p>
+<p>राजाके उपकरण-छत्र, चमर, मुकुट आदिके भग्न होने, चलित होने या गिरनेसे तथा मांसाहारीके द्वारा सेवा करनेसे राजा पीड़ाको प्राप्त होता है ॥४४॥</p>
+<p>१. शुक्त मु० । २. स्थिरां भूमि प्रयातस्य यदासुद्रवतां वजेत् । निमउजन्ति च चकाणि तस्य विन्दात् महद्भयम् ॥</p>
+<p>1 Distant</p>
+<p>भद्रवाहसंहिता 152</p>
+<p>वाजिवारणयानानां मरणे छेदने द्रते ।</p>
+<p>परचकागमात् विन्दादृत्पातज्ञो जितेन्द्रियः ॥४६॥</p>
+<p>घोडा, हाथी आदि सवारियोंके अचानक मरण, घायल या छेरन होनेसे जितेन्द्रिय उत्पात शास्त्रके जाननेवालेको परशासनका आगमन जानना चाहिए ॥४६॥</p>
+<p>चत्रियाः पुष्पितेऽश्वत्थे त्राझणाश्चाप्युदुम्बरे ।</p>
+<p>वैश्याः प्लचेऽथ पीडचन्ते न्यग्रोघे शू द्रदस्यवः ॥४७॥</p>
+<p>असमयमें पीपलके पेड़के पुष्पित होनेसे त्राह्मणोंको, उदुम्बरके वृत्तके पुष्पित होनेसे चत्रियोंको, पाकर वृत्तके पुष्पित होनेसे वैश्योंको और वट वृत्तके पुष्पित होनेसे शू द्रोंको पीड़ा होती है ॥ १७॥</p>
+<p>इन्द्रायुधं निशिश्वेतं विप्रान रक्तं च चत्रियान् ।</p>
+<p>निहन्ति पीतकं वैश्यान कृष्णं शद्रभयङ्करम् ॥५८॥</p>
+<p>रात्रिमें इन्द्रधनुप यदि खेत रंगका हो तो त्राह्मणोंको, ठाठ रंगका हो तो चत्रियोंको, पीले रंगका हो तो वैश्योंको और काले रंगका शू द्रोंको भयदायक होता है ॥४=॥</p>
+<p>भज्यते नश्यते तत्त कम्पते शीर्यते जलम् ।</p>
+<p>चतुर्मासं परं राजा झियते भज्यते तदा ॥५६॥</p>
+<p>यदि इन्द्र धनुप भग्न होता हो, नष्ट होता हो, काँपता हो और जलकी वर्षी करता हो तो राजा चार महीनेके उपरान्त मृत्युको प्राप्त होता है, या आघातको प्राप्त होता है ॥४६॥</p>
+<p>ेपितामहर्षयः सर्वे सोमं च चतसंयुतम् ।</p>
+<p>त्रैमासिकं विजानीयादुत्पातं त्राह्मणेषु वै ॥६०॥</p>
+<p>पिता, महर्षि तथा चन्द्रमा यदि चत-विचत दिखलायी पड़े तो निश्चयसे बाह्यणों में त्रमासिक उत्पात होता है ॥६०॥</p>
+<p>रूचा विवर्णा विकृता यदा सन्ध्या भयानका ।</p>
+<p>मारीं कुर्युः सुविकृतां पत्तत्रिपत्तकं भयम् ॥६१॥</p>
+<p>यदि सन्ध्या रूज, विकृत और विवर्ण हो तो नाना प्रकारके विकार और मरणको करने- वाली होती है तथा एक पत्त या तीन पत्तमें भयकी प्राप्ति भी होती है ॥६१॥</p>
+<p>ैयदि वैश्रवणे कश्चिदुत्पातं समुदीरयेत् ।</p>
+<p>राजानश्व सचिवाश्व पञ्चमासान् स पीडयेत् ॥६२॥</p>
+<p>यदि गमन समयमें---राजाको युद्धके लिए प्रस्थान करते समय कोई उत्पात दिखलायी पडे तो राजा और मन्त्रीको पाँच महीने तक कष्ट होता है ॥६२॥</p>
+<p>यदोत्पातोऽयमेकश्चिद् दृश्यते विकृतः कचित् ।</p>
+<p>तदा व्याधिश्च मारी च चतुर्मासात् परं भवेत् ॥६३॥</p>
+<p>यदि कहीं कोई विकृत उत्पात दिखलायी पड़े तो इस उत्पात दर्शनके चार महीनेके उपरान्त व्याधि और मरण होता ॥६३॥</p>
+<p>1. पितामहेषु सर्पेषु धर्मवेग्द्रं कृतं जलम् । २. तम् मु० । ३. यद्। वैश्ववणे गमने कश्चिदुत्पातः समुदीयते ।</p>
+<p>153</p>
+<p>यदा चन्द्रे वरुणे वोत्पातः कश्चिदुदीर्यते ।</p>
+<p>मारकः सिन्धुसौवीरसुराष्ट्रवत्सभूमिषु ॥६४॥</p>
+<p>भोजनेषुं भयं विन्दात् पूर्वे च म्रियते नृपः।</p>
+<p>पञ्चमासात् परं विन्दाद् भयं घोरम्रपस्थितम् ॥६४॥</p>
+<p>यदि चन्द्रमा या वरुणमें कोई उत्पात दिखलाई पड़े तो सिन्धुदेश, सौबीरदेश, सौराष्ट्र--गुजरात और वत्सभूमिमें मरण होता है । भोजन सामग्रीमें भय रहता है और राजाका मरण पूर्वमें ही हो जाता है। पाँच महीनेके उपरान्त वहाँ घोर भयका संचार होता है अर्थात् भय व्याप्त होता है ॥६४-६४॥</p>
+<p>रुद्रे च वरुणे कश्चिदत्पातसमुदीयते ।</p>
+<p>गण्ड लेगिस प्र</p>
+<p>सप्तपत्तं भयं विन्दाद ब्राह्मणानां न संशयः ॥६६॥</p>
+<p>शिवजी और वरुणदेवकी प्रतिमामें यदि किसी भी प्रकारका उत्पात दिखलाई पड़े तो वहाँ बाहाणोंके लिए सात पत्त अर्थात् तीन महीना पन्द्रह दिनका भय सममतना चाहिए, इसमें किसी भी प्रकारका सन्देह नहीं है ॥६६॥</p>
+<p>इन्द्रस्य प्रतिमायां तु यद्यत्पातः प्रदृश्यते ।</p>
+<p>संग्रामे त्रिषु मासेषु राज्ञः सेनापतेर्वधः ॥६७॥</p>
+<p>यदि चन्द्रकी प्रतिमामें कोई भी उत्पात दिखलायी पड़े तो तीन महीनेमें संप्राम होता है और राजा या सेनापतिका वध होता है ॥६७॥</p>
+<p>यद्युत्पातो बलन्देवे तस्योपकरणेषु च।</p>
+<p>महाराष्ट्रान् महायोद्धान् सप्तमासान् प्रपीडयेत ॥६=॥</p>
+<p>यदि वलदेवकी प्रतिमा या उसके उपकरणों- लुन्न, चमर आदिमें किसीभी प्रकारका उत्पात दिखलायी पड़े तो सात महीनों तक महाराष्ट्रके महान योद्धाओंको पीड़ा होती है ॥६=॥</p>
+<p>वासुदेवे यद्युत्पातस्तस्योपकरणेषु च। THINK WHICH SI</p>
+<p>चक्रारुढाः प्रजा ज्ञेयाश्चतुर्मासानु वधो नृषे ॥६९॥ IFIN FUR-1</p>
+<p>वासुदेवकी प्रतिमा उसके उपकरणोंमें किसी भी प्रकारका उत्पात दिखलाई पड़े तो प्रजा चक्रारूढ-षड्यन्त्रमें तल्लीन रहती है और चार महीनोंमें राजाका वध होता है ॥६१॥</p>
+<p>प्रद्यम्ने वाऽथ उत्पातो गणिकानां भयावहः ।</p>
+<p>3कुशीलानां च द्रष्टव्यं भयं चेद्वाऽष्टमासिकम् ॥७०॥</p>
+<p>प्रदान्नकी मूर्त्तिमें किसी प्रकारका उत्पात दिखलायी पड़े तो वेश्याओंके लिए अत्यन्त भय कारक होता है और कुशील व्यक्तियोंके लिए आठ महीनों तक भय रहता है ॥७०॥</p>
+<p>यदार्यप्रतिमायां तु किञ्चिदुत्पातजं भवेत् ।</p>
+<p>चौरा मासा त्रिपचाद्वा विलीयन्ति रुदन्ति वा ॥७१॥ यदि सुर्यको प्रतिमामें कुछ उत्पात हो तो एक महीने या तीन पत्त-डेढ़ महीनेमें चोर विलीन हो जाते-नष्ट हो जाते हैं या विलाप करते हुए दुःखको प्राप्त होते हैं ॥७१॥</p>
+<p>१. भोजेषु च मु० । २. नृणे मु० । ३. विशालायां मु० । ४. रजन्ति मु० ।</p>
+<p>भद्रबाहसंहिता 158</p>
+<p>यद्यत्पातः श्रियाः कश्चित् त्रिमासात् कुरुते फलम् ।</p>
+<p>वणिजां पुष्पवीजानां वनितालेख्यजीविनाम् ॥७२॥</p>
+<p>यदि लहमीकी मुत्तिमें उत्पात हो तो इस उत्पातका फल तीन महीनेमें प्राप्त होता है और वैश्य-व्यापारीवर्ग, पुष्प, बीज और लिखकर आजीविका करनेवालींकी सियोंको कष्ट होता हे ॥७२॥</p>
+<p>THE REAL ST WANTE THE वीरस्थाने श्मशाने च यद्युत्पातः समीर्यते । चतुर्मासान् जुधामारी पीड्यन्ते च यतस्ततः ॥७३॥</p>
+<p>वीरभूमि या श्मशानभूमिमें यदि उत्पात दिखलायी पड़े तो चार महीने तक जुवामारी- भूखमरीसे इधर-उधरकी समस्त जनता पीडित होती है ॥७३॥</p>
+<p>यद्यत्पातः प्रदृश्यते विश्वकर्मणि माश्रितः । THE IF ST DISCOUT</p>
+<p>INTER INTERIO पोड्यन्ते शिल्पिनः सर्वे पश्चमासात्परं भयम् ॥७४॥</p>
+<p>यदि विश्वकर्मामें किसी भी प्रकारका उत्पात दिखलायी पडे तो सभी शिल्पियोंको पीडा होती है और इस उत्पातके पाँच महीनेके उपरान्त भय होता है ॥७४॥</p>
+<p>भद्रकाली विकर्वन्ती खियो हन्तीह सवताः । आत्मानं वृत्तिनो ये च पण्मासात् पीडयेत् प्रजाम् ॥७४॥</p>
+<p>यदि भद्रकालीकी प्रतिमामें विकार-उत्पात हो तो वती स्त्रियोंका नाश होता है और इस उत्पातके छः महीने पश्चात प्रजाको पीडा होती है ॥७५॥</p>
+<p>इन्द्राण्याः सम्रत्पातः कुमार्यः परिपीडयेत् । DEPARTORN PLATFORM त्रिपचादचिरोगेण कुचिकर्णशिरोज्वरैः ॥७६॥</p>
+<p>यदि इन्द्राणीकी मूर्त्तिमें उत्पात हो तो कुमारियोंको तीन पत्त-डेढ़ महीनेके उपरान्त नेत्ररोग, कुचिरोग, कर्णरोग, शिररोग और ज्वरकी पीड़ासे पीड़ित होना पड़ता है-कष्ट होता हे ।।७६॥</p>
+<p>WINE TIADIN INPECTION</p>
+<p>धन्वन्तरे सम्रत्पातो वैद्यानां स भयङ्करः ।</p>
+<p>पाण्मासिकविकारांश्च रोगजान जनयेन्नृणाम् ॥७७॥</p>
+<p>धन्वन्तरिकी प्रतिमामें उत्पात हो तो वैद्यको अत्यन्त भयंकर उत्पात होता है और छः महीने तक मनुष्योंको विकार और रोग उत्पन्न होते हैं ॥ ७७॥</p>
+<p>BING THE S INTO STATE</p>
+<p>जामदग्ने यदा रामे विकारः कश्चिदीयते।</p>
+<p>तापसांश्च तपाढ्यांश्च त्रिपचेण जिघांसति ॥७८॥ परशुराम या रामचन्द्रकी प्रतिमामें विकार दिखलायी पड़े तो तपस्वी और तप आरभ करने वालोंका तीनपत्तमें विनाश होता है ॥७५॥</p>
+<p>१. वतनिश्चये मु० । २. भद्रष्टाली मु० ।</p>
+<p>154</p>
+<p>पञ्चविंशतिरात्रेण कवन्धं यदि दृश्यते ।</p>
+<p>सन्ध्यायां भयमाख्याति महापुरुपविद्रवम् ॥७६॥ यदि सन्ध्याकालमें कवन्ध धड़ दिखलायी पड़े तो पच्चीस रात्रियों तक भय रहता है तथा किसी महापुरुषका विद्रवण-विनाश और भलापन होता है।।७६॥</p>
+<p>10月 李平平 部門市南</p>
+<p>सलसायां यदोत्पातः पण्मासं सपिंजीविनः ।</p>
+<p>पीडयेद गरुडे यस्य वासुकास्तिकभक्तिषु ।।=०।।</p>
+<p>यदि सलसाकी मूत्तिमें उत्पात दिखलायी पड़े तो सपंजीवियों--सपहेरों आदिके छः महीनों तक पीड़ा होती है और गरुडकी मुत्तिमें उत्पात दिखलायी पड़े तो वासुकीमें अद्वाभाव और भक्ति करने वालोंको कष्ट होता है ॥ ५०॥</p>
+<p>AND ALL PARTY INCLUDING STAT</p>
+<p>भूतेषु यः समुत्पातः सदैव परिचारिकाः ।</p>
+<p>मासेन पीडयेत्तूर्णं निग्रंन्थवचनं यथा ॥≈१॥ भूतोंकी मूर्त्तिमें उत्पात दिखलायी पड़े तो परिचारिकाओं-दासियोंको सदा पोड़ा होती है और इस उत्पात-दर्शनके एक महीने तक अधिक पीड़ा रहती है, ऐसा निर्मन्थ गुरुओंका वचन 3 115811</p>
+<p>अईत्स वरुणे रुद्रे ग्रहे शुक्रे नृपे भवेत् । पञ्चालगुरुशुकेषु पावकेषु पुरोहिते ॥≍२॥</p>
+<p>STORAGE THE</p>
+<p>वातेऽग्नौ वासुभद्रे च विश्वकर्मप्रजापतौ ।</p>
+<p>HOLD T INFA</p>
+<p>सर्वस्य तदु विजानीयातु वच्चे सामान्यजं फलम् ॥=३॥</p>
+<p>अईन्त प्रतिमा, वरुणप्रतिमा, रुद्रप्रतिमा, सुर्यादिग्रहोंको प्रतिमाओं, शुक्रप्रतिमा, द्रोणप्रतिमा, इन्द्रप्रतिमा, अग्निपुरोहित, वायु, अग्नि, समुद्र, विश्वकर्मा, प्रजापतिकी प्रतिमाओंके विकार उत्पातका फल सामान्य ही अवगत करना चाहिए ॥ २२- २२॥</p>
+<p>चन्द्रस्य वरुणस्यापि रुद्रस्य च वधृषु च ।</p>
+<p>समाहारे यदोत्पातो राजाग्रमहिषीभयम् ॥=४॥</p>
+<p>चन्द्रमा, वरुण, शिव और पार्वतीकी प्रतिमाओंमें उत्पात हो तो राजाकी पट्टरानीको भय होता है ॥=४॥</p>
+<p>NRUM WIREIN</p>
+<p>कामजस्य यदा भार्या या चान्याः केवलाः स्त्रियाः ।</p>
+<p>कुर्वन्ति किञ्चिट् विकृतं प्रधानस्तीषु तद्भयम् ॥=४॥</p>
+<p>यदि कामदेवकी स्त्री रतिकी प्रतिमा अथवा अन्य किसी भी स्त्रीकी प्रतिमामें उत्पात दिखलायी पड़े तो प्रधान स्त्रियोंमें भयका संचार होता है ॥ ५॥</p>
+<p>100 T 100 T 100 T 100 T</p>
+<p>एवं देशे च जातौ च कुले पाखण्डिमैचिष् ।</p>
+<p>तजातिप्रतिरूपेण स्वैः स्वैदें वैः शुभं वदेत ॥=६॥</p>
+<p>इस प्रकार जाति, देश, कुछ और धर्मको उपासना आदिके अनुसार अपने-अपने आराध्य देवकी प्रतिमाके विकार-उत्पातसे अपना अपना शुभाशुभ फल ज्ञात करना चाहिए ॥ ६ ॥</p>
+<p>१. खा मु० । २. स महाराजसूत्पातो राजाग्रमहिषीषु च । ३. एका यस्य मु० । 154</p>
+<p>उद्गच्छमानः सविता पूर्वतो विकृतो यदा ।</p>
+<p>स्थावरस्य विनाशाय प्रष्ठतो यायिनाशनः ॥=७॥ यदि उदय होता हुआ सूर्य पूर्व दिशामें-सम्मुख विक्ठत उत्पात युक्त दिखलायी पड़े तो स्थावर निवासी राजाको और पीछेकी ओर विक्रत दिखलायी पड़े तो यायी आक्रमक राजाके विनाशका सूचक होता है।।ज्ञा</p>
+<p>हेमवर्णः सुतोयाय मधुवर्णो भयङ्करः ।</p>
+<p>शक्ले च सूर्यवर्णेऽस्मिन् सुभिन्नं चेममेव च ॥==॥</p>
+<p>यदि उदयकालीन सर्य स्वर्ण वर्णका हो तो जलकी वर्षा, मधुवर्णका होतो भयप्रद और शुक्छवर्णका होतो सुभिन्न और कल्याणकी सूचना देता है ॥ ५६॥</p>
+<p>हेमन्ते शिशिरे रक्तः पीते ग्रीष्मवसन्तयोः ।</p>
+<p>612</p>
+<p>वर्षांस शरदि शक्लो विपरीतो भयङ्करः ॥८६॥ हेमन्त और शिशिर ऋतुमें लालवर्ण, प्रोध्म और वसन्तऋतुमें पीत एवं वर्षा और शरदुमें शुक्छवर्णका सूर्य शुभप्रद है, इन वर्णोंसे विपरीत वर्ण हो तो भयप्रद है ॥वधा</p>
+<p>दचिणे चन्द्रशृङ्गे त यदा तिष्ठति भार्गवः ।</p>
+<p>IN THE</p>
+<p>'अम्युद्गतं तदा राजा बलं हन्यात सपार्थिवः ॥६०॥</p>
+<p>यदि चन्द्रमाके उदयकालमें चन्द्रमाके दत्तिण शृंग पर शुक हो तो ससैन्य राजाका विनाश होता है ॥१०॥</p>
+<p>चन्द्रशृङ्गे यदा ँभौमो विकृतस्तिष्ठतेतराम् ।</p>
+<p>मेंशं प्रजा विपद्यन्ते कुरवः पार्थिवारचलाः ॥६१॥</p>
+<p>यदि चन्द्रश्रंग पर विकृत मंगल स्थित हो तो प्रजाको अत्यन्त कष्ट होता है और पुरोहित एवं राजा चंचल हो जाते हैं ॥६१॥</p>
+<p>शनैश्चरो यदा सौम्यश्रङ्गे पर्युपतिष्ठति ।</p>
+<p>तदा वृष्टिभयं घोरं दुर्भित्तं प्रकरोति च ॥६२॥</p>
+<p>यदि चन्द्र श्रंगपर शनैश्चर हो तो वर्षाका भय होता है और भयंकर दुभिंच होता है ॥१२॥</p>
+<p>भिनत्ति सोमं मध्येन ग्रहेष्वन्यतमो यदा ।</p>
+<p>तदा राजभयं विन्दात प्रजात्तोभं च दारुणम् ॥ १ ३॥</p>
+<p>जब कोई भी यह चन्द्रमाके भयसे भेदन करता है तो राजभय होता है और प्रजाको दारुण चोभ होता है ॥६३॥</p>
+<p>राहुणा गृह्यते चन्द्रो यस्य नच्चत्रजन्मनि ।</p>
+<p>रोगं मृत्युभयं वाऽपि तस्य कुर्यान्न संशयः ॥६४॥</p>
+<p>जिस व्यक्तिके जन्म नज्ज पर राहु चन्द्रमाका प्रहण करे-चन्द्रप्रहण हो तो रोग और मृत्युभय निस्सन्देह होता है ॥१४॥</p>
+<p>F FILLER</p>
+<p>१. अभ्युकुतं मु० । २. भौमस्तिष्ठते विकृतो भृशम् मु० । ३. प्रजास्तत्र मु० ।</p>
+<p>चत्दंशोऽध्यायः</p>
+<p>250</p>
+<p>करग्रहयुतश्वन्द्रो गृह्यते दृश्यतेऽपि वा ।</p>
+<p>यदा जुम्यन्ति सामन्ता राजा राष्ट्रं च पीडचते ॥९४॥</p>
+<p>करमह युक्त चन्द्रमा राहुके द्वारा महोत या दृष्ट हो तो राजा और सामन्त जुव्ध होते हैं और राष्ट्रको पीड़ा होती है ॥ १४॥</p>
+<p>लिखेत सोमः शुंङ्गेन भौमं शुकं गुरुं यथा।</p>
+<p>STILL THE STILL IN</p>
+<p>शनैश्चरं चाधिकृतं पड्भयानि तदा दिशेत ॥१६॥</p>
+<p>चन्द्रश्रंगके द्वारा मंगल, शुक और गुरुका स्पर्श होता हो तथा शनैश्चर आधीन किया जा रहा हो तो छ: प्रकारके भय होते हैं ॥ ६६॥</p>
+<p>यदा बृहस्पतिः शुक्रं भिद्येदथ विशेषतः ।</p>
+<p>पुरोहितास्तदाऽमात्याः प्राप्नुवन्ति महद्भयम् ॥९७॥</p>
+<p>यदि बृहस्पति-गुरु, शुक्रका भेदन करे तो विशेषरूपसे पुरोहित और मन्त्री महान भय- को प्राप्त होते हैं ।। ध्णा</p>
+<p>ग्रहाः परस्परं यत्र भिन्दन्ति प्रविशन्ति वा ।</p>
+<p>市市井 海 国际 13</p>
+<p>तत्र शस्त्रवाणिज्यानि विन्द्यादर्थविपर्ययम् ॥६=॥</p>
+<p>यदि बह परस्परमें भेदन करें अथवा प्रवेशको प्राप्त हों तो शस्त्रका अर्थविपर्यय-विप- रात हो जाता है अर्थात् वहाँ युद्ध होते हैं ॥१८=॥</p>
+<p>THE TRATE</p>
+<p>स्वतो गृहमन्यं श्वेतं प्रविशेत लिखेत् तदा ।</p>
+<p>त्राक्षणानां मिथो मेदं मिथः पीडां विनिर्दिशेत् ॥ १८॥</p>
+<p>यदि श्वेतवर्णका प्रह-चन्द्रमा, शुक्र श्वेतवर्णके प्रहोंका स्पर्श और प्रवेश करें तो बाह्यणांमें परस्पर मतभेद होता है तथा परस्परमें पीड़ाको भी प्राप्त होते हैं ।। १६॥</p>
+<p>एवं शेषेषु वर्णेषु स्ववर्णेंश्चारयेद् ग्रहः ।</p>
+<p>वर्णतः स्वभयानि स्युस्तद्यतान्युपलचयेत् ॥१००॥ इसी प्रकार रक्तवर्णके प्रह रक्तवर्णके प्रहोंका स्पर्श और प्रवेश करें तो चत्रियोंको, पीत- वर्णके यह पीतवर्णके यहांका स्पर्श और प्रवेश करें तो वैश्योंको एवं कृष्णवर्णके यह कृष्णवर्णके प्रहोंका स्पर्श और प्रवेश करें तो शुद्रोंको भय, पीड़ा या उनमें परस्पर मतभेद होता है । ज्योतिष- शास्त्रमें सूर्यको रक्तवर्ण, चन्द्रमाको श्वेतवर्ण, मंगलको रक्तवर्ण, बुधको श्यामवर्ण, गुरुको पीत- वर्ण, शुक्रको श्यामगौर वर्ण, शनिको कृष्णवर्ण, राहुको कृष्णवर्ण और केतुको कृष्णवर्ण माना गया है ॥१००॥</p>
+<p>श्वेतो ग्रहो यदा पीतो रक्तकृष्णोऽथवा भवेत् ।</p>
+<p>INTE THE STR PRINT</p>
+<p>सवर्णविजयं कुर्यात् यथास्वं वर्णशङ्करम् ॥१०१॥</p>
+<p>यदि श्वेतप्रह पीत, रक्त अथवा कृष्ण हो तो जातिके वर्णानुसार विजय, प्राप्त कराता है अर्थात रक्त होनेपर क्षत्रियों की, पीत होनेपर वैश्योंको और कृष्णवर्ण होनेपर शूद्रांकी विजय होती है। मिश्रितवर्ण होनेसे वर्णशंकरोंकी विजय होती है ॥१०१॥<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">2</a></sup></p>
+<p>भद्रवाहसंहिता 955</p>
+<p>उत्पाता विविधा ये तु ग्रहाऽघाताश्च दारुणाः ।</p>
+<p>उत्तराः सर्वभृतानां द्त्तिणा मृगपत्तिणाम् ॥१०२॥</p>
+<p>अनेक प्रकारके उत्पात होते हैं, इनमें प्रह्वात-प्रह्युद्ध उत्पात अत्यन्त दारुण हैं। उत्तर- दिशाका प्रहघात समस्त प्राणियोंको कष्टप्रद होता है और दत्तिणका प्रहघात केवल पशु-पत्तियों को कष्ट देता है ॥१०२॥</p>
+<p>करक्कं शोणितं मांसं विद्युतश्च भयं वदेत् ।</p>
+<p>दुर्भिन्नं जनमारिं च शीधमाख्यान्त्युपस्थितम् ॥१०३॥</p>
+<p>अस्थिपंजर, रक्त, मांस और विजलीका उत्पात भयकी सूचना देता है तथा जहाँ यह उत्पात हो वहाँ दुर्भिच्न और जनमारी शीघ्र ही फैल जाती है ॥१०३॥</p>
+<p>शब्देन महता भूमिर्यदा रसति कम्पते ।</p>
+<p>सेनापतिरमात्यश्च राजा राष्ट्रं च पीडयते ॥१०४॥</p>
+<p>यदि अकारण भयंकर शब्दके द्वारा जब पृथ्वी काँपने छगे तथा सर्वत्र शोरगुळ व्याप्त हो जाय तो सेनापति, मन्त्री, राजा और राष्ट्रको पीड़ा होती है ।।१०४॥</p>
+<p>फले फलं यदा किश्चित पुष्पे पुष्पं च दृश्यते ।</p>
+<p>गर्भाः पतन्ति नारीणां युवराजा च वध्यते ॥१०४॥</p>
+<p>यदि फलमें फल और पुष्पमें पुष्प दिखलायी पड़े तो स्नियोंके गर्भ गिर जाते हैं तथा यवराजका वध होता है ॥१०४॥</p>
+<p>नर्तनं जल्पनं हासमुत्कीलननिमीलने ।</p>
+<p>देवाः यत्र प्रकुर्वन्ति तत्र विन्दान् महद्भयम् ॥१०६॥</p>
+<p>जहाँ देवा द्वारा नाचना, बोलना, हँसना, कीलना और पलक सपकना आदि कियाएँ की जायँ, वहाँ अत्यन्त भय होता है ॥१०६॥</p>
+<p>पिशाचा यत्र दृश्यन्ते देशेषु नगरेषु वा ।</p>
+<p>अन्यराजा भवेत्तत्र प्रजानां च महद्भयम् ॥१०७॥</p>
+<p>जहाँ देश और नगरोंमें पिशाच दिखलायी पड़ें वहाँ अन्य व्यक्ति राजा होता है तथा प्रजाको अत्यन्त भय होता है ॥१०७॥</p>
+<p>भूमिर्यत्र नभो याति विंशति वसुधाजलम् ।</p>
+<p>STRUIT REAL STRUITS</p>
+<p>दृश्यन्ते वाऽम्बरे देवास्तदा राजवधो धुवम् ॥१०८॥ STATE MERIUS</p>
+<p>जहाँ पृथ्वी आकाशकी ओर जाती हुई माऌ्म हो अथवा पातालमें प्रविष्ट होती हुई दिख- लायी पड़े और आकाशमें देव दिखलायी पड़े तो वहाँ राजाका वध निरचयतः होता है ॥१०८॥</p>
+<p>धूमज्वालां रजो भस्म यदा मुखन्ति देवताः।</p>
+<p>तदा तु झियते राजा मूलतस्तु जनचयः ॥१०६॥ त्र सारमा सारमा</p>
+<p>यदि देव भूम, ज्वाला, भूलि और भस्म-राखकी वर्षा करें तो राजाका मरण होता है तथा मूलरूपसे मनुष्योंका भी विनाश होता है ॥१०६॥</p>
+<p>*, STRATT IN 1</p>
+<p>१. दिवा।</p>
+<p>'अस्थिमांसैः पशुनां च भस्मनां निचयैरपि ।</p>
+<p>जनचयाः प्रभुतास्त विकृते वा नृपवधः ॥११०॥</p>
+<p>यदि पशुओंकी हड़ियाँ और मांस तथा भरमका समूह आकाशसे बरसे तो अधिक मनुष्योंका विनाश होता है । अथवा उक्त वस्तुओंमें विकार-उत्पात होनेपर राजाका वध होता है ॥११०॥</p>
+<p>विक्रताकृति-संस्थाना जायन्ते यत्र मानवाः ।</p>
+<p>तत्र राजवधो ज्ञेयो विकृतेन सखेन वा ॥१११॥</p>
+<p>जहाँ मनुष्य बिकृत आकारवाले और विचित्र दिखलायी पड़े वहाँ राजाका वध होता है अथवा विकृत दिखलायी पड़नेसे सुख चीण होता है ॥१११॥</p>
+<p>वधः सेनापतेश्चापि भयं दुर्भिच्नमेव च।</p>
+<p>अग्नेर्वा ह्यथवा दृष्टिस्तदा स्यानात्र संशयः ॥११२॥</p>
+<p>यदि आकाशसे अग्निकी वर्षा हो तो सेनापतिका वध, भय और दुर्भिच आदि फल घटित होते हैं, इसमें सन्देह नहीं है ॥११२॥</p>
+<p>द्वारं शखगृहं वेश्म राज्ञो देवगृहं तथा।</p>
+<p>धमायन्ते यदा राज्ञस्तदा मरणमादिशेत ॥११२॥</p>
+<p>देवमन्दिर या राजाके महलके द्वारा शस्त्रागार, दालान या बरामदेमें धुँआ दिखलायी पड़े तो राजाका मरण होता है ॥११३॥</p>
+<p>परिघाऽर्गला कपाटं द्वारं रुन्धन्ति वा स्वयम् ।</p>
+<p>पुररोधस्तदा विन्द्यान्नैगमानां महदुभयम् ॥११४॥</p>
+<p>यदि स्वयं ही बिना किसीके बन्द किये बेड़ा, सांकल और द्वारके किवाड़ बन्द हो जायँ तो प्रोहित और वेदके व्याख्याताओंको महान् भय होता है ॥११४॥</p>
+<p>यदा हारेण नगरं शिवा प्रविशते दिवा ।</p>
+<p>वास्यमाना विकृता वा तदा राजवधो ध्रुवम् ॥११४॥ यदि दिनमें सियारिन-गोदड़ी नगरके द्वारसे विकृत या सिक्त होकर प्रविष्ठ हो तो राजा- का वध होता है ॥११४॥</p>
+<p>अन्तःपुरेषु द्वारेषु विष्णुमित्रे तथा पुरे ।</p>
+<p>अड्रालकेऽथ हहुपु मधु लीनं विनाशयेत् ॥११६॥</p>
+<p>यदि सियारिन अन्तःपुर, द्वार, नगर, तीर्थ, अट्टालिका और वाजारमें प्रवेश करे तो सुख- का विनाश करती है ॥११६॥</p>
+<p>A THUR</p>
+<p>धूमकेतुहतं मार्ग शुकरचरति वै यदा ।</p>
+<p>तदा त सप्तवर्षाणि महान्तमनयं वदेत ॥११७॥</p>
+<p>यदि शुक्र ध्रमकेत द्वारा आक्रान्त मार्गमें गमन करे तो सात वर्षांतक महान् अन्याय- अकल्याण होता रहता है ॥११७॥</p>
+<p>१. सृगपचिपद्यूनां च भाषणे उवलने गमे मु॰ ।</p>
+<p>भद्रवाहसंहिता 980</p>
+<p>गुरुणा प्रहतं मार्गं यदा भौमः प्रपद्यते ।</p>
+<p>भयं सार्वजनिकं करोति बहुधा नृणाम् ॥११=॥</p>
+<p>यदि ब्रहस्पतिके द्वारा प्रताहित मार्गमें मंगल गमन करे तो सार्वजनिक भय होता है तथा अधिकतर मनुष्योंको भय होता है ॥११=॥</p>
+<p>No PERCENT</p>
+<p>भौमेनापि हतं मार्गं यदा सौरिः प्रपद्यते।</p>
+<p>तदाऽपि श्र द्रचौराणमनयं कुरुते नृणाम् ॥११६॥</p>
+<p>मंगलके द्वारा प्रताडितमार्गमें शनैश्चर गमन करे तो शूद्र और चोरोंका अकल्याण होता है ॥११६॥</p>
+<p>सौरेण तु हतं मार्गं 'वाचस्पतिः प्रपद्यते ।</p>
+<p>भयं सर्वजनानां तु करोति बहुधा तदा ॥१२०॥</p>
+<p>यदि शनैश्वरके द्वारा प्रताडित मार्गमें इहस्पति गमन करे तो सभी मनुष्योंको भय होता है ॥१२०॥</p>
+<p>THE AT THE REAL</p>
+<p>राजदीपो निपतते अश्यतेऽधः कदाचन ।</p>
+<p>पण्मासात् पञ्चमासाद्वा नृपमन्यं निवेदयेत् ॥१२१॥</p>
+<p>यदि राजाका दीपक अकारण नीचे गिर जाय तो छः महोने या पाँच महीनेमें अन्य राजा होनेका निर्देश समझना चाहिए ॥१२१॥</p>
+<p>THEN HART CHILL'S THE</p>
+<p>हसन्ति यत्र निर्जीवाः धावन्ति प्रवदन्ति च।</p>
+<p>जातमात्रस्य तु शिशोः सुमहद्भयमादिशेत् ॥१२२॥</p>
+<p>जहाँ निर्जीव-जड़ पदार्थ हँसते हों, पौड़ते हों और बातें करते हों वहाँ उत्पन्न हुए समस्त वचांको महान भयका निर्देश समझना चाहिए ॥१२२॥</p>
+<p>ATTRACTOR BARE THE PATTER IN</p>
+<p>निवर्तते यदा छाया 'परितो वा 'जलाशयात् ।</p>
+<p>प्रदृश्यते च दैत्यानां सुमहद्भयं मादिशेत ॥१२३॥</p>
+<p>यदि जलाशय-तालाव, नदी आदिके चारों ओरसे लाया लौटती हुई दिखलायी पड़े तो दैत्योंके महान भयका निर्देश समझना चाहिए ॥१२३॥</p>
+<p>14-11 2 1612 170 124</p>
+<p>अद्वारे द्वारकरणं कृतस्य च विनाशनम् ।</p>
+<p>हतस्य ग्रहणं वाऽपि तदा बुत्पातलचणम् ॥१२४॥</p>
+<p>अद्वारमें-जहाँ द्वार करने योग्य न हो वहाँ द्वार करना, किये हुए कार्यका विनाश करना और नष्टवस्तुको यहण करना उत्पातका छन्नण है ॥१२४॥</p>
+<p>थजनोच्छेरनं यस्य ज्वलिताङ्गमथाऽपि वा ।</p>
+<p>स्पन्दते वा स्थिरं किञ्चित् कुलहानिं तदाऽऽदिशेत् ॥१२५॥ ORINIA STATIST</p>
+<p>१. वाचरसं मु०। २. निर्जीवाभाषणे हासे जलरोधे प्रधावने मु०। ३. परिप्रस्ता मु०। ४. जलाअयात् मु॰ । ५. लचगम् मु॰ । ६. यजने छादनं मु॰ ।</p>
+<p>चतुर्दशोऽध्यायः</p>
+<p>283</p>
+<p>यदि किसीके यजन-पूजा, प्रतिष्ठा, यज्ञादिका स्वयमेव उच्छेद-विनाश हो अथवा अंग प्रज्वलित होते हों अथवा स्थिर वस्तुमें चंचलता उत्पन्न हो जाय तो कुलहानि समझनी चाहिए ॥१२४॥</p>
+<p>दैवज्ञा भित्तवः प्राज्ञाः साधवश्र पृथग्विधाः ।</p>
+<p>परित्यजन्ति तं देशं धुवमन्यत्र शोभनम् ॥१२६॥</p>
+<p>दैवज्ञ--ज्योतिषियों, भिचुओं, मनीषियों और साधुओंको विभिन्न प्रकारके उत्पात होनेवाले देशको छोड़कर अन्यत्र निवास करना ही श्रेष्ठ होता है ॥१२६॥ युद्धानि कलहा वाधा विरोधाऽरिविवृद्धयः ।</p>
+<p>अभीच्णं यत्र वर्तन्ते तं देशं परिवर्जयेत ॥१२७॥</p>
+<p>युद्ध, कलह, बाधा, विरोध एवं शत्रओंकी वृद्धि जिस देशमें निरन्तर हो उस देशका त्याग कर देना चाहिए ॥१२७॥ जनाति विपरीता यदा छाया दृश्यन्ते वृत्त-वेश्मनि ।</p>
+<p>यदा ग्रामे पुरे वाऽपि प्रधानवधमादिशेत ॥१२=॥</p>
+<p>TT-TAT</p>
+<p>माम और नगरमें जब वृत्त और घरको छाया विपरीत--जिस समय पूर्वमें छाया रहती हो, उस समय पश्चिममें और जब पश्चिममें रहती हो तब पूर्वमें हो तो प्रधानका वध होता है ॥१२८॥ महावृत्तो यदा शाखाम्रत्करां मुश्चते द्रतम् ।</p>
+<p>भोजकस्य वधं विन्दात सर्पाणां वधमादिशेत ॥१२६॥</p>
+<p>महावृत्त जब अकारण ही अपनी शाखाको शोध ही गिराता है तो भोजन-सपेरोंका वध होता है तथा सपौंका भी वध होता है ॥१२६॥ पांशुवृष्टिस्तथोल्का च निर्घाताश्च सुदारुणाः । THE REPORT OF</p>
+<p>यदा पतन्ति युगपदु ध्नन्ति राष्ट्रं सनायकम् ॥१३०॥</p>
+<p>धूलिको वर्षा, उल्कापात, भयंकर कड़क--विद्यत्पात एक साथ हों तो राष्ट्रनायकका विनाश होता है ॥१३०॥</p>
+<p>रसाश्च विरसा यत्र नायकस्य च द्षणम् । 语是 [3.1] 第1 世》目前</p>
+<p>तुलामानस्य इसनं राष्ट्रनाशाय तुद्भवेत ॥१३१॥</p>
+<p>जब अकारण ही रस विरस-विकृत रसवाले हों तो नायकमें दोप लगता है तथा तराजू के हसनेसे राष्ट्रका नाश होता है ॥ १३१॥</p>
+<p>शक्लप्रतिपदि चन्द्रे समं भवति मण्डलम् । FUT THE SILE</p>
+<p>भयद्वरं तदा तस्य नृपस्याथ न संशयः ॥१३२॥</p>
+<p>यदि शुक्लप्रतिपदाको चन्द्रमाके दोनों शृंग समान दिखलायी पड़ें-समान मंडल हो तो निस्सन्देह राजाके लिये भय करनेवाला होता है ॥१३२॥</p>
+<p>भद्रबाहसंहिता 982</p>
+<p>समाभ्यां यदि शृङ्गाभ्यां यदा दृश्येत चन्द्रमाः। 11 - 11 B - 12 12 12 12 14 14 14 14</p>
+<p>धान्यं भवेत तदा न्यूनं मन्दवृष्टिं विनिदिशेत् ॥१३३॥ DED CHECK</p>
+<p>यदि इसीदिन दोनों श्रंग समान दिखलायी पड़ें तो अन्नकी उपज कम होती है और वृष्टि भी कम होती है। यहाँ विशेषता यह है कि आषाढ़ शुक्ला प्रतिपदाके दिन चन्द्रमाके श्रंगोंका अवलोकन करना चाहिए ॥१३३॥</p>
+<p>वामशृङ्गं यदा वा स्यादुन्नतं' दृश्यते भृशम् ।</p>
+<p>तदा सजति लोकस्य दारुणत्वं न संशयः ॥१३४॥</p>
+<p>यदि चन्द्रमाका बाँया श्रंग उन्नत मालूम हो तो लोकमें दारुण भयका संचार होता है, इसमें संशय नहीं है ॥१३४॥</p>
+<p>ऊर्ध्वस्थितं नृणां पापं तिर्यक्स्थं राजमन्त्रिणाम् ।</p>
+<p>अधोगतं च वसधां सवां हन्यादसंशयम् ॥१३४॥</p>
+<p>अर्ध्वस्थित चन्द्रमा मनुष्योंके पापको, तिर्यकृत्थ राजा और मन्त्रीके पापको, अधोगत समस्त प्रथ्वीके पापका निस्तन्देह विनाश करता है ॥१३५॥</p>
+<p>शखं रक्ते भयं पीते धुमे दुर्भिचविद्रवे । finne i fe min</p>
+<p>चन्द्रे तदोदिते ज्ञेयं भद्रवाहुवचो यथा ॥१३६॥</p>
+<p>चन्द्रमा यदि समवर्णका उदित हो तो शस्त्रका भय, पीतवर्णका हो तो भय और ध्रम्नवर्ण होने पर दुर्भिच्कारक होता है, ऐसा भद्रवाह स्वामीका वचन है ॥१३६॥</p>
+<p>द्त्तिणात्परतो दृष्टं चोरद्तभयङ्करम् ।</p>
+<p>अपरे तोयजीवानां वायव्ये हन्ति वै गदम् ॥१३७॥</p>
+<p>यदि दत्तिणकी ओर श्रंग या रक्तवर्णादि दिखलायी पड़ें तो चोर और दूतको भयंकर होता है, पूर्वकी ओर दिखलायी पड़े तो जलजन्तुओंको और वायव्य दिशाकी ओर दिखलायी पड़े तो रोगका विनाश होता है ॥१३७॥</p>
+<p>°विवदत्सु च लिङ्गेषु यानेषु प्रवदत्सु च ।</p>
+<p>वाहनेष च हष्टेष विन्दाद्धयमुपस्थितम् ॥१३८॥</p>
+<p>शिवलिङ्गोंमें विवाह होने पर, सवारियोंमें वार्तालाप होने पर और वाहनोंमें प्रसन्नता दिखलायी पड़ने पर महान भय होता है ॥१३८॥</p>
+<p>ऊर्ध्वं वृषो यदा नर्देत तदा स्याच भयङ्करः</p>
+<p>INCOME PHILIP</p>
+<p>ककदं चलते वापि तदाऽपि स भयङ्करः ॥१३६॥</p>
+<p>यदि बैल--साँड ऊपरको मुँह कर गर्जना करे तो अत्यन्त भयंकर होता है और वह अपने कुकुद कुठबको चंचल करे तो भी भयंकर समझना चहिए ॥१३६॥</p>
+<p>१. उम्नतं मु० । २. शस्त्रकोटेषु बालेषु विवादेषु च लिङ्गिषु मु० ।</p>
+<p>व्याधयः प्रबला यत्र माल्यगन्धं न वायते ।</p>
+<p>आहृतिपूर्णकुम्भाश्र विनश्यन्ति भयं वदेत् ॥१४०॥</p>
+<p>जहाँ व्याधियाँ प्रबल हों, माल्यगन्ध न मालूम पड़ती हो और आहूतिपूर्ण कलश-मंगल- कल्रश विनाशको प्राप्त होते हों, वहाँ भय होता है ॥१४०॥</p>
+<p>नववस्तं प्रसङ्गेन ज्वलते मधुरा गिरा।</p>
+<p>अरुन्धतीं न पश्येत स्वदेहं यदि दर्पणे ॥१४१॥</p>
+<p>यदि नवीन वस्त्र अकारण जल जाय, मधुर वचन मुँहसे निकलें, अरुन्धती तारा दिखलायी न पड़े तो महान् भय अवगत करना चाहिए अर्थात् मृत्युकी सूचना समझनी चाहिए ।।१४१॥</p>
+<p>न पश्यति स्वकार्याणि परकार्यविशारदः ।</p>
+<p>मैथुने यो निरक्तश्व न च सेवति मैथुनम् ॥१४२॥</p>
+<p>न मित्रचित्तो भूतेषु स्ती वृद्धं हिंसते शिशुम् ।</p>
+<p>विपरीतथ सर्वत्र सर्वदा स भयावदः ॥१४३॥ Trail in Task</p>
+<p>जो परकार्यमें तो रत हो, पर स्व कार्यका सेवन न करता हो, मैथुनमें संलग्न रहने पर भी मैथुनका सेवन न करता हो, मित्रमें जिसका चित्त आसक्त नहीं हो और जो स्त्रो, वृद्ध और शिशुओंकी हिंसा करता हो तथा स्वभाव और प्रकृतिसे विपरीत जितने भी कार्य हैं, सब भयप्रद 8 11882-88311</p>
+<p>अभीच्णं 'चापि सुप्तस्य निरुत्साहाविलम्बिनः ।</p>
+<p>अलक्ष्मीपूर्णचित्तस्य प्राप्नोति स महद्भयम् ॥१४४॥</p>
+<p>जो निरन्तर सोनेवाला है, निरुत्साही है और धनसे रहित है, उसे महान् भयकी प्राप्ति होती है ॥१४४॥</p>
+<p>क्रव्यादाः शकुना यत्र बहुशो विकृतस्वनाः ।</p>
+<p>तत्रेन्द्रियार्थाः रविगुणाः श्रिया हीनाश्र मानवाः ॥१४४॥</p>
+<p>जहाँ मांसभक्षी पत्ती अत्यधिक विकृत स्वरवाले हों वहाँ मनुष्य इन्द्रियोंकी अर्थोंको महण करनेकी शक्तिसे हीन और छत्त्मीसे रहित होते हैं। अर्थात् वहाँ अज्ञानता और निर्धनता निवास करती है ॥१४४॥</p>
+<p>निपतति द्रमश्छिन्नो "स्वप्नेष्वभयलचणम् ।</p>
+<p>रत्नानि यस्य नश्यन्ति बहुशः प्रज्वलन्ति वा ॥१४६॥</p>
+<p>जो व्यक्ति स्वप्नमें निर्भय होकर कटे हुए पेड़को गिरते देखता है, उसके रब्न नष्ट हो जाते हैं अथवा बहुमूल्य पदार्थ अग्नि लगनेसे जल जाते हैं ॥१४६॥</p>
+<p>चीयते वा म्रियते वा पश्चमासात् परं नृपः ।</p>
+<p>गजस्यारोहणे यस्य यदा दन्तः प्रभिद्यते ॥१४७॥</p>
+<p>जब हाथी पर सवारी करते समय, हाथीके दाँत टूट जाँय तो सवारी करनेवाला राजा पाँच महोनेके उपरान्त चय या मरणको प्राप्त हो जाता है ॥१४७॥<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">3</a></sup></p>
+<p>दत्तिणे राजपीडा स्यात्सेनायास्त वधं वदेत ।</p>
+<p>मूलभङ्गस्तु यातारं करिकानं नृपं वदेतु ॥१४८॥ मध्यमंसे गजाध्यचमग्रजे स पुरोहितम् ।</p>
+<p>SHAR IGHT THE LEGE</p>
+<p>विडालनकुलोलककाककङ्करमप्रभाः ॥१४६॥</p>
+<p>FINER PROF</p>
+<p>यदा भङ्गो भवत्येषां तदा त्रयादसतफलम् ।</p>
+<p>शिरो नासाग्रकण्ठेन सानुस्वारं निशंसनैः ॥१५०॥ SPIEINEN LINE INFO</p>
+<p>भचितं सञ्चितं यच न तद् ग्राह्यन्तु वाजिनाम् । HIS NOT IN TRAILER</p>
+<p>नाभ्यङ्गतो महोरस्कः कण्ठे वृत्तो यदेरितः ॥१५१॥</p>
+<p>पार्श्वे तदा भयं त्र्यात् प्रजानामशुभंकरम् ।</p>
+<p>अन्योन्यं समुदीचन्ते हेष्यस्थानगता हया ॥१५२॥</p>
+<p>यदि दाहिना दाँत टूटे तो राजपीड़ा और सेनाका वध तथा मूलसे दाँतोंका भंग होना गमन करनेवाले राजाओंके लिए खरोंच और भय देने वाला है ।।१४८-।।</p>
+<p>मध्यसे टूटने पर गजाध्यज्ञ और पुरोहितको भय होता है ॥१४८ ई॥</p>
+<p>विडाल, नकुल, उल्क, काक और बगुला दन्तका भंग हो तो असन फल होता है 11888 311</p>
+<p>घोड़ोंके सिर, नासायभाग और कंठके द्वारा सानुस्वार शब्द होनेसे संचित भोजन भी माह्य नहीं होता ॥१४० है॥</p>
+<p>जव छातो तान कर घोड़ा नाभिसे कण्ठ तक अकड़ता हुआ शब्द करे तव वह समीपस्थ प्रजाको अशुभकारी और भयप्रद होता है ॥१४१ ई॥</p>
+<p>11118511 1 1950</p>
+<p>यदि घोड़े हींसते हुए आपसमें देखें तो प्रजाको भय होता है ॥१४२॥</p>
+<p>शयनासने परीचा ग्राममारीं वदेत ततः । सन्ध्यायां सुप्रदीप्तायां यदा सेवाम्रखा हयाः ॥१५३॥</p>
+<p>यदि सन्ध्याकालमें घोड़े सेनाके सम्मुख हींसते हों अथवा शयन और आसनकी परीक्षा करके अशुभ होते हों तो प्राममारीका निर्देश करना चाहिए ॥१४३॥</p>
+<p>त्रासयन्तो विभेषन्तो घोरात पादसमुदुधताः ।</p>
+<p>दिवसं यदि वा रात्रं हेपन्ति सहसा हयाः ॥१५४॥</p>
+<p>यदि घोड़े पैरांसे मिट्टी उखाड़ते हुए डराते हों या स्वयं डरकर छिप रहें हों तो भय समऋना चाहिए। दिन अथवा रात्रिमें घोड़ोंका अकस्मात् हींसना भी भयका निर्देशक है ॥१४४॥</p>
+<p>सन्ध्यायां सुप्रदीप्तायां तदा विन्दात पराजयम् ।</p>
+<p>"उन्मुखा स्दन्तो वा दीनं दीनं समन्ततः ॥१५५॥</p>
+<p>284</p>
+<p>यदि सन्ध्याकालमें घोड़े ऊपरको मुँह किये हुए रोते हों या दीन होकर चारों ओर अमण करते हों तो पराजय समझना चाहिए ॥१४५॥</p>
+<p>हया यत्र तदोत्पातं निर्दिशेद्राजमृत्यवे ।</p>
+<p>विच्छिद्यमाना हेषन्ते यदा रूत्तस्वरं हया ॥१५६॥</p>
+<p>जब घोड़े रूच स्वर और टूटी-फ़ुटी आवाजमें हींसते हों तो वे अपने इस उत्पात द्वारा राजाकी मृत्युकी सूचना देते हैं ॥१४६॥</p>
+<p>ैखरवद्भीमनादेन तदा विन्दात् पराजयम् ।</p>
+<p>उत्तिष्ठन्ति निषीदन्ति विश्वसन्ति अमन्ति च ॥१४७॥</p>
+<p>जब घोड़े गधोंके समान तीव्र स्वरमें रेकें और उठें, बैठें तथा अमण करें तो पराजय समझना चाहिए ॥१५७॥</p>
+<p>रोगार्चा इव हेपन्ते तदा विन्दात् पराजयम् ।</p>
+<p>ऊर्ध्वग्रसा विलोकन्ति विन्दाजनपदे भयम् ॥१४८॥</p>
+<p>यदि रोगसे पीड़ित हुए के समान हींसते हों तो पराजय समझला चाहिए और ऊर्ध्वमुख रेकें तो जनपदको भय होता है ॥१४८॥ शान्ता प्रहृष्टा धर्मात्तां विचरन्ति यदा हयाः ।</p>
+<p>बालानां वीच्यमाणास्ते न ते ग्राह्या विपश्चितैः ॥१५६॥</p>
+<p>जब घोड़े शान्त, प्रसन्न और कामसे पीड़ित होकर विचरण करें और स्नियोंके द्वारा देखे जाते हों तो विद्वानोंको उनका शुभाशुभत्व नहीं लेना चाहिए ॥१५१॥</p>
+<p>मूत्रं पुरीषं बहुशो विखप्ताङ्गा प्रकुर्वतः । PROPERTY IN THE PARTY</p>
+<p>हेपन्ते दीननिद्रार्चास्तदा कुर्वन्ति ते जयम् ॥१६०॥</p>
+<p>यदि घोड़े विलुप्रांग होकर अधिक मूत्र और लीद करें और निद्रासे पीड़ित होकर हींसें तो जयकी सूचना देते हैं ॥१६०॥ स्तम्भयन्तोऽथ लांगूलं हेपन्तो दुर्मना हयाः ।</p>
+<p>मुहुर्मुहुअ जुभन्ते तदा शस्त्रभयं वदेत् ॥१६१॥</p>
+<p>These these</p>
+<p>पूँछको स्तम्भित करते हुए खिन्न होकर घोड़े हींसें और बार-बार जँभाई छें तो शस्त्रभय कहना चाहिए ॥१६१॥</p>
+<p>यदा विरुद्धं हेपन्ते स्वल्पं विकृतिकारणम् । for singly find</p>
+<p>तदोपसगों व्याधिवां सद्यो भवति रात्रिजः ॥१६२॥</p>
+<p>यदि घोड़े बिकुत कारणोंके होने पर विपरीत हींसते हों तो रात्रिमें उत्पन्न होनेवाली व्याधि या उपसर्ग शीघ्र ही होते हैं ॥१६२॥</p>
+<p>१. १५६ वां रलोक मुद्रित प्रतिमें नहीं है । २. इस रलोकका पूर्वार्थ मुद्रित प्रतिमें नहीं है । 285</p>
+<p>भूम्यां ग्रसित्वा ग्रासं तु हेपन्ते प्राङ्मुखा यदा ।</p>
+<p>अश्वारोधाश्र वद्धाश्र तदा क्लिश्यति चुद्धयम् ॥१६३॥</p>
+<p>प्रथ्वीमेंसे एकाध और घास खाकर यदि पूर्वकी ओर मुखकर घोड़े हींसें तो चुधाके क्लेश और भयकी सूचना देते हैं ॥१६३॥</p>
+<p>शरीरं केसरं पुच्छं यदा ज्वलति वाजिनः ।</p>
+<p>परिचकं प्रयातं च देशभङ्गं च निर्दिशेत ॥१६४॥</p>
+<p>यदि घोड़ोंके शरोर, पूँछ और कसवार जलने लगें तो परशासनका आगमन और देश भंगकी सूचना समझनी चाहिए ॥१६४॥ यदा बाला प्रचरन्ते पुच्छं चटपटायते ।</p>
+<p>वाजिनः संस्फुलिङ्गा वा तदा विद्यान्महद्भयम् ॥१६४॥</p>
+<p>यदि अकारण घोड़ोंके बाल टूट कर गिरने लगें, पूँछ चटचट करने लगे और उनके शरीरसे स्फूलिंग निकलने लगें तो अत्यधिक भय समझना चाहिए ॥१६४॥</p>
+<p>हेयन्ते तु तदा राज्ञः पूर्वाह्रे नागवाजिनः ।</p>
+<p>तदा सर्यग्रहं विन्दादपराह्ने तु चन्द्रजम् ॥१६६॥</p>
+<p>यदि पूर्वाइमें राजाके हाथी, घोड़े हींसने लगें तो सूर्यप्रह और पराह्वमें हींसने लगें तो चन्द्रमह समभाना चाहिए ॥१६६॥</p>
+<p>शब्कं काष्ठं तृणं वाऽपि यदा संदंशते हयः ।</p>
+<p>हेपन्ते सूर्यमुद्दीच्य तदाऽग्निभयमादिशेत् ॥१६७॥</p>
+<p>सूखे काठ, तिनके आदि खाते हुए घोड़े सूर्यकी ओर मुँहकर हींसने लगें तो अग्निभय समझना चाहिए ॥१६७॥</p>
+<p>यदा शेवालजले वाऽपि मग्नं कृत्वा मुखं हयाः ।</p>
+<p>हेषन्ते विकृता यत्र तदाप्यग्निभयं भवेत् ॥१६=॥</p>
+<p>जब घोड़े शेवाल युक्त जलमें मुँह डुबाकर हीसें तो उस समय भी अग्निभय समम्तना चाहिए ॥१६८॥</p>
+<p>उल्कासमाना हेपन्ते संदृश्य दशनान् हयाः ।</p>
+<p>संग्रामे विजयं चेमं भर्तुः पुष्टिं विनिर्दिशेत् ॥१६९॥</p>
+<p>जब उल्काके समान दाँत निकालते हुए घोड़े हींसें तो स्वामीके लिए संप्राममें विजय, क्षेम और पृष्टिका निर्देश करते हैं ॥१६६॥</p>
+<p>प्रसारयित्वा ग्रीवां च स्तम्भयित्वा च वाजिनाम् ।</p>
+<p>हेपन्ते विजयं त्र्यात्संग्रामे नात्र संशयः ॥१७०॥</p>
+<p>गर्दनको जरा-सा मुकाकर-टेढ़ी करके स्थिर रूपसे खड़े होकर जब घोड़े हींसे तो संग्राममें निस्सन्देह विजयकी प्राप्ति होती है ॥१७०॥</p>
+<p>चत्रदंशोऽध्यायः</p>
+<p>980</p>
+<p>अमणा त्राह्मणा इद्धा न पूज्यन्ते यथा पुरा ।</p>
+<p>सप्तमासात् परं यत्र भयमाख्यात्युपस्थितम् ॥१७१॥</p>
+<p>जिस नगरमें भ्रमण, त्राह्मण और वृद्धोंकी पूजा नहीं की जाती है उस नगरमें सात महीनेके उपरान्त भय उपस्थित होता है ॥१७१॥</p>
+<p>अनाहतानि तूर्याणि नर्दन्ति विकृतं यदा ।</p>
+<p>पन्ठे मासे नूपो वध्यः भयानि च तदाऽऽदिशेत ॥१७२॥ जब बाजे बिना बजाये ही विकृत घोर शब्द करें तो छठवें महीनेमें राजाका बध होता है और वहाँ भय भी होता है ॥१७२॥</p>
+<p>कृत्तिकासु यदोत्पातो दीप्तायां दिशि दृश्यते।</p>
+<p>आग्नेयीं वा समाश्रित्य त्रिपचादग्नितो भयम् ॥१७३॥</p>
+<p>यदि पूर्व दिशामें कृत्तिका नज्ञमें उत्पात दिखलायी पड़े अथवा आग्नेय कोणमें उत्पात दिखलायी पड़े तो तीन पक्ष-डेढ महीनेमें अग्निका भय होता है ॥१७३॥</p>
+<p>रोहिण्यां तु यदा घोषो निर्वातो यदि दृश्यते ।</p>
+<p>सर्वाः प्रजाः प्रपीड्चन्ते पण्मासात्परतस्तदा ॥१७४॥</p>
+<p>यदि रोहिणी नज्ञमें बिना वायुके शब्द सुनाई पड़े तो इस उत्पातके छः महीने पश्चात सभी प्रजाको पीड़ा होती है ॥१७४॥</p>
+<p>उल्कापातः सनिर्घातः सवातो यदि दृश्यते ।</p>
+<p>रोहिण्यां पञ्चमासेन कुर्याद् घोरं महद्भयम् ॥१७४॥</p>
+<p>यदि रोहिणी नक्षत्रमें घर्षण और वायु सहित उल्कापात हो तो पाँच महीनेमें घोर भय होता है ॥१७४॥</p>
+<p>एवं नच्त्रशेषेषु यद्युत्पाताः पृथग्विधाः ।</p>
+<p>देवतार्जनलीनं च प्रसाध्यं भिचुणा सदा ॥१७६॥</p>
+<p>इसी प्रकार अन्य नच्चत्रोंमें भिन्न-भिन्न प्रकारका उत्पात दिखलायी पड़ेतो भिच्चओंको देव पूजा द्वारा उस उत्पातके अनिष्ट फलको दूर करना चाहिए। अर्थात् उत्पातकी शान्ति पूजा- पाठ द्वारा करनी चाहिए ॥१७६॥</p>
+<p>वाहनं महिपीं पुत्रं वलं सेनापतिं पुरम् ।</p>
+<p>पुरोहितं नृपं वित्तं घ्नन्त्युत्पाताः सम्रुच्छिताः ॥१७७॥</p>
+<p>उत्पन्न हुए विभिन्न प्रकारके उत्पात सवारी, सेना, रानी, पुत्र, सेनापति, पुरोहित, अमात्य, राजा और धन आदिका विनाश करते हैं ॥१७७॥</p>
+<p>एषामन्यतरं हित्वा निर्वृतिं यान्ति ते सदा।</p>
+<p>परं द्वादशरात्रेण सद्यो नाशयिता पिता ॥१७=॥<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">4</a></sup></p>
+<p>भद्रबाहसंहिता 285</p>
+<p>यत्रोत्पाताः न दृश्यन्ते यथाकालमपस्थिताः ।</p>
+<p>तेन सञ्चयदोपेण राजा देशश्व 'नश्यति ॥१७६॥</p>
+<p>जहाँ यथासमयमें उपस्थित हुए उत्पातोंको नहीं देखा जाता है, वहाँ उत्पातके द्वारा संचित दोषसे राजा और देश दोनोंका नाश होता है ॥१७६॥</p>
+<p>देवान् प्रव्रजितान् विश्रांस्तस्माद्राजाऽभिष्ठयेत् ।</p>
+<p>तदा शाम्यति तत् पापं यथा साधुभिरीरितम् ॥१=०॥</p>
+<p>उत्पातसे उत्पन्न हुए दोषकी शान्तिके लिए देव, दीचित मुनि और ब्राह्मण-व्रती व्यक्तियोंकी पूजा करनी चाहिए । इससे जिस पापसे उत्पात उत्पन्न होते हैं, वह मुनियोंके द्वारा प्रतिपादित पाप शान्त हो जाता है ॥१८०॥</p>
+<p>यत्र देशे समुत्पाता दृश्यन्ते भिचुभिः कचित् ।</p>
+<p>ततो देशादतिकम्य व्रजेयुग्न्यतस्तदा ॥१=१</p>
+<p>मुनियोंको जिस देशमें कहीं भी उत्पात दिखलायी पड़ े उस देशको छोड़कर अन्य देशमें चला जाना चाहिए ॥१८१॥</p>
+<p>सचित्ते सुभिन्ने देशे दिरुत्पाते प्रियातिथौ ।</p>
+<p>विहरन्ति सुखं तत्र भित्तवो धर्मचारिणः ॥१=२॥</p>
+<p>धन-धान्यसे परिपूर्ण, सुभित्त युक्त, निरुपद्रव और अतिथि-सत्कार करनेवाले देशमें धर्माचरण करनेवाले साधु सुखपूर्वक विहार करते हैं ॥१८२॥</p>
+<p>इति सकलम्निजनानन्दमहाम्नीश्वरमद्रवाहुविरचिते निमित्तशास्त्रे सकलश्माऽशम-</p>
+<p>व्याख्यानविधानकथने चतुर्दशमः परिच्छेदः समाप्तः ॥१४॥ and a state tionstanting contrated: guilding in</p>
+<p>HEAVIN THE THEFT POTTER &amp; POSTALINE</p>
+<p>विवेचन-स्वभावके विपरीत होना उत्पात है । ये उत्पात तीन प्रकारके होते हैं-दिव्य, अन्तरिज्ञ और भौम । देव प्रतिमाओं द्वारा जिन उत्पातोंकी सूचना मिलती है, वे दिव्य कहलाते हैं। नचत्रोंका विचार, उल्का, निर्घात, पवन, विद्युत्पात, गन्धर्वपुर एवं इन्द्रधनुपादि अन्तरिक्ष उत्पात हैं। इस भूमिपर चल एवं स्थिर पदार्थीका विपरीतरूपमें दिखलायी पड़ना भौम उत्पात हैं। आचार्य ऋषिपुत्रने दिव्य उत्पातोंका वर्णन करते हुए बतलाया है कि तीर्थकर प्रतिमाका छत्र भंग होना, हाथ-पाँव, मस्तक, भामण्डलका भंग होना अशुभ सूचक है। जिस देश या नगरमें प्रतिमाजी स्थिर या चलित भंग हो जायँ तो उस देश या नगरमें अशुभ होता है। छत्र भंग होनेसे प्रशासक या अन्य किसी नेताकी मृत्यु, रथ टूटनेसे राजाका मरण तथा जिस नगरमें रथ टूटता है, उस नगरमें छः महीनेके परचात अशुभ फलकी प्राप्ति होती है। शहरमें महामारी, चोरी, डकैती या अन्य अशुभ कार्य छः महीनोंके भीतर होता है। भामण्डलके भंग होनेसे</p>
+<p>१. नश्यते मु० । २. भिक्षदे ।</p>
+<p>Charles in the state of the line of Area she in the तीसरे या पाँचवें महीनेमें आपत्ति आती है । उस प्रदेशके शासक या शासन परिवारमें किसीकी मृत्य होती है। नगरमें धन-जनकी हानि होती है। प्रतिमाके हाथ भंग होनेसे तीसरे महीनेमें कष्ट और पाँव भंग होनेसे सातवें महीनेमें कष्ट होता है। हाथ और पाँवके भंग होनेका फल नगरके साथ नगरके प्रशासक, मुखिया एवं पंचायतके प्रमुखको भी भोगना पड़ता है। प्रतिमा का अचानक भंग होना अत्यन्त अशुभ है। यदि रखी हुई प्रतिमा स्वयमेव ही मध्याह या प्रात:- कालमें भंग हो जाय तो उस नगरमें तीन महीनेके उपरान्त महान् रोग या संक्रामक रोग फैलते हैं। विशेष रूपसे हैजा, प्लेग एवं इनफ्ल्यएँजाकी उत्पत्ति होती है। पशुओंमें भी रोग उत्पन्न होता है।</p>
+<p>यदि स्थिर प्रतिमा अपने स्थानसे हटकर दूसरी जगह पहुँच जाय या चलती हुई माऌम पड़े तो तीसरे महीने अचानक विपत्ति आती है। उस नगर या प्रदेशके प्रमुख अधिकारीको मृत्युतुल्य कष्ट भोगना पड़ता है। जनसाधारणको भो आधि-व्याधिजन्य कष्ट उठाना पड़ता है। यदि प्रतिमा सिंहासनसे नीचे उतर आवे अथवा सिंहासनसे नीचे गिर जाये तो उस प्रदेशके प्रमुखकी मृत्यु होती है । उस प्रदेशमें अकाल, महामारी और वर्षाभाव रहता है । यदि उपर्युक्त उत्पात लगातार सात दिन या पन्द्रह दिन तक हों तो निश्चयतः प्रतिपादित फलकी प्राप्ति होती है। यदि एकाध दिन उत्पात होकर शान्त हो गया तो पूर्ण फल प्राप्त नहीं होता है। यदि प्रतिमा जीभ निकालकर कई दिनों तक रोती हुई दिखलाई पड़े तो जिस नगरमें यह घटना घटती है, उस नगरमें अत्यन्त उपद्रव होता है। प्रशासक और प्रशास्योंमें भगड़ा होता है। धन-धान्यकी क्षति होती है। चोर और डाकुओंका उपद्रव अधिक बढ़ता है। संप्राम, मारकाट एवं संघर्षकी स्थिति बढ़ती जाती है। प्रतिमाका रोना, राजा, मन्त्री या किसी महान् नेताकी मृत्युका सूचक; हँसना पारस्परिक विद्वेप संघर्ष एवं कलहका सूचक; चलना और कॉपना वीमारी, संघर्ष, कलह, विषाद, आपसी फूट एवं गोलाकार चकर काटना भय, विद्वेष, सम्मानहानि तथा देशकी धन-जन हानिका सूचक है। प्रतिमाका हिलना तथा रंग बदलना अनिष्ट सूचक एवं तीन महीनोंमें नाना प्रकारके कष्टोंका सूचक अवगत करना चाहिए। प्रतिमाका पसीजना अग्निभय, चोरभय एवं महामारीका सूचक है। धुँआ सहित प्रतिमासे पसीना निकले तो जिस प्रदेशमें यह घटना घटित होती है, उससे सौ कोशकी दूरीमें चारों ओर धन-जनकी चति होती है। अति- बुष्टि या अनावृष्टिके कारण जनताको महान कष्ट होता है।</p>
+<p>तीर्थङ्करकी प्रतिमासे पसीना निकलना धार्मिक विद्वेष एवं संघर्षकी सूचना देता है। मुनि और आवक दोनोंपर किसी प्रकारकी विपत्ति आती है तथा दोनोंको विधर्मियों द्वारा उपसर्ग सहन करना पड़ता है। अकाल और अवर्षणकी स्थिति भी उत्पन्न हो जाती है। यदि शिवकी प्रतिमासे पसीना निकले तो ब्राह्मणोंको कष्ट, कुवेरको प्रतिमासे पसीना निकले तो वैश्यों को कष्ट, कामदेवकी प्रतिमासे पसीना निकले तो आगमकी हानि, कृष्णकी प्रतिमासे पसीना निकले तो सभी जातियोंको कष्ट; सिद्ध और बौद्ध प्रतिमाओंसे धुँआ सहित पसीना निकले तो उस प्रदेशके ऊपर महान् कष्ट, चण्डिका देवीकी प्रतिमामेंसे पसीना निकले तो खियोंको कष्ट, बाराही देवीकी प्रतिमासे पसीना निकले तो हाथियोंका ध्वंस; नागिनी देवीकी प्रतिमासे धुँआ सहित पसीना निकले तो गर्भनाश; रामकी प्रतिमासे पसीना निकले तो देशमें महान् उपद्रव, ऌट-पाट, धननाश; सीता या पार्वतीकी प्रतिमासे पसीना निकले तो नारी-समाजको महान् कष्ट एवं सूर्यकी प्रतिमासे पसीना निकले तो संसारको अत्यधिक कष्ट और उपद्रव सहन करने पड़ते हैं। यदि तीर्थङ्करकी प्रतिमा भग्न हो और उससे अग्निकी लपट या रक्तकी धारा निक- छती हुई दिखलायी पड़े तो संसारमें मार-काट निश्चय होती है। आपसमें मार-काट हुए बिना किसोको भी शान्ति नहीं मिलती है। किसी भी देवकी प्रतिमाका भंग होना, फुटना बा हसना चलना आदि अश्वभकारक है। उक्त कियाएँ एक सम्राह तक लगातार होती हों तो निश्चय तीन महोनेके भीतर अनिष्टकारक फल प्राप्त होता है । प्रहोंकी प्रतिमाएँ, चौबीस शासन देवोंका शासन देवियोंकी प्रतिमाएँ, क्षेत्रपाल और दिक्पालोंकी प्रतिमाओंमें उक्त प्रकारकी विकृति होनेसे व्याधि, धनहानि, मरण एवं अनेक प्रकारकी व्याधियाँ उत्पन्न होती हैं। देवकुमार, देवकुमारी, देववनिता एवं देवदूतोंके जो विकार उत्पन्न होते हैं, वे समाजमें अनेक प्रकारकी हानि पहुँचाते हैं। देवोंके प्रासाद, भवन, चैत्यालय, वेदिका, तोरण, केत आदिके जलने या विजली द्वारा अग्नि प्राप्त होनेसे उस प्रदेशमें अत्यन्त अनिष्टकर कियाएँ होती है। उक्त कियाओंका फल छः महीनेमें प्राप्त होता है। भवनवासी, व्यन्तर, ज्योतिषी और कल्पवासी देवोंके प्रकृति विपर्दय लोगोंके नाना प्रकारके कष्टोंका सामना करना पड़ता है।</p>
+<p>आकाशमें असमयमें इन्द्रधनुष दिखलायी पड़े तो प्रजाको कष्ट, वर्षाभाव और धन- हानि होती है। इन्द्रधनुपका वर्षा ऋतुमें होना ही शुभ सूचक माना जाता है, अन्य ऋतुमें अशुभ सूचक कहा गया है। आकाशसे रुधिर, मांस, अस्थि और चर्वीकी वर्षा होनेसे संग्राम, जनताको भय, महामारी एवं प्रशासकोंमें मतभेद होता है। धान्य, सुवर्ण, वल्कल, पुष्प और फलकी वर्षा हो तो उस नगरका विनाश होता है, जिसमें यह घटना घटती है। जिस नगरमें कोयले और धूलिकी वर्षा होती है, उस नगरका सर्वनाश होता है। विना बादलके आकाशसे ओलोंका गिरना, विजलीका तड़पना तथा विना गर्जनके अकस्मात विजलीका गिरना उस प्रदेशके लिए भयोत्पादक तथा नाना प्रकारकी हानियाँ होती हैं। किसी भी व्यक्तिको शान्ति नहीं मिल सकती है। निर्मल सुर्यमें छाया दिखलायी न दे अथवा विकृत छाया दिखलायी दे तो देशमें महाभय होता है। जब दिन या रातमें मेघ हीन आकाशमें पूर्व या पश्चिम दिशामें इन्द्रधनुष दिखलायी देता है; तब उस प्रदेशमें घोर दुर्भित्त पड़ता है। जब आकाशमें प्रतिध्वनि हो, तूर्य-तुरईकी ध्वनि सुनाई दे एवं आकाशमें घण्टा, फालरका शब्द सुनाई पड़े तो दो महीने तक महाध्वनिसे प्रजा पीडित रहती है। आकाशमें किसी भी प्रकारका अन्य उत्पात दिखलायी पड़े तो जनताको कप्ट, व्याधि, मृत्यु एवं संघर्ष जन्य दुःख उठाना पड़ता है ।</p>
+<p>दिनमें धुलिका बरसना, रात्रिके समय मेधविहीन आकाशमें नज्ञत्रोंका नाश या दिनमें नज्ञजोंका दर्शन होना संघर्ष, मरण, भय और धन-धान्यका विनाश सूचक है। आकाशका विना बादलोंका रंग-बिरंग होना, विकृत आकृति और संस्थानका होना भी अशुभसूचक है। जहाँ छः महीनों तक लगातार हर महीने उल्का दिखलाई देती रहे, वहाँ मनुष्यका मरण होता है। सफेद और घूघर रंगकी उल्काएँ पुण्यात्मा कहे जानेवाळे व्यक्तियोंको कप्ट पहुँचाती है। पद्धरंगी उल्का महामारी और इधर-उधर टकरा कर नष्ट होनेवाली उल्का देशमें उपद्रव उत्पन्न करती है। अन्तरिक्ष निमित्तोंका विचार करते समय पूर्वोक्त विद्युत्पात, उल्कापात आदिका विचार अवश्य कर लेना चाहिए।</p>
+<p>भूमि पर प्रकृति विपर्यय-उत्पात दिखलायो पड़ें तो अनिष्टसममतना चाहिए । ये उत्पात जिस स्थानमें दिखलायी देते हैं, अनिष्ट फल उसी जगह घटित होता है । अस्त्र-शस्त्रोंका जलना, उनके शब्द होना, जलते समय अग्निसे शब्द होना तथा इंधनके विना जलाये अग्निका जल जाना अनिष्ट सूचक है । इस प्रकारके उत्पातमें किसी आत्मीयकी मृत्यु होती है । असमयमें वृत्तोंमें फल-फुलका आना, वृत्तींका हँसना, रोना दूध निकलना आदि उत्पात धनज्ञय, शिशुओंमें रोग तथा आपसमें मरगड़ा होनेकी सूचना देते हैं। वृत्तोंसे मद्य निकले तो वाहनोंका नाश, रुधिर निकलनेसे संवाम, शहद निकलनेसे रोग, तेल निकलनेसे दुर्भित्त, जल निकलनेसे भय और दुर्गन्धित पदार्थ निकलनेसे पशु चय होता है। अंकुर सूख जानेसे बीर्य और अन्नका नाश, रोगहीन बुक्ष अकारण सुख जायँ तो सेनाका विनाश और अन्नचय, आप ही बृत्त खड़े होकर उठ बैठे तो देवका भय, कुसमयमें फल-फ़लोंका आना प्रशासक और नेताओंका विनाश, धूत्रोंसे ज्वाला और धुँआ निकले तो मनुष्योंका चय होता है। वृक्षोंसे मनुष्यके जैसा शब्द निकलता हुआ सुनाई पड़े तो अत्यन्त अशुभकारी होता है । इससे मनुष्योंमें अनेक प्रकारकी वीमारियाँ फैलती है, जनतामें अनेक प्रकारसे अशान्ति आती है।</p>
+<p>कमल आदिके एक कालमें दो या तीन वालकी उत्पत्ति हो अथवा दो फूल या फल दिखलायी पड़े तो जिस जगह यह घटना घटित होती है, वहाँ के प्रशासकका मरण होता है। जिस किसानके खेतमें यह निमित्त दिखलायी पड़ता है, उसकी भी मृत्य होती है। जिस गाँवमें यह उत्पात दिखलायी पड़ता है, उस गाँवमें धन-धान्यके विनाशके साथ अनेक प्रकारके उपद्रव होते हैं। फल-फुलॉमें विकारका दिखलायी पड़ना, प्रकृति विरुद्ध फल-फुलॉका दृष्टिगोचर होना ही उस स्थानकी शन्तिको नष्ट करनेवाला तथा आपसमें संघर्ष उत्पन्न करनेवाला है। शीत और मीष्ममें परिवर्तन हो जाने से अर्थात शीत ऋतुमें गर्मी और प्रीष्म ऋतुमें शीत पड़नेसे अथवा सभी ऋतुओंमें परस्पर परिवर्तन हो जानेसे दैवभय, राजभय, रोगभय और नाना प्रकारके कष्ट होते हैं। यदि नदियाँ नगरके निकटवर्ती स्थानको छोड़कर दूर हटकर यहने लगे तो उन नगरोंकी आबादी घट जाती हैं, वहाँ अनेक प्रकारके रोग फैलते हैं । यदि नदियोंका जल विकृत हो जाय, वह रुधिर, तैल, घी, शहद आदिकी गन्ध और आकुतिके समान बहता हुआ दिखलायी पड़े तो तो भय, अशान्ति और धनत्तय होता है। कुओंसे धूम निकलता हुआ दिखलायी पड़े, कुआँका जल स्वयं ही खौलने लगे, रोने और गानेका शब्द जलसे निकले तो महामारी फैलती है। जलका हूप, रस, गन्ध और स्पर्शमें परिवर्तन हो जाय तो भी महामारीकी सूचना समझनी चाहिए।</p>
+<p>स्त्रियोंका प्रसव विकार होना, उनके एक साथ तीन-चार बच्चोंका पैदा करना, उत्पन्न हए बच्चोंकी आकृति पशुओं और पत्तियोंके समान हो तो, जिन कुलमें यह घटना घटित होती है, उस कुलका विनाश, जिस गाँव या नगरमें घटना घटित होती है, उस गाँव या नगरमें महामारी, अवर्षण और अशान्ति रहती है। इस प्रकारके उत्पातका फल ६ महीने से लेकर एक वर्ष तक प्राप्त होता है । घोड़ी, ऊँटनी, भैंस, गाय और</p>
+<p>हथिनी एक साथ दो बच्चे पैदा करें तो इनकी मृत्यु हो जाती है तथा उस नगरमें मारकाट होती है। एक जातिका पशु दसरे जातिके पशुके साथ मैथुन करे तो अमंगल होता है, दो वेल परस्परमें स्तनपान करें तथा कुत्ता गायके बछड़ेका स्तनपान करे तो महान अमंगल होता है। पशुओंके विपरीत आचरणसे भी अनिष्ठकी आशंका सममतनी चाहिए। यदि दो स्त्री जातिके प्राणी आपसमें मैथुन करें तो भय, स्तनपान अकारण करें तो हानि, दुर्भिन्न एवं धन विनाश होता है।</p>
+<p>रथ, मोटर, बहली आदि की सवारी विना चलाये चलने लगे और विना किसी खरावीके चलानेपर भी न चले तथा सवारियाँ चलानेपर भूमिमें गढ़ जाँय तो अशुभ होता है। विना बजाये तुरहीका शब्द होने लगे और बजानेपर बिना किसी प्रकारकी खराबीके तुरही शब्द न करे तो इससे परचक्रका आगमन होता है अथवा शासकका परिवर्तन होता है। नेताओंमें मतभेद होता है और वे आपसमें ऋगड़ते हैं। यदि पवन स्वयं ही साँय-साँय की विकृत ध्वनि करता हुआ चले तथा पवनसे घोर दुर्गन्ध आती हो तो भय होता है, प्रजाका विनाश होता है तथा दुर्भिन्न भी होता है। घरके पालतू पन्निगण वनमें जावें और बनैले पन्नी निर्भय होकर पुरमें प्रवेश करें, दिनमें चरनेवाले रात्रिमें अथवा रात्रिके चरनेवाले दिनमें प्रवेश करें तथा दोनों सन्ध्याओंमें सुग और पक्षी मंडल बाँधकर एकत्रित हों तो भय, मरण, महामारी एवं धान्यका विनाश होता है। सूर्यकी ओर मुँहकर गीदड़ रोवें, कवृतर या उल्छ दिनमें राजभवनमें प्रवेश करे, प्रदोषके समय मुर्गा शब्द करे, हेमन्त आदि ऋतुओंमें कोयल बोले, आकाशमें वाज आदि पत्तियोंका प्रतिलोम मण्डल विचरण करे तो भयदायो होता है । घर, चैत्यालय और द्वारपर अकारण ही पच्चियोंका मुंड गिरे तो उस घर या चैत्यालयका विनाश होता है। यदि कुत्ता हड़ी लेकर घरमें प्रवेश करे तो रोग उत्पन्न होनेकी सूचना देता है। पशुओंकी आवाज मनुष्योंके समान माळ्म पड़ती हो तथा वे पशु मनुष्योंके समान आचरण भी करें तो उस स्थान पर घोर संकट उपस्थित होता है। रातमें पश्चिम दिशाकी ओर से कुत्ता शब्द करते हों और उनके उत्तरमें शृगाळ शब्द करे अर्थात् पहले कुत्ता बोले, पश्चात् शृगाल अनन्तर पुनः कुत्ता, पश्चात श्रगाल इस प्रकार शब्द करें तो उस नगरका विनाश छः महीनेके बाद होने लगता है और तीन वर्षों तक उस नगरपर आपत्ति आती रहती है । भूकम्प हुए बिना पृथ्वी फट जाय, विना अग्निके धुँआ दिखलायी पड़े और वालकगण मार-पीटका खेल खेलते हुए कहें-मार डालो, पीटो, इसका विनाश कर दो तो उस प्रदेशमें भूकम्प होनेकी सूचना समझनी चाहिए। विना बनाये किसी व्यक्तिके घरकी दीवालोंपर गेरूके लाल चिह्न या कोयलेसे काले चित्र वन जायें तो उस घरका पाँच महीनेके बाद विनाश होता है। जिस घरमें अधिक मकड़ियाँ जाला बनाती हैं उस घरमें कलह होती है। गाँव या नगरके बाहर दिनमें शृङ्गाल और उल्ल शब्द करें तो उस गाँवके विनाशकी सूचना समझनी चाहिए। वर्षाकालमें पृथ्वीका काँपना, भूकम्प होना, बादलों- की आकृतिका बदल जाना, पर्वत और घरोंका चलायमान होना, भयंकर शब्दोंका चारों दिशाओंसे सुनायी पड़ना, सूखे हुए वृत्तोंमें अंकुरका निकल आना, इन्द्रधनुषका काले रूपमें दिख- लायी पड़ना एवं श्यामवर्णकी विद्यतका गिरना भय, मृत्यु और अनावृष्टिका सूचक है । जब वर्षा- ऋतमें अधिक वर्षा होनेपर भी पृथ्वी सुखी दिखलायी पड़े तो उस वर्ष दुर्भित्तकी स्थिति समफनी चाहिए। ग्रीध्मऋत्में आकाशमें बादल दिखलायी पड़े, बिजली कड़के और चारों ओर वर्षाऋतु- की बहार दिखलायी पड़े तो भय तथा महामारी होती हैं। वर्षाऋतुमें तेज हवा चले और त्रिकोण या चौकोर ओले गिरें तो उस वर्ष अकालकी आशंका सममनी चाहिए। यदि गाय, बकरी, घोड़ी, हथिनी और स्त्रीके विपरीत गर्भकी स्थिति हो तथा विपरीत सन्तान प्रसव करें तो राजा और प्रजा दोनोंके लिए अत्यन्त कष्ट होता है। ऋतुओंमें अस्वाभाविक विकार दिखलायी पड़े तो जगतमें पीड़ा, भय, संघर्ष आदि होते हैं। यदि आकाशमें धूछि, अग्नि और धुँआकी अधिकता दिखलायी पड़े तो दुर्भिन्न, चोरोंका उपद्रव एवं जनतामें अशान्ति होती है।</p>
+<p>रोग-सूचक-उत्पात-चन्द्रमा कृष्ण वर्णका दिखलायी दे तथा ताराएँ विभिन्न वर्णकी टूटती हुई मालूम पड़ें तो, सूर्य उदयकालमें कई दिनों तक लगातार काला और रोता हुआ दिखलायी पडे तो दो महीने उपरान्त महामारीका प्रकोप होता है। विल्ली तीन बार रोकर चुप हो जाय तथा नगरके भीतर आकर शृगाल-सियार तीन वार रोकर चुप हो जाय तो उस नगरमें भयंकर हैजा फैलता है। उल्कापात हरे वर्णका हो, चद्रमा भी हरे वर्णका दिखलायी पड़े तो सामृहिक रूपमें ज्वरका प्रकोप होता है। यदि सूखे वृत्त अचानक हरे हो जायँ तो उस नगरमें सात महीनेके भीतर महामारी फैलती है। चुहोंका समूह-सेना बनाकर नगरसे बाहर जाता हुआ दिखलायी पड़े तो प्लेगका प्रकोप समझना चाहिए। पीपल युन्त और वट युन्तमें असमयमें फल पुष्प आवें तो नगर या गाँवमें पाँच महीनोंके भीतर संकामक रोग फैलता है, जिससे सभी प्राणियोंको कप्ट होता है। गोधा मेढक और मोर रात्रिमें भ्रमण करें तथा श्वेत काक एवं गृद्ध घरोंमें घुस आवें तो उस नगर या गाँवमें तीन महीनेके भीतर बीमारी फैछती है। काक मैथुन देखनेसे छः मासमें मृत्य होती है।</p>
+<p>धन-धान्य नाशसूचक उत्पात-वर्षाऋतुमें लगातार सात दिनों तक जिस प्रदेशमें ओले बरसते हैं, उस प्रदेशके धन-धान्यका नाश हो जाता है। रात या दिन उल्लू किसीके घरमें प्रविष्ट होकर बोलने लगे तो उस व्यक्तिकी सम्पत्ति छः महीनेमें विलीन हो जाती है । घरके द्वार पर स्थित वृत्त रोने लगें तो उस घरकी सम्पत्ति विलीन होती है घरमें रोग एवं कष्ट फैलते हैं।</p>
+<p>205</p>
+<p>चतदशोऽध्यायः अचानक घरकी छतके ऊपर स्थित होकर श्वेत काक पाँच बार जोर-जोरसे काँव-काँव करे, पुनः चुप होकर तीन बार धीरे-धीरे काँब-काँव करे तो उस घरकी सम्पत्ति एक वर्षमें बिळीन हो जाती है। यदि यह घटना नगरके बाहर पश्चिमी द्वार पर घटित हो तो नगरकी सम्पत्ति विलीन हो जाती है। नगरके मध्यमें किसी व्यन्तरकी बाधा या व्यन्तरका दर्शन लगातार कई दिनों तक हो तो भी नगरको श्री विळीन हो जाती है। यदि आकाशसे दिनभर घूळ वरसती रहे, तेज वायु चले और दिन भयंकर मालम हो तो उस नगरकी सम्पत्ति नष्ट होती है, जिस नगरमें यह घटना घटती है। जंगलमें गई हई गायें मध्याहमें ही रंभाती हुई लौट आवें और वे अपने बछड़ोंको दूध न पिछावें तो सम्पत्तिका विनाश समझना चाहिए। किसी भी नगरमें कई दिनों तक संघर्ष होता रहे वहाँ के निवासियों में मेलमिलाप न हो तो पाँच महीनो में समस्त सम्पत्तिका विनाश हो जाता है। वरुण नचत्रका केत दचिणमें उदय हो तो भी सम्पत्तिका विनाश समझना चाहिए । यदि लगातार तीन दिनों तक प्रातः सन्ध्या काली, मध्याह्न सन्ध्या नीली और साथं सन्ध्या मिश्रित वर्णकी दिख- लायी पड़े तो भय, आतंकके साथ द्रव्य विनाशकी भी सूचना मिलती है। रातको निरभ्र आकाशमें ताराओंका अभाव दिखलायी पड़े या ताराएँ ठूटती हुई माल्म हों तो रोग और धननाश दोनों फल प्राप्त होते हैं। यदि ताराओंका रंग भस्मके समान माल्स हो, दत्तिण दिशा रुदन करती हयी और उत्तर दिशा हँसती हुई सी दिखलायी पड़े तो धन-धान्यका विनाश होता है । पशुओं- की वाणी यदि मनुष्यके समान माऌम हो तो धन-धान्यके विनाशके साथ संग्रामकी सूचना भी मिलती है। कबूतर अपने पंखोंको पटकता हुआ जिस घरमें उल्टा गिरता है और अकारण ही मृत जैसा हो जाता है, उस घरकी सम्पत्तिका विनाश हो जाता है। यदि गाँव या नगरके वीस पचीस बच्चे जो नग्न होकर धूलिमें खेल रहे हों, वे अकस्मात् नष्ट हो गया 'नष्ट हो गया' इस शब्दका व्यवहार करें तो उस नगरसे सम्पत्ति रूठकर चली जाती है। रथ, मोटर, इका, रिक्सा, साइकिल आदि की सवारीपर चढ़ते ही कोई व्यक्ति पानी गिराते हुए दिखलायी पड़े तो भी धन नाश होता है। दक्षिण दिशाकी ओरसे श्रगालका रोते हुए नगरमें प्रवेश करना धन- हानिका सचक है।</p>
+<p>वर्षामाव सूचक उत्पात-प्रीष्म ऋतुमें आकाशमें इन्द्रधनुष दिखलायो पड़े, माध- मासमें गर्मी पड़े तो उस वर्ष वर्षा नहीं होती है। वर्षाऋतुके आगमनमें कुहासा छा जावे तो उस वर्षं वर्षांका अभाव जानना चाहिए। आषाढ़ महीनेके प्रारम्भमें इन्द्रधनुषका दिखलायी पड़ना भी वर्षाभाव सूचक है। सर्पको छोड़कर अन्य जातिके प्राणी सन्तानका भत्तण करें तो वर्षामाव और घोर दुर्भिचकी सूचना समझनी चाहिए। यदि चूहे छड़ते हुए दिखछायी पड़ें, रातके समय खेत धनुप दिखलायी दे, सूर्यमें छेद मालूम पड़ें, चन्द्रमा ट्टा हुआ-सा दिखलायी पड़े, धूळिमें चिड़ियाँ स्नान करें और सूर्यके अस्त होते समय सूर्यके पास ही दूसरा उद्योतवाला सर्य दिखाई दे तो वर्षाभाव होता है तथा प्रजाको कप्ट उठाना पड़ता है।</p>
+<p>अग्निभय सूचक-उत्पात-सूखे काठ, तिनके, घास आदिका भच्चण कर घोड़े सूर्यकी ओर मुँहकर हींसने लगें तो तीन महीनेमें नगरमें अग्नि प्रकोप होता है। घोड़ोंका जलमें हींसना, गायोंका अग्नि चाटना या खाना, सुखे वृक्षोंका स्वयं जल उठना, एकत्र घास या लकड़ीमेंसे स्वयं धुँआ निकलना, लड़कोंका आगसे खेल करना, या खेलते-खेलते बच्चे घरसे आग ले आवें पत्ति आकाशमें उड़ते हुए अकस्मात् गिर जावें तो उस गाँव या नगरमें पाँच दिनसे छेकर तीन महीने तक अग्निका प्रकोप होता है।</p>
+<p>राजनैतिक उपद्रव सूचक--जिस स्थान पर मनुष्य गाना गा रहे हों, वहाँ गाना सुननेके लिए यदि घोड़ी, हथिनी, कुतियाँ एकत्र हो तो राजनैतिक उपद्रव होते हैं। जहाँ वच्चे खेलते- खेळते आपसमें लड़ाई करें, कोधसे मगड़ा आरम्भ करें वहाँ युद्ध अवश्य होता है तथा राजनीतिके</p>
+<p>भद्रबाहसंहिता 808 मुखियोंमें आपसमें फुट पड़ जानेसे देशकी हानि भी होती है। विना बैळोंका हळ यदि आपसे आप खड़ा होकर नाचने लगे तो परचक-जिस पार्टीका शासन है, उससे विपरीत पार्टीका शासन होता है। शासन प्राप्त पार्टी या दलको पराजित होना पड़ता है। शहरके मध्यमें कुत्ते ऊँचा मुँह कर लगातार आठ दिन तक भूँकते दिखलायी पड़ें तो भी राजनैतिक भगड़े उत्पन्न होते हैं। जिस नगर या गाँवमें गीदड़, कुत्ते और चुहा बिल्लीको मार लगावे, उस नगर या गाँवमें राजनीतिको लेकर उपद्रव होते हैं। उसमें अशान्ति इस घटनाके बाद दस महीने तक रहती है। जिस नगर या गाँवमें सुखा वृत्त स्वयं हो उखड़ता हआ दिखलायी पड़े, उस नगर या गाँवमें पार्टी बन्दी होती है। नेताओं और मुखियोंमें परस्पर वैमनस्य हो जाता है, जिससे अत्यधिक हानि होती है। जनतामें भी फट हो जानेसे राजनीतिकी स्थिति और भी विषम हो जाती है। जिस देशमें बहुत मनुष्योंकी आवाज सुनाई पड़, पर बोलनेवाला कोई नहीं दिखलायी दे, उस देश या नगरमें पाँच महीनों तक अशान्ति रहती है। रोग-बीमारीका प्रकोप भी बना रहता है। यदि सन्ध्या समय गीदड़, लोमड़ी किसी नगर या प्रामके चारों ओर रुदन करें तो भी राजनैतिक मंमट रहता है।</p>
+<p>वैयक्तिक हानि-लाभ सूचक उत्पात-यदि कोई व्यक्ति बाजोंके न बजाने पर भी लगातार सात दिनों तक वाजोंकी ध्वनि सुने तो चार महीनेमें उसकी मृत्यु तथा धन हानि होती है। जो अपनी नाकके अत्रभाग पर मक्खीके न रहने पर भी मक्खी बैठी हुई देखता है, उसे व्यापारमें चार महीने तक हानि होती है। यदि प्रातःकाल जागने पर हाथोंकी हथेलियों पर हष्टि पड़ जाय तथा हाथमें कलश, ध्वजा और छत्र यां ही दिखलायी पड़े तो उसे सात महोने तक धनका लाभ होता है तथा भावी उन्नति भी होती है। कहीं गन्धके साधन न रहने पर भी सुगन्ध मालूम पड़े तो मित्रोंसे मिलाप, शान्ति एवं व्यापारमें लाभ तथा सुखकी प्राप्ति होती है । जो व्यक्ति स्थिर चीजोंको चलायमान और चन्नल बस्तुओंको स्थिर देखता है, उसे व्याधि, मरणभय एवं धननाशके कारण कष्ट होता है। प्रातःकाल यदि आकाश काला दिखलायी पडे और सूर्यमें अनेक प्रकारके दाग दिखलायी दें तो उस व्यक्तिको तीन महीनेके भीतर रोग होता है।</p>
+<p>सुख दुःखकी जानकारीके लिए अन्य फलादेश</p>
+<p>नेत्रस्फुरण-आँख फड़कनेका विशेष फलादेश-दाहिनी आँखका नीचेका हिस्सा कानके पासका फड़कनेसे हानि, नीचेका मध्यका हिस्सा फड़कनेसे भय और नाकके पास वाला नीचेका हिस्सा फड़कनेसे धनहानि, आत्मीयको कष्ट या मृत्य, चय आदि फल होते हैं। इसो आँखका उपरी भाग अर्थात् वरौनीका कानके निकटवाला हिस्सा फड़कनेसे सुख, मध्यका भाग फड़कनेसे धन लाभ और उपर ही नाकके पासवाल भाग फड़कनेसे हानि होती है। बायीं आँख का नीचेवाला भाग नाकके पासका फड़कनेसे सुख, मध्यका हिस्सा फड़कनेसे भङ्ग और कानके पासवाला नीचेका हिस्सा फडकनेसे सम्पत्ति लाभ होता है। ऊपर बरौनीका नाकके पासवाला भाग फडकनेसे भय, मध्यका हिस्सा फड़कनेसे चोरी या धनहानि और कानके पासवाला हिस्सा फड़कनेसे कष्ट, मृत्य अपनी या किसी आत्मीयकी अथवा अन्य किसी भी प्रकारकी अग्रुभ सूचना चाहिए। साधारणतया स्त्रीकी वायीं आँखका फड़कना और पुरुषकी दाहिनी आँखका फड़कना शभ माना जाता है, पर विशेष जाननेके लिए दोनों ही नेत्रोंके प्रथक पृथक भागोंके फडकनेका विचार करना चाहिए।</p>
+<p>चतुदंशोऽध्यायः</p>
+<p>204 ALL SHOP IS THIS F</p>
+<p>अंगस्फुरण फल-अंग फड़कनेका फल स्थान</p>
+<p>स्थान</p>
+<p>দান্ত</p>
+<p>स्थान</p>
+<p>দান্ত मस्तक स्फुरण</p>
+<p>पृथ्वी छाभ</p>
+<p>विजय</p>
+<p>वच:स्फुरण</p>
+<p>कण्ठ स्फुरण</p>
+<p>ऐश्वर्य लाभ</p>
+<p>वांछित सिद्धि ल्लाट स्फुरण</p>
+<p>स्थान लाभ</p>
+<p>हदय स्फुरण</p>
+<p>ग्रीवा स्फुरण</p>
+<p>रिपु भय कन्धा स्फुरण</p>
+<p>भोग समृद्धि</p>
+<p>कटि स्फुरण</p>
+<p>प्रमोद-बल</p>
+<p>ष्ट्रष्ट स्फुरण</p>
+<p>युद्ध पराजय ञ्चमध्य</p>
+<p>सुख प्राप्ति</p>
+<p>कटिपार्श्व</p>
+<p>प्रीति</p>
+<p>कपोछ स्फुरण</p>
+<p>वरांगना प्राप्ति ञ्रयुग्म</p>
+<p>महान् सुख</p>
+<p>नाभि स्फुरण</p>
+<p>स्त्री नाश</p>
+<p>मित्र प्राप्ति</p>
+<p>मुख स्फुरण कपाल स्फुरण</p>
+<p>आंत्रक स्फुरण</p>
+<p>शुभ</p>
+<p>कोश वृद्धि</p>
+<p>बाहु स्फुरग</p>
+<p>मधुर भोजन नेत्र स्फुरण</p>
+<p>धन प्राप्ति</p>
+<p>पति प्राप्ति</p>
+<p>भग स्फुरण</p>
+<p>बाहु मध्य</p>
+<p>धनागम</p>
+<p>लक्मी लाभ नेत्रकोण स्फुरण</p>
+<p>कुचि स्फुरण</p>
+<p>सुप्रीति लाभ</p>
+<p>बस्तिदेश स्फुरण</p>
+<p>अभ्युदय नेत्रसमीप</p>
+<p>त्रिय समागम</p>
+<p>कोश प्राप्ति</p>
+<p>उदर स्फुरण</p>
+<p>उरःस्फुरण</p>
+<p>ৰম্ব তাম नेत्रपत्त स्फुरण</p>
+<p>सफलता, राज-</p>
+<p>लिंग स्फुरण</p>
+<p>स्रीलाभ</p>
+<p>शत्रु वृद्धि</p>
+<p>जानु स्फुरण</p>
+<p>सम्मान</p>
+<p>वाहन प्राप्ति</p>
+<p>गुदा स्फुरण</p>
+<p>जंधा स्फुरण</p>
+<p>स्वामि प्राप्ति नेत्रपत्त-पलक</p>
+<p>मुकद्मेमें विजय</p>
+<p>पुत्र प्राप्ति</p>
+<p>वृषण स्फुरण</p>
+<p>पादोपरि</p>
+<p>स्थान लाभ</p>
+<p>स्फुरण</p>
+<p>ओष्ठ स्फुरण</p>
+<p>प्रियवस्तु लाभ</p>
+<p>पादतल</p>
+<p>नृपत्व नेत्रकोपाङ्ग देश</p>
+<p>কতর তাম</p>
+<p>हनु स्फुरण</p>
+<p>पाद स्फुरण</p>
+<p>अलाभ</p>
+<p>स्फुरण नासिका स्फुरण</p>
+<p>प्रीति सुख हस्त स्फुरण</p>
+<p>सद् वृब्यलाभ THE REPORT OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF</p>
+<p>THE THE PARTY OF</p>
+<p>पल्लीपतन और गिरगिट आरोहण फल बोधक चक्र</p>
+<p>स्थान</p>
+<p>দ্দন্ত</p>
+<p>स्थान</p>
+<p>स्थान</p>
+<p>দন্ত</p>
+<p>स्थान स्थान</p>
+<p>দ্দন্ত</p>
+<p>দ্দন্ত</p>
+<p>দন্ত</p>
+<p>राज्यसंबंध उत्तरोष्ठ शिर</p>
+<p>হাতত</p>
+<p>बन्धुदशन अमध्य</p>
+<p>धननाश</p>
+<p>अधरोष्ट</p>
+<p>नवतुल्यता</p>
+<p>ন্তাম</p>
+<p>धनप्राप्ति द॰ मुज</p>
+<p>बुद्धिनाश</p>
+<p>द्विणकं० आयुवृद्धि</p>
+<p>वामकण</p>
+<p>नेत्र २</p>
+<p>व्याधि</p>
+<p>बहुलाभ नासाम्र</p>
+<p>दुर्भाग्य</p>
+<p>कंठ</p>
+<p>शत्रुनाश</p>
+<p>स्तनद्वय</p>
+<p>उदर</p>
+<p>भूषणलाभ पृष्ठदेश</p>
+<p>बहुधन वामभुजा</p>
+<p>राजभय</p>
+<p>प्राप्ति</p>
+<p>जंघा</p>
+<p>शुभ</p>
+<p>स्कन्ध</p>
+<p>विजय</p>
+<p>हस्तद्वय</p>
+<p>वस्तलाभ जानुदुय</p>
+<p>शुभागम</p>
+<p>वाममणि</p>
+<p>कीतिनाश</p>
+<p>नासिका कटिभाग</p>
+<p>द्चिण-</p>
+<p>हद्य</p>
+<p>मिष्टान्न</p>
+<p>कष्ट, धन</p>
+<p>धनलाभ</p>
+<p>सवारी</p>
+<p>बंध</p>
+<p>वामपाद्</p>
+<p>मणिबंध नाश</p>
+<p>नाश</p>
+<p>भोजन</p>
+<p>लाभ</p>
+<p>द्चिणपाद्गमन</p>
+<p>केशान्त</p>
+<p>मरण</p>
+<p>स्तीनाश</p>
+<p>मुख गुल्फ</p>
+<p>वन्धन</p>
+<p>पादमध्य</p>
+<p>मरण</p>
+<p>भद्रवाहसंहिता 305</p>
+<p>पैर, जंचा, घुटने, गुदा और कमरपर छिपकछी गिरनेसे बुरा फल होता है, अन्यत्र प्राय: शुभ फल होता है। पुरुषोंके बायें अंगका जो फल बतलाया गया है, उसे खियोंके दाहिने भागका तथा पुरुपोंके दाहिने अंगके फलादेशको खियोंके बायें भागका फल जानना चाहिए। छिपकलीके गिरनेसे और गिरगिटके ऊपर चढ़नेसे बराबर ही फल होता है। संक्षेपमें बतलाया गया है।</p>
+<p>यदि पतति च पल्ली दचिणाङ्गे नराणां; स्वजनजनविरोधो वामभागे च लाभस् ।</p>
+<p>उदरशिरसि कण्ठे पृष्ठभागे च सृत्युं; करचरणहदिस्थे सर्वसौख्यं मनुष्यः॥</p>
+<p>अर्थात-दाहिने अंगपर पल्ली पतन हो तो आत्मीय लोगोंमें विरोध हो और वाम अंग पर पल्लीके गिरनेसे लाभ होता है। पेट, सिर, कण्ठ, पीठपर पल्लीके गिरनेसे मृत्य तथा हाथ, पाँव और छातीपर गिरनेसे सब सुख प्राप्त होते हैं।</p>
+<p>गणित द्वारा पल्ली पतनके प्रश्नका उत्तर</p>
+<p>'तिथिप्रहरसंयुक्ता तारकावारमिश्रिता, नवभिस्तु हरेदु भागं शेपं ज्ञेयं फलाफलम् ।</p>
+<p>घातं नाशं तथा लाभं कल्याणं जयमङ्गले । उत्साहहानी मृत्युच्च खित्का पल्ली च जाम्बुक ॥'</p>
+<p>अर्थात्-जिस दिन जिस प्रहरमें पल्ली पतन हुआ हो-छिपकछी गिरी हो उस दिनकी तिथि शुक्ल प्रतिपदासे गिनकर लेना, प्रातःकालसे प्रहर और अश्विनीसे पतनके नज्ञत्र तक लेना अर्थात तिथि संख्या, नचन्त्र संख्या और प्रहर संख्याको योग कर देना, इस योगमें नौ का भाग देनेपर एक शेषमें घात, दोमें नाश, तीनमें लाभ, चारमें कल्याण, पाँचमें जय, छःमें मंगल, सातवेंमें उत्साह, आठमें हानि और नौ शेषमें मृत्यु फल कहना चाहिए। उदाहरण-रामलालके उपर चैत्र कृष्ण द्वादशीको अनुराधा नक्षत्रमें दिनमें १० वजे छिपकछी गिरी है। इसका गणित द्वारा विचार करना है, अतः तिथि संख्या २७ ( फाल्गुन शुक्छा १ से चैत्र कृष्णा द्वादशी तक ) नज्ञ संख्या १७ ( अश्विनीसे अनुराधा तक ), प्रहर संख्या २ ( प्रातःकाल सूर्योद्यसे तीन- तीन घंटेका एक-एक प्रहर लेना चाहिए) अतः २७+१७+२=४६÷ ६=५ छ० शेष १ यहाँ उदाहरणमें एक शेष रहा है, अतः इसका फल घात होता है। किसी दुर्घटनाका शिकार यह व्यक्ति होगा।</p>
+<p>पल्ली-पतनका फलादेश इस प्रकारका भी मिलता है कि प्रातःकालसे लेकर मध्याह काल तक पल्लीपतन होनेसे विशेष अनिष्ठ, मध्याह्रसे सायंकाल तक पल्लीपतन होनेसे साधारण अनिष्ट और सम्ध्याकालके उपरान्त पल्ली-पतन होनेसे फलाभाव होता है। किसी-किसीका यह भी मत है कि तीनों कालोंकी सन्ध्याओं में पल्लोपतन होनेसे अधिक अनिष्ट होता है। इसका फल किसी-न-किसी प्रकारकी अशुभ घटनाका घटित होना है। दिनमें सोमवारको पल्ली- पतन होनेसे साधारण फल, मंगलवारको पल्लीपतनका विशेष फल, बुधवारको पल्लीपतन होनेसे शुभ फलको वृद्धि तथा अशुभ फलकी हानि, गुरुवारको पल्लीपतन होनेसे शुभ फलका अधिक प्रभाव तथा अशुभ फल साधारण, शुक्रवारको पल्लीपतन होनेसे सामान्य फलादेश, शनिवारको पल्लीपतन होनेसे अशुभ फलकी वृद्धि और शुभ फलकी हानि एवं रविवारको पल्लीपतन होनेसे शुभ फल भी अशभ फलके रूपमें परिणत हो जाता है। पल्लीपतनका अनिष्ट फल तभी विशेष होता है, जब शनि या रविवारको भरणी या आश्लेषा नचत्रमें चतर्थी या नवमी तिथिको सन्ध्याकालमें पल्ली-छिपकली गिरती है। इसका फल मृत्युकी सूचना या किसी आत्मीयकी मृत्य सचना अथवा किसी मुकइमेकी पराजयकी सूचना समझनी चाहिए।</p>
+<p><em>Scan pages 254–285 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p257-1">
+<p>१. महान्तअतुरस्राअ स्वगाहाअ वरोपिताः । २. विकर्मसु मु० । ३. पुद्रलाभ तु ये येपां ते तेपां प्रतिपुद्रलाः मु० । ४. राजा मु० ।&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>[Skt.] </p>
+<p>१. श्रङ्गिणाम् मु० ।</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>सेवते मु० । २. पापस्वप्नस्य निरूसाहो विचिन्तितः मु० । ३. अलब्मापूर्णो न चिरात् मु० । ४. पिशुनाः मु० । अ. वपुक्ष हयलचणम् मु० । १. मध्यमं रोगजाध्यचमग्रजे मु॰ । २. साहार्थी मु॰ । ३. सुखेरितः । ४. स पार्श्व रुद्म्वानुच्चो नो गृहाते हि सः । मु० । ५. उन्मुखा रुदन्तो वा दांनं दीनं समन्ततः--- यह उत्तरार्धं भाग मुद्रित प्रतिमें नहीं है।&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>जो व्यक्ति इन उत्पातोंमेंसे किसी भी उत्पातकी अवहेलना करते हैं, वे बारह रात्रियोंमें ही कष्टको प्राप्त करते हैं तथा उनके कुटुम्वमें पिता या अन्य कोई मृत्युको प्राप्त होते हैं ।।१७५॥&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-17.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. त्रयोदशो ऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-19.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. पञ्चदशोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

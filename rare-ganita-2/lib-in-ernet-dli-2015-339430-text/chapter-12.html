@@ -1,0 +1,662 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-339430-text/chapter-12.html">
+<link rel="prev" href="chapter-11.html">
+<link rel="next" href="chapter-13.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. নবম অধ্যায়। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. নবম অধ্যায়।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jyotish Pravakar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+জ্যোতিষ প্রভাকর।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+উৎসর্গপত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রথম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. তৃতীয় অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. পঞ্চম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ষষ্ঠ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সপ্তম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. অষ্টম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. নবম অধ্যায়।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-12.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. নবম অধ্যায়।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 নবম অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. দশম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. একাদশ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. দ্বাদশ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ত্রয়োদশ অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 নবম অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9">Chapter 9: নবম অধ্যায়।<a class="headerlink" href="#chapter-9" title="Permanent link">&para;</a></h1>
+<h2 id="91">9.1 নবম অধ্যায়।<a class="headerlink" href="#91" title="Permanent link">&para;</a></h2>
+<p>নৰম অধায়।</p>
+<p>প্রথম পরিচ্ছেন।</p>
+<p>অষ্টবর্গগণনা ।</p>
+<p>้อเอิสก กคลเ-คคาสา เ</p>
+<p>রবি, চন্দ্র, মঙ্গল, বৃধ, বুহস্পতি, গুক্র, শনি ও লগ্ন এই আটটীকে লইয়া অষ্টবর্গ। অষ্টবর্গ গণনাকালে ভিন্ন ভিন্ন স্থানে আটটা রাশ্চিক্র অঙ্কিত করিয়া এ সকল রাশি-চক্রের মধ্যস্থানে যথাক্রমে রবি, চন্দ্র, মঙ্গল, বুধ ইত্যাদি আটটী নাম লিখিতে হইবে। জন্মকালে রাশিচক্রে কথিত গ্রহগণ ও লগ্ন যে যে রাশিতে অবস্থিত থাকিবে বা আছে তাহাদের প্রত্যেকের অবস্থিতিস্থান হইতে ভিন্ন ভিন্ন আটটা রাশিচক্রে নিম্নলিখিত প্রকারে রেখা ও বিন্দপাত করিতে হইবে।</p>
+<p>প্রথমতঃ রবির অষ্টবর্গ গণনা করিতে হইলে রবি যে রাশিতে অবস্থিত আছেন, সেই রাশিতে, তাহা হইতে দ্বিতীয়, চতুর্থ, সপ্তম, অষ্টম, নবম, দশম ও একাদশ রাশিতে এক একটা রেখাপাত করিতে হইবে। সেইরপ চন্দ্র. মঙ্গলাদির ও নিয়লিখিত অঙ্ধ ঘারা কোনৃ কোন্ স্থানে, রেখাপাত করিতে হইবে তাহা স্থধীগণ ব্রিয়া লইবেন। পাঠকবর্গের স্পুবিধার্থ নিম্নে গ্রহগণের অইবর্গ বেখাচক্র দেওয়া গেল।</p>
+<p>গ্রহগণের অষ্টবর্গরেখাচক্র।</p>
+<p>र्श्याहितर्गत्वथा 8ल</p>
+<p>চল্লাইবর্গতেখা ৪৯ इति राराहानानानारार र</p>
+<p>রবি তাঙাণাচা&gt;০৷১১ 50 010120122</p>
+<p>50 210,019120122 1977 212181915120122</p>
+<p>মঙ্গল ২।৩।৫।৬।৯।১০ 34 0161618120122</p>
+<p>34 21018161916120122 2216 (J) 350</p>
+<p>(時か 2181916120122)ろえ 5/1910 009122</p>
+<p>(41061619131810 000 비 기기 11111111111111111111</p>
+<p>শনি ৩া৫াডা১১ लग्न 3181613013:13२</p>
+<p>লগ ৩1৬120122</p>
+<p>নবম অধাধা ।</p>
+<p>820</p>
+<p>বধাষ্টবর্গরেখা কল 🖉 🖉</p>
+<p>কজাষ্টবৰ্গরেখ। ৩৯</p>
+<p>রবি ৫/৬/৯/১১/১২</p>
+<p>577 218 UND 120122 FAT OIUISS 2007 212181912120122</p>
+<p>মঙ্গল ১।২।৪।৭।৮।৯।১০/১১</p>
+<p>24 21016161012 0122123 বধ তা৫াডা১১</p>
+<p>व्यक जामाररायार 5616610618 3560</p>
+<p>CCICIMINS 101512 40 561661410 17.19</p>
+<p>শনি হাহাঃ। গদাহাহণা হা শনি ১।৪।৭।৮।৯।১০।১১</p>
+<p>লগ্ন হাহা৪াডাদাহ০াহহ লগ্র ১।৩।৬।১০।১১</p>
+<p>জ্বকাষ্টবর্গরেখা ৫২</p>
+<p>জ্বর্বস্থিবর্গবেশ। ৫৬</p>
+<p>ৰবি ৮৷১১৷১২ রবি ১াহাতা৪াণা৯া১০া১১</p>
+<p>PER 215151816161912125 529 2161912122</p>
+<p>মঙ্গল তা৫াডা৯া১১া১২ 지까히 기억181916120122</p>
+<p>28 0101012122 यथ राराहाहाहारारार</p>
+<p>四季 (1612)20122 (43 SISISISISISISIS)</p>
+<p>6(106/6/4/2)810/5/6 EP 100 2101912120122</p>
+<p>শনি ওঃচারাদায়ায়তায় শনি তারাডা১১</p>
+<p>नरा 2121018161712122 लय 2121816161912120122</p>
+<p>লগ্নাষ্টবর্গরেখা ৪৯ শন্মইবর্গবেথা ৩৯</p>
+<p>ৰবি এ৪াডা১০া১১া১২ इति &gt;।२।८।१।१।४।२०।&gt;&gt;</p>
+<p>500 010120122 DET OIUISS</p>
+<p>মঙ্গল ১/ ১/৬/১০/১১ भग्नन ७/৫/৬/&gt;०/&gt;&gt;/&gt;२</p>
+<p>44 2121819120122</p>
+<p>SAM15181618191919190120 24 61610100100102</p>
+<p>ভক্ত ১/২/১/৪/৫/৮/ ৯ গুরু ৫/৬/১১/১২</p>
+<p>শনি ১াওা৪াডা১০া১১ শুক্র ৬।১১।১২</p>
+<p>লগ্ন তাভাচতাচচ শনি তালাডাচচ</p>
+<p>পরাশরীহোরায় লগ্নরেখা ৪৯,</p>
+<p>গ্রন্থান্তরে ৩৭ উক্ত আছে। লগ্ন সাওাঙাঙাস্থাস্য</p>
+<p>কোষ্ঠিতে কেহ কেহ লগ্নের অষ্টবর্গস্থানে রাহুর অষ্টবর্গ লিথিয়া থাকেন।</p>
+<p>বাহরইবর্গ রেখা ৩৯।</p>
+<p>310 218/01912</p>
+<p>রবি ২।৩।৪।৬৷৯</p>
+<p>5FF 2101819</p>
+<p>থাক তাওাদাই</p>
+<p>G121015 10191</p>
+<p>মঙ্গল ৩।৫।৬।৯</p>
+<p>শনি হালাড</p>
+<p>বধ ১/২/৩/১/৯</p>
+<p>লগ ৪৯১ ১০ ১১১১২</p>
+<p>উক্ত প্রণালীতে রেখাপাত করিয়া গ্রহগণের গুদ্ধান্তদ্ধ বিচার করিতে হুইবে। অষ্টবর্নে কিরপে গ্রহগণের শুদ্ধাশুদ্ধ বিচার ও তাহাদের ফলনির্ণয় করিতে হয়, তাহা পরবর্ত্তী পরিচ্ছেদে বর্ণিত হইয়াছে। দশা-ফল স্থবিচারসাপেক্ষ. কিন্তু মহাষ্টবর্গ ও অষ্টবর্গ-সন্মুখ যে ফল, তাহা বিচারসাপেক্ষ নহে। উহা গণিতাগত বলিয়া অব্যর্থ; যদি গণনা নির্ভুল হয়, তবে অষ্টবর্গ-নিরপিত ফল অবশ্রাই ফলৈক্যে পরিণত হইবে।</p>
+<p>দ্বিতীয় পরিচ্ছেদ।</p>
+<p>অষ্টবর্গে গ্রহগণের শুদ্ধাশুর বিচার ও ফলনির্ণয়।</p>
+<p>যে গ্রহের অষ্টবর্গে যে যে রাশিতে পাঁচ হইতে আট পর্য্যস্ত ফলরেখা থাকিবে. সেই গ্রহ সেই রাশিতে ক্রমশঃ শুভফলের বর্দ্ধক হয়েন। আর চারি রেখা থাকিলে সমফলপ্রদ এবং তিন, ছই ও একরেথা থাকিলে ক্রমশ: অশুভ ফলের বন্ধক হয়েন। রেখা না থাকিলে অর্থাৎ অষ্টশুন্তে, সেই রাশিতে বিশেষ অশুভপ্রদ হয়েন। অতএব যে গ্রহের অষ্টবর্গ গণনা করিতে হইবে, সেই গ্রহ যে গৃতে থাকিবে সেই গৃহে যদি ৪ কিম্বা ততোধিক রেশ থাকে, তবে সেই গ্রহ গুদ্ধ ও 😻 ভফলপ্রদ। আর যে ঘরে চারি</p>
+<p>রেখার কম হইবে, সেই রাশিগত হইলে অণ্ডদ্ধ ও অণ্ডভফলপ্রদ জানিবে। গ্রহগণ অষ্টবর্গে শুদ্ধ হইয়া যদি উপচয়গত অর্থাৎ জন্মরাশি বা জন্ম-লগ্ন হইতে তৃতীয়, ষষ্ঠ, দশম বা একাদশ হানগত অথবা মিত্রগৃহগত বা উচ্চস্থানগত হয়, তবে দেই গ্রহ অতিশয় গুভফলপ্রদ; এবং গ্রহগণ অগুদ্ধ হইয়া যদি অপচয় স্থান</p>
+<p>নবম অধায়।</p>
+<p>8.26 গত অর্থাৎ ৩য়, ৬ষ্ঠ, ১০ম ও ১১শ ভিন্ন অন্ত রাশিগত হয় কিম্বা শক্রু বা নীচ রাশিতে অবস্থান করে তাহা হইলে অতিশন্ন অন্তভপ্রদ হইয়া থাকে। গ্রহগণ যে যে রাশিতে অষ্টবর্গে শুভ, গোচরে সেই সেই রাশিতে আগমন করিলে তাৎ- কালিক গুভপ্রদ হয়েন। সেই স্থান যদি জন্মরাশি হইতে সেই গ্রহের গোচর- নির্দিষ্ট শুভশ্বান হয়. তবে শুভফলের বর্দ্ধক হয়েন। সেই রাশি, জন্মলগ্ন হইতে যে ভাব, তদ্বাবাথফলের এবং তদ্বাব নির্দিষ্ট ভ্রাত পিত্রাদির তাৎকালিক জ্বত- मोभा कल्लनीय । भारन कल्रन त्रवित्र अष्टेवर्ग्त भिथन तां मिण्ड कल्दाश्री छ्य आहि; দেরপস্থলে রবি মিথুনরাশিস্থ হইলে অর্থাৎ আধাঢ়মাদে বিশেষ গুভফলস্থচক হয়েন। যে কার্য্যে রবিগুদ্ধির আবশ্রুক, আযাতমাদে সেই কার্য্যারন্তে নিশ্চয়ই জভ হইবে।</p>
+<p>যাবতী যাবতী রেখা গ্রহাণামষ্টবর্গকে।</p>
+<p>তাবতীং দ্বিগুণীকুত্য চাষ্টভিঃ পরিশোধয়েৎ ॥</p>
+<p>অষ্টোপরিভবেদ্রেখা অষ্টাভান্তর বিন্দবঃ।</p>
+<p>অষ্টাভিশ্চ সমোযত্র সমস্তত্র নিগততে ॥ ১</p>
+<p>পর্ব্বোক্ত নিয়মানুসারে প্রত্যেক রাশিতে যতগুলি রেখাপাত হইবে তাহা- দিগকে দ্বিগ্রণ করিয়া গুণফল হইতে আট বিয়োগ করণান্তর যত অবশিষ্ট থাকিবে তত অঙ্ক সেই সেই রাশিতে রাখিতে হইবে এবং যে যে রাশিতে দিগুণিত রেখা- সমষ্টি আটের ন্যন হইবে সেই সেই রাশিতে আট হইতে যে কয়েক সংখ্যা কম হয় ততগুলি বিন্দু বসাইতে হইবে আর যে যে রাশিতে দ্বিগুণিত রেখার সমষ্টি আট হইবে, সেই রাশিতে সম লিখিবে ॥ &gt;</p>
+<p>বিন্দু ও রেখাপাত-প্রণালী।</p>
+<p>শৃন্থে তু বিন্দবশ্চাফৌ রেখ্রৈকে রসবিন্দবঃ।</p>
+<p>চহারো বিন্দবো যুগ্মে দ্বিবিন্দু রামরেখকে ॥</p>
+<p>সমো রেখা চতুর্থেরু পঞ্চমে নেত্ররেখকে।</p>
+<p>যড়েথান্থ চতুরে থা সপ্তমে রসরেখিকা । ২</p>
+<p>2-08 835</p>
+<p>প্রব্যেক প্রকারে দ্বিগুণিত রেখাসমষ্টি হইতে ৮ বিয়োগ করিয়া শুক্ত থাকিলে আট বিন্দ, এক রেখা থাকিলে ছয় বিন্দু, চুই রেখা থাকিলে চারি বিন্দু, তিন রেখা থাকিলে ছই বিন্দু রাখিতে হইবে: চারি রেখা থাকিলে সম হইবে, পাঁচ রেখা থাকিলে হুই রেখা, ছয় রেখা থাকিলে চারি রেখা, সাত রেখা থাকিলে ছয় রেখা হটবে ॥ ২</p>
+<p>এইরপে রেখা ও বিন্দুপাত করণান্তর ফল বিচার করিতে হইবে।</p>
+<p>রেখাভিস্ত ফলং শুভং বিন্দুনাত্বশুভং জেয়ে। ৎক্তম। শুভাৱেখা সমাখ্যাতা অশুভাবিন্দবঃ স্মৃতা।</p>
+<p>রেখা ছারা শুভফল এবং বিন্দু দার। অশুভফল বিচার করিতে ইয়।</p>
+<p>যত্র রেখা ন বিন্দুশ্চ তৎ সমং পরিকীর্ত্তিতং।</p>
+<p>যে স্থানে কেবল রেখা আছে, বিন্দু নাই, সেই রাশিকে “সম” বলা হয়।</p>
+<p>রেখা বা বিন্দুযোগে গ্রহাণাং ফলম।</p>
+<p>স্বোচ্চমিত্রাদিবর্গস্থাঃ কেন্দ্রাদি-বলসংযুতাঃ।</p>
+<p>অনিষ্টফলদাঃ সর্বের স্বল্পবিন্দুযুতা যদি॥ ৩</p>
+<p>দ্বষ্টস্থানস্থিতা যে চ যে চ নীচারিভাংশগাঃ।</p>
+<p>তে সর্ব্বে শুভদা নিত্যমধিবিন্দুযুতা যদি॥ ৪</p>
+<p>দিনেশমুখ্যগ্রহবর্গকেষু যদা শনিঃ শৃত্যগৃহং প্রয়াতঃ।</p>
+<p>করোতি পিত্রাদিক-ভাবজানামতীব-রোগারিভয়া কুলানি ॥ ৫</p>
+<p>উচ্চস্থ, মিত্রাদিবর্গগত বা কেন্দ্রাদিস্থ হইয়া ব্লযুত গ্রহ, অষ্টবর্গচক্রে একাদি স্বর্রবিন্দু বা স্বল্পরেখাযুক্ত-রাশিস্থ হইলে অনিষ্ঠফলপ্রদ হয়েন। আর ষড়াদি- হুঃস্থানস্থ, নীচরাশি নবাংশস্থ বা শত্রুক্ষেত্র-নবাংশস্থ হর্বব গ্রহও, অধিক বিন্দু বা রেখাযুক্ত-রাশিস্থ হইলে শুভপ্রদ হয়েন ॥ ৩।৪ ॥ রব্যাদিগ্রহের অষ্টবর্গে যে রাশি রেখাবজ্জিত বা অষ্টশূত্রযুক্ত, শনি, গোচরে দেই রাশিস্থ হইলে, সেই রাশিনির্দ্দিষ্ট ভাবফলের অনিষ্ট, এবং রোগ, শত্রুবদ্ধি ও ভয়াকুলত্ব ইত্যাদি এবং তন্তাবনিদ্দিষ্ট পিতৃ মাতাদিরও তদ্রপ অগুভ কল্পনীয় ॥ ৫</p>
+<p>নবম অধায়।</p>
+<p>819</p>
+<p>অথ রব্যাদি-গ্রহাণাৎ বিশেষফলম্।</p>
+<p>লগ্নং গতে দিনকরে রিপুনীচভাগে</p>
+<p>জাতঃ রুশান্যুযুগবিন্দুযুতে চ রোগী।</p>
+<p>বাণাদিবিন্দুসহিতোদয়গে দিনেশে</p>
+<p>স্বোচ্চেহথবা নিজগৃহে নুপতিশ্চিরায়ু: ॥ ৬</p>
+<p>কেন্দ্রত্রিকোণপগতে দিনেশে ষট্-পঞ্চ-সপ্তাষ্টকবিন্দুবর্গে।</p>
+<p>রুদ্রামলানীলচলাব্দকেষু জাতস্থ বা তঙ্জনকস্থ মৃত্যুঃ॥ १</p>
+<p>একাদি রেখা বা বিন্দুযোগে রবির বিশেষ ফল ;--রবির অষ্টবর্গে হই বা তিন বিন্দযুক্ত রাশিতে লগ্নস্থ রবি, শত্রুগৃহ, শত্রুনবাংশ, নীচগৃহ বা নীচরাশিস্বরূপ- নবাংশস্থ হইলে জাতক চিররোগী হয়। আর পঞ্চাদি রেখাযুক্ত রাশিতে ৰগ্নস্থ রবি, উচ্চরাশি, উচ্চনবাংশ, স্বগৃহ বা স্বনবাংশস্থ হইলে জাতক দীর্ঘায়ু: ও রাজা বা রাজতুন্য ব্রশ্বর্য্যশালী হয়। ৬ পঞ্চ, यहे, मश्च वा अर्हविन्मुयुक्त त्रवि, क्ल वा कांगन्छ इटेल यथांख्रम २२, ७१, ৩০ বা ৬৬ বর্ষ বয়:ক্রম সময়ে জাতকের বা তাহার পিতার মৃত্যু হয়। ৭</p>
+<p>অথ চন্দ্রফলম।</p>
+<p>্ শৃন্ঠাগারং তরণি-শশিনোরষ্টবর্গং তলীয়ং.</p>
+<p>মাসং রাশিঃ সকলশুভদে কর্ম্মণি ত্যাঙ্গামাথঃ।</p>
+<p>যক্ষালস্থং শশিনি তন্ত্রগে সৈকলোকাক্ষিবিন্দো</p>
+<p>সপ্ততিংশক্ষরদি মরণং দ্বিত্রিখেটান্বিতে চ ॥ ৮</p>
+<p>চন্দ্রের ফল---রবি ও চন্দ্রের অষ্টবর্গে যে রাশি রেথাবজ্জিত অর্থাৎ অষ্টশৃত- যুক্ত, দেই রাশিতে এবং দেই রাশি-নির্দ্ধি মাদে, কদাচ কোন শুভ কার্য্যারস্ত করিবে না। (যে রাশি পঞ্চাদি রেখাযুক্ত, সেই রাশিতে এবং সেই মাসে শুভ কার্য্যারন্তে গুভ ফল হয়)। লগ্নন্থ চন্দ্র, চন্দ্রাষ্টবর্গে এক, ছই বা তিন বিন্দুযুক্ত রাশিতে অবস্থিত হইলে জাতক ফ্লালস্তবান ও যক্ষারোগী হয়, উক্ত চন্দ্র হই বা তিন গ্রহ্যুক্ত হইলে ৩৭ বর্ষে তাহার মৃত্যু হয়॥ ৮</p>
+<p>ভৌমফলং।</p>
+<p>স্বোচ্চ-স্বকে গুরু-স্থখাদয়-মানযাতে</p>
+<p>বিন্দষ্টকে চ যদি কটিধনপ্রভুঃ স্থাৎ।</p>
+<p>চাপাজসিংহয়গকীটবিলগসংস্থে</p>
+<p>ভৌমে চ পঞ্চাদিক বিন্দুগতে চ রাজা ॥ ৯</p>
+<p>মঙ্গলের ফল---মঙ্গলের অষ্টবর্গে, অষ্টবিন্দুযুক্ত অথচ উচ্চ বা স্বগৃহস্থ মঙ্গল, লগ্ন, চতুর্থ, নবম বা দশমস্থ হইলে, জাতক কোটিধনেশ্বর হয়। মেষ, সিংহ, ধকু, মকর বা ব্লেচক-লগ্নস্থ মঙ্গল, পঞ্চাদি বিন্দুযুক্ত হইলে জাতক রাজা (বা রাজ- ত্ল্য) হয় ॥ ৯</p>
+<p>বৃধফলম।</p>
+<p>কেন্দ্রত্রিকোণে বস্থবিন্দুকে জ্ঞে জাতীয়বিষ্ঠাধিক ভোগশালী।</p>
+<p>স্বোচ্চাদিকৈক-দ্বিতয়-ত্রিবিন্দে) তন্তাববন্ধিন চ ভাবহানিঃ ॥ ১০</p>
+<p>विम्हाधिकाः यखनागांत्रमात्म विछात्रछः मर्ग्वविष्ठांकतः छार ॥&gt;&gt;</p>
+<p>বুধের ফল-কেন্দ্র বা কোণস্থ বুধ, স্বীয় অষ্টবর্বো অষ্টবিন্দুযুক্ত হইলে জাতক জাতীয় বিস্থাকুশলী ও অধিক ভোগশালী হয়। এক, হুই বা তিন বিন্দুযুক্ত উচ্চস্থ বুধ যে ভাবস্থ হয়েন, সেই ভাবের ইষ্টানিষ্ট বিশেষ কিছু হয় না॥ ১০</p>
+<p>বুধাষ্টবর্গে যে রাশিতে পঞ্চাদি ফলরেখা থাকিবে, দেই রাশিনিদ্দিষ্ট মাদে বিষ্ণারন্ত হইলে বিজার সমধিক উন্নতি সাধন হয় ॥ ১১</p>
+<p>গুরুফলম।</p>
+<p>জীবাষ্টবর্গাধিক বিন্দুরাশোঁ লগ্নে নিষেকঃ কুরুতে স্নতার্থী।</p>
+<p>তদ্রাশিদিগ্ভাগগৃহস্থিতানি গোবিত্ত যানানি বহুনি চ স্থ্যঃ ॥১২</p>
+<p>রহস্পতির ফল-- রহস্পতির অষ্টবর্গে পঞ্চাধিক ফলরাশি লগ্নে গর্ত্তাধান করিলে পুত্রকামী ব্যক্তির (পত্নীর বাধকাদি রোগ না থাকিলে বা পুত্রোৎপত্তির সন্তব থাকিলে) পুত্রলাভ হয়। আর তত্তৎ রাশিত্রিদিষ্ট যে দিক্, সেইদিকে গৃহারস্ত ব। গৃহস্থিতি শুভঙ্গনক, তদগৃহ, বহু গো, বিত্ত, যান প্রভৃতি স্থধের হেতু হয়। ১২</p>
+<p>823</p>
+<p>নবম অধায় ৷</p>
+<p>শুক্রফলম ।</p>
+<p>শুক্রোহল্লবিন্দযুত-মন্দিরদিখিভাগে</p>
+<p>জীবশ্যহেতু শয়নীয়গৃহং প্রশস্তম ॥ ১৩</p>
+<p>শুক্রের ফল---শুক্র, একাদি অল ফলরেখাযুক্ত হইলে, শুক্রাবস্থিত রাশির ষে দিক, সেই দিকস্থিত শয়নীয় গৃহ, স্ত্রীবশ্রের নিমিত্ত প্রশন্ত হয়। ১৩</p>
+<p>শনিফলম।</p>
+<p>কোণস্থ শূন্যতররাশিগতে তু মন্দে</p>
+<p>জাতন্ত মৃত্যুফলমাশুধনক্ষয়ো বা।</p>
+<p>একদ্বি-লোকযুতবিন্দুযুতে চ কেন্দ্রে</p>
+<p>মুক্তে স্বত্রতাবনে রবিজেহল্লমায়ঃ । ১৪</p>
+<p>শনির ফল---শনির অষ্টবর্গে অষ্টশূতুযুক্ত রাশিতে শনি থাকিলে, কিম্বা গোচরে সেই রাশিতে শনির আগমন হইলে, জাতকের জন্মকালে ও তৎকালে মৃত্যুফল বা ধনক্ষয় হয়। কেন্দ্রন্থ শনি, এক ছই বা তিন ফলরেখাযুক্ত হইলে, জাতক অল্লায়ু: হয়; কিন্তু শনি তুঙ্গণ্থ হইলে উক্ত ফল হইবে না॥ ১৪</p>
+<p>অথ ভিশাষ্টক-বর্গায়ঃ।</p>
+<p>কেন্দ্রাদন্যতমন্থে চ শশিনি গ্রহসংযুতে।</p>
+<p>অষ্টবর্গেণ ভিন্নায়দ শমে ক্রুরসৌম্যকৈঃ ॥ ১৫</p>
+<p>त्रथायाः वर्ष्मता एख्यः मार्कमश्वकिनः मरम।</p>
+<p>অষ্টবর্গে গ্রহায়ুঃ স্থাদ্দিনং চতুযু বিন্দুযু॥ ১৬</p>
+<p>অটবর্গায়: ;-- যে কোন গ্রহযুক্ত চন্দ্র, কেন্দ্রস্থ হইলে এবং দশমে শুভাশুভ গ্রহ থাকিলে, জাতক অষ্টবর্গায়ুর অধিকারী হয়; অর্থাৎ তজ্জাতকের অষ্টবর্গায়ু: নিরপণ করা আবশ্রাক ॥ ১৫</p>
+<p>পুৰ্ব্বোক্ত প্ৰণালীতে অষ্টবৰ্গ অন্ধিত করিয়া তাহাতে প্রত্যেক খরের রেখাকে দিন্ডণ করিয়া আট বাদ দিয়া যেরপে অঙ্কপাত প্রণালী লিখিত আছে, সেইরপে অঙ্কপাত করিবে। অঞ্চবর্গচক্রে প্রত্যেক ঘরে যত অঙ্ক হইবে, তত বৎসর, যত সম ৭॥• সাড়ে সাতদিন এবং যত চারি বিন্দু ততদিন ধরিতে হইবে। এইরপে ব্তির অষ্টবর্গে দ্বাদশ ঘরের রেথা সম ও বিন্দু দ্বারা যত বৎসর, মাস ও দিন পাওয়া যাইবে, তাহা একস্থানে রাখিবে। ইহাকেই রবিদত্ত আয়ুঃ বলে। পরে চন্দের অষ্টবর্গে এরপ গণনায় দ্বাদশ ঘরের অস্ক,সম ও বিন্দু দ্বারা যত বৎসর, মাস ও দিন পাওয়া যাইবে, তাহা পূর্বস্থাপিত অঞ্চের নীচে রাখিবে, ইহাকেই চন্দ্রপ্রদন্ত আয়ু: বলে।</p>
+<p>এইরপে মঙ্গল, বুধ, রহম্পতি, গুক্র ; শনি ও লগ্নের অষ্টবর্গে প্রত্যেকের দ্বাদশ ঘরে যত অঙ্ক, সম ও বিন্দু ছইবে, তত বৎসর মাস ও দিন পূর্বস্থাপিত অঙ্কদন্বের নিয়ে নিয়ে রাখিয়া একত্ত যোগ করিবে। অর্থাৎ রব্যাদি লগ্ন পর্যান্ত এই আট- টীর অষ্টবর্গে যে আট প্রকার প্রদত্ত আয়ুর বর্ষ মাস ও দিন নির্ণীত হইবে, ঐ সকল অঙ্ক একত্র যোগ করিলে যত যোগফল অর্থাৎ যত বৎসর মাস ও দিন হইবে, তত বৎসর মাস ও দিন জাতকের পরমায়ু জানিবে। ১৬</p>
+<p>অথ মহাষ্টবর্গনিরূপণমু। সন্বগ্রহাণাং স্বকমষ্টবর্গং কুত্বা পৃথক্ সপ্তস্থ চন্দ্রকেষু। মেষাখারাশেঃ সকলাক্ষমালাং লিখেৎ সমান্তত্য সমস্তচক্রাৎ ॥ ১৭ মহাষ্টবর্গায়হ্বচক্রমেতদ্রাশৌ রুষাদাবপি চৈব মেব। विलिथा याত्रापि-विवार-ताजाा िरियक-इर्ज़ा किमटरयू कूर्या था २४</p>
+<p>মহাইবর্গ :-- রব্যাদি সপ্তগ্রহের সপ্ত অষ্টবর্গচক্রে, প্রত্যেক চক্রের মেযরাশি- স্থিত অষ্টবর্গ রেখার সনষ্টি যত হইবে, তাহা মহাষ্টবর্গচক্রে মেযরাশিস্থানে রাখিতে হইবে। উক্ত নিয়মে সপ্ত চক্রস্থিত রুষাদি মীন পর্যান্ত প্রত্যেক রাশিস্থিত অঙ্ক-সমষ্টি, মহাষ্টবর্গচক্রে রুষ হইতে মীন পর্য্যন্ত প্রত্যেক রাশিতে যথাক্রমে হাপন করিতে হইবে, উহাকেই মহাষ্টবর্গচক্র কহে । ধারা, বিবাহ, রাজ্যাভিষেক ও চুড়া প্রভৃতি উৎসব কার্য্যে অষ্টবর্গে গ্রহণ্ডদ্ধি বিবেচনা করা আবশ্রক ॥ ১৭ ॥ ১৮</p>
+<p>নবম অধ্যায়</p>
+<p>897</p>
+<p>অথ মহাক্টবর্গফলম ।</p>
+<p>ত্রিংশাধিকফরা যে চ রাশয়স্তে শুভা মতাঃ।</p>
+<p>পঞ্চবিংশাদি-ত্রিংশান্তফলা মধ্যাঃ প্রকীর্ত্তিতাঃ "</p>
+<p>ততঃ ক্ষীণবলা নিন্দ্যা অন্থপাতঃ স্থিতঃ পুরঃ ॥ ১৯</p>
+<p>এইরপে অঙ্গত করিয়া গুভাগুভ ফল গণনা করিবে। এই মহাইবর্গচলে যে মরে ২৪ পর্যান্ত অঙ্ক পতিত হইবে, সেই রাশি সেই মন্যুযোর পক্ষে ক্ষ্মীনবলী,<sup id="fnref:p444-1"><a class="footnote-ref" href="#fn:p444-1">1</a></sup><sup id="fnref:p444-2"><a class="footnote-ref" href="#fn:p444-2">2</a></sup> 8.02 ও কুন্তু এই চারি ঘরের অঙ্ক যোগ করিলে যত অঙ্ক হইবে তাহা তৃতীয়খণ্ড জানিবে ॥ ২২</p>
+<p>যন্মিন খণ্ডেহবিকা রেথা শুভদ: তৎপরিকীর্ত্তিতম ।</p>
+<p>যত হীনা ন তল্পদুং দেবশানঃ প্রভাষতে ॥ ২৩</p>
+<p>যে ব্যক্তির যে খণ্ডে অধিক অঙ্ক হইবে, সেই ব্যক্তি বয়সের সেই খণ্ডে স্থভোগ করিবে; আর খণ্ডের অঙ্গ সর্ব্বাপেক্ষা কম হইবে, বয়সের সেই খণ্ডে ছঃখ ভোগ করিবে॥ ২৩</p>
+<p>কৌমারং প্রথমং খণ্ডং যৌবনঞ্চ দ্বিতীয়কম।</p>
+<p>ততীয়ং বাৰ্দ্ধকঞ্চৈব স্বে স্বে দচ্যৰ্বয়স্তাপি॥ ২৪</p>
+<p>প্রথম খণ্ডকে বাল্যখণ্ড, দিতীয় খণ্ডকে যৌবনখণ্ড ও তৃতীয় খণ্ডকে বুদ্ধখণ্ড বলে ; ইহার মধ্যে যে খণ্ডের অঙ্ক অধিক হইবে সেই বয়সে স্থতোগ করিবে ॥ २৪</p>
+<p>লগ্নং প্রভৃতি মন্দান্ত মেকাকুত্য ফলানি বৈ</p>
+<p>সপ্ততিগুৰ্ণায়েৎ পশ্চাৎ সপ্তবিংশ দ্বতাং ফলম।</p>
+<p>তৎ সমাব্দে যদা পাপদশা ভবতি দেহিনাম</p>
+<p>ততো দ্রুখং বিজানীয়াদ্রোগং বা মৃত্যুমেব চ ॥ ২৫</p>
+<p>মহাষ্টবর্গচক্রে যে মরে লগ, সেই মর হইতে যে মরে শনি আছেন, সেই মর পৰ্য্যস্ত কয়েক মরে যত অঙ্গ থাকিবে, সেই সকল অঙ্ক যোগ করিয়া সপ্ত দ্বারা গুণ করিবে, পরে ২৭ দ্বারা ভাগ করিয়া যত ভাগফল হইবে, তত বৎসরে যদি পাপ- গ্রহের দশা হয়, তবে নানাবিধ হঃখ, রোগ অথবা মৃত্যু হইয়া থাকে ॥ ২৫</p>
+<p>অথ গুরোরফবর্গে অপত্য-বিচার: ।</p>
+<p>গুরোরেবাষ্টবর্গে তু সন্তানং কল্পয়েষ্ ধঃ।</p>
+<p>গুরুন্থিতাং স্নতন্থানে যাবন্তি স্থাঃ ফলানি বৈ।</p>
+<p>শত্রু-নীচগৃহং ত্যক্তা তাবদুরয়াদপত্যকম ॥ ২৬</p>
+<p>নবম অধায়।</p>
+<p>500</p>
+<p>রহস্পতির অষ্টবর্গে সন্তানের শুভাগুভ নিশ্চর করিতে হয়। অষ্টবর্গচক্রে যে গহে বহস্পতি আছেন, সেই গৃহ হইতে পঞ্চমস্থানে যত রেখা পড়িবে, তত্ত সংখাক সন্তান হইবে। কিন্তু ইহাতে বিশেষ এই যে, এ পঞ্চমন্তানে যে যে গ্রাক্তব রেখা পডিবে, তাহাদের মধ্যে যে যে গ্রহের শক্রস্থান বা নীচস্থান এ পঞ্চমগৃহ হইবে. সেই সেই গ্রহের রেখা বাদ দিতে হইবে॥ ২৬</p>
+<p>গুরোঙ্গ স্নৃতঙ্গস্থানং যদি স্থাত্রিগুণং ভবেৎ।</p>
+<p>ঋক্ষং মূলত্রিকোণং বা যদি স্থাদ্বিগুণং তদা।</p>
+<p>তত্রৈব যদি সর্ব্বেষাং শুভানাঃ দৃষ্টিজুষ্টতা।</p>
+<p>তদোক্তদশি বুদ্ধিঃ স্থান্দেবশানঃ প্রভাষতে ॥ ২৭</p>
+<p>রহম্পতির অষ্টবর্গচক্রে যে গৃহে রহস্পতি আছেন, সেই গৃহ হইতে পঞ্চম গৃহ যদি বহস্পতির তঙ্গস্থান হয়, তবে ঐ ঘরে যত রেখা পড়িবে, তাহার ত্রিগুণ সংখ্যক সন্তান হইবে, আর ঐ পঞ্চমন্থান যদি রহস্পতির মূলত্তিকোণ হয়, তবে দেই গৃহস্থিত রেখার দ্বিগুণ সংখ্যক সন্তান হইবে। উক্ত পঞ্চমন্থান যদি তুঙ্গ ও মুলত্রিকোণ হয় ও তাহাতে সকল শুভগ্রহের দৃষ্টি থাকে, তাহা হইলে উক্ত দ্বিগুণ হইতেও অধিক সন্তান জন্মিবে॥ ২৭</p>
+<p>যাবস্তো বা নবাংশাশ্চ ভুক্তান্তৎ স্নতভেশিনা।</p>
+<p>তাবন্তাপত্যানি বদেদ্বিশেষ স্তত্র কথ্যতে ॥ ২৮</p>
+<p>যে গৃহে রহম্পতি আছেন, সেই পৃহ ২ইতে পঞ্চনস্থানের অধিপতিগ্রহ জন্ম. কালে যে কোন রাশিতে অবস্থিতি করিয়া যত সংখ্যক নবাংশভোগ করিয়াছেন, তত সংখ্যক সন্তান হইবে ॥ ২৮</p>
+<p>অথ শনৈশ্চরাষ্টবর্গে মৃত্যুবিচারঃ।</p>
+<p>শনৈশ্চরপ্তিবর্গন্থ নিঃক্ষিপ্যাকাশ্চারিষু।</p>
+<p>মরণাদিং বিঙ্গানীয়াদ্দশা চ্ছিদ্রাত্মপস্থিতো ॥ ২৯ শনির অষ্টবর্গে মৃত্যু, রোগ ও হুঃখাদি নিশ্চয় করিতে হয়। গ্রহগণের অব- স্থিতি দ্বারা পাপগ্রহ দশাকালে মরণাদি জানিবে॥ ২৯</p>
+<p>2-04</p>
+<p>লগাদিফলতুল্যাব্দে ব্যাধিং বিন্দেত চ ধ্রুবম্।</p>
+<p>भन्मां फिकल जुनगारक इः श् विरन्त ग्रहाने ॥ ००</p>
+<p>লগ হইতে শনি পর্যান্ত যত রেখা হইবে, তত বৎসরে রোগ হইবে এবং শনি হইতে লগ পর্যান্ত কয়েক মরে যত রেখা হইবে, তত বৎসরে মহা হাঃ জানিবে ॥ ৩০</p>
+<p>তথা শনেরষ্টবর্গে যত্র নাস্তি ফলং গৃহে।</p>
+<p>যত্র বাল্লফলং তত্র যদা যতি শনৈশ্চরঃ।</p>
+<p>তদগৃহে রবিচন্দ্রে চেদ্দশাক্ষিদ্রে মৃতির্ভবেৎ ॥ ৩:</p>
+<p>শনির অষ্টবর্গচক্রে যে ঘরে একটাও রেখানাথাকে, কিম্বায়ে ঘরে সর্ব্ধা- (भक्का जल द्रिश) পछित्व, य९काल मिरे गर भनि, त्रवि 3 हस थांकित्वन, मिरे সময় যদি মারক গ্রহের দশা হয়, তবে মৃত্যু নিশ্চয় করিবে ॥ ৩১</p>
+<p>উদাহরণ।--- ৪৭ প্রচায় ২নং কোষ্ঠীর রাশিচক্রের রবির অষ্টবর্গ গণনা করা যাইতেছে।</p>
+<p>উক্ত কোষ্ঠীর রাশিচক্রে রবি কন্তা রাশিতে আছেন, অতএব প্রথমতঃ কন্তা</p>
+<p>নবম অধ্যায়।</p>
+<p>800 রাশিতে একটা রেখা এবং তাহা হইতে দ্বিতীয় গৃহে তুলা রাশিতে একটি রেখা এবং কন্তা রাশি হইতে চতুর্গ গৃহে অর্থাৎ ধন্মু রাশিতে একটা রেখা, কন্তা হইতে সপ্তমগৃহ মীনরাশিতে একটা রেখা, অষ্টমগৃহ মেষরাশিতে একটা রেখা, নবম গৃহ বুষরাশিতে একটা রেখা, দশমরাশি মিথুনরাশিতে একটা রেখাও কন্তা হইতে একাদশগৃহ কর্কটরাশিতে একটা রেখা পাত করা গেল, তৎপরে চন্দ্র হইতে এইরপে রব্যাদি সপ্তগ্রহ ও লগ্ন হইতে যথাক্রমে পুর্ব্বোল্লিখিত রবির অষ্ট- বর্গের সাঙ্কেতিক অঙ্গদারা একটা রাশ্চিক্রে রেখাপাত করুন। এইরপে চন্দ্র মঙ্গলাদির ৭টা ভিন্ন রাশিচক্রে রেখাপাত করিয়া পরে তাহা হইতে বিন্দু ও রেখাপাত প্রণালী দ্বারা রেখা ও বিন্দুপাত করিয়া ফল নির্ণয় করিবেন।</p>
+<p><em>Scan pages 435–448 of the <a href="https://archive.org/details/in.ernet.dli.2015.339430">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p444-1">
+<p>হইতে ৩০ পর্যান্ত অঙ্ক যে ঘরে পড়িবে, সেই রাশি মধ্যবলী, আর ৩১ হইতে&#160;<a class="footnote-backref" href="#fnref:p444-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p444-2">
+<p>পর্য্যন্ত অঙ্ক যে ঘরে পতিত হইবে সেই রাশি পূর্ণবলী জানিবে ॥ ১৯</p>
+<p>শুভরাশো বিলগে চ তন্মহর্ত্তেংপি বা বধঃ।</p>
+<p>কুর্য্যাদেতৎ কর্ম্মসর্ব্বং তদা স্থাঃ সর্ববসম্পদঃ ॥১০</p>
+<p>মহাষ্টবর্গ গণনায় যে রাশিটী গুদ্ধ হইবে, সেই রাশিতে বা সেই লগে সকল শুভকর্মা করিবে, অষ্টবর্গস্তর রাশিতে শুভকার্যা করিলে সকল সম্পদ लांख दर्ग ॥ २०</p>
+<p>কর্ম্মরাশিঃ শুভন্চেৎ স্থাত্তনাতীব মহৎ ফলম।</p>
+<p>মধ্যমশ্চ তদাপীষ্টং ফলে নিন্দ্যেহপি তচ্ছতম ॥ ২১</p>
+<p>মহাষ্টবর্বে যে রাশি শুদ্ধ অর্থাৎ পূর্ণবলী হয়, সেই রাশিতে কন্ম করিলে অতি- শয় শুভফল হইবে, মধ্যবল রাশিতে কর্ম্ম করিলেও শুভফল,আর কর্ম্মকালীন রাশি অষ্টবর্গে শুদ্ধ হইয়া যদি হীনবল হয় তথাপিও কিঞ্চিৎ শুভক্তল জানিবে। ২১</p>
+<p>মীনাদি-মিথুনং ব্যাপ্য প্রথমং খণ্ডমিষ্যতে।</p>
+<p>কর্ক্যাদি-ভৌলিনং ব্যাপ্য দ্বিতীয়ং খণ্ডমিষ্যতে ॥ ২২</p>
+<p>মহাষ্টবর্গচক্রে মীন, মেষ, রুষ ও মিথুন এই চারি ঘরের অঙ্ক একত্র যোগ করিলে যত হইবে, তাহা প্রথমথণ্ড। কর্কট, সিংহ, কন্তা ও তুলা এই চারি ঘরের ষ্মক একত্র ধোগ করিলে মৃত অঙ্ক হইবে, তাহা দ্বিতীয়শণ্ড। বৃশ্চিক, ধন্যু, মুকর&#160;<a class="footnote-backref" href="#fnref:p444-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-11.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. অষ্টম অধ্যায়।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. অষ্টম অধ্যায়।
+</div>
+</div>
+</a>
+<a href="chapter-13.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. দশম অধ্যায়।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. দশম অধ্যায়।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

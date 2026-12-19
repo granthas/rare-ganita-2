@@ -1,0 +1,1428 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-337833-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. দ্বিতীয় অধ্যায়। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jyotish Pravakar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+জ্যোতিষ-প্রভাকর।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+উৎসগপত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+মকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+িদ্বিতীয় সংস্করণের বিজ্ঞাপন।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+স্থাচপত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রথমোহধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 দ্বিতীয় অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. তৃতীয় অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. পঞ্চম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ষষ্ঠ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সপ্তম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. অষ্টম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. নবম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. দশ্য অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. একাদশ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. দ্বাদশ অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ত্রযোদশ অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 দ্বিতীয় অধ্যায়।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: দ্বিতীয় অধ্যায়।<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 দ্বিতীয় অধ্যায়।<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>দ্বিতীয় অধ্যায়।</p>
+<p>সূর্যাশ্চন্দ্রো মঙ্গলম্চ বুধশ্চাপি বৃহস্পৃতি:।</p>
+<p>শুক্রঃ শনৈশ্চরো রাহুঃ কেতৃশ্চাপি নবগ্রহাঃ 🛚 ৪১</p>
+<p>হা, চন্দ্র, মঙ্গল, বুধ, বুহস্পতি, শুক্র, শনি, রাছ এবং কেন্তু এই নয়টি গ্রহ ॥ ৪১</p>
+<p>গ্রহাণাং ক্ষেত্রবিবেকঃ।</p>
+<p>কুজশুক্রবুধেন্দ্বর্ক সৌম্য শুক্রাবনীভুবাং।</p>
+<p>জীবার্কি ভান্যজেজ্ঞানাং ক্ষেত্রাণি স্থ্যরজাদয়: ॥ ৪২</p>
+<p>মেষাদি দ্বাদশ রাশি গ্রহগণের গৃহ বলিয়া কথিত হইয়া থাকে, যে রাশি ৰে গ্রহের গৃং, সেই গ্রহ সেই রাশির অধিপতি। মঙ্গল, শুক্র, বুধ, চব্দ, স্থ্য, বুধ, শুক্র, মঙ্গল, রহস্পতি, অকি অর্থাৎ (শনি,) ভামুদ্র অর্থাৎ (শনি,) ইজ্য অর্থাৎ বৃহস্পতি এই সকল গ্ৰহ ৰথাক্ৰমে মেষাদি ৰাদশ রাশির অধিপতি অর্থাৎ মঙ্গল মেষ রাশির, শুক্র রুষ রাশির, বুধ মিথুন রাশির অধিপতি ইত্যাদি॥ ৪২</p>
+<p>গ্রহাণাং মুর্ত্তিবিবেকঃ।</p>
+<p>বর্ত্ত লং ভাস্করে জ্ঞেয়ং অর্দ্ধচন্দ্রং নিশাকরে।</p>
+<p>ত্রিকোণং ভূমিপুত্রে চ বুধেচ ধন্মুরাকৃতি: ।।</p>
+<p>গুরো পন্মারুতিং বিছাৎ চতুক্ষোণস্ত্র ভার্গবে।</p>
+<p>শনৌ দণ্ডাকৃতিং বিন্তাৎ রাহোচ মকরাকৃতিং।</p>
+<p>কেতো সর্পাকৃতিং বিছাৎ গ্রহাণাং মুর্ত্তিলক্ষণং।। ১৩ রবির মূর্ত্তি গোল, চন্দ্র অর্দ্ধচন্দ্রাকার, মঙ্গলের ত্রিকোণাকৃতি, বৃধের ধহুর স্থায় আরুতি, বৃহস্পতির পদ্মের স্থায় আরুতি, শুক্রের চঙ্কোণারুতি, শনি লণ্ডেরজু · ন্তায় আন্ততি, রাছর মকরের তায় আরুতি এবং কেতৃর আরুতি সর্পের arta 1 80</p>
+<p>গ্রহাণাং বর্ণবিবেকঃ।</p>
+<p>রক্তশ্র্যামো ভাস্করো গৌর ইন্দু-</p>
+<p>র্নাত্যচ্চাঙ্গে রক্তগৌরশ্চ গাত্র।</p>
+<p>দুর্ববান্সামোজ্ঞো গুরুগোঁ রগাত্র:</p>
+<p>শ্যাম: শুক্রো: ভাক্ষরি: কৃষ্ণদেহ: ।</p>
+<p>কৃষ্ণবর্ণোভবেদ্রাহুঃ কেতুশ্চ ধূমবর্ণকঃ ॥ ৪৪</p>
+<p>রবিগ্রহের বর্ণ রক্তশ্রাম, চন্দ্রের বর্ণ গৌর, মঙ্গলের বর্ণ রক্ত-গৌর। বুধের বর্ণ দুর্ববার ন্যায় খ্যাম, বৃহস্পতির বর্ণ গৌর শুক্রের বর্ণ খ্যাম, শনির বর্ণ রুষ্ণ, রাহুর বর্ণ ক্রফ, কেতৃর ধুম্রবর্ণ শাস্ত্রে উক্ত আছে। গ্রহদিগের বর্ণ অন্তুসারে জাতকের বর্ণ বিচার করিতে হয়॥ ৪৪ ॥ হেলি: সূর্যাশ্চন্দ্রমাঃ শীতরশ্মিহেম্নো বিজ্ঞো বোধনশ্চেন্দুপুত্র:। আরোবক্রঃক্রুরদুক্ চাবনেয়ঃ কালোমন্দঃ সূর্য্যপুত্রোহসিতশ্চ 🛚 ৪৫</p>
+<p>১ রবির অক্স নাম হেলি এবং হেগ্য। ২ চল্লের নাম চন্দ্রমা এবং শীতরশ্মি। । ও বুধের অক্স নাম হেমা, বিৎ, জ্ঞ, বোধন এবং ইন্দুপুত্র। ও মঙ্গলের অক্স নাম আর, বক্র, ক্রুরদুক্ এবং আবনেয়। १ শনির নাম কাল, মন্দ, স্থ্যপুত্র এবং অসিত ৷৷ ৪৫</p>
+<p>জীবোহঙ্গিরাঃ স্থরগুরুর্বচসাম্পতীজ্যো</p>
+<p>শুক্রোভৃগুভূ গুন্থতঃ সিত আক্ষুজিচ্চ।</p>
+<p>রাহুস্তমোহ গুরস্থরশ্চ শিখীতি কেতৃঃ</p>
+<p>পর্যায়মন্যমুপলভা বদেচ্চ লোকাৎ ৷৷ ৪৬</p>
+<p>৫ বহস্পতির অন্ত নাম জীব, অপিরা, স্করগুরু বচসাংপতি এবং ইজা।. ৬ শুক্রের অন্ত নাম ভৃগু, ভৃগুত্বত সিত এবং আফুজিৎ। ৮ রাছর-অন্ত নাম তম, অগু ( অরাশ্মিক ) এবং অস্থর। ১ কেতৃর অন্য নাম শিখী। ৪৩</p>
+<p>গ্ৰহাণাং বৰ্ণ-কথনম।</p>
+<p>বর্ণাস্তাত্রদিতাতিরক্ত হরিতব্যাপীত চিত্রা সিতা</p>
+<p>বহ্হাম্বগ্নিজকেশবেন্দ্রশচিকাঃ স্হর্য্যাদিনাথাঃ ক্রমাৎ ।</p>
+<p>প্রাগান্তা রবিশুক্রলোহিততমঃ সোঁরেন্দুবিৎসুরয়:</p>
+<p>ক্ষীণেন্দ্বর্কমহীস্থতার্কতনয়াঃ গাপা বুধস্তৈয় তিঃ ॥ २१</p>
+<p>রবি তামবর্ণের অধিপতি, চন্দ্র খেতবর্ণের, মঞ্চল রক্তবর্ণের, বুধ সবুজবর্ণের, বৃহস্পতি পীতবর্ণের, শুক্র নানামিস্রিত বর্ণের এবং শনি ক্লফবর্ণের অধিপতি। রবির অগ্নি, চন্দ্রের বরুণ, মঙ্গলের কার্ত্তিকেয়, বৃধের বিষ্ণু, বুহস্পতির ইন্দ্র, শুক্রের ইন্দ্রাণী এবং শনির ব্রহ্মা অধিপতি হয়। অর্থাৎ অগ্নি প্রভৃতি রব্যাদি গ্রহের দেবতা।</p>
+<p>পূর্বাদিকের অধিপতি রবি, অগ্নি কোণের শুক্র, দক্ষিণ দিকের মঙ্গল, নৈঋত কোণের রাহু, পশ্চিমদিকের শনি, বায়ুকোণের চন্দ্র, উত্তরদিকের বুধ এবং ঈশানকোণের অধিপতি রহস্পতি।</p>
+<p>कृष्ण्भारकत हक इति, मझन विदः भनि हेशांतां भाभवह, आंत वृध यथन छेक পাপগ্রহের সহিত যুক্ত হয়, তৎকালে তাহাকে পাপগ্রহ বলা বায়। গ্রহের বর্ণ দ্বারা অপস্থত বস্তুর বর্ণ গ্রহযোগ এবং যজ্ঞকালে কোন বর্ণের ফুলম্বারা পুজা করিবে, তাহা নির্ণীত হইবে।</p>
+<p>স্কুম্পষ্ট-গ্রহগণের দেবতা সংজ্ঞা দারা জন্মকালে গ্রহের বলাবল দ্বারা কোন দেবতার উপাসক হইবে জানা যাইবে। দিক্ সংজ্ঞা দ্বারা কোন দ্বারী ঘরে প্রসব করিয়াছে ও চৌগ্যগণনায় কোন্দিকে চৌগ্যবস্ত আছে ইত্যাদি জানা ৰাইৰে॥ ৪৭</p>
+<p>বধসর্যান্নতোনপুংসকাখ্যো শশিশুক্রো যুবতী নরাশ্চ শেষাঃ</p>
+<p>শিখিভৃথপয়োমরুদ্গণানাং বশিনো ভূমিস্ততাদয়: ক্রমেণ ॥ ৪৮</p>
+<p>বুধ এবং শনি ইহারা নপুংসক; চন্দ্র এবং শুক্র স্ত্রী; রবি. মঙ্গল ও রহস্পতি পুরুষ হয়। মঙ্গল অগ্নির, বুধ পৃথিবীর রহস্পতি আকাশের,শুক্র জলের এবং শনি বায়ুর অধিপতি হয়েন।</p>
+<p>বিশেষ--বুধগ্রহ স্ত্রী নপুংসক, এবং শনি পুং নপুংসক। আর কোন কোন' ষতে রবিগ্রহ অগ্নি এবং চন্দ্র জল বলিয়া কথিত আছে ॥ ১৮</p>
+<p>বিপ্রোদিত: শুক্রগুরু কুঙ্গার্ক) শশীবৃধশ্চেত্যসিতোস্থ্যজানাম্।</p>
+<p>চন্দ্রার্কজীবাঃ জ্ঞসিতো কুক্সার্কী যথাক্রমং সম্বরজন্তমাংসি ॥ ৪৯</p>
+<p>শুক্র এবং রহস্পতি ব্রাহ্মণ, মঙ্গল এবং রবি ক্ষত্রিয়, চন্দ্র বৈশ্ব, বুধ শুদ্র এবং শনি চণ্ডাল জাতি হয়। চন্দ্র বি এবং বুহস্পতি ইহারা সম্বগুণ, বুধ এবং শুক্র त्ररकांखन, मलन जरः मनि उर्घाखन रुम ॥ 8२</p>
+<p>গ্রহাণাং রাসাধিপতিত্ব-বিবেকঃ।</p>
+<p>কটুলবণতিক্তমিশ্রা মধুরায়ৌচ কষায়োহর্কতঃ ॥ ৫০</p>
+<p>রবি প্রভৃতি সপ্তগ্রহ যথাক্রমে কটু, (ঝাল) লবণ, তিক্ত, মিশ্র, মধুর, আর, ও কষার রদের অধিপতি। লগে গ্রহের দৃষ্টি অন্থসারে জাতকের রসপ্রিয়তা নিৰ্ণীত হয় ৷ ৫০</p>
+<p>গ্রহাণাং ধাতুবিবেকঃ।</p>
+<p>পিত্তে প্রভাকরক্ষাজে শ্লেমানে) চন্দ্রভার্গবে।</p>
+<p>গুরুজ্ঞ সমাধাতোচ প্রবনে রাত্তমন্দর্গো ॥ ৫১<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">1</a></sup></p>
+<p>গ্রহাণাং বালাদিবিবেকঃ।</p>
+<p>যুবাকুজঃ শিশুঃ সৌমাঃ শশিশুক্রো চ মধ্যমো।</p>
+<p>মন্দ মার্ত্তও দেবেজাফলেনস্থবিরা বিচ: ।। ৫২</p>
+<p>মঙ্গল যুবা, বুধ বালক, চন্দ্র ও শুক্র প্রেট্, রবি ও রুহম্পতি রুদ্ধ। বাহার দেহে যে গ্রহের ভাগ অধিক থাকে, তদম্যায়ী তাহার স্বভাব হইয়া থাকে। যাহার শরীরে বুধের ভাগ অধিক, সে ব্যক্তি বৃদ্ধ হইলেও তাহার বালক-শ্রুলভ চপলতা যায় না। এরপ রহস্পতির ভাগ অধিক থাকিলে মানব বাল্যকাল হুইতেই বিজ্ঞ ও গন্ধীর প্রকৃতি হুইয়া থাকে ॥ ৫২</p>
+<p>হোরাস্বামি গুরুজ্ঞবীক্ষিতযুতা নাগ্রৈশ্চ বীর্য্যোৎকটা</p>
+<p>কেন্দ্রন্থা দ্বিপদাদযোহ্নি নিশিচ প্রাপ্তে চ সন্ধ্যান্বয়ে।</p>
+<p>পূর্ববার্দ্ধে বিষয়াদয়: কৃতগুণামানং প্রতীপঞ্চ</p>
+<p>তদ্দুশ্চিক্যং সহজং তপশ্চ নবমন্ত্র্যান্তং ত্রিকোণঞ্চতৎ ॥ ৫৩</p>
+<p>লগ্নাধিপতি বা রহস্পতি অথবা বুধ লগ্নে অবস্থিত হইলে কিম্বা লগ্নের উপরি তাহাদিগের দৃষ্টি থাকিলে ঐ লগ্ন বলবান হইবে, অন্ত গ্রহ থাকিলে বলবান হইবে না। কেন্দ্রন্থান সর্ববদাই বলবান। দ্বিপদ রাশি দিবাবলী এবং চতুপদ রাশি রাত্রিবলী, সরীস্থপ রাশি সুর্য্যোদর সময়ে বলবান হইরা থাকে। লগ্ন হইতে তৃতীয় স্থানের নাম ছশ্চিক্য এবং নবম স্থানের নাম তাপস ও ত্রিকোণ ॥ ৫৩</p>
+<p>গ্রহাণাং স্থানবিবেকঃ।</p>
+<p>দেবাম্বগ্নিবিহার কোশশয়নক্ষিত্যুৎকরেশাঃ ॥ ৫৪</p>
+<p>দেবতা স্থানের অধিপতি রবি, জলের চল্ল, অগ্নির মঙ্গল, বিহার স্থানের অধিপতি বৃধ, ধনাগারের অধিপতি রহস্পতি, শঙ্গনস্থানের অধিপতি শুক্র। আবর্ক্তনা স্থানের অধিপতি শনি। এই সকল গ্রহের বলাবলে প্রসবের স্থান এবং জতনষ্ট বস্তু স্থান নির্ণীত হয় ॥ ৫৪</p>
+<p>গ্রহাণাং দৃষ্টিবিবেকঃ।</p>
+<p>তৃতীয়ে দশমেচৈব পাদদৃষ্ঠিরুদাহতা।</p>
+<p>অর্দ্ধদৃষ্টিশ্চ নবমে পঞ্চমে চ প্রকীর্ত্তিতা ॥</p>
+<p>চতুর্থে চাষ্টমে চৈব পাদোনা পরিকীর্ত্তিতা।</p>
+<p>সপ্তমে পরিপূর্ণাচ ফলমেবং প্রকল্পাতে ॥</p>
+<p>তৃতীয় দশমাবার্কি পশ্যন্ পূর্ণফলপ্রদঃ।</p>
+<p>ত্রিকোণগান্ গুরুল্চৈব চতুর্থাষ্টমগান্ কুজ: ॥ ৫।</p>
+<p>স্ব স্ব স্থিতি ভবন হইতে তৃতীয় ও দশমস্থানে ( শনি ব্যতীত ) গ্রহগণের একপাদ দৃষ্টি, পঞ্চম ও নবমন্থানে ( রুহস্পতি ব্যতীত ) গ্রহগণের অর্দ্ধ দৃষ্টি; চতুর্থ ও অষ্টমন্থানে ( মঙ্গল ব্যতীত ) গ্রহগণের ত্রিপাদ দৃষ্টি এবং সপ্তমস্থানে সকল গ্রহেরই পূর্ণদৃষ্টি পতিত হইয়া থাকে। তৃতীয় ও দশমস্থানে শনির পূর্ণদৃষ্টি; ত্রিকোণে অর্থাৎ নবম ও পঞ্চমন্থানে রহস্পতির পূর্ণদৃষ্টি এবং চতুর্থ ও অষ্টমন্থানে মঙ্গলের পর্ণদৃষ্টি পতিত হইয়া থাকে। অতএব দেখা যাইতেছে যে, শনি, মঙ্গল ও বুৎস্পতি এই গ্রহত্রয়ের তিনস্থানে পূর্ণদৃষ্টি পতিত হইয়া থাকে। এবং রবি, চন্দ্র, বুধ ও শুক্র এই গ্রহ চতুষ্টরের একস্থানে পূর্ণদৃষ্টি পতিত হয় ॥ ৫.</p>
+<p>রাছর দৃষ্টি স্বতন্ত্র তাহা নিমে লিখিত হইতেছে।</p>
+<p>স্থতমদন নবান্তে পূর্ণদৃষ্টি: স্করারেষু গল দশমরাশো</p>
+<p>দৃষ্টিমাত্র ত্রিপাদং। সহজ রিপু চতুর্থেচাষ্টমে</p>
+<p>চাদ্ধদৃষ্টিঃ স্থিতি ভবনমুপাস্থ্য নৈবদৃশ্যং হি রাহো: ॥ ৫৬</p>
+<p>পঞ্চম, সপ্তম, নবম ও অস্ত অর্থাৎ দাদশস্থানে রাছর পূর্ণদৃষ্টি; দ্বিতীয় এবং দশম রাশিতে ত্রিপাদ দৃষ্টি; তৃতীয়, চতুর্থ, ষষ্ঠ ও অষ্টমন্থানে দ্বিপাদ দৃষ্টি। রাছর দৃষ্টিস্থান দক্ষিণাবর্ত্তে গণনা করিতে হয়। কেতুর আদৌ দৃষ্টি নাই। শুভাশুভ গ্রহের যে স্থানে যেরপ দৃষ্টি পতিত হইয়া থাকে, তদমুসারে জাতকের শুভাশুভ ফলের ভোগ হইয়া থাকে ॥ ৫৬</p>
+<p>গ্রহদিগের দৃষ্টিচক্র। জবস্থি-তরস্থান৫৫ ৫৫ গ্রহদের नाम</p>
+<p>227</p>
+<p>Roc</p>
+<p>5-11 রবি</p>
+<p>110</p>
+<p>110 537 মঙ্গল ৰুধ</p>
+<p>110</p>
+<p>110 ৰুম্পতি<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">2</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">3</a></sup> নৈদর্গিক-মিত্রতা বিবেক : -- চন্দ্র, মঙ্গল ও বুহস্পতি রবির মিত্র। হা ও বধ চন্দ্রের মিত্র। স্থ্যা, চন্দ্র ও বুহস্পতি মঙ্গলের মিত্র। রবি ও শুক্র বৃধের মিত্র। রবি, চন্দ্র ও মঙ্গল রহস্পতির মিত্র। বুধ ও শনি শুক্রের মিত্র। বুধ ও শুক্র খনির মিত্র ॥ ৫৭</p>
+<p>গ্রহাণাং নৈসগিক-শক্রতা-বিবেকঃ।</p>
+<p>সিতাসিতে চন্দ্রমসোন কশ্চি-</p>
+<p>দ্ব খং শশী সৌম্যসিতো রবীন্দু।</p>
+<p>রবীন্দু-ভোমা রবিতস্থমিত্রা ॥ ৫৮ ॥</p>
+<p>ইতি দীপিকা।</p>
+<p>সিতাসিতৌ শুক্র শনি রবে: শক্র: ভবত: ইত্যর্থঃ ( শুক্র ও শনি রবির শক্র ) চন্দ্রমদো চন্দ্রস্য ন কশ্চিৎ শত্রু ইতি ভাব:। (চন্দ্রের কেহ শত্রু নাই)। শনী বৃধস্ত শত্রু: (চন্দ্র বধের শত্রু)। সোম্যাসিতো বুধশুক্রে) বুহস্পতে: শত্রু: (বুধ ও শুক্র বুহস্পতির শক্র)। রবীন্দু চন্দ্র হুর্য্যো শুক্রস্থ শক্রঃ (রবি ও চন্দ্র শুক্রের শত্রু)। শনে: রবীন্দুভৌষা: শত্রব: ( শনির চন্দ্র, স্থ্য ও মঙ্গল Map ) || eb</p>
+<p>গ্রহাণাং নৈসর্গিক-সমতা বিবেকঃ।</p>
+<p>মিত্রারি শেষাশ্চ সম প্রদিষ্টাঃ॥ ৫.১॥</p>
+<p>মিত্র এবং শত্রু ভিন্ন অন্তান্ত গ্রহ সকল ক্রমশ: গ্রহগণের সম বলিয়া কথিড হয়। হুর্য্যের সম বুধ, চন্দ্রের সম মঙ্গল, মঙ্গলের সম শনি, বুধের সম গুরু, শুক্র ও শনি। গুরুর সম শনি, শুক্রের সম বৃহস্পতি ও মঙ্গল, এবং শনির সম রহস্পতি॥ ৫৯</p>
+<p>রাহোর্মিত্রাদি-বিবেকঃ।</p>
+<p>শুক্রঃ শনিশ্চ মিত্রে।</p>
+<p>সূর্য্যঃ শশাঙ্কো ধরণীস্থতশ্চ রাহোরিপ্যঃ॥ ৬০॥ রাক্তর মিত্র ও শত্রু--- শুক্র ও শনি রাহুর মিত্র এবং হুয্য, চন্দ্র ও মঙ্গল রাছর শত্রু ॥ ৩০</p>
+<p>কেতোর্মিত্রতাদি-বিবেকঃ।</p>
+<p>শুক্রশনি বিপক্ষে।</p>
+<p>স্থ্যারচন্দ্রাঃ স্থহদঃ সমানো জীবেন্দুজো ॥ ৬১</p>
+<p>হুৰ্য্য চন্দ্ৰ ও মঙ্গল কেতৃর মিত্র, শুক্র ও শনি কেতৃর শক্র এবং বুধ ও রহম্পতি কেতৃর সম॥ ৬১</p>
+<p>গ্রহদিগের বৈস্গিক মিত্রাদি চক্র।</p>
+<p>ৱবি</p>
+<p>রহস্পতি</p>
+<p>শনি</p>
+<p>বুধ</p>
+<p>চলা</p>
+<p>মঙ্গল</p>
+<p>রান্ত</p>
+<p>কেত মিত</p>
+<p>চমর</p>
+<p>ররু চ</p>
+<p>রচম</p>
+<p>র বু</p>
+<p>ৰু শ</p>
+<p>ৰু শু</p>
+<p>রচম</p>
+<p>রচম</p>
+<p>ৰু শু</p>
+<p>র চ ম শত্রু</p>
+<p>রু ম</p>
+<p>র শ ম</p>
+<p>ৰু ৰু</p>
+<p>ৰু ৰু</p>
+<p>গ্রহাণাং তাৎকালিক-মিত্রতাদি-বিবেকঃ।</p>
+<p>অন্তোন্মন্থ ধনব্যায়ায় সহজব্যাপারবন্ধ্বস্থিতাস্তৎকালে</p>
+<p>ন্থহাদঃ সুতুঙ্গভবনে প্যেকেইরয়ত্বখন্যথা।</p>
+<p>ষ্যেকানুক্তভপান্ স্থন্থৎসমরিপুণ্ সঞ্চিস্ত্য নৈস্র্গিকাং</p>
+<p>স্তাৎকালে চ পুনস্তু তানধিস্থছন্মিত্রাদিভিঃ কল্পয়েৎ। ৬২। গ্রহদিগের তাৎকালিক মিত্র, শত্রু ও সম বিবেক :--তৎকালে অর্থাৎ জন্ম বিবাহাদিকালে অথবা কোন প্রশ্ন গণনাকালে গ্রহগণ যে যে রাশিতে অবস্থান ৰুৱেন, সেই সেই রাশি হইতে দ্বিতীয়, তৃতীয়, চতুর্থ, দশম, একাদশ ও বাদশস্থানে ষে যে গ্রহ থাকিবে, তাহারা পরস্পর তাৎকালিক মিত্র জানিতে হইবে।</p>
+<p>উপদ্ধি উক্ত স্থান ভিন্ন অপর কোন স্থানে থাকিলে সেই গ্রহ উপরি উক্ত গ্রহের তাৎকালিক শুক্র হইবেন।</p>
+<p>কোন কোন জ্যোতির্বিদের মতে যে গ্রহ কোন গ্রহের উচ্চ রাশিতে তৎকালে অবস্থিত হয়, সেই গ্রহ উচ্চ রাশির অধিপতি গ্রহের তাৎকালিক থিত্র হুইয়া থাকে ॥ ৬২</p>
+<p>গ্ৰহাণং অধিমিত্রাদি-বিবেকঃ।</p>
+<p>হিত সম রিপুসংজ্ঞা যে নিসর্গে নিরুক্তা।</p>
+<p>অধিহিত হিতমধান্তে গু জুৎকালে মিত্রৈ:॥</p>
+<p>রিপু সম স্তহ্বদাখ্যা যে নিসর্গে প্রদিষ্টাঃ।</p>
+<p>অধিরিপুরিপুমধ্যাঃ শত্রুভিশ্চিন্তনীয়াঃ ॥ ৬৩ ॥ গ্রহদিগের অধিমিত্রাদি :--জন্ম বিবাহাদিকালে গ্রহের স্বস্থান হইতে দিতীয় তৃতীয় চতুৰ্থ, দশম একাদশ ও দাদশস্থান স্থিত গ্ৰহগণ যদি পরস্পর স্বাভাবিক মিত্র হয়, তবে তাহার। অধিমিত্র বলিয়া উক্ত হইবে। আর যদি তাহারা পরস্পার স্বাভাবিক সম হয়, তাহা হইলে তাহারা তাৎকালিক মিত্র হইবে। আর যদি তাহারা পরস্পর স্বাভাবিক শত্রু হয়, তাহা হইলে শত্রু না হইয়া সম হইবে। সেইরপ যদি কোন স্বাভাবিক রিপু গ্রহ উক্ত কয়েক হানের ( দ্বিতীয়, তৃতীয়, চতুৰ্থ, দশম, 'একাদশ ও দ্বাদশ ) মধ্যে না থাকিয়া অন্সস্থানে থাকে, তাহা হইলে সেই গ্রহ সকল পরস্পরের অধিরিপু বলিয়া উক্ত হইবে। যদি গ্রহগণ স্বাভাবিক সম হইয়া ঐ কয়েক গৃহের মধ্যে কোন গৃহে না থাকিয়া অন্ত গৃহে থাকেন, তবে তাহারা পরস্পর সম না হইয়া রিপু হইবে। এবং স্বাভাবিরু মিত্রগ্রহ উক্ত করেক স্থানের মধ্যে না থাকিয়া অন্তত্রে থাকিলে তাহারা পরস্পার সম হইবে ॥ ৬৩</p>
+<p>গ্রহাণাং মূলত্রিকোণ-বিবেকঃ।</p>
+<p>সিংহ বৃষাজ প্রমদা কার্ম্মক ভৃত্তোলিকুন্তধরাঃ</p>
+<p>সূর্য্যাদীনাং মূলত্রিকোণ ভববান্যম্বক্রমতঃ ॥ ৬৪ ॥</p>
+<p>ইতি দীপিকা।</p>
+<p>মুঁলত্রিকোণ স্থানকে গ্রহগণের আনন্দ-নিকেতন বলে। গ্রহগণ যথন মূল- তিকোণে থাকে, তখন তাহারা অত্যন্ত হাইচিত্তে থাকে এবং বলুব্লান হয়। রবির সিংহ, চন্দ্রের বৃষ, মঙ্গলের মেষ, বুধের কন্সা, বুহস্পতির ধন্থু, শুক্রের তুলা এবং শনির কুন্তরাশি মূলত্রিকোণ স্থান বলিয়া নির্দ্দিষ্ট আছে ॥ ৬৪ ॥</p>
+<p>রাহোর্ঘ টিভং ত্রিকোণং। কেতোস্ত্রিকোণং সিংহঃ ॥ ৬৫ ॥</p>
+<p>রাহু কেতুর মূলত্রিকোণ বিবেক।—রাহুর গূলত্রিকোণ</p>
+<p>কুন্ত রাশি এবং কেতুর মূলত্রিকোণ সিংহ রাশি ॥ ৬৫॥</p>
+<p>মূলত্রিকোণ চক্র।</p>
+<p>উপরিম্ব রাশিচক্রে গ্রহগণ স্ব স্ব মূলত্রিকোণে অবস্থিত আছে। •</p>
+<p>গ্রহাণাং তঙ্গাদি-বিবেকঃ।</p>
+<p>অজ রমভম্গাঙ্গনা কুলীরা ঝষবণিজ্ঞোচ দিবাকরাদিতুঙ্গাঃ।</p>
+<p>দশশিথিযুক্তিথীন্দ্রিয়াংশৈল্তিনবক-বিংশতিভিশ্চ তেন্তনীচাঃ ৷৷৬৬ গ্রহণের উচ্চ নীচগৃহ বিবেক।— (মধ, রুধ, মকর, কন্তা, কর্কট, মীন এবং তুলারাশি. ইহারা ক্রমে রবি আদি করিয়া গ্রহগণের উচ্চস্থান। ঐ উচ্চাংশ क्रम &gt;०, ०, २৮, &gt;१, १, १, वर: २० खामा थे जकल तां नि इटेरा सोग সপ্তমরাশি ঐ সকল গ্রহের নীচরাশি বলিয়া কথিত এবং উচ্চরাশি যত অংশ উল্লিখিত হইল. নীচ অংশও তত সংখ্যক হয়। স্পন্তার্থ।--- হুর্য্যের উচ্চন্থান মেষরাশি, ঐ রাশির ১০ অংশকে উচ্চাংশ কছে। বুষরাশি চন্দ্রের উচ্চস্থান, ঐ রাশির উচ্চাংশ ৩ তিন। মঙ্গলের উচ্চস্থান মকর উচ্চাংশ ২৮। বুধের উচ্চন্থান কন্সা, উচ্চাশং ১৫। বৃহস্পতির উচ্চস্থান কর্কট, উচ্চাংশ ৫। শুক্রের উচ্চস্থান মীন. উচ্চাংশ ২৭। শনির উচ্চস্থান তুলা, উচ্চাংশ ২০ বিংশতি ॥ ৬৬ ॥</p>
+<p>রাহোরুচ্চং নুযুগাং। কেতোধ সুরুচ্চসংজ্ঞা ৬ ॥</p>
+<p>রাহুর উচ্চ স্থান মিথুনরাশি এবং কেতুর উচ্চস্থান ধহুরাশি ॥ ৬৭ ॥</p>
+<p>পঠিকবর্গের সহজে বোধগম্য হইবার জন্স নিম্নে চুইটি চক্র আছিত হইল।</p>
+<p>উচ্চস্থ গ্রহচক্র।</p>
+<p>নীচন্থ গ্ৰহচক্ৰ।</p>
+<p>স্বীয় স্বীয় উচ্চস্থানে গ্রহগণ অবস্থান করিলে বলবান হয়েন এবং স্বীয় স্বীয় নীচন্থানে এহগণ অবস্থান করিলে তুর্বল হয়েন। যথা-রবির উচ্চস্থান মেষ, এ রাশিতে রবির অবস্থান সময়ে বৃক্ষলতাদির নৃতন পল্লব উদ্ভুত হয় এবং নীচস্থান তলারাশিতে অবস্থান কালে লতাদি বুক্ষের মৃত্যু হয়।</p>
+<p>গ্রহাণাং রাশি ভোগ্য-কাল-বিষেকঃ।</p>
+<p>রবিমাসং নিশানাথঃ সপাদদিবসময়ে।</p>
+<p>পক্ষত্রয়ং ভূমিপুত্রো বুধোহষ্টাদশবাসরান্।</p>
+<p>বর্ষমেকং স্থরাচার্য্যশ্চাষ্টাবিংশদ্দিনং ভৃগুঃ।</p>
+<p>শনিঃ সার্দ্ধদ্বয়ং বর্ষঃ স্বর্ভান্যুঃ সার্দ্ধবৎসরঃ ॥ ৬৮ ॥ গ্রহদিগের রাশি ভোগের কাল। এক-একটী রাশি পরিভ্রমণ করিতে মুর্য্যের এক মাস, চন্দ্রের স এয়া হই দিন অর্থাৎ হই দিন ১৫ দণ্ড, মঙ্গলের তিনপক্ষ ( ৪৫ দিন ) বুধের ১৮দিন, রুহস্পতির ১ বৎসর, শুক্রের ২৮দিন, শনির ২ বৎসর ৬গাস, রাহু এবং কেতুর ১বৎসর ৬মাস সময় লাগে। অতএব ইহা দ্বারা সহজেই বুঝা যাইতেছে যে, রাশিচক্রের দাদশরাশি পরিত্রমণ করিতে রবির ১ বৎসর, ঢক্রের ২৭ দিন, মঙ্গলের ৫৪০ দিন, বৃধের ২১৬ দিন, বুহস্পতির :২ বৎসর: শুক্রের ৩৩৬ দিন, শনির ৩০বৎসর এবং রাহু ও কেতৃর ১৮বৎসয় সময় লাগে। ৬৮ সূচ্চাংশাদিবিবেক-এহগণের উচ্চরাশির সর্ব্বোচ্চস্থানকে উচ্চাংশ এবং নীচ রাশির সর্ব্বনীচন্থানকে স্থনীচাংশ কহে। স্থচ্চাংশে গ্রহগণ অতিশয় বন্ধবান ও পূর্ণফলপ্রদ এবং স্থনীচাংশে অত্যস্ত হীনবল ও অতি অল্লফলপ্রদ হয়।</p>
+<p>স্বোচ্চস্থন্থৎ সন্ত্রিকোননবাংশৈঃ স্থানবলং স্বগৃহোপগতে চ।</p>
+<p>দিক্ষু-বুধাঙ্গিরসো রবিভোমো স্যাস্থতঃ সিতশীতকরো চ। ৬৯॥</p>
+<p>গ্রহগণ আপন উচ্চস্থানে, মিত্রগৃহে, স্বীয় দ্রেক্টাণে ও স্বীয় ক্ষেত্রে থাকিলে ৰলৰ'ন হয়। কেহ কেহ বলেন, গ্ৰহগণ স্ফচাংশে, তুক্সস্থানে, মূলত্ৰিকোণে, মিত্রগৃহে, স্বীরগৃহে, স্বীয় হোরায় ও নবাংশে স্থিত হইলে বলবান হয়েন। ইহার বিশেষ এই যে, স্ত্রীগ্রহ অর্থাৎ চন্দ্র ও শুক্র ইহারা প্রথম দ্রেকাণে বলবান; পুরুষ গ্রহ অর্থাৎ রবি, মঙ্গল ও বুহস্পতি ইহারা শেষ দ্রকাণে বলবান্ আর নপুংসক গ্রহ শনি, বুধ ইহারা দ্রেক্কাণে বলবান হয়েন।</p>
+<p>বুধ ও বুহস্পতি ইহারা পূর্ব্বদিকে অর্থাৎ উদিত লগ্নে বলবান। রবি ও মঙ্গল मकिनमिक वर्शास्त मगत्र हांत शांकिल वलवान, मनि अण्ठिममिक खर्शा खन्छ- রাশিতে থাকিলে বলবান, এবং চন্দ্র, শুক্র ইহারা উত্তর দ্বিকে অর্থাৎ চতুর্থরাশি বা পাতালে থাকিলে বলবান হয়েন ॥ ৬৯ ॥</p>
+<p>উদগয়নে ববিশীতময়খো বক্রসমাগমগাঃ পরিশেষাঃ।</p>
+<p>বিপুলকরা যুধি চোত্তরসংস্থাশ্চেষ্ঠিতবীর্যাযুতাঃ পরিকল্প্যাঃ ॥৭০॥</p>
+<p>মকর হইতে মিথুনের শেষ পর্য্যন্ত এই ছয় রাশির মধ্যে রবি ও চন্দ্র থাকিলে তাহাকে চেষ্টাবল বলা যায়। অক্সান্ত গ্রহ অর্থাৎ মঙ্গল, বুধ, বুহস্পতি, শুক্র ও শনি যখন এই ছয় রাশির মধ্যে বক্রগামী হয়, ও যখন চন্দ্রের সহিত তাহাদের সমাগম হয়, যখন তাহাদিগে র তেজ উদ্দীপিত হয়, অথবা যুদ্ধ অর্থাৎ যখন তাহাদিগের উত্তরায়ণের গ্রহদিগের সহিত মিলন হইয়া থাকে, তৎকালে তাহা क्रिशित वल्ला हे टाईरेवल वला यांग्र। স্পৃষ্টার্থ—মকর হইতে মিথুনের শেষভাগ পর্য্যস্ত রবির গমনকে উত্তরারণ কহে, এই ছয় রাশির মধ্যে উক্ত রবি বা চন্দ্র থাকিলেই চেষ্টাবল প্রাপ্ত হয়।</p>
+<p>বক্রগামী গ্রহগণের গতি অষ্ট প্রকার নিরপিত আছে, যথা—স্থ্যাসিদ্ধান্তে ;— वक, अञ्चरक, कृष्टिल, मन, मनाउत, मम मीख उत धरा मीख धरे अहे क्षेकां तरे গ্রহগণের গতি। তন্মধ্যে অতি শীঘ্র, শীঘ্র, মন্দ, মন্দতর ও সম এই পাঁচটিকে সরলগতি কহে। আর বক্র ও অন্থবক্র এই ছইটীকে কুটিলগতি কহে।। १०।।</p>
+<p>গ্রহগণ কর্ত্তক নরদেহ বিভাগ।</p>
+<p>নাদচক্রে স্থিতঃ সূর্যো বিন্দুচক্রে চ চন্দ্রমাঃ।</p>
+<p>লোচনে মঙ্গলঃ প্রোক্তো হৃদি সোমস্বতন্তথা।</p>
+<p>উদরেতৃ গুরুশ্চৈব শুক্রে শুক্রস্তথৈবচ।</p>
+<p>নাভিস্থিতোহথ মন্দো বৈ মুখে রাহুস্থা স্থিতঃ।</p>
+<p>পাদে পাদে তু কেতৃ শ গারীরে গ্রহমগুলম্ ॥ ৭১ ॥</p>
+<p>মহুষা দেহের মধ্যে নাদচক্রে রবি, বিন্দুচক্রে চন্দ্র, লোচনে মঙ্গল, হাদরে বুধ, উদরে রুহস্পতি, শুক্রে শুক্র, নাভিদেশে শনি, মুথে রাছ এবং হুস্ত ও চরণে কেতৃ অবস্থিত || ৭১ || দীপ্তাংশ বিবেক ;---এহগণ যখন যে রাশিতে অবস্থিতি করেন, তখন সেই রাশির যত অংশে তাহাদিগের কিরণজাল পূর্ণরূপে বিক্ষিপ্ত হয়, তত জংশ সেই গ্রহের দীপ্তাংশ বলিয়া কথিত হয়।</p>
+<p>এই দীপ্তাংশ গ্রহগণের অর্দ্ধেষ্ণ পূর্ব্বে ও রবির দীপ্তাংশ ১৫ অংশ</p>
+<p>জ্বর্দ্ধিক পশ্চাতে ধরিতে হুইবে। চন্দ্রে দীপ্তাংশ ১২ অংশ মঙ্গলের</p>
+<p>৮ অংশ বুধের</p>
+<p>ণ অংশ ন কাজ রুম্পতির</p>
+<p>অর্থাৎ রবির পশ্চাতের ৭॥০ ও পূর্ব্বে</p>
+<p>१॥० वश्म मीश्वाश्म । শনির অন্তমিত গ্রহ----রবির দীপ্তাংশ মধ্যে অপরাপর গ্রহগণ পতিত হইলে রবির প্রথব কিরণে তাহারা হীনপ্রত হইরা যার, সেই গ্রহদিগকে অন্তমিত গ্রহ বলে। অন্তমিত গ্রহ সকল বলহীন ও অশুভদায়ক হয়। কিন্তু বুধ রবির সালে ধাকিলে অণ্ডভদায়ক হন না। পরাজিত গ্রহ----উচ্চগৃহস্থিত গ্রহের দীপ্তাংশ মধ্যে যদি অক্ত গ্রহ পতিত হয়, তবে সেই গ্রহকে পরাঞ্জিত গ্রহ কহে। পরাঞ্জিত গ্রহ বলহীন ও অন্তভলান্নক।</p>
+<p>গ্রহাণাং গতি :--যথা.</p>
+<p>স্র্যামুক্তা: গ্রহাঃ শীঘ্রান্তথাচার্কে দ্বিতীয়গে।</p>
+<p>সমাস্ততীয়গে জ্ঞেয়া মন্দাভানো চতুর্থগে।</p>
+<p>বক্রাস্থ্য: পঞ্চষষ্ঠেহর্কে অতিবক্রা নগাষ্টগে।</p>
+<p>নবমে দশমে ভানো জায়তে সহজাগতি:।</p>
+<p>ধাদশৈকাদশে সূর্য্যে লভস্তে শীম্বতাং পুন: ॥</p>
+<p>রবিস্থিতাংশকস্তিংশাবধেঃ সংখ্যাত্র কল্পাতে।</p>
+<p>' ব্লাহুকেতু সদাবক্রো শীঘ্রগো চন্দ্রভাস্করো ॥ ৭২</p>
+<p>স্থ্য হইতে ৬০ অংশ বা ডিগ্রীর মধ্যে গ্রহগণ শীঘ্রগামী, ৬১ হইতে ৯০ ডিগ্রী পর্যাস্ত সমগামী, ৯১ হইতে ১২০ পর্যাস্ত মুদুগামী, ১২১ হইতে ১৮০ ডিগ্রী পর্যাস্ত বক্রগামী, ১৮১ হটতে ২৪০ ডিগ্রী পর্য্যস্ত অতি বক্রগামী, ২৪১ হইতে ৩০০ ডিগ্রী পর্যাস্ত সরলগামী, ৩০১ হইতে ৩৬০ ডিগ্রী পর্য্যন্ত শীঘ্রগামী হয়। রাছ ও কেতৃ मंद्रमां वत्कशांभी अवः हल ७ ववि मर्ववां में भौडगांभी ॥ १२</p>
+<p>গ্রহগণের বক্রগতির কাল।</p>
+<p>ষট্সপ্ততিদিনং তৌমে একবিংশদ্দিনং বুধে।</p>
+<p>দিনানি ধাদশভূগোঃ শতমেকং গুরোরপি ॥</p>
+<p>দ্বিপঞ্চাশদ্দিনঞ্চার্কি দ্বাত্রিংশদধিকং শতং।</p>
+<p>এবং গ্রহাণাং বক্রত্বং স্বভোগাদধিকং ভবেৎ ॥ ৭২</p>
+<p>মঙ্গলের বক্রগতির কাল ৭৬দিন, বুধের ২১দিন, শুক্রের ১২দিন বুহস্পতির &gt; • • किन. मनित्र &gt; &gt; 8 किन ॥ १७</p>
+<p>গ্রহদিগের কারকত্ব। রবি---রাজ্য, মণিমাণিক্য, ক্ষেত্র ও পিতৃকারক। জন্মপত্রিকার রবির অবস্থান অন্থসারে এই সকলের শুভাশুভ বিচার করিতে হয়। অর্থাৎ রবি শুভভাবে ধাকিলে ঐ সকলের শুভ হইয়া থাকে, নচেৎ হয় না। সেইরপ অক্সাক্ত গ্রহ সম্বন্ধে জানিতে হইবে।</p>
+<p>সূর্য্যাদিক্রমেণাঙ্গাধিকার কথনম্। শির:প্রদেশে বদনে দিনেশো বক্ষঃস্থলে চাপি গলে কলাবান্। পৃষ্ঠোদরে ভূতনয়: প্রভূত্বং করোতি সৌম্যশ্চরণেচ পাণো ॥</p>
+<p>কটিপ্রদেশে জঘনেচ জীবঃ কবিস্তু গুহুত্ব-মুদ্ধযুগ্ম।</p>
+<p>জানুরুদেশে নলিনীশ সূত্র স্চারেণ বা জ্বন্মনি চিন্তুনীয়ম্ ॥</p>
+<p>যদা যদাস্যাৎ প্রতিকৃলবর্ত্তী স্বাঙ্গে স্বদোষেণ করোতি পীড়াম্।</p>
+<p>ইদন্ত পূর্ববং প্রবিচার্য্য সর্ববং প্রশ্নপ্রসূত্যাদিষু কল্পনীয়ম্ ॥৭৫ সূর্য্যাদি গ্রহের, অঙ্গাধিকার যথা ;--জাতকের মন্তক ও মুথে রবিগ্রহের অধিকার, এজন্স প্রতিকূল রবির দশায় উক্ত অব্দে পীড়াদি হইয়া থাকে ; তজ্ঞপ প্রতিকৃল চন্দ্রের দশায় বক্ষা ও কঠে, মঙ্গলের দশায় পৃষ্ঠে ও উদরে, বৃধের দশায় হন্তে ও পদে, বুহস্পতির দশায় কটি ও জ্ঞখনদেশে, শুক্রের দশায় অগুকোষে ও গুহো এবং প্রতিকুল শনির দশায় জাম্ন ও উরুদেশে পীড়াদি জনিত হুঃখভোগ হইয়া থাকে। রোগপ্রশ্নে প্রশ্নলগ্নের গ্রহসমাবেশ অনুসারে কোন অঙ্গে কিরুপ রোগ হইয়াছে, তাহাও নিরূপিত হয় ॥ १৪</p>
+<p>শুঙ্কাদিগ্রহ-বিজ্ঞানম্।</p>
+<p>त्रविष्ठीमार्ककाः रूकाः मकलो हक्तुर्गाती।</p>
+<p>বুধবাচস্পতী জ্ঞেয়ো সজলো জলরাশিগো ॥ ৭৫ শুক্ষাদি-গ্রহ যথা :--- রবি, মঙ্গল ও শনি ইহাঁরা শুঙ্গগ্রহ, চল ও শুক্র সলল গ্রহ, এবং বুধ ও বুহস্পতি জলরাশি গত হইলে সজল গ্রহ হয়েন। প্রয়োজন :--- শুষ্ক গ্রহের দশা ও অন্তর্দ্ধশা ভোগকালে শরীর শুষ্ক এবং সব্ধল গ্রহের দশা ও অন্তদ্দশা ভোগকালে শরীর পুষ্ট হয় ॥ ৭৫</p>
+<p>চন্দ্রস্থ বিশেষ ঃ-পারিজাতে।</p>
+<p>শুক্লাদিকানি দশকে২হনি মধ্যবীৰ্য্য-</p>
+<p>শালী দ্বিতীয়দশকেহতিশুভপ্রদোহসো।</p>
+<p>চন্দ্রস্তুতীয়দশকে বলবর্জ্জিতস্তু</p>
+<p>সৌম্যেক্ষণাদিসহিতো যদি শোভনঃ স্থাৎ ৷৷ ৭৬ চন্দ্রের শুভাগুভত্ব সম্বন্ধে বিশেষ যথা ;--- শুরা প্রতিপদ হইতে দশমী পর্যাস্ত চন্দ্র মধ্যবলী ও মধ্যম ফলদাতা, শুরুপক্ষের একাদশী হইতে রুষ্ণপক্ষের পঞ্চমী পৰ্য্যন্ত, চন্দ্ৰ পূৰ্ণবলী ও শুভফলপ্ৰাদ, এবং ক্ৰহণ ষষ্ঠী হইতে অমাবস্থা পৰ্য্যস্ত হীনবলী ও অশুভকলপ্রদ। কিন্তু শুভগ্রহ কর্ত্তক দৃষ্ট হইলে, চন্দ্র নিয়তই শুভপ্রদ হয়েন এবং বুধ ক্ষীণচন্দ্রের সহিত যুক্ত হইলে পাপ সংজ্ঞায় অভিহিত इर्डिन ॥ १७</p>
+<p>স্থলাদি-বস্ত্রাধিপ-গ্রহ-কথনম---পারিজাতে।</p>
+<p>স্থূলাম্বরং নৃতনচারুচেলং কুশান্থ-তোয়াহতমধ্যমানি।</p>
+<p>দৃঢ়াং শুকং জীর্ণমিনাদিকানাং বন্ত্রাণি সর্বের মুনয়ো বদন্তি।</p>
+<p>কন্থা ফণীন্দ্রস্থ তু চিত্ররূপা কেতোমর্হচ্ছিদ্রযুতা বিশেষাৎ ॥৭৭ স্থুলাদি বস্ত্রাধিপ-গ্রহ যথা :--রবি স্থুলতন্তু নির্দ্মিত বস্ত্রের অধিপতি, চন্দ্র ন্তন অথচ স্থদৃশ বস্ত্রের, মঙ্গল একদেশ অগ্নিদগ্ধ বস্ত্রের, বুধ আন্তর্বস্ত্রের, রুহস্পতি মধ্যম অর্থাৎ অল্পদিন ব্যবহৃত বস্ত্রের, শুক্র দৃঢ় অর্থাৎ দীর্ঘকাল স্থায়ী বস্ত্রের, শনি জীর্ণবন্ধের, রাছ বিচিত্র কন্থার এবং কেতৃ জীর্ণ কন্থার অধিপতি। প্রয়োজন ;— ষত নষ্টাদি প্রশ্নে বলবান গ্রহের দ্বারা চৌরাদির পরিধেয় বস্তু নির্পয়, এবং প্রসব সময়ে প্রস্থতির পরিধেয় বস্ত্র দ্বারা জাত শিশুর সন্দেহ দণ্ডাধিপতি ( অর্থাৎ যে গ্রহের দণ্ডে জন্মিরাছে ) নির্ণয় করিবে ॥ ११</p>
+<p>গ্রহাণাং তাজকোক্ত স্নেহ্দষ্টিকথনম্।</p>
+<p>দৃষ্টিঃ স্যান্নব পঞ্চমে বলবতী প্রত্যক্ষতঃ স্নেহদা।</p>
+<p>পাদোনাখিলকার্য্যসাধনকরী মেনাপকাথ্যোচাতে ॥</p>
+<p>গুপ্তস্নেহকরী তৃতীয়ভবভে কার্য্যস্য সংসিদ্ধিদা।</p>
+<p>ত্র্যংশোনা কথিতা তৃতীয়-ভবনে ষড় ভাগদৃষ্টির্ভবে ॥ ৮</p>
+<p>তাজকমতে গ্রহদিগের দৃষ্টি চারি প্রকার, প্রথম প্রত্যক্ষ কেহ, দ্বিতীয় গুপ্ত নেহ, তৃতীয় গুপ্তবৈর, চতুর্থ প্রত্যক্ষ বৈর। প্রত্যক্ষ নেহ-দৃষ্টি যথা—যে গ্রহ যে রাশিতে থাকেন, সেইস্থান হইতে পঞ্চম ও নবমে প্রত্যক স্বেহদৃষ্টি, উক্ত স্বেহদৃষ্টি বলবতী, অখিল কাৰ্য্যসাধন ও পরস্পর প্রীতিকরী এবং পাদোনা-অর্থাৎ ৪৫ কলা। তৃতীয় ও একাদশ স্থানে যে দৃষ্টি, তাহার নাম গুপ্তলেছকরী, উহা কার্য।সিদ্ধিদায়ক। তৃতীয় স্থানের দৃষ্টি ৪০ কলা ও একাদশ স্থানের দৃষ্টি ১০ কলা ॥৭৮</p>
+<p>বৈরদৃষ্টি-কথনম্।</p>
+<p>দষ্টিঃ পাদমিতা চতুর্থদশমে গুপ্তারিভাবা স্মৃতা।</p>
+<p>অন্তোন্থং সপ্তমভে তথৈক ভবনে প্রত্যক্ষ বৈরাখিলা॥</p>
+<p>ত্রুষ্টঃ দৃক্ ত্রিতয়ং-ক্ষুতাহ্বয়মিদং কার্যাস্য বিধ্বংসদম্।</p>
+<p>সংগ্রামাদি-কলিপ্রদং দৃশইমাঃ স্থ্যদ্র্যাদশাংশাস্তরে॥ ৭৯ বৈরদৃষ্টি যথা ;--- চতুর্থ ও দশম স্থানের দৃষ্টির নাম গুপ্তবৈর, উহা ১৫ কলা। সপ্তম ও অ্যস্থিত স্থানের দৃষ্টির নাম প্রত্যক্ষবৈর, উহা ৬০ কলা। গুপ্তবৈর ও প্রত্যকবের দৃষ্টির ফল অশুভ, উহাতে সকল শুভকর্মা ও অভীষ্টনাশ এবং যুদ্ধ বিবাদাদি হয় 👝 দ্রস্তা ও দুশ্র উভয়ের পরস্পর দাদশাংশের মধ্যে উক্ত অশুভ ফল কল্পনা করিবে ॥ ৭৯</p>
+<p>বিনষ্টাদি গ্রহলক্ষণম-চণ্ডেশ্বরঃ।</p>
+<p>ক্রুরদুষ্টো যুতো বাপি ক্রুরাক্রান্ডো বিরশ্মিকঃ। •</p>
+<p>স বিনষ্টো ভবেৎ খেটো বিস্তারোহত্র নিরূপ্যতে ॥</p>
+<p>রান্তক্রান্ত-শরীরো তে দিবাকর নিশাকরো।</p>
+<p>জিতঃ ক্রুরেণ যঃ খেটঃ সমরাশিস্থিতোহপিবা ॥</p>
+<p>পাপাক্রান্তঃ ন নির্দ্দিষ্টঃ সমাংশে ক্রুসংযুতা।</p>
+<p>অন্তরাল বিহীনো যো দুষ্ট্যা পশ্যতি পূর্ণয়া।</p>
+<p>স জ্যেয় পাপসংদৃষ্টো রশ্মিহীনোহর্কমধ্যগাঃ ॥ ১ ০ বিনষ্টাদিগ্রহ যথা :---কুরদৃষ্ট বা কুরযুক্ত বা কুরাক্রাস্ত অথবা বিরশ্মিক প্রপন্ন যে গ্রহ, তাহাকে বিনষ্ট গ্রহ কহে। রবি ও চন্দ্র রাছক্রান্ত হইলে বিনষ্ট • ২ইরা থাকেন এবং ক্রুরগ্রহ যুদ্ধে জিতগ্রহকেও বিনষ্ট গ্রহ কহে। ক্রুরদৃষ্ট অর্থাৎ অন্তরালবিহান হইয়া যে গ্রহ পাপগ্রহ কর্তৃক দৃষ্ট হয়েন, তাহাকে ক্রুদুষ্ট গ্রহ কহে। পাপগ্রহের সহিত এক রাশিতে যুক্ত গ্রহকে ক্রুরযুক্ত গ্রহ কহে। এক রাশি অথচ একাংশে পাপগ্রহের সহিত যুক্তগ্রহকে ক্রুরাক্রান্তা গ্রহ কহে, এবং রবি মধাগত যে গ্রহ, তাহাকে বিরশ্মিকপ্রপন্ন অর্থাৎ অন্তগতগ্রহ কহে। বিনষ্ট গ্রহগণ অশুভ ফলের স্থচক ॥৮০</p>
+<p>গ্রহগণের কারকতা। রবি-আত্মা, মভাব, নারোগতা, সত্বগুণ ক্ষত্রিয়জাতি, পূর্বাদিক্, পিতৃধাতু, রাজ্য, বিদ্রুম, রক্তবস্ত্র, মাণিক্য, রাজা, বন, পর্বত, ক্ষেত্র ও পিতার কারক। চন্দ্র---মাতা, মন, শারীরিক পুষ্টি, রাজাতুগ্রহ বায়ুকোণ, বাতশ্লেত্মিক ধাতৃ, বৈশ্রজাতি, গন্ধদ্রব্য, রস, ইক্ষু, গোধ্ম, ক্ষার, দ্বিজ, সত্বগুণ, শস্ত, রোপ্য প্রভৃতির কারক। মঙ্গল --- শক্তি, ভূসম্পন্তি, চৌর্যা, রোগ, ভ্রাত্, পরাক্রম, অগ্নি, সাহস, দক্ষিণ- দিক, তমোগুণ, পিততথাতু ও রাজশত্রুর কারক। বৃধ-জ্যোতির্বিৎ, চিকিৎসাশাস্ত্র, শুদ্রজাতি, মাতৃল, বাক্শজ্জি, গণিতবিদ্যা, লেখক, কলাদিশাস্ত্র, ওকালতী, বাণিজ্য, শিল্প, হাস্ত, ভয়, শ্রী ও বিগার কারক। বুহস্পতি-ধন, কর্ম, ব্রাহ্মণ, কাঞ্চন, ঈশানকোণ, পুত্র, সন্বগুণ, প্রজ্ঞা, করধাতু, মিত্র প্রভৃতির কারক। ষ্ণুক্র-কলত্র, কামু ক, অগ্নিকোণ, কফধাতু, ব্রাহ্মণ, কামসম্বনীয় কার্য্যকলাপ, २२थ, भीठ, भांख, कांवा, भूष्भ, योवन, आंखद्रग, तिव, द्रकठ, ग्यांन, वांश्न, সাধনাজনিত বিভূতি, গব্ব ও কবিতাদির কারক। শক্মি-মহিয় বোটক, গল্প, তৈল, কাষ্ঠ, অস্ত্র, শস্ত্র, যুদ্ধ, অস্ত্যজ বা মেল্ডলাতি, নীলকাস্ত মণি, শূলরোগ, দাসদাসী, তমোগুণ, হুংথ, পশ্চম দিক্, বিপদ্, মৃত্যু ও সম্পদ প্রভৃতির কারক। রান্ত-বায়ুধাতু, গমনকাল, সর্প. নৈঞ্চতকোণ, নিদ্রা, ছ্যত, পিতামহ প্রভৃতির কারক। ‘ কেতৃ । -- ব্রণ, চর্মরোগ, মাতামহ ও ক্ষুধাজনিতকষ্টের কারক। রবি।---তন্থ, শত্রু ধর্মা ও কর্মাভাবের কারক। এইরপ চন্দ্র চতুর্থ ভাবের; বৃধ, চতুর্থ ও দশমভাবের ; বুহস্পতি কর্ম্ম, ধন, একাদশ, পঞ্চম ও নবমভাবের ; মঙ্গল ভ্রাত ও শত্রুভাবের ; শুক্র সপ্তমভাবের, শনি অষ্টম, দশম ও ব্যন্নভাবের কারক। অর্থাৎ উক্ত গ্রহ সকল শুভ ও বলবান হইলে এ সকল ভাবের শুভ হয়। ইহার বিপরীতে অশুভ ফল প্রাদান করে। বিশেষ এই যে, মঙ্গল তর্ব্বল হইলে সহোদরের দীর্ঘায়: প্রদান করিতে পারে। শনি বলবান হইলে অল্লহংথ ও বলহীন হইলে অধিক চাংখ প্রদান করে।</p>
+<p>সম্প্রতি কারকতা দারা কিরপে ফলাফলের বিশেষত্ব বুঝিতে পারা মার, তাহার কতিপয় দৃষ্টান্ত লিখিত হইতেছে।</p>
+<p>১। বায়ু ও অগ্নি পরস্পর মিত্র। পৃথিবী ও জল পরস্পর মিত্র। বায়ু ও অগ্নির শক জ্বল ও পৃথী। পিতা, পুত্র, স্ত্রী পুরুষ, প্রভু ভূত্য ছই অংশী প্রভৃতির পরস্পর মিত্রতা হইবে কিনা জানিতে হইলে লগ্ন ও চন্দ্র কোন শ্রেণীর রাশিতে আছে, তাহার বিচার করিতে হইবে। পূর্ব্বে লিখিত হইয়াছে যে, চন্দ্র মনের কারক। যদি উভয়ের জন্ম-কুগুলীতেই চন্দ্র মিত্র ভাবাক্রান্ত রাশি গত হয়, তাহা হইলে তাহাদের মানসিক প্রকৃতি অনেকটা এক প্রকারের হইয়া থাকে। উভয়ের কুণ্ডলীতে চন্দ্র পরস্পর মিত্রভাবাক্রাস্ত রাশিগত না হইলেও যদ্বি লগ্ন পরস্পর মিত্রভাবাক্রান্ত রাশিগত হয়, তাহা হইলেও উভয়ের পরস্পর সম্প্রীতি থাকে। অবশু মানসিক গঠনের বিভন্নতা থাকিতে পারে এইমাত্র। যদ্দি একজনের জন্মলগ্ন হইতে অন্সের জন্মলগ্ন ষষ্ঠ ও অষ্টম রাশিগত হয়, তাহা হইলে পরস্পরের শক্রতা অবশ্রস্থাবী। দ্বান্দশ রাশিগত হইলেও শুভ ফল হয় না।</p>
+<p>২। মানসিক গুণাগুণ জানিতে হইলে চন্দ্রের অবস্থা ও লগ্ন হইতে চতুর্থা- ধিপতির বল বিচার্য্য। কারণ চন্দ্র মনের কারক ও চতুর্থভাব হুইতে মানসিক গুণাগুণ বিচারনীয়। যদি চতুর্থভাবাধিপতি বলবান হয়, তাহা হইলে জাতক বিশুদ্ধ ও প্রশাস্ত হাদয় হইতে পারে। অন্সান্স গ্রহের চন্দ্রের সহিত যোগ বা চন্দ্রের উপর দৃষ্টির তারতম্য বশতঃ মনের গঠন ও মানসিক ভিন্ন ভিন্ন বৃত্তির তার- তম্য বুঝা যায়। যদি চন্দ্র হীনবল ও নীচস্থ হয়, তাহা হইলে মানব প্রায় অব্য বস্থিতচিত্ত হয়। তবে গ্রহযোগ ও দৃষ্টি দ্বারা ফলাফলের তারতম্য হইতে পারে। যদি চন্দ্র শনি দ্বারা যুক্ত বা পূর্ণদৃষ্ট হয়, তাহা হইলে মানব সর্ব্বদা চিন্তাযুক্ত, অল ছাথে অধিক মিন্নগাণ. সন্দিগ্ধ প্রকৃতি, ভবিষ্যত বিষয়ে ছশ্চিস্তান্ন মগ্ন হয়। কারণ শনি হাখ ও হশ্চিন্তার কারক। বাস্তবিক চতুর্থভাব বলহীন ও চন্দ্র হর্মল ও শনি দ্বারা পীডিত না হইলে মানব কথনও পাগল হয় না।</p>
+<p>৩। বধ বদ্ধির কারক ও বধ বালক। এইজন্স বুধ চন্দ্রের সহিত যুক্ত বা চন্দ্র বুধ কর্ত্তক পূর্ণদৃষ্ট হইলে জাতক বুদ্ধিমান ও বালকের স্থায় সরলচিত্ত হঁইয়া থাকে। চন্দ্র মনের কারক, তজ্জন্ত স্থাতিশক্তির ও কারক। এইজন্স চন্দ্র বল- শালী হইয়া ষষ্ঠ, অষ্টম ও দ্বাদশ ভিন্ন অক্তভাবগত হইলে মানব স্থৃতিশক্তি-সম্পন্ন হয়। সেইরপ চন্দ্র ও বুধ একত্র যুক্ত থাকিলে জাতক অসাধারণ মেধাবী ও বুদ্ধি মান হইয়া থাকে। চন্দ্র হইতে কেন্দ্র কোণগত বুধ শুভফলপ্রদ।</p>
+<p>৪। মঙ্গল সাহস ও পরাক্রমের কারক। এইকক্স মঙ্গল চন্দ্রের সহিত যুক্ত হইলে বা চন্দ্র মঙ্গলদ্বারা পূর্ণদৃষ্ট হইলে জাতক ক্রোধী ও উদ্ধত প্রকৃতি হয়। কিন্তু ঐ মঙ্গল তুঙ্গী বলবান হইলে, যদি হতীয়ভাবে পাপগ্ৰহ থাকে বা তৃতীয় ভাৰাধি- পতি বলবান হয়, তাহা হইলে জাতক বিশেষ কৌশলী বিক্রমী, বীর ও সাহসী হুইয়া থাকে।</p>
+<p>৫। শুরু পত্নী ও কামবিষয়ক ব্যাপারের কারক ও শুক্র রজোগুণী, এই জন্স চন্দ্র শুক্রের সহিত মিলিত হুইলে বা শুক্র কর্ত্তক পূর্ণদৃষ্ট হুইলে জাতক বিষয়াশ্বেষী, উচ্চাভিলাষী ও রজোগুণী হয় তাহার চিন্ত সর্বনা কামাদি চিন্তায় রত থাকে।</p>
+<p>নিশি শশিকুজসৌরাঃ সর্ববদা জ্ঞোহহিচান্মেবহুলসিতগতাঃ</p>
+<p>স্থ্যঃ ক্রুরসৌম্যাঃ ক্রমেণ। স্ব্যায়নদিবসহোরা মাসপৈঃ</p>
+<p>কালবীয়াং শকুবুগুশুচরাতা বুদ্ধিতোবীর্য্যবস্তু ॥</p>
+<p>চন্দ্র, মঞ্চল এবং শনি ইহারা রাজিতে বলবান, বুধ দিবা ও রাজিতে এবং অক্সান্স গ্রহ অর্থাৎ রবি রহস্পতি ও শুক্র ইহারা দিবাভাগে বলবান হয়। পাপ- গ্রহগণ রুঞ্চপক্ষে এবং শুভগ্রহগণ শুরুপক্ষে বলবান হইয়া থাকে। এত দ্বিদ যে গ্রহ যথন যে বৎসরের, যে মাসের, যে দিনের এবং যে হোরার অধিপতি হইরা থাকে, তথন সেই গ্রহই বলবান হয়। শনি, মঙ্গল, বুধ, বুহস্পতি, শুক্র, চন্দ্র ও রবি, ইহারা পর পর যথাক্রমে বলবান্ হয়। জাতকে কিম্বা প্রশ্নকালে লগ্নের অধিপতি গ্রহদ্বারা বল জানা যায় যথা.-- শনি লগ্নে থাকিলে যে পরিমাণ বল হইবে, তাহা হইতে মঙ্গল, মঞ্চল হইতে বুধ, বুধ হইতে বুহস্পতি, বুহস্পতি হইতে শুক্র, শুক্র হইতে চন্দ্র, এবং চন্দ্র হইতে রবি যথোত্তর বলবান হইবে। অর্থাৎ শনি একগুণ, শনি হইতে মঙ্গল চুইগুণ, বুধ তিনগুণ, বুহস্পতি চারিগুণ, শুক্র পঞ্চগুণ, চন্দ্র ষড়গুণ ও রবি সপ্তগুণ বলবান।</p>
+<p>যথা শনির বল ৮পল ৩৪ বিপল; মঞ্চলের বল ১৭পল ৮বিপল, বৃধের ২৫পল ४२विश्रेल ; त्र्रुष्णेजित ७४ श्रेल २४विश्रेल ; भुक्तित ४२श्रेल ७० विश्रेल ; हत्त्वत ८२ পল ২৬বিপল এবং রবির বল ৬০ পল। লগাধিপতি গ্রহ দ্বারা বিবেচনা করিতে হইবে। লগ্নাধিপতির যে বল বলা হইল, তাহাতে লগ্নের বল বুঝাইবে। ইহা- কেই নিসর্গবল কতে ॥</p>
+<p>দ্বিতীয়োঙ্ধ্যায়।</p>
+<p>লগ্ন-প্রকরণ।</p>
+<p>রাশীনামুদয়োলগং তে তু মেষবুষাদয়ঃ।</p>
+<p>দিবামানং দণ্ডষষ্টেস্তাক্তা রাত্রেঃ প্রমাণকম্ ॥</p>
+<p>লগ্ন-বিজ্ঞান।</p>
+<p>রাশিদিগের উদয়ের নাম লগ্ন। মেষাদি দ্বাদশরাশি পূর্বাদিকে যথাক্রমে উদিত হইয়া লগ্ন সংজ্ঞায় অভিহিত হইয়া থাকে। প্রত্যেক অহোরাত্রের মধ্যে যথাক্রমে বাদশটী রাশির উদয় হইয়া থাকে। এ দ্বাদশরাশির উদয় সকল প্রদেশে এক সময়ে হয় না এবং লগমানও সকল প্রদেশে সমান নহে, অর্থাৎ কলিকাতায় যথন মেষলগ্ন উদিতাবস্থায় থাকে, তথন ইংলণ্ড, ফ্রান্স, রুষিয়া প্রভৃতি দেশে ঐ লগ্নের উদয় হয় না এবং কলিকাতায় যদি মেষলগ্নের উদিতাবস্থার কাল ৪ দণ্ড ৮ পল ৯ বিণল হয়, তাহা হইলে মহীশুর এবং কাশ্মীরে মেষ লগ্নের মীন ৪ দণ্ড ৮ পল ৯ বিপল হটবে না। এই হেতৃ পাঠকবর্গের স্থবিধার্থ বঙ্গদেশের ভিন্ন ভিন্ন প্রদেশের অয়নাংশ শোধিত লগমানের তালিকা পরপৃষ্ঠে প্রদন্ত হইল। কুচৰিহার ও ভৎ</p>
+<p>अभिष्ठम तम्हभाव</p>
+<p>সমস্ত্রন্থ পূর্ব</p>
+<p>ल दी म न</p>
+<p>&#36; |0º |00</p>
+<p>62 86 28</p>
+<p>4(1881)</p>
+<p>4414818</p>
+<p>0 [ 40 ] 3</p>
+<p>2,28/29</p>
+<p>8|24|25</p>
+<p>8 3 8 1 6 9</p>
+<p>6 8 9 4 2</p>
+<p>0|38|0</p>
+<p>0 - 6 0</p>
+<p>81212</p>
+<p>भिष्ठम त्मरभेत्र ज़ भूत ७ ७९</p>
+<p>শম্যনহ পূর্ব</p>
+<p>लध्या न</p>
+<p>65100 2</p>
+<p>016888</p>
+<p>0153,80</p>
+<p>0618810</p>
+<p>02/20/0</p>
+<p>2 06 80</p>
+<p>0,62,C9</p>
+<p>8 29 80 বঙ্গদেশের ভিন্ন ভিন্ন স্থানের অয়নাংশ শোধিত লগ্নমানের তালিক।।</p>
+<p>6 83.9</p>
+<p>8,2,84</p>
+<p>2 80,0</p>
+<p>018 010</p>
+<p>र्भाक्त्य त्मटबोन्न 5द्वे शीम ७ ७९</p>
+<p>দমহনত পূৰ্বা</p>
+<p>लध्रभोन</p>
+<p>25 90 3</p>
+<p>0516512</p>
+<p>02 60.0</p>
+<p>C 35 03</p>
+<p>20129126</p>
+<p>9.8 4:10</p>
+<p>65,60.5</p>
+<p>C , 3C, 89</p>
+<p>6212018</p>
+<p>40 018 भूमिमोवाम 3</p>
+<p>श्र्म शन्धिय</p>
+<p>टष्टभंद लध्यांन</p>
+<p>তৎসমূহত্রন্থ</p>
+<p>0010218</p>
+<p>22220</p>
+<p>650812</p>
+<p>42 60 2</p>
+<p>02/00 3</p>
+<p>4016010</p>
+<p>80/26/2</p>
+<p>521:018</p>
+<p>6,00182</p>
+<p>0.86120</p>
+<p>6 8 0 3</p>
+<p>2012</p>
+<p>হত্তহ পূর্ব পশ্চিম</p>
+<p>লোহাগড়া, ঢাকা,</p>
+<p>वक्तियांन ও उदमग नवतील, नड्राइल,</p>
+<p>एम्टणेत नन्नभान</p>
+<p>65.83</p>
+<p>21222</p>
+<p>9136199</p>
+<p>2000</p>
+<p>69,60,9</p>
+<p>08080</p>
+<p>0 0 8</p>
+<p>&#36; 00 N</p>
+<p>0 00 0</p>
+<p>8 33 8</p>
+<p>くうちつ ex |4 |8 কলিকাতা, মেদিনীপুর ও</p>
+<p>তাহার সমান রেথাস্থিত</p>
+<p>श्र्म शन्किय त्मरणंत</p>
+<p>401318</p>
+<p>8 . 24</p>
+<p>ہ 8 اد ک</p>
+<p>810018</p>
+<p>09 22 00</p>
+<p>46 081</p>
+<p>48 26 1</p>
+<p>50125</p>
+<p>08620</p>
+<p>62148</p>
+<p>8 00</p>
+<p>टाद्यशांन</p>
+<p>यूनिक ः</p>
+<p>2 4 4 3</p>
+<p>मिश्न</p>
+<p>244</p>
+<p>57:5</p>
+<p>Ser</p>
+<p>मुन</p>
+<p>নেম</p>
+<p>শ্ব</p>
+<p>লগ্নন্থ প্রণালী।</p>
+<p>কোন নির্দিষ্ট সময়ের লগ্ন স্থির করিতে হইলে অর্থাৎ কোন একটা নির্দিষ্ট সময়ে কোন একটা বালকের জন্ম হইলে কিম্বা কোন ব্যক্তি কর্ত্তক একটা প্রশ্ন করা হইলে, বালকটীর কোন লগে জন্ম হইয়াছে, অথবা কোন লগে প্রশ্ন করা হইয়াছে, ইহা জানিতে হইলে কিরূপে লগ্ন নির্ণয় করিতে হয়, তাহা ক্রমান্বয়ে ধলা হইতেছে। অগ্রে জন্মদিনের রবিভুক্তি স্থির করিতে হইবে। কিরুপে রবিভুক্তি নির্ণয় করিতে হয়, তাহা সংজ্ঞাধ্যায়ে বিশেষরূপে বলা হইয়াছে।</p>
+<p>দিবাভাগে জন্মগ্রহণ করিলে ঝ প্রশ্ন হইলে উদয় লগ্নের রবিভুক্তি জানিতে হর এবং রাত্রিকালে জন্ম বা প্রশ্ন হইলে অন্ত লগ্নের রবিভুক্তি জানা আবশ্রক। প্রতি মানে প্রতি দিনেরই উদয় ও অন্ত লগ্ন মানের লগ্নভুক্তি বা রবিভুক্তি গুপ্ত- প্রেসাদি পঞ্জিকায় লিখিত থাকে। এইকপে নির্দ্দিষ্ট দিনের উদয় বা অন্তলগ্নের রবিভুক্তি বাদে লগ্নের অবশিষ্ট ভোগ্য অংশ যাহা থাকিবে, তাহার সহিত পর পর লগ্নের মান ক্রমান্বয়ে যোগ করিবেন ; যখন দেখিবেন যে, ইষ্টদণ্ড পলাদি সমষ্টা- ক্নত লগমানের মধ্যে শেষলগ্রের দণ্ড পলাদির মধ্যে অন্তর্নিহিত হইয়াছে এবং শেষ-লগ্নের পূর্ব্ব লগ্নের দণ্ড পলাদিকে অতিক্রম করিয়াছে, তথন বুঝিতে হইবে যে, উক্ত শেষের লগনীই উদিত লগ অর্থাৎ উক্ত লগ্নেই জন্ম বা প্রশ্ন হইয়াছে।</p>
+<p>এক্ষণে অভীষ্ট সময়ের লগ্ন নিরূপণ কিরূপে করিতে হয়, তাহা উদ্বাহরণ সহ লিখিত হইতেছে। দিবাজ্তনান্তলে জন্মসময়ের ঘণ্টা মিনিট হইতে স্থ্যোদয় ঘণ্টা মিনিট এবং রাত্রিজন্মন্থলে স্থ্যান্ত ঘণ্টা মিনিট বাদ দিয়া, অবশিষ্ট ঘণ্টা মিনিটকে ২।৩০ আড়াই দণ্ড দ্বারা গুণ করিলে যত হয়. তাহাই ইষ্টদণ্ড-পল হইবে। উদাহরণ যথা ;—শকান্দাঃ ১৮২৭, সন ১৩১২ সাল ১৫ ই অগ্রহায়ণ ইং রাজি ৮ টা ৫৮ মিনিট সময়ে কোন একটী বালক ভূমিষ্ঠ হইয়াছে, উহার কোন লগ্নে জন্ম হইয়াছে ?</p>
+<p>গুপ্তপ্রেসাদি পঞ্জিকা মতে ঐ দিন হুর্য্যান্ত সময় ৫ টা ১২ মিনিট ৩৮ সেকেন্তু. জন্ম সময় ৮টা ৫৮ মিনিট ২ইতে বাদ দিয়া ৩ঘণ্টা ৪৫ মিনিট ২২ সেকেণ্ড অবশিষ্ট থাকিল। উহাকে দণ্ড পলাদিতে পরিণত করিলে ৯দণ্ড ২০পল ২৫ বিপল হয়। অতএব এক্ষণে জানা গেল, স্থ্যান্তের পর ৩ ঘ, ১২ মি, ৩০ সে, রাত্রিতে, ৯দণ্ড ২৩ পল ২৫ বিপল রাত্রি সময়ে বালক ভূমিষ্ট হইয়াছে। এ জাত দণ্ডাদি কোন্ লগের অন্তর্গত দেখিতে হইলে, পূর্ম্বোলিখিত নিয়মান্মসারে ঐ দিনের অন্তলগ ( রষের লগভুক্তি রবিভুক্তি ) ২া২০া১০ বিপদ রুষ লগ্নের মান দণ্ডাদি ৪া৫১া২১ হইতে বাদ দিয়া,অবশিষ্ঠ ২দণ্ড ২৮পল ১১বিপল থাকিল, উহাই বুয়ের ভোগ্যাংশ। উহার সহিত মিথুন লগ্নমান দং ৫।২৯।৫৩ বিপল যোগ দিয়া দং ৭।৫৮।৪ হইল, উহাতে কর্কট লগমান ৫।৪০ ১৮ যোগ দিয়া দং ১০,০৮।২২ হইন ; অতএব এক্ষণে জানা গেল যে, রাত্রি ৯দণ্ড ২৩পল ২৫ বিপল সময়ে জন্ম হওয়ায় উক্ত শিশুর কর্কটলগ্রে জন্ম হইয়াছে. তাহাতে কোন সংশয় নাই ; এইরপ নিয়মান্মসারে দিবা ও রাত্রির নির্নাপিত জন্ম সময়ে, উদয়-ঘণ্টা, উদয়-লগ এবং অন্ত-ঘণ্টা, অন্ত লগ হইতে প্রাপ্ত ঘণ্টা বাদ দিয়া, ইষ্টদণ্ডানয়নকরতঃ এবং লগ্নমান হইতে লগ্নভুক্ত বাদ দিয়া পর পর লগ্নমান যোগ করত: অভীষ্ঠ সময়ের লগস্থির করিতে হইবে।</p>
+<p>২ ৩ পলের অগ্র-পশ্চাৎ বশতঃ যে স্থলে পূর্ব্ব বা পশ্চাদ্বর্তী লগ্নের সংশয় হইবে, সেই স্থলে পশ্চাল্লিখিত লগ পরীক্ষার নিয়মাবলীর দ্বারা পরীক্ষা করিয়া লগ্নস্থির করিতে হইবে। লগস্থির না হইলে, জাতকের ফলাফল কিছুই .মিলিবে না। পগ্নের আর একটি নাম উদয়, এই উদয় অন্তুসারেই জাতক শুভাশুভ ফলভোগ করিয়া থাকে। যাহার যেরূপ উদয়, তাহার তদকুরূপ ফল হয়। সর্বাগ্রে অতি যত্ন সহকারে স্থন্মগণনায় এবং বিশেষ পরীক্ষায় লগ্নের পরীক্ষা করিয়া উদয়-লগ্ন স্থির নিশ্চয় করিবে। উক্ত স্থল নিয়ম ব্যতীত লগ্ন নিরপণ করিবার অন্ত প্রকার হুন্দ্ম নিয়ম আছে, তদ্দারা অতি সহজে ও অল্প সময়ে লগের কত অংশে জন্ম হইয়াছে, তাহা অতি স্বন্ধরপে জানা যায়। কিন্তু সে নিয়ম প্রথম শিক্ষার্থিগণের পক্ষে কিছু কঠিন হটবে। উহাকে লগ্নস্ফুট গণনা কহে; রবিম্ফুট হুইতে লগ্নস্টুট গণনা নিরূপিত হইয়া থাকে।</p>
+<p>পাঠকবর্গের স্থবিধার্থ উহা এই অধ্যায়ের শেষভাগে প্রকাশিত হইবে।</p>
+<p>জন্মশকাব্দা ও মাসাদি লিখিবার প্রণালী।</p>
+<p>ফোষ্ঠীর উপরিভাগে - জন্মশক, জন্মমাস, জন্মদিন ও •দণ্ডাদি লিথিতে হয়। প্রথমে জন্ম শকাব্দার সংখ্যা, তৎপরে জন্মমাদের পূর্বমাদের সংখ্যা, তৎপরে अग्रामित्तित्र भूर्व्यमित्तत्र मःथा, जर्भत्त कांजारुत यज मख ७ यज भलात मगर क्या হইয়াছে, তাহার সংখ্যা ক্রমান্বয়ে পূর্ণচ্ছেদ দিয়া লিখিতে হয়। বৈশাথ মাসে জন্ম হইলে মাসাঙ্কের স্থানে শূন্য লিখিতে হইবে। জৈয়ন্ঠ মানে জন্ম হইলে মাসাঙ্কের স্থানে ১ লিখিতে হইবে। চৈত্র মানে জন্ম হইলে মাসাঙ্কের স্থানে ১১ লিখিতে হইবে। জন্ম তারিথ সম্বন্ধেও এইরাপ জানিবেন অর্থাৎ মাসের ১২ই তারিথে জন্ম হইলে জন্মদিন স্থানে ১১ রাখিতে হটবে: তৎপরে যত দণ্ড পল ও বিপল হইয়াছে, তাহার অন্ত ক্রমান্বয়ে পূর্ণচ্ছেদ দিয়া লিখিতে হইবে।</p>
+<p>উদাহরণ।</p>
+<p>মনে করুন, কোন বালক ১৩১০ সালের ১৩ই চৈত্র বেলা ৬দণ্ড ৪২ পল ৩০ বিপল সময়ে জন্মগ্রহণ করিয়াছে ; অতএব উহার জন্ম শকান্দাদি এইরপে लिथिए इट्टेर यथा-- २४२८१२२१२२,७१८२१०० ।</p>
+<p>পাঠকবর্দের স্থবিধার্থ নিম্নে এই কোষ্ঠীর জন্ম-কুগুলী চক্র দেওয়া গেল।</p>
+<p>&gt; a: (काष्ठी )</p>
+<p>*本本本: 352(133)32,382,30</p>
+<p>পূৰ্বাহ</p>
+<p>জাতাহ</p>
+<p>オシレオオシッ</p>
+<p>×120<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">4</a></sup></p>
+<p>দ্বিতীয় উদাহরণ।</p>
+<p>দিবাভাগে জন্ম হইলে কিরূপে লগনিরপণ করিতে হয়, এক্ষণে নিমে তাহাই দেখান যাইতেছে।</p>
+<p>১৮২৭ শকান্দায় ১৭ই আশ্বিন তারিথে বেলা ইং ১১টা ৫৯ মিনিট ৩১সেকেণ্ড সময়ে বা ১৫ দণ্ড ১০ পল সময়ে একটা বালক জন্মগ্রহণ করিয়াছে। উক্ত বালকটা কোন লগে জন্মগ্রহণ করিয়াছে ?</p>
+<p>দিবাভাগে জন্ম হওয়ায় উদয় লগের রবিভুক্তি জানিতে হইবে। আখিন মাসে কন্সারাশিতে স্থ্যের উদয় এবং মীন রাশিতে অন্ত হইয়া থাকে, স্থতরাং কন্সা উদয় লগ্ন। জাতকের দিবসে জন্ম হওয়ায় উদয় লগ্ন হইতে গণনা করা যাইতেছে।</p>
+<p>কন্সা লগমান</p>
+<p>0122180</p>
+<p>১।ই আশ্বিনের রবিভুক্তি</p>
+<p>08126</p>
+<p>কন্সা ভোগামান</p>
+<p>5120122</p>
+<p>তুলা লগমান</p>
+<p>২ নং কোষ্ঠী।</p>
+<p>भकांबरा: 262916126126 20 01</p>
+<p>পৰ্বাহ</p>
+<p>জাতাহ</p>
+<p>শহত</p>
+<p>(4 28 ير ق</p>
+<p>CCB</p>
+<p>রা১০</p>
+<p>ম ১৯ দিবা ২৯৷৩৬</p>
+<p>দিবা ২৯৷৩৩</p>
+<p>5: 39</p>
+<p>২ নং। কোষ্ঠীতে জাতকের জন্মকালে চন্দ্র বুল্চিক রাশিতে থাকার জাতকের রশ্চিক রাশি ও রাশ্যান্সিত নাম নগেন্দ্র হইল এবং অন্থরাধা নক্ষত্রের চতুর্থ পাদে জন্ম হওয়ায় নক্ষত্র পাদান্সিত নাম নেপালচন্দ্র হইল।</p>
+<p>যখন সন্ধিন্থলে লগ্ন হয় অর্থাৎ জাতদণ্ড পলাদি সমষ্টীকৃত লগ্নমানের দণ্ড পলাদির সহিত প্রায় সমান হয়, তখন বিশেষ সতর্কতার সহিত লগ্ন নির্ণয় করা আবশ্রক। লগ্ন সন্দেহজনক হইলে স্বধীগণ পশ্চাল্লিথিত লগ্নপরীক্ষার নিয়মা- বলী ধারা লগ্ন ঠিক করিয়া লইবেন। যেহেতু লগ্ন ঠিক না হইলে জাতক-জীবনের শুভাশুভ ফল কিছুই মিলিবে না।</p>
+<p>গুলিকাদি-পঞ্চ সাধনম্।</p>
+<p>রবিবারাদি শহান্তং গুলিকাদি নিরপাতে।</p>
+<p>দিবসানষ্টধাক্তমা বারেশাদগণয়েৎ ক্রমাৎ ॥</p>
+<p>অষ্টমাংশো নিরীশঃ স্যাচ্ছন্যংশো গুলিকঃ স্মৃতঃ।</p>
+<p>রাত্রিরপাষ্টধা ভক্তো বারেশাৎ পঞ্চমাদিত: ॥</p>
+<p>গণযেদষ্টমঃ খণ্ডো নিষ্পত্তিঃ পরিকীর্দ্রিতঃ।</p>
+<p>শত্যংশ গুলিকঃ প্রোক্তা গুর্বিংশে যমঘণ্টকঃ॥</p>
+<p>ভৌন্যাংশে মৃত্যুরাদিস্টো রব্যাংশে কালসংজ্ঞকঃ।</p>
+<p>সৌমাাংশেহর্দ্রগ্রহরকঃ স্পষ্টকর্ম্ম প্রদেশকঃ ॥</p>
+<p>গুলিকাদিসাধন।</p>
+<p>জন্মদিবসীয় দিনমানকে ৮ভাগে বিভক্ত করিয়া, সেই বারাধিপতি হইতে প্রথমাদি সপ্তম পর্য্যন্ত, প্রত্যেক ভাগের অধিপতি স্থির করিতে হইবে; অষ্টম ভাগের অধিপতি নাই। রব্যাদি সপ্তবারে যে ভাগের অধিপতি শনি, সেই ভাগের নামই গুলিক হইয়া থাকে।</p>
+<p>উদাহরণ যথা ;--</p>
+<p>त्रविवाद मश्चमण्डांग, मामवाद ७४, मकलवाद ७म, वृधवाद ८४, वृष्म् ७ বারে ৩য়, শুক্রবারে ২য়, এবং শনিববেে প্রথমভাগ গুলিক সংজ্ঞক হয়।</p>
+<p>রাত্তি জন্মপক্ষে জন্মদিবসীয় রাহ্মিনানকে ৮ ভাগে বিভক্ত করিয়া জন্মবারাধিপতির পঞ্চমবারাধিপতি হইতে, যথাক্রমে প্রথমানে সপ্তমভাগের অধিপতি নির্ণয় করিবে। রাত্রিতেও অষ্টমভাগের অধিপতি নাই, এবং সপ্তমবারের শনির ভাগই গুলিক সংজ্ঞক হইবে। উদাহরণ যথা;---রবিবারে ৩য়, সোমবারে ২য়, মঙ্গলবারে ১ম. বধবারে ৭ম, রহস্পতিবারে ৬ষ্ঠ, শুরুবারে ৫ম, এবং শনিবারে ৪র্থতাগ গুলিক সংজ্ঞক হয়। এইরপে রব্যাদি সপ্তবারে দিবা ও রাত্রিজন্মস্থলে রুহস্পতির ভাগের নাম ষমঘণ্টক, মঙ্গলের ভাগ মৃত্যুসংজ্ঞক, রবির ভাগ কালসংজ্ঞক, এবং বধের ভাগ অর্দ্ধ- প্রহর-সংজ্ঞক বলিয়া নির্দ্দিষ্ট হইয়াছে।</p>
+<p>এক্ষণে গুলিক-ভাগ হইতে গুলিক-সগ্ন সাধনের নিয়ম লিখিত হইতেছে, যথা :-- ৩০শে বৈশাথ দিনমান ৩২ দণ্ড ৪০ পল। উহার অষ্টম ভাগ ৪দণ্ড ৫পল। ৰবিবাৱে জন্ম, অতএব সপ্তমভাগ গুলিক সংজ্ঞক হওয়ায়, ৭ দ্বারা উহাকে গুণ করিলে ২৮ দণ্ড ৩৫ পল হইল, ইহাই গুলিকেষ্ট দণ্ড পল বুঝিতে হইবে। অতঃপর লগ্বানয়ন রীতি অন্নসারে উক্ত ২৮ দণ্ড ৩৫ পল সময়ে গুলিক স্ফুটরাশ্রাদি স্ফুট রাশ্যাদি ডাচাতহা৪৪ হইল। অতএব এক্ষণে জ্ঞানা গেল যে, ৩০শে বৈশাখ রবিবারে জন্ম অন্নসারে তুলারাশির ৯ অংশে গুলিক লগস্ফুট নিরপিত হইল। এই গুলিক লগ, জন্ম কুগুলীতে বিভাগ করিয়া জাতকের শুভাশুভ ফল কলনা করিতে হয়। পরাশর-সংহিতায় ও জোমনী-স্তত্রে উক্ত গুলিক-নবাংশ হুইতে বহুবিধ শুভাশুভ ফল নির্নীত হইয়াছে।</p>
+<p>গুলিগুণক ধ্রুবাঙ্ক চক্র।</p>
+<p>হাই</p>
+<p>দিবা</p>
+<p>রাত্রি</p>
+<p>लश-পরीका।</p>
+<p>পিতৃর্জ্জাতঃ পরোক্ষস্থ লগ্ননিন্দাবপশ্যতি।</p>
+<p>বিদেশস্থন্য চরতে মধ্যাদভ্রপ্তে দিবাকরে ॥</p>
+<p>জন্মলগ্নে যদি চল্লের দৃষ্টি না থাকে, তাহা হইলে পিতার অসন্নিধানে জন্ম জান। ধার। আর যদি লগ্নে চন্দ্রের দৃষ্টি না থাকে এবং লগ্নের অষ্টমে কিন্ধাঁ নবমে রবি থাকেন, আর ঐ অষ্টম কিম্বা নবম রাশি চররাশি হয়, তাহা হইলে জন্মকালে পিতা বিদেশে ছিলেন, ইহা জানা যায়। আর ঐ রাশি যদি স্থির হয়, তবে তাহার পিতা দেশে থাকা সন্বেও অসরিধানে তাহার জন্ম হয়। আর যদি এ রাশির দ্বাত্মক রাশি হয়, তাহা হইলে বালকের জন্মকালে পিতা স্বদেশ ও বিদেশ ইহার মধ্যবন্ত্রী পথে ছিলেন, ইহা বুঝিতে হুইবে ॥ ১ ॥</p>
+<p>উদয়স্থে২পি বা মন্দে কুজে বাস্তং সমাগতে।</p>
+<p>ন্থিতে বাস্তঃ ক্ষণানাথে শশাক্ষত্বতশুক্রয়োঃ ৷ ২</p>
+<p>জন্মলয়ে যদি শনি থাকে, অপবা জন্মলয়ের সপ্তমে মঙ্গল থাকে, তাহা হইলে পিতার অসাক্ষাতে বালকের জন্ম স্থির করিবে। আর জন্মকালে যদি রুধ ৩৪ শুক্র এই হুই গ্রহের মধ্যে চন্দ্র থাকে, তাহা হইলে পিতার অসাক্ষাতে করা জানা ata II 2 II</p>
+<p>শশাঙ্কে পাপলগ্নে বা ব্লম্চিকেশ ত্রিভাগগে।</p>
+<p>শুভৈঃ স্বায়স্থিতেজাতঃ সূর্পন্তদ্বেষ্টিতোপি বা 🛛</p>
+<p>ষদি জন্মকালে চন্দ্র মঙ্গলের দ্রেক্সাণে অর্থাৎ মেম্বের প্রথম, কর্কটের দিতীয় সিংহের তৃতীয়, বুশ্চিকের প্রথম, ধন্মুর দ্বিতীয় ও মীনের তৃতীয়, ইহাদিগের কোন এক দ্রেকাণে থাকে, এবং লগের দিতীয় ও একাদশ স্থানে যদি শুভ গ্রহের অবস্থান হয়, তাহা হইলে প্রস্থতি সর্প প্রস্ব করিয়াছে, জানিতে হইবে। আর জন্মলটোর ক্ষধিপতি যদি পাপগ্রহ হয় এবং ঐ লগ্নের মঙ্গলের দ্রেকাণে জন্ম হয়, তাহা হইলে প্রস্তি সর্পবেষ্টিতসন্তান প্রসব করিয়াছে, জানা যায়॥ ৩॥</p>
+<p>চতুপ্পদ-গতে ভানো শেষৈবীর্য্য-সমন্বিতৈঃ।</p>
+<p>দিতনুস্টেশ্বন্ধ যমলো ভবত: কোশবেষ্টিতো ॥ 3</p>
+<p>জন্মকালে যদি রবি চতুম্পদ রাশি অর্থাৎ মেষ, বুষ, সিংহ, ধহুর পরাদ্ধ এবং মকরের পূর্ব্বার্দ্ধ ইহাদিগের কোন এক রাশিতে, অরস্থিতি করে এবং অন্যান্য গ্রহগণ যদি দ্যাত্মক রাশিতে সবল থাকে, তাহা হইলে প্রস্তুতি যুগ্ম সস্তান প্রসব করিবে ॥ ৪ ॥<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">5</a></sup></p>
+<p>পূর্বে শশিনি স্বরাশিগে সৌম্যে লগগতে শুভে স্থথে।</p>
+<p>লগ্ন-জলজেহস্তগেহপি বা চন্দ্রে তোরগতা প্রসূয়তে ॥ ৬ ' জন্মকালে যদি পূৰ্ণচন্দ্ৰ কৰ্কট রাশিতে, বুধ জন্মলয়ে এবং হৃহস্পতি লম্বের চতুর্থস্থানে থাকেন, তাহা হইলে প্রস্থৃতি নৌকাতে প্রসব করিয়াছে জানা যায়; অথবা জন্মলগ্ন যদি জলবাশি অর্থাৎ কর্কট, মকরের পরান্ধ এবং মীনরাশি হয় এবং চন্দ্র যদি জন্মলগ্রের সপ্তমস্থানে থাকে, তাহা হইলেও নৌকায় জন্ম জানা 217 1 0 11</p>
+<p>্জ্বাপ্যোদয়মাপ্যগঃ শশী স্পূসর্ণঃ সমবেক্ষতে হথবা।</p>
+<p>া মেযুরণ-বর্কুলগ্নগঃ স্যাৎ সৃতিঃ সলিলে ন সংশয়ঃ। এল যদি জল রাশিতে কেনি বালকের জন্ম হয়, তাহা হইলে জল সমীপে আন্ম হইয়াছে জানিতে হইবে। আর কোন বালকের জন্মকালে যদি চন্দ্র জল ' রাশিতে থাকে, কিংবা জন্মকালে যদি পূর্ণচন্দ্র লগ্নকে দৃষ্টি করে, অথবা জন্মকালে যদি চক্ত লগ্নের চতুর্থ বা দশম স্থানে থাকে, তাহা হইলেও বালকের জল সমীপে জনা স্থির করিবে ॥ ٩ ॥ উদযোড় পয়োব র্যান্থিতে গুপ্ত্যাং পাপনিরীক্ষিতে যমে।</p>
+<p>অলিকর্কিযুতে বিলগ্নগে সোরে শীতকরেন্দিতে২বটে ॥ ৮</p>
+<p>গুপ্তস্থানে জন্মযোগ যথা ;--বালকের জন্মলগ্নে যদি চন্দ্র অবস্থিতি করে, ঐ লগের দাদশস্থানে শনি থাকে, ঐ শনির প্রতি যদি অন্ত কোন পাপগ্রহের দৃষ্টি থাকে, তাৰা হইলে তাহার প্রস্তুতি কারাগারে থাকিয়া প্রস্ব করিয়াছে, জানিতে</p>
+<p>আর কোন বালকের জন্মলগ্র থদি কর্কট কিম্বা বৃশ্চিক রাশি হয়, সেই হইবে। মাগ্র মাদি শনি অবস্থিতি করে, এবং খনির প্রতি যদি চল্লের দৃষ্টি থাকে, তাহা হইলে গর্তমধ্যে প্রসব হইয়াছে জানা যায় ॥ ৮ ॥</p>
+<p>মন্দেছজগতে বিলগগে বুধসূর্য্যেন্দু-নিরীক্ষিতে ক্রমাৎ।</p>
+<p>ক্রীড়া-ভবনে স্তর্কালয়ে সোখর ভূমিষু চ প্রসূয়তে ॥ ৯</p>
+<p>যদি কোন বাগকের জলরাশিতে জন্মলগ্ন হয়, ঐ রাশিতে শনি অবস্থিতি করে এবং ঐ শনির প্রতি বৃধ এহের দৃষ্টি থাকে, তাহা হটলে জীড়া-গৃহে প্রসব হইয়াছে জানিবে। আর উক্তরপ শনির প্রতি যদি রবির দৃষ্টি থাকে, তাহা হইলে দেবালয়ে প্রসব জানা যায়; এবং যদি উক্তরূপ শনির প্রতি চন্দ্রের দৃষ্টি থাকে, তাহা হইলে বালুকাময় স্থানে অর্থাৎ মরুভূমিতে প্রস্থৃতি প্রসব করিয়াছে, স্থির করিবে ॥ ৯ ॥</p>
+<p>ক্রক গতাবশোভনো স্থ্যাদ্দু।ননবাত্মজ-স্থিতে।</p>
+<p>বদ্ধস্থ পিতা বিদেশগঃ স্বে বা রাশিবশাদথো পথি॥ ১০ যদি জন্মকালে ছইটি ক্রুর গ্রহ অর্থাৎ শনি ও মঙ্গল কোন এক ক্রুর রাশিতে অর্থাৎ মেষ, সিংহ, কর্কট, মকর কিম্বা কুন্ত রাশিতে অথবা ক্ষীণ চন্দ্রের গৃহ কর্কট এবং পাপযুক্ত বুধের ক্ষেত্র মিথুন বা কন্তা রাশিতে অবস্থিত হয় এবং ঐ সকল রাশি যদি রবির পঞ্চম, সপ্তম, বা নবম হয়, তাহা হইলে বালকের জন্মকালে তাহার পিতা বন্ধনে অবস্থিত ছিল। আর যদি জন্মকালে রবি চর রাশিতে অবস্থিতি করে, তাহা হইলে বালকের জন্মকালে তাহার পিতা বিদেশে বন্ধনে ছিল, জানা যায়। ঐ রবি বালকের জন্মকালে স্থিররাশিতে অবস্থিত হইলে ঐ সময়ে বালকের পিতা স্বদেশেই বন্ধনে ছিল, স্থির করিবে। আর যদি কোন বালকের জন্মকালে দ্যান্দ্রক রাশিতে রবি থাকে, তাহা হইলে ঐ সময়ে তাহার পিতা স্বদেশে প্রত্যাগমন কালে, পথিমধ্যে বন্ধনে পতিত হইয়াছে, জানিতে হইবে ॥ ১০ ॥</p>
+<p>চন্দ্রাশ্যধিপো যন তলিকোণমথাপিবা।</p>
+<p>তৎসপ্তম ত্রিকোণস্বাতলগ্ন পরিকীর্দ্রিতং ॥ ১১</p>
+<p>চন্দ্র এবং রাশ্রধিপগ্রহ যে স্থানে থাকিবে, তথায় অথবা তাঁহার পঞ্চম নবম কিংবা তাহার সপ্তমের ত্রিকোণস্থানে বা সপ্তমে লগ্ন হইবে ॥ ১১ ॥</p>
+<p>চন্দ্র রাষ্ঠধিপতির অবস্থিতি স্থান হুইতে উক্ত যে ছয়টী স্থানে জন্মলগ্নের সম্ভাবনা লিখিত হইল, উক্ত স্থান ব্যতীত অন্তস্থানে যে লগ্ন হইবে না, এমত নহে, তবে অধিকাংশ হুলেই প্রায় উক্ত নিয়মে লগের অবস্থান হইতে দেখা যায়।১১॥</p>
+<p>রবিস্থিত-নক্ষত্রালগ্রপরীক্ষা।</p>
+<p>যশ্মিন,ক্ষে স্থিতো ভানুস্তদেব সপ্তমেহপিবা</p>
+<p>যাবদ দ্বিপ্রহরং জ্ঞেয়ং পশ্চাদদ্বাদশভেপুনঃ॥ ১২</p>
+<p>সপ্তদশভে তু রাত্রো যাবদ যামো ভবেদ্দ্বয়ম্।</p>
+<p>চতুর্বিংশতিভে পশ্চাজ্জাতলগ্নমুদাহতম্ ॥ ১৯</p>
+<p>রবিস্থিত নক্ষাত্রন্মসারে লগ্ন-পরীক্ষা ,--- যদি দিবা হই প্রহরের মধ্য জন্ম হয়, তাহা হইলে রবি যে নক্ষত্রে আছেন, সেই নক্ষত্রে অর্থাৎ সেই নক্ষত্র ঘটিত যে রাশি, অথবা রবিস্থিত নক্ষত্র হইতে সপ্তম নক্ষত্রে যে রাশি হয়, সেই রাশি জন্মলগ্ন হইয়া থাকে। দিবা ছই প্রহরের পর সন্ধ্রা পর্য্যন্ত রবিভোগ্য নক্ষত্র হইতে দ্বাদশ নক্ষত্র ঘটিত যে রাশি, সেই রাশিই জন্মলগ্ন হয়। ১২।.</p>
+<p>সন্ধ্যার পর রাত্রি হুই প্রহরের মধ্যে জন্ম হইলে, রবিভোগ্য নক্ষত্র হইতে সপ্তদশ অথবা উন্বিংশ, এবং রাত্রি হুই প্রহরের পর হুর্য্যোদয়ের পূর্ব্ব পর্যন্ত, চতুর্বিংশ নক্ষত্রঘটিত যে রাশি, সেই রাশিতে জন্মলগ্ন কল্পনা করিয়া জাতকের আকার, বর্ণ এবং অন্তান্ত ফলাফল পরীক্ষা দ্বারা লগ্ন নিরপণ করিতে হয়।</p>
+<p>5.07 রাশ্র্ধিপ এবং রবিভোগ্য নক্ষত্র হুইতে লগ্ন নিরূপণের যে ছুই প্রকার নিয়ম লিথিত হইল, অধিকাংশস্থলেই জন্মলগ্ন উহার এক প্রকার নিয়মের অন্তর্গত হইয়া থাকে, কদাচ উহারও ব্যতিক্রম দৃষ্ট হয় ॥ ১০ ॥</p>
+<p>শিশোম স্তকপতনাৎ লগপরীক্ষা।</p>
+<p>যদ্দিশ্যং লগ্নভবনং তদিওসূদ্ধাশিশুভ বেৎ ॥ ১৪</p>
+<p>অন্যচ্চ।</p>
+<p>মেষে চাপমুগেন্দ্রয়োঃ কিল শিশুঃপ্রাচীশিরা জায়তে।</p>
+<p>গোকন্তামকরেয়ু দক্ষিণশির। জাতো ভবেলিশ্চিতম্ ॥ ১৫</p>
+<p>কুন্তকে ধটযুগ্ময়োর্যদি পুন: পাশ্চাত্যমূর্দ্ধা যতঃ।</p>
+<p>भीत कर्कटेकीटेर्झार्यनि छमा कीवित्रमस्त्रा खत्व ॥ २७ · লগনাশির যে দিক, সেইদিকেই শিশুর মন্তক পতিত হয় অর্থাৎ মেষ. সিংহ ও ধহুলগ্নে পূর্ব্বশিরা বৃষ, কন্সা ও মকর লগ্নে দক্ষিণশিরা, মিথুন, তুলা ও কুম্ভলগ্নে পশ্চিমশিরা; কর্কট, বৃশ্চিক ও মীন লগ্নে উত্তরশিরা হইরা শিশু ভূমিষ্ঠ হয়। কোনমতে লগ্নস্থ গ্রহ অথবা লগাধিপতি গ্রহ বলবান হইলে, সেই গ্রহের যেদিক, সেইদিকে প্রসব-গৃহ বা প্রসব-গৃহের দার এবং শিশুর শিরা নিরুপণ করিবে। কোন মূনির মতে লুগের ছাদশাংশাধিপতির দিক্ হইতে হুতিকাগৃহের দ্বারু নিরুপিত হয়॥ ১৪ । ১৫ । ১৬</p>
+<p>মন্দক্ষণিশে শশিনি হিবুকে মন্দদৃষ্টেহজগে বা।</p>
+<p>তদ্যুক্তে বা তমসি শয়নং নীচসংস্থৈশ্চ ভূমো ॥</p>
+<p>যদ্বদাশিব জিতি হরিজঙ্গত মোক্ষস্ত তদ্বৎ।</p>
+<p>পাপৈশ্চন্দ্রাৎ স্মরস্তথগতৈঃ ক্লেশমাত্র্জ নন্দাঃ 1 ১০ , জন্মকালে বদি চন্দ্র শনির নবাংশে কিংবা জন্মলগ্ন হইতে চতুর্থহানে থাকে, অথবা চন্দ্র যদি শনি কর্ত্তক ঈক্ষিত হয়, চন্দ্র যদি জলরাশির নবাংশি অবস্থিতি করে, কিম্বা শনির সহিত একগৃহে থাকে, তাহা হইলে অন্ধকারে প্রস্ব হইয়াছে জানিবে। আর যদি জন্মকালে তিনটী বা ততোধিক গ্রহ তাহাদিগের রীচন্থানে অবস্থিতি করে, তাহা হইলে তৃণবেষ্টিত ভূমিতে প্রসব নিশ্চয় করিবে। আর যে ভাবে উদিতলগ্নে উদর হইবে, সেই ভাবে সন্তান গর্ভ হইতে ভূমিষ্ঠ कडेरव ॥ ১१</p>
+<p>স্পন্টার্থ- ভন্মলগ্র যদি শীর্ষোদয় রাশি অর্থাৎ মিথুন, সিংহ, কল্পা, তুলা, বুশ্চিক অথবা কুন্ত হয়, তাহা হইলে বালকের জন্মকালে অগ্রে মন্তক বহির্গত হইরা থাকে। আর যদি জন্মলগ্ন পুঠোদয় রাশি অর্থাৎ মেষ, বুষ, মীন, কর্কট ধন্ম ও মকর ইহাদিগের মধ্যে কোন এক লগের উদয় হয়, তাহা হইলে বালক ভূমিষ্ঠ হইবার সময় আগ্রে তাহার পদ বহির্গত হইবে। জন্মলগ্ন হইতে চতুর্থ এবং সপ্তমগৃহে যদি পাপ গ্ৰহ থাকে, তাহা চইলে প্ৰস্তি প্ৰসৰ বেদনায় অতিশয় ক্লেশ পাইয়াছে জানা যায়।</p>
+<p>পিতৃগাতুলাদি-গৃহে জন্মজ্ঞানম্।</p>
+<p>পিতৃমাতৃগৃহেযু তদ্বলাৎ তরশালাদিয়ু নীচগৈঃ শুভৈ:।</p>
+<p>যদি নৈকগতৌ তু বীক্ষিতৌ লগ্নেন্দু বিজনে প্রসূয়তে ॥ ১৮</p>
+<p>জন্মকালে যদি পিতৃসংজ্ঞক-গ্রহ বলবান্ হয়, তাহা হইলে প্রেস্তি জোহার পিত্রালয়ে প্রসব করিবে। আর বদি মাতৃসংজ্ঞক গ্রহ বলরান হয়, তাহা হইলে প্রস্তি আপন মাতার গৃহে প্রসব করিয়াছে বুঝিতে হেইবে। জন্মক লে য়দি কোন ভিনটা শুভগ্রহ নীচস্থ হয়, তাহা হইলে প্রাচীরের নিকট কিম্বা বুক্ষতলে জন্ম জানা যায়। আর তিনটা নীচস্থ শুভগ্রহ যদি লগ্নস্থ চন্দ্রকে দৃষ্টি না করে, তাহা হইলে জনশৃষ্ঠ স্থানে অর্থাৎ বনমধ্যে প্রদব জানিতে হইবে॥ ১৮॥</p>
+<p>দীপবর্ত্ত্যা লগ্নাংশাদি-নিরূপণম।</p>
+<p>সেহঃ শশাস্কাছদয়াচ্চ বর্ত্তিদীপোহর্কযুক্তক্ষ বশাচ্চরাছঃ।</p>
+<p>ইন্দোর্ভোগবশাদ রাশেদীপ তৈলন্স সংস্থিতি:।</p>
+<p>কেচিৎ পূর্ণাদি ভেদেন বদস্ত্যেবং মণীষিণঃ ॥ ১৯ দীপবর্ত্তি দ্বারা লগ্নের অংশ নিরূপেণ যথা :--- নেংময় চন্দ্র যদি রাশির আহিন্তে থাকেন, তবে প্রদাপে তৈল পূর্ণ ছিল, সেইরপ মধ্যভাগে থাকিলে প্রদীপে অর্দ্ধতৈল এবং শেষভাগে থাকিলে প্রদীপে স্বল্প তৈল ছিল, জানা যায়। কেহ কেহ বলেন চন্দ্রের পূর্ণাপূর্ণত্ব ভেদে তৈলস্থিতি নিরূপণ করিতে হয়। পরস্ত যদি প্রদীপের বর্ত্তি কেবল দগ্ধ হইতেছে এইরূপ হয়, তবে বুঝিতে হইবে লগ্নের আরম্ভে প্রথমভাগে জন্ম হইয়াছে, সেইরূপ বর্ত্তির অধিকাংশ দশ্ধ হইলে লগ্নের মধ্যভাগে এবং বর্ত্তির অধিকাংশ দন্ধ হইলে লগ্নের শেষভাগে জন্ম নিরুপণ করা যায়।</p>
+<p>অতঃপর জগৎপ্রদীপ রবির স্থিতি দ্বারা স্থতিকাগৃহে দীপের অবস্থিতি নিরপিত হইতেছে। জন্মকালে যদি রবি স্থিররাশিতে থাকে, তাহা হইলে প্রদীপ কোন একস্থানে স্থিত ছিল জানা যায় । আর যদি জন্মকালে রবি চুর রাশিতে থাকে, তাহা হইলে কোন ব্যক্তি প্রদীপ হন্তে করিয়া চালনা করিতেছে বুঝিবে। এবং জন্মকালে দ্ব্যাত্মক-রাশিতে রবি থাকিলে প্রদীপ কোন এক স্থানে ঝুলান ছিল বুঝিতে হইবে॥ ১৯॥</p>
+<p>স্থথে বা কন্টে প্রদব-জ্ঞানম্;---</p>
+<p>স্প্রস্থির্ভবেচ্চন্দ্রে শুভগ্রহযুতে শিতে।</p>
+<p>হুগ্র হেক্দিতযুক্তে চ প্রসৃতিছ হখদায়িনী ॥ ২০</p>
+<p>ইতি সৎকৃত্যমুক্তাবলী।</p>
+<p>যদি জন্মধালে জাতকের কোষ্ঠীতে দেখা যায় যে চন্দ্র, শুভগ্রহ কর্তৃক খুক্ত বাদৃষ্ট হইয়াছে, তাহা হইলে জানা যায় যে, প্রস্থতি অতি সহজেই প্রস্ব করিয়াছে। আর ইহার বিপরীত হইলে অর্থাৎ চন্দ্র পাপগ্রহ কর্ত্তক যুক্ত বা দৃষ্ট হইলে বহুকণ্ঠে প্রসব করিয়াছে ॥ ২০॥</p>
+<p>মন্তকহন্তপদাদিনা প্রদবজ্ঞানম্।</p>
+<p>সারাবলাাং।</p>
+<p>শীর্ষোদয়ে বিলগ্নে মূদ্ধ। প্রসবোহতথোদয়ে চরণৈঃ ॥</p>
+<p>উভয়োদয়ে চ হস্তৈঃ শুভ্যুষ্টে শোভনোহত্তথা কষ্ট: ॥ ২১</p>
+<p>অন্যচ্চ।</p>
+<p>লগাধিপেংশকপতো লগ্নস্থে বক্তিতে গ্রহে।</p>
+<p>অথবা বিপরীতগতে মোক্ষে বাচ্যো গভ স্থ সংক্রেশঃ ॥ ২২</p>
+<p>জন্মলগ্ন যদি শীর্ষে।দর রাশি হয় ( ১০ পৃষ্ঠা দেখুন ), তবে গর্ভস্থ শিশু মন্তক দারা; পঠোদয় হইলে পাদদারা; এবং উভযোদয় হইলে হন্ত দারা প্রস্তুত হইয়া থাকে। আর জন্মলগ্নে যদি শুভগ্রহের যোগ বা দৃষ্টি থাকে, তবে স্থথ এবং পাপগ্রহের দৃষ্টি বা যোগ থাকিলে কষ্টে প্রসব হয়। ২১।</p>
+<p>মণিত্থ বলেন, লগপতি বা লগের নবাংশপতি যদি বক্রী হয়েন, অথব৷ কোন বক্রীগ্রহ যদি লগ্নে থাকেন, তাহা হইলে বিপরীত ভাবে অর্থাৎ হস্ত পদাদি দ্বারা গর্ভস্থ শিশু প্রস্তুত হয়। ভট্টোৎপল বলেন, শীর্ষোদয়লগ্নে গর্ভস্থ শিশু উর্দ্ধোদর, উদ্ধমুখ ও নিমপৃষ্ঠ হইয়া এবং পৃষ্ঠোদয় লগ্নে অধোমুখ ও উদ্ধ- পৃষ্ঠ হইয়া প্রস্থত হয় ॥ ২২ ॥</p>
+<p>প্রদবাৎপরং মাতৃপরিত্যক্ত যোগঃ।</p>
+<p>আরার্কজয়োন্ত্রিকোণগে চন্দ্রেহস্তে চ বিস্তজ্যতেহন্বয়া।</p>
+<p>দষ্টেইমররাজ--মন্ত্রিণা দীর্ঘায়ুঃ স্থুখভাক্ চ স স্মৃতঃ ॥ ২৩</p>
+<p>জন্মের পর মাতৃ-পরিত্যক্তযোগ যথা :-- জন্ম সময়ের চক্রস্থিত- রাশি হইতে নবম, পঞ্চম বা সপ্তম স্থানে যদি শনি ও মঙ্গল থাকেন, তবে জাত শিশু মাতা কর্তৃক পরিত্যক্ত হয়। পরস্তু ঐ চল্রের প্রতি যদি রহস্পতির দৃষ্টি থাকে, তবে মাতৃত্যক্ত হইয়াও দার্ঘজীবী ও স্থথী হইয়া থাকে। স্থাগণ সর্বন্ধ দেশকালপাত্রভেদে ফলাফল বিচার করিবেন ॥২৩</p>
+<p>অথ জারজ-যোগমাহ।</p>
+<p>ন লগ্নমিন্দুঞ্চ গুরুনি রীক্ষতে ন বা শশাঙ্কং রবিণা সমাগতম</p>
+<p>সপাপকোহর্কেণ যুতোহথবা শশী পরেণ জাতং প্রবদন্তি</p>
+<p>নিশ্চযাৎ 11 ২৪</p>
+<p>ইতি বুহজ্জাতকে</p>
+<p>অজীব-ভাগেহপানবীক্ষিতে বা জীবেন চক্তেহথ বিলগতে বা।</p>
+<p>জাতং পরোদ্রতমিতি ক্রবস্তি বাচ্যো জনেনাথ বলাবলোকাৎ ॥২৫</p>
+<p>ইতি যবনেশ্বর:</p>
+<p>জারজ-যোগ কথন :---লগ ওচন্দ্র উভয়ে এক রাশিস্থ বা বিভিন্ন রাশিস্থ হইয়া উভরই যদি রহস্পতি কর্তৃক দৃষ্ট না হয়েন, সেই স্থলে মুনিগণ জারজ- জন্ম নির্দ্ধেশ করিয়াছেন। আর লগে বৃহস্পতির দৃষ্টি থাকিলেও রবিযুক্ত চক্ত যদি বৃহস্পতি কর্ত্তক দৃষ্ট না হয়েন, অথবা রবিযুক্ত চন্দ্র, বৃহস্পতি-দৃষ্ট হটরাও, যদি মঙ্গল বা শনিষুক্ত হয়েন, তাহাতেও মুনিগণ জারজ জন্ম নির্দ্ধেশ করিয়াছেন॥ ২৪</p>
+<p>যবনেশ্বর বলেন-লগ্ন ও চক্র উভয়ই যদি বুহস্পতির নবাংশগত না হরেন, কিষা লগে বা চল্লে যদি বুহস্পতির দৃষ্টি না থাকে, তবে শিশু জার-জাত হইরাছে, বুঝিতে হইবে। গ্রহের বলাবল অন্সসারে এই ফল কল্পনীয় ॥২৫</p>
+<p>বার-তিথি-নক্ষত্রযোগে জারজন্ম-কথনমু।</p>
+<p>ভগ্ন-পাদক্ষ সংযোগাদ দ্বিতীয়া দ্বাদশী যদি।</p>
+<p>সপ্তমী চার্ক-মন্দারে জায়তে জারজো ধ্রুবম । ২৬</p>
+<p>ভগ্নপাদ নক্ষত্র ( অর্থাৎ কুত্তিকা, পুনব্বস্থ, উত্তরফন্তুনী, বিশাখা, উত্তরা- ষাচাও পূৰ্ব্বভাদ্ৰপদ) এবং দিতীয়া দাদশী বা সপ্তমী ইহার অস্ততম তিথি, আর রবি, শনি বা মঙ্গল, ইহার অন্যতম বার, যদি ইহাতে জন্ম হয়, তবে জারজাত হইয়াছে বুঝিতে হইবে। ( উক্ত যোগে মৃত্যু হইলে ত্রিপুষ্কর লোষ হইয়া থাকে, ত্রিপুর্ব্বর যোগে মৃত্যু হইলে গৃহস্থের বিশেষ অমঙ্গল হয় ) ॥ ২৬</p>
+<p>অনাচ্চ জারজ-যোগমাহ। পরাশর: । লগে ক্রুরোগস্তগঃ সৌম্যঃ কর্ম্মস্থে রবিনন্দনঃ। অস্মিন যোগে চ যো জাতো জায়তে বর্ণশঙ্করঃ ॥ ২৭ ত্রি-ষষ্ঠ দি-স্নতাধীশো যদা লগ্নে স্থিতস্তদা।</p>
+<p>তথাপি পরজাত: স্থাদ ভূত্যাগ্রন্থ-জনাদিভিঃ ॥ ২৮</p>
+<p>मुर्छो (हन्मुम्ह धून्हिरका जुमिनन्तन-जार्श्व)।</p>
+<p>তদাপি পরজাতঃ স্থাদ বালকো নাত্র সংশয়॥ ২৯</p>
+<p>লগ্নে রাহু-ধরাপুত্রো সপ্তমে চন্দ্র ভান্সরো।</p>
+<p>নীচেন জায়তে বালো যদা রাজ্ঞি ভবেদপি॥ ৩০</p>
+<p>সূর্যা-যুক্তেন্দু লগ্নস্থে সপ্তমে ভোম-ভাস্করী।</p>
+<p>অন্মিন যোগে যদা জন্ম পরণৈব হি জায়তে ॥ ৩১</p>
+<p>কেন্দ্রং শৃন্থং ভবেদ যস্থ সোহপি জাতঃ পরেণ হি।</p>
+<p>षि-षष्ठाष्ठेम तिश रक्यु अहा जिष्ठे यि ये मः ॥ ८२</p>
+<p>চতুর্থে দশমে লগ্নে পাপযুগ-বিধু-সংস্থিতঃ।</p>
+<p>লহে.শে নেক্ষিতং লগং তদাপি পরবালকঃ॥</p>
+<p>একন্থানে যদান্তেশ লগেশে সোহপি জারজঃ॥ ৩৩</p>
+<p>গ্রহরাজ-স্থিতে লগে চতুর্থে সিংহিকাস্ততঃ।</p>
+<p>স্ব-দেবরাৎ স্থতোৎপত্তির্ভবেচ্চৈব ন সংশয়॥ ৩৪ পরাশর-সংহিতোক্ত জারজ-যোগ যথা ;-- য'দ লগ্নে অন্তভগ্রহ খাকেন এবং সপ্তমে শুভগ্রহ ও দশনে শনি থাকেন, তবে বর্ণশঙ্কর জন্ম হয়। ২৭ ততীয়, ষষ্ঠ, দ্বিতীয় ও পঞ্চমাধিপতি গ্রহগণ যদি লগ্নে থাকেন, তবে সেই জাতক ভত্যাদি অন্স ব্যক্তি দ্বাহা জন্মিয়াছে বুঝা যায় ॥ ২৮ ষদি লগ্নে চন্দ্র থাকেন এবং তৃতীয় স্থানে মঙ্গল ও শুক্র থাকেন, তবে পর- জাত হইয়া থাকে ॥ ২৯ ॥ যদি লগ্নে বাছ ও মঙ্গল থাকেন এবং সপ্তমে ববি ও চন্দ্র থাকেন, তবে নাঁচজনাদি কতুঁক জাত হইয়াছে বুঝিতে হইবে॥ ৩ ॥ যদি রবি-যুক্ত চক্র লগ্নে থাকেন এবং সপ্তমন্তানে শনি ও মঙ্গল থাকেন, তবে পরজাত হয়। দিতীয়, ষষ্ঠ, অষ্টম ও দাদশ এই চারিটী স্থানে সমন্ত গ্রহ থাকিলে জারজাত হইয়া থাকে ॥ ৩২ ॥ পাপযুক্ত চন্দ্র যদি চতুর্থ দশম বা লগে থাকেন এবং লগপতি লগকে না দেখেন, তবে পরজাত হইয়া থাকে। সপ্তম ও 'লগ্নপতি যদি এক রাশিগত হয়েন, তবে তাহাতেও পরজাত বুঝায় ॥ ৩০ ॥ যদি হবি লগ্নে থাকেন এবং চতুর্থ স্থানে রাছ থাকেন, তবে দেবরগামিনীর পুত্র হইয়াছে বুঝিতে হইবে॥ ৩৪॥</p>
+<p>অথ জারজ-যোগ-ভঙ্গমাহ।</p>
+<p>ওরু-ক্ষেত্রগতে চন্দ্রে তদ্যুক্তে বাত্যরাশিগে।</p>
+<p>তদ্দে কাণে তদংশে ব। ন পরৈর্জ্জাত ইয্যতে ॥ ৩৫</p>
+<p>ইতি ভগবান গার্গি:।</p>
+<p>জারজযোগের ভঙ্গযোগ যথা :-- ভগবান্ গর্গমুনি বলেন, শিশুর জারঙ মযোগ প্রাপ্তিস্তলে, যদি চক্র বহস্পতির ফেত্রস্ত অর্থাৎ ধন্ত বা মীন রাশিস্ত হয়েন; অথবা যে কোন রাশিতে বৃহস্পতিযুক্ত হয়েন; কিম্বা যদি বুহস্পতি দেকাণে অথবা বুহস্পতি নবাংশে থাকেন, তাহা হইলে জাতক জারজ নহে অর্থাৎ তাহাকে স্কলাতক বুঝিতে হইবে ॥ ৩৫ ॥</p>
+<p>অন্যচ্চ-জারজযোগ-তঙ্গ-কথন্য</p>
+<p>লগ্নেশে সংস্থিতে লগ্নে পরজাতং কদাচ ন।</p>
+<p>ভঙ্গোহয়: সর্বযোগানামিতি তে কথিতং ময়া। ৩৬</p>
+<p>জারজযোগের ভঙ্গযোগ যথা;-পরাশর-সংহিতার মতে काइको कांत्रक्रम-यांग कथित इरेन. ये मकन यांग-आधि ग्रान यहि नधनकि লগ্নে থাকেন, তবে যোগথফলের ভঙ্গ হইবে, অর্থাৎ জাতক পরজাত নহে, ইহাই বুকিতে হইবে ॥ ৩৬ ॥</p>
+<p>4010</p>
+<p>89/83</p>
+<p>00/8</p>
+<p>180</p>
+<p>92/90 82/90</p>
+<p>83164 8219</p>
+<p>20 80 20 20 20</p>
+<p>22/4</p>
+<p>Palec Doles</p>
+<p>62/20 05/20</p>
+<p>20156 20124</p>
+<p>00 88 00 40</p>
+<p>60 68</p>
+<p>20/05</p>
+<p>822</p>
+<p>284</p>
+<p>000</p>
+<p>22150 22128</p>
+<p>00/00 22/00 50/00</p>
+<p>89/28 30/28 30/20 80/81 80/28 63/20 83/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28 80/28</p>
+<p>22/20 02/22</p>
+<p>25/25 CUIDE</p>
+<p>69 22</p>
+<p>20130 2022 20100 20188</p>
+<p>04135 38130 .8130 25130 ACIDO 6120 92180 28180 80130 02180</p>
+<p>0518</p>
+<p>0%10</p>
+<p>20 4</p>
+<p>28/00 2018</p>
+<p>89 &gt;0</p>
+<p>8214</p>
+<p>うへつ</p>
+<p>20,22 20,20 20,08 20,86 20,69 28,40 28,20 28,82</p>
+<p>25/20 66/22</p>
+<p>גוצא שאוכא שאוכא שטוכא אבוכא אכוכא איסיא אאיס אופא איס אופא אופא אופא אופא אופא אופא אופא אופ</p>
+<p>داود مامد ودامة وكامد مدامد</p>
+<p>୧୦/୦୫ ୧୦/୦୬ ୫୦/୦୦ ୫୦/୦</p>
+<p>8514</p>
+<p>200</p>
+<p>000 68/62 20/62 22/62 22/62</p>
+<p>680</p>
+<p>אויא גאובז שאובי יסובי יסובי גצובי שליה רובי ८९११ ल- यु का भाषि निर्वेश-ख्वीन य</p>
+<p>একবিংশত্যুরনাংখে লগ্ন-ক্ষুটথণ্ডা</p>
+<p>اود مه ، ود دور اود دو اود در اود داود</p>
+<p>20132 22122 22130 60/20 22122 22122 CC122</p>
+<p>2940 मंक हहाज 2620 मेक भर्याख</p>
+<p>たのつ</p>
+<p>920</p>
+<p>9 8 9</p>
+<p>200</p>
+<p>406</p>
+<p>820</p>
+<p>9150 9123 9130</p>
+<p>2 8 9 9 1 8 2 8 1 8 5 6 9 8 6 9 8</p>
+<p>2/4: 02/65 58/65 53/65</p>
+<p>500</p>
+<p>2165 28/45 08/45</p>
+<p>62 4 . 8 . 2</p>
+<p>2 68</p>
+<p>29/22</p>
+<p>66/28 e 0 38</p>
+<p>80 AD</p>
+<p>20 40</p>
+<p>69 62</p>
+<p>28165</p>
+<p>&lt;180</p>
+<p>600</p>
+<p>22 8</p>
+<p>8 GR</p>
+<p>(2:42</p>
+<p>• きうり</p>
+<p>42/20</p>
+<p>¢ 0|38</p>
+<p>28/20</p>
+<p>52/82</p>
+<p>20/40</p>
+<p>4 38</p>
+<p>40/55</p>
+<p>683</p>
+<p>465</p>
+<p>にいって</p>
+<p>3/200</p>
+<p>वि श्रन</p>
+<p>440</p>
+<p>2 4 4 5</p>
+<p>ख ्म</p>
+<p>160</p>
+<p>201</p>
+<p>648</p>
+<p>200</p>
+<p>58 95</p>
+<p>88 49</p>
+<p>28:30 28/22 23/00 28 03 28/81</p>
+<p>22136 22128 22/09</p>
+<p>20100 42103 65100</p>
+<p>のへんの</p>
+<p>42155 45.55</p>
+<p>· &lt; 142 43/62 48/62 60/62 92/62</p>
+<p>88 40 60 40 erias (2 40 80 40</p>
+<p>2012</p>
+<p>40-8</p>
+<p>28 3: 80 3: 07 3C CC 4C</p>
+<p>83 83</p>
+<p>009</p>
+<p>2 109 82 49 88 49 59 49</p>
+<p>2128</p>
+<p>81.0 82/48 28/68 20/68</p>
+<p>4 5 PSIOS PELOS PSIOS PSIOS PSIOS</p>
+<p>80 81 62 88 50 18 98</p>
+<p>へとう</p>
+<p>2126</p>
+<p>25/62 2/20</p>
+<p>A CO 20 20 এकविश्मण्डा झना १ हमा नग्ने मह हे-थेको</p>
+<p>25180</p>
+<p>29126</p>
+<p>たいしょう</p>
+<p>62/23 05:28</p>
+<p>01120 02108 02183</p>
+<p>20.5</p>
+<p>0/95 68125 PC/25</p>
+<p>2922 29130 29135 29189 25129 2818</p>
+<p>8 40 er 60 5060</p>
+<p>200</p>
+<p>200</p>
+<p>3188 48 08 60 08</p>
+<p>১৭৫৩ শক হইতে ১৮২০ শক পৰ্যান্ত।</p>
+<p>A140 60160</p>
+<p>2 6 2 8 2 9 2</p>
+<p>2186</p>
+<p>6 68</p>
+<p>4010</p>
+<p>とうい</p>
+<p>29/23 09.62 62/28</p>
+<p>26/26 26.26 0126</p>
+<p>08.92 20192 SZIA2</p>
+<p>59 20 09 09 09 86</p>
+<p>52/25</p>
+<p>9468 24168</p>
+<p>22/43 28/48 20/48</p>
+<p>5 0 6</p>
+<p>0010</p>
+<p>2 13</p>
+<p>50/0</p>
+<p>5)48</p>
+<p>20:02</p>
+<p>(120 02/20</p>
+<p>0215</p>
+<p>20 88</p>
+<p>008</p>
+<p>3 80</p>
+<p>シノノク</p>
+<p>05/00 0000 001/20</p>
+<p>82123 82193 82162</p>
+<p>CC160 0100 R8190</p>
+<p>22148</p>
+<p>(21128 69123</p>
+<p>0 ( AZ CO 102 45 02</p>
+<p>10100 A2100 65100</p>
+<p>58185 58185</p>
+<p>20105 68105 06105</p>
+<p>わった</p>
+<p>22/48</p>
+<p>もくの</p>
+<p>8 46</p>
+<p>28:22</p>
+<p>2 9 6</p>
+<p>0000</p>
+<p>2120</p>
+<p>883</p>
+<p>65189</p>
+<p>89.45</p>
+<p>45128</p>
+<p>20/09</p>
+<p>60 99</p>
+<p>42/22</p>
+<p>45185</p>
+<p>40/05</p>
+<p>のへの</p>
+<p>40 8</p>
+<p>36000</p>
+<p>त्रिश्च</p>
+<p>244</p>
+<p>N 45 C</p>
+<p>2189</p>
+<p>45128</p>
+<p>69/63</p>
+<p>4 85</p>
+<p>66190 22190</p>
+<p>40/20</p>
+<p>40105</p>
+<p>20.09</p>
+<p>4:18</p>
+<p>02.0</p>
+<p>00100</p>
+<p>58 39</p>
+<p>(ଜାଁର ଜୋବୀ ସହାସନ ସହାସନ ହୋଛେ ଦେ"ର</p>
+<p>2:120</p>
+<p>69/82</p>
+<p>60/50</p>
+<p>PISC 25100</p>
+<p>8219</p>
+<p>0098</p>
+<p>22 4</p>
+<p>4000</p>
+<p>22/06</p>
+<p>85 23</p>
+<p>00/22 00/00 22/00 CC 00</p>
+<p>89120 89123 89103</p>
+<p>62150 62122 62100</p>
+<p>26156</p>
+<p>284</p>
+<p>822</p>
+<p>000 esles esles</p>
+<p>20/4</p>
+<p>2012 - 20122 20100 20188</p>
+<p>83188</p>
+<p>28120 28,03 28,82 28160 2018</p>
+<p>00122 00180 00:02 0010</p>
+<p>8120</p>
+<p>010</p>
+<p>00128 22128</p>
+<p>8214</p>
+<p>1012</p>
+<p>86,02 86,60 8910</p>
+<p>שובש שאונש שאונש שכונש שבוכש שכוכש</p>
+<p>6514</p>
+<p>داود مهاجد وماجد وجاجد مداعد ८भोल-- स्वज्ञ भामिनिर्वज्ञ-खोनस</p>
+<p>016</p>
+<p>410 000 20100 28100 60100</p>
+<p>द्वादिश्मेजायनारतम नाश-यन हेथेका ।</p>
+<p>0&lt;168 621-8</p>
+<p>22.29 22/04 23/82 00/0</p>
+<p>680</p>
+<p>45129</p>
+<p>יוסל יאוגל הטוגל הצוגל</p>
+<p>20133 40123 68183 CC 30</p>
+<p>9.24</p>
+<p>100</p>
+<p>65/28</p>
+<p>50126 80106 80189</p>
+<p>9 8 9</p>
+<p>20185 20189 28105</p>
+<p>0319</p>
+<p>28/86 28/86</p>
+<p>86,24</p>
+<p>40.16</p>
+<p>Seles</p>
+<p>00/00</p>
+<p>2/28</p>
+<p>6510</p>
+<p>000</p>
+<p>02160</p>
+<p>02/28</p>
+<p>80/20</p>
+<p>22 28</p>
+<p>20,03</p>
+<p>80 89</p>
+<p>65/63</p>
+<p>2 2 2</p>
+<p>2/45 82/42</p>
+<p>5216</p>
+<p>20,25</p>
+<p>25 22</p>
+<p>59/85</p>
+<p>08/80</p>
+<p>SUS A</p>
+<p>58128</p>
+<p>20 02</p>
+<p>22 [2</p>
+<p>8 0 2</p>
+<p>9.20</p>
+<p>66 23</p>
+<p>20195 65195</p>
+<p>20.05</p>
+<p>98142 epice</p>
+<p>23 103</p>
+<p>02/60</p>
+<p>68122</p>
+<p>50128</p>
+<p>6/20 20/40</p>
+<p>2 68</p>
+<p>48 40</p>
+<p>¢ 0 08</p>
+<p>たりにの</p>
+<p>66128</p>
+<p>0142</p>
+<p>6815</p>
+<p>22 8</p>
+<p>0 0 N</p>
+<p>2150</p>
+<p>22/2</p>
+<p>3 fasta</p>
+<p>244</p>
+<p>सिथन</p>
+<p>2 4 45 5</p>
+<p>मिःह</p>
+<p>Red</p>
+<p>200</p>
+<p>243</p>
+<p>22,82</p>
+<p>683</p>
+<p>&lt; 21-92</p>
+<p>0000</p>
+<p>22/42</p>
+<p>もへい</p>
+<p>4128 628 28 28 88 86 88 62 88 62 88</p>
+<p>85103 86103 8168 89168 68168 60168 65168</p>
+<p>28/20</p>
+<p>465</p>
+<p>42/20 25/20</p>
+<p>でビラ</p>
+<p>42155</p>
+<p>よりわ</p>
+<p>22,09</p>
+<p>26/69</p>
+<p>• &lt; 142 8262</p>
+<p>2120 24120 24100 2400 20,89 28,20 28,80 28,20 28,20 28,00 28,00 28,80</p>
+<p>20120 42100</p>
+<p>8842</p>
+<p>رەر</p>
+<p>45/55</p>
+<p>28/84</p>
+<p>00 A</p>
+<p>22/20</p>
+<p>8 09</p>
+<p>૧૧. ૯૩ સંગ સંગ સંગ સંગ સાયગ લ્યાવ્ય લ્યાવ્ય લ્યાવ્ય લ્યાવ્ય સ્ટાપ્ય સ્ટાપ્ય સ્ટાપ્ય સ્ટાપ્ય સ્ટાપ્ય</p>
+<p>2.28</p>
+<p>26/08</p>
+<p>65100</p>
+<p>22120</p>
+<p>29122 29124 29109 29 84</p>
+<p>へとう</p>
+<p>AD 42 28 42 50 40 85 42</p>
+<p>シンシ</p>
+<p>Pajos 18/05 Polos Psios Psios</p>
+<p>والحك كالزك والك وعادك عدردك</p>
+<p>22188 32166 3010</p>
+<p>のへつ</p>
+<p>୧୨୯୦୨ ୨୯/୫୯ ୨୫/୦ ୧୯/୬୯ લાવિશ્વા આ જામ જે છે જે જે જે જે જે જે જે જે જે જે જે જે જે</p>
+<p>200</p>
+<p>80126 80169 85 88 88 0</p>
+<p>2160 215</p>
+<p>222</p>
+<p>64148 6 48 20 48 28 48 20 48</p>
+<p>02122 02/20 02/28</p>
+<p>6812 4012</p>
+<p>26180 26168. 2910</p>
+<p>ସାୟତ ଜଣ୍ଟତ ୬୫ାନତ ୫୦୮ନତ ୧୪:୮୦</p>
+<p>2186<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">6</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">7</a></sup><sup id="fnref:p80-3"><a class="footnote-ref" href="#fn:p80-3">8</a></sup><sup id="fnref:p80-4"><a class="footnote-ref" href="#fn:p80-4">9</a></sup><sup id="fnref:p80-5"><a class="footnote-ref" href="#fn:p80-5">10</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0059.jpg" alt="Page 59 of the scan: a picture, a plate or a page with little text." loading="lazy" width="562" height="875">
+<figcaption><strong>Scan page 59.</strong> Page 59 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 36–80 of the <a href="https://archive.org/details/in.ernet.dli.2015.337833">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p39-1">
+<p>স্থ্য ও মঙ্গল পিতধাতৃবিশিষ্ঠ, চন্দ্র ও শুক্র শ্লেমাধাতৃবিশিষ্ঠ, বৃহন্পতি ও বৃধ সমধা হ বিশিষ্ট, শনি ও রাছ বায়্লাভুবিশিষ্ট । ৫১&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>10 100</p>
+<p>110</p>
+<p>110 শনি</p>
+<p>110</p>
+<p>110 310</p>
+<p>40110</p>
+<p>110</p>
+<p>110 কেতৃ</p>
+<p>গ্রহদিগের কোন কোন গৃহে কিরপ দৃষ্টি, তাহা এই চক্র দষ্টে সহজে বোধগম্য হইবে। । । চিহ্নে একপাদ, ॥ । চিহ্নে ত্ইপাদ, ১ । চিহ্নে তিনপাদ ও &gt; চিহ্নে পূর্ণদৃষ্টি এবং • চিহ্নে দৃষ্টি নাই বুঝিতে হইবে।&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>গ্রহাণাং নৈসর্গিক-মিত্রজা-বিবেকঃ।</p>
+<p>মিত্রাণি সূর্য্যাচ্ছশি ভৌমজীবাঃ</p>
+<p>मृर्य्यान्मूर्खी मृर्य्यागगांदकीवाः।</p>
+<p>আদিতাশুক্রে রবিচন্দ্রভৌমাঃ</p>
+<p>বুধাৰ্কজৌ চন্দ্ৰজ ভাৰ্গবোঁ চ ॥ ৫৭</p>
+<p>ইতি দ্বীপিকা।&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>রা ১২</p>
+<p>199 201:089 দিবা ৩০।১০।২০</p>
+<p>১নং। কোষ্ঠীতে জাতকের জন্মকালে চন্দ্র কর্কট রাশিতে থাকায় জাতকের কর্কটরাশি ও তাহার রাশ্রাশ্রিত নাম হরেন্দ্রচন্দ্র হইল।</p>
+<p>পুনর্বস্থ নক্ষত্রের চতুর্থপাদে জন্ম হওয়ায় জাতকের নক্ষত্রপাদাশ্রিত নাম</p>
+<p>( ৭ পঠার শতপদচক্র দ্রষ্টব্য ) হি আদ্যক্ষর দ্বারা হীরালাল হইল। 010916 বুশ্চিক লগ্নধান &#36;180120 সমষ্টি 28158:00 ধন্য লগ্নমান 612019 সমষ্টি 50140:46 রশ্চিক লগমান পর্যান্ত যোগ করিয়া দেখা গেল যে, জাতদণ্ড সমষ্টিকত লগ্ন- মান অপেক্ষা অধিক হইতেছে ; স্নতরাং ইহাতে আঁরও লগ্নমান যোগ করার প্ররোজন দেখা যাইতেছে। তৎপরে ধত্র লগ্নমান যোগ করিয়া দেখা গেল যে, ন্ধাতদণ্ড পলাদি সমষ্টীকৃত লগমানের অন্তর্নিহিত হইয়াছে, অতএব জাতকের ধন্মলগ স্থিরীকৃত হইল। নিম্নে এই কোষ্ঠীর রাশিচক্র অস্কিত করিয়া তাহাতে জাতকের জন্মকালীন গ্ৰহ সংস্থান প্ৰদন্ত হইল।&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>ছাগ-সিংহ-র্যৈল গ্রে তৎস্থে সোরহথবা কুলে।</p>
+<p>রাশ্যংশ-সদৃশে গাত্রে জায়তে নালবেস্থিতঃ 💷 🖻</p>
+<p>যদি মেষ, সিংহ ও বয় ইহাদিগের কোন একটা রাশি জন্মলগ্ন হয় এবং তাহাতে ধদি শনি কিম্বা মঞ্চল অবস্থিতি করে, তাহা হইলে গর্জন সন্তান নাড়া- বেষ্টিত হইয়া ভূমিষ্ঠ হইবে। এ জাতবালকের কোন অঙ্গ নাড়ী ধারা বেষ্টিত ছিল, তাহা জানিতে হইলে লগকে নবাংশ করিয়া দেখিতে ইইবে যে, কোন নবাংশে জন্ম ইইয়াছে, তাহা জানিয়া সেই নবাংশ যে বাশি ইইবৈ, অঙ্গ বিভাগ শ্বন্ত সেই রাশিতে যে অঙ্গ বুঝাইবে, সেই আঙ্গে নাড়ীবেষ্টিত হইনা বালক ভূমিষ্ঠ শহইয়াছে; জানিতে হইবে ॥ ৫ ॥&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>101 101</p>
+<p>2010</p>
+<p>20/26</p>
+<p>20/05 25/0</p>
+<p>80)26</p>
+<p>246</p>
+<p>20120</p>
+<p>20/22</p>
+<p>000</p>
+<p>5120</p>
+<p>6122</p>
+<p>5/50</p>
+<p>308</p>
+<p>02:40</p>
+<p>286</p>
+<p>20188</p>
+<p>26/22</p>
+<p>000</p>
+<p>0/10</p>
+<p>シノン</p>
+<p>82162</p>
+<p>84.22</p>
+<p>60/20 A2:20 65/20</p>
+<p>うつん</p>
+<p>28/85</p>
+<p>20/02</p>
+<p>26100</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>29 83 82</p>
+<p>もくい</p>
+<p>20123&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-3">
+<p>66</p>
+<p>[Skt.] 48:02</p>
+<p>25/48</p>
+<p>2/20 20/50</p>
+<p>62185</p>
+<p>20120&#160;<a class="footnote-backref" href="#fnref:p80-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-4">
+<p>8 9</p>
+<p>&#36;148</p>
+<p>69.0</p>
+<p>360</p>
+<p>Fage</p>
+<p>57:5</p>
+<p>160&#160;<a class="footnote-backref" href="#fnref:p80-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-5">
+<p>eb k</p>
+<p>200&#160;<a class="footnote-backref" href="#fnref:p80-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. প্রথমোহধ্যায়ঃ।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. প্রথমোহধ্যায়ঃ।
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. তৃতীয় অধ্যায়।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. তৃতীয় অধ্যায়।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

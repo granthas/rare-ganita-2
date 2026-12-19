@@ -1,0 +1,827 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-14.html">
+<link rel="prev" href="chapter-13.html">
+<link rel="next" href="chapter-15.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. दशमोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-14.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 दशमोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 दशमोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11">Chapter 11: दशमोऽध्यायः<a class="headerlink" href="#chapter-11" title="Permanent link">&para;</a></h1>
+<h2 id="111">11.1 दशमोऽध्यायः<a class="headerlink" href="#111" title="Permanent link">&para;</a></h2>
+<p>CALCE IN COLUMN</p>
+<p>दशमोऽध्यायः</p>
+<p>अथातः सम्प्रवच्त्यामि प्रवर्षणं निबोधत ।</p>
+<p>प्रशस्तमप्रशस्तं च यथावदनुपूर्वतः ॥१॥</p>
+<p>अब प्रवर्षणका वर्णन किया जाता है। यह भी पूर्वकी तरह प्रशस्त-शुभ और अप्रशस्त-अश्रभ इस प्रकार दो तरहका होता है ॥१॥</p>
+<p>ज्येष्ठे मलमतिकम्य पतन्ति विन्द्वो यदा ।</p>
+<p>प्रवर्षणं तदां ज्ञेयं शुभं वा यदि वाऽशुभम् ।।२।।</p>
+<p>ज्येष्ठ मासमें मूळ नज्ञको विताकर यदि वर्षा हो तो उसके शुभाशुभका विचार करना चाहिए ॥२॥</p>
+<p>आषाढ़े शुक्लपूर्वासु ग्रीष्मे मासे तु पश्चिमे ।</p>
+<p>देवः प्रतिपदायां तु यदा कुर्यात् प्रवर्षणम् ।।३।।</p>
+<p>चतःषष्टिमाढकानि तदा वर्षति वासवः ।</p>
+<p>निष्पद्यन्ते च सस्यानि सर्वाणि निरुपद्रवम् ॥४॥</p>
+<p>मीध्म ऋतुमें शुक्ता प्रतिपदाको पूर्वाषाढ़ा नच्चत्रमें पश्चिम दिशासे बादल उठकर वर्षा हो तो दे४ आढक प्रमाण वर्षा होती है और निरुपट्रव-बिना किसी बाधाके सभी प्रकारके अनाज उत्पन्न होते हैं ॥३-४॥</p>
+<p>धर्मकामार्थां वर्तन्तें परचकं प्रणश्यति ।</p>
+<p>चेमं सुभि चमारोग्यं दशरात्रं त्वपग्रहम् ॥ १॥</p>
+<p>उक्त प्रकारके प्रवर्षणसे धर्म, काम और धन विद्यमान रहते हैं तथा क्षेम, सुभिज्ञ और आरोग्यकी वृद्धि होती है और परचक-परशासनका भय दूर हो जाता है किन्तु दस दिनके बाद पराजय होती है-अशुभ फल घटित होता है ॥४॥</p>
+<p>ें उत्तराभ्यामाषाढ़ाभ्यां यदा देवः प्रवर्षति ।</p>
+<p>विज्ञेया इरादशा द्रोणा अतो वर्षं सुभिचदम्' ॥६॥</p>
+<p>तदा निम्नानि वातानि मध्यमं वर्षणं भवेत् ।</p>
+<p>सस्यानां चापि निष्पत्तिः सुभिन्नं चेममेव च ॥७॥</p>
+<p>जब उत्तराषाढ़ा नज्ञत्रमें वर्षा होती है, तब १२ द्रोण प्रमाण जलकी वर्षा होती है तथा सभिन्न भी होता है। मन्द-मन्द् वायु चलता है, मध्यम वर्षा होती है, अनाजोंकी उत्पत्ति होती है, सुभिन्न और कल्याण-मंगल होते हैं ॥६-अ</p>
+<p>1. मेघवर्ष आ०, प्रवर्षन्तं मू० A. D. 1 २. अनुपूर्वशः मु० 1 ३. ज्येष्ठो मु० A. D. 1 ४. पतन्ते म॰ B. C. D. I 4. यथा मु॰ A. B. D. I इ. देवः मु॰ C. D. I . प्रतिपादनेह मु॰ C. I म. यद. मु० A., तदा मु० D. । १. माधवः आ० । १०. धर्मार्थकामा आ० । ११. प्रवर्तन्ते मु० A. D. । १२. प्रशाम्यन्ति मु० C. । १३. सुभित्तं मु० । १४. दशराजा मु० । १५. उत्तरां मु० C. । १६. विज्ञेयं म्o C. 1 १७. सुभिइकम् मुo A. । १८. वाप्यानि मुo B. ।</p>
+<p>भद्रवाहसंहिता</p>
+<p>अवणेन वारि विज्ञेयं श्रेष्ठं सस्यं च निर्दिशेदु ।</p>
+<p>चौराश्च प्रवलां जेया व्याधयोऽत्र प्रथग्विधाः ।।=।।</p>
+<p>चेपाण्यत्र प्ररोहन्ति दष्टानां नास्ति जीवितम् ।</p>
+<p>अष्टादशाहं जानीयादपग्रहं न संशयः ॥६॥</p>
+<p>यदि श्रवण नचत्रमें जलकी वर्षा हो तो अन्नकी उपज अच्छी होती है, चोरोंकी शक्ति बढ़ती है और अनेक प्रकारके रोग उत्पन्न होते हैं। खेतोंमें अन्नके अंक़र अच्छी तरह उत्पन्न होते हैं, दष्टों-च्होंके लिए तथा डांस, मच्छरोंके लिए यह वर्षा हानिकारक है, उनकी मृत्य होती है। अठारह दिनोंके पश्चान अपग्रह-पराजय तथा अशुभ फलकी प्राप्ति होती है, इसमें सन्देह नहीं ॥५-६॥</p>
+<p>आढकानि धनिष्ठायां सप्तपश्च समादिशेत् ।</p>
+<p>मही सस्यवती ज्ञेया वाणिज्यं च विनश्यति ॥१०॥</p>
+<p>1120-22122</p>
+<p>चेमं समित्रमारोग्यं सप्तरात्रभयग्रहः ।</p>
+<p>प्रवला दंष्ट्रिणो ज्ञेया मुषकाः शलभाः शुकाः ॥११॥</p>
+<p>धनिष्ठा नक्षत्रमें वर्षा हो तो उस वर्ष ४७ आढ़क वर्षा होती है, पृथ्वी पर फसल अच्छी उत्पन्न होती है और व्यापारका नाश होता है। इस प्रकारकी वर्षासे क्षेम-कल्याण, सभिज्ञ और आरोग्य होता है तथा सात दिनोंके उपरान्त अपग्रह-अशभका फल प्राप्त होता है। दन्तधारी प्राणी मूपक, पतंग, तोता आदि प्रवल होते हैं अर्थात् उनके द्वारा फसलको हानि पहेँचती है ॥१०-११॥</p>
+<p>खारीस्तु वारिणो विन्दात् सस्यानां चाप्युपद्रवम् ।</p>
+<p>चौरास्तु प्रवला ज्ञेया न च कश्चिद्पग्रहः ॥१२॥</p>
+<p>शतभिषा नक्षत्रमें वर्षो हो तो फसल उत्पन्न होनेमें अनेक प्रकारके उपहव होते हैं। चोरों की शक्ति बढतो है, किन्तु अशभ किसीको नहीं होता ॥१२॥</p>
+<p>पूर्वाभाद्रपदायां तु यदा मेघः प्रवर्षति ।</p>
+<p>चतुःषष्टिमाढकानि तदा वर्षति सर्वशः ॥१३॥</p>
+<p>सर्वधान्यानि जायन्ते बलवन्तश्च तस्कराः ।</p>
+<p>ैनाणकं "चुम्यते चापि दशरात्रमपग्रहः ॥१४॥</p>
+<p>पूर्वाभाद्रपद नज्ञमें जब मेघ वर्षता है तो उस समय सर्वत्र ६४ आढक प्रमाण वर्षा होती है। सभी प्रकारके अनाज उत्पन्न होते हैं, चोरोंकी शक्ति बढ़ती है तथा नेताओंके मनमें भी लोभ उत्पन्न हो जाता है और दस दिनके बाद अनिष्ट या अग्रुभ होता है ॥१३-१४॥</p>
+<p>१. प्रख्या आ० । २. नष्टानां मु० C. । ३. अवग्रहं मु० C. । ४. अविष्ठायाम् आ० १ भ. सप्तपञ्चाशतम् मु॰ C. । ६. वदेत् । ७. ज्ञेया मु॰ A. B. D. । म. अप्यपदवम् मु॰ A. ! ह. उपग्रह मु० A. 1 १०. नायकं मु० B. 1 ११. विभ्यते आ० ।</p>
+<p>HIT REPAIRS AND AND AND AND AND AND AND AND AND AND</p>
+<p>दशमोऽध्यायः</p>
+<p>नवतिराढकानि स्युरुत्तरायां समादिशेत् ।</p>
+<p>स्थलेषु वापयेद् वीजं सर्वसस्यं समृद्धयति ॥१४॥</p>
+<p>चेमं सुभिद्यमारोग्यं विंशद्रां त्रमपग्रहः ।</p>
+<p>दिवसानां विजानीयाद भद्रवाहवचो यथा ॥१६॥</p>
+<p>यदि प्रथम वर्षा उत्तराभाद्रपट नज्ञत्रमें हो तो ६० आढक प्रमाण जलकी वर्षा होती है। स्थलमें बोया गया बीज भी समृद्धिको प्राप्त होता है, तथा सभी प्रकारके अनाज बढते हैं। ज्ञेम, सुभित्त और आरोग्यकी प्राप्ति होती है तथा २० दिनके पश्चात अपग्रह-अश्रम होता है, इस प्रकारका भद्रवाह स्वामीका वचन है ।।१४-१६।।</p>
+<p>चतुःपष्टिमाढकानीह रेवत्यामभिनिदिंशेत ।</p>
+<p>सस्यानि च समृद्धचन्ते सर्वाण्येव यथाक्रमम् ॥१७॥</p>
+<p>उत्पद्यन्ते च राजानः परस्परविरोधिनः ।</p>
+<p>यानयुग्यानि शोभन्ते वलवद्दंष्ट्रिवर्धनम् ॥१=॥</p>
+<p>यदि प्रथम वर्षा रेवती नज्ञत्रमें हो तो उस वर्ष ६४ आहक प्रमाण जलकी वर्षा होती है और कमानुसार सभी प्रकारके अनाजकी समृद्धि होती है। राजाओंमें परस्पर विरोध उत्पन्न होता है, सेना और दंष्ट्रधारी-चुहोंकी वृद्धि होती है ॥१७-१८॥</p>
+<p>एकोनानि त पञ्चाशदाढकानि समादिशेत ।</p>
+<p>अश्विन्यां कुरुते यत्र प्रवर्षणमसंशयः ॥१६॥</p>
+<p>भवेताम्रभये सस्यं पीड्यन्ते यवनाः शकाः ।</p>
+<p>गान्धारिकाश्च काम्बोजाः पाञ्चालाश्च चतृष्पदाः ॥२०॥</p>
+<p>यदि प्रथम वर्षा अश्विनी नच्छमें हो तो ४६ आढ़क जलकी वर्षा होती है, इसमें कोई भी सन्देह नहीं है। कार्तिकी और वैशाखो दोनों ही प्रकारकी फसल उत्पन्न होती है। यवन, शक, गान्धार, काम्बोज, पाख्नाल और चतुष्पद-चौपाएँ पीड़ित होते हैं अर्थात् उन्हें नाना प्रकारके कष्ट होते हैं ॥१६-२०॥</p>
+<p>एकोनविंशतिविंन्द्यादाढकानि न संशयः।</p>
+<p>भरण्यां वासवश्चैव यदा कुर्यात् प्रवर्षणम् ॥२१॥</p>
+<p>व्यालाः सरीस पाश्चैवम रणं व्याधयो रुजः ।</p>
+<p>सस्यं कनिष्ठं" विज्ञेयं प्रजाः सर्वाश्व दुःखिताः ॥२२॥</p>
+<p>जब प्रथम वर्षाका प्रारम्भ भरणी नज्ञत्रमें होता है, उस समय वर्ष भरमें निस्सन्देह उन्नीस आढक प्रमाण जलको वर्षा होती है। सर्प और सरीखप-दुमुही, विभिन्न जातियोंके सर्पादि, मरण, व्याधि, रोग आदि उत्पन्न होते हैं। अनाज भी निम्न कोटिका ही उत्पन्न होता है और प्रजाको सभी प्रकारसे कष्ट उठाना पडता है ॥२१-२२॥</p>
+<p>१. सर्वमुक्तं आ० । २. विंशरात्रं मु० A. B. D. । ३. उद्वेजन्ते मु० A. B. D. । ४. परस्पर- विरोधिकत मु० A., परस्परविनाशिनः मु० C. । ५. बलवटाष्ट्रवन्धनम् मु० । ६. एकान्युनानि मु० C. । . भवेत् मु०, भवे मु०, D., भवेतत् मु० C. । म. वापि मु० C. । १. शकाम्बोजाः आ० । १०. मृत्युच्याधितो चिविधरुजैः मु॰ A. 1 ११. कनिष्ठकं ज्ञेयं ।</p>
+<p>भद्रबाहसंहिता</p>
+<p>आढकान्येकपञ्चाशत् कृत्तिकासु समादिशेत् ।</p>
+<p>तदा त्वपग्रहो ज्ञेयः सप्तविंशतिरात्रकः ॥२३॥</p>
+<p>द्विमासिकस्तदा 'देवश्चित्रं सस्यमुपद्रवम् ।</p>
+<p>निम्नेषु वापयेद वीजं भयमग्नेविंनिर्दिशेत् ॥२४॥</p>
+<p>यदि प्रथम वर्षा कृत्तिका नक्षत्रमें हो तो ५१ आढक प्रमाण वर्षा समभन्ती चाहिए और २७ दिनोंके उपरान्त अनिष्ट समझना चाहिए। उस वर्ष मेघ दो महीने तक ही वरसते हैं, अनाजकी उत्पत्तिमें भी विघन आते हैं, अतः निम्न स्थानोंमें वीज बोना अच्छा होता है । इस वर्षमें अग्निका भय भी समभता चाहिए ॥२३-२४॥</p>
+<p>आढकान्येकविंशच रोहिण्यामभिवर्षति ।</p>
+<p>अपग्रहं निजानीयात् सर्वमेकादशाहिकाम् ॥२५॥</p>
+<p>सभिन्नं चेममारोग्यं नैऋंतीयं बहुदकम् ।</p>
+<p>स्थलेषु वापयेद् वीजं राज्ञो विजयमादिशेत् ॥२६॥</p>
+<p>यदि प्रथम वर्षा रोहिणी नज्ञत्रमें हो तो ८१ आढक प्रमाण उस वर्ष जल वरसता है और ११ दिनोंके बाद अपग्रह-अनिष्ट होता है। क्षेम, सुभिन्न और आरोग्य समझना चाहिए। नैऋत्य दिशाकी ओरसे बादल उठकर अधिक जलकी वर्पा करते हैं। स्थलमें बीज बोने पर भी अच्छो फसल उत्पन्न होती है तथा राजाकी विजयकी सूचना भी समझनी चाहिए ॥२४-२६॥</p>
+<p>आदकान्येकनवति सौम्ये प्रवर्षते यदा ।</p>
+<p>अपग्रहं तदा विन्दात् सर्वमेकादशाहिकम् ।</p>
+<p>तदाऽप्यपग्रहं विन्दाद् वासराणि चतुर्दश ॥२७॥</p>
+<p>महामात्याश्व पीडचन्ते इतुधाव्याधिश्व जायते ।</p>
+<p>ेचेमं सभिचमारोग्यं दंष्ट्रिणः प्रवलास्तदा ॥२=॥</p>
+<p>यदि प्रथम वर्षा मृगशिरा नज्ञत्रमें हो तो ८१ आढक प्रमाण उस वर्ष जलकी वर्षा समभ लेनो चाहिए और चौदह दिनके उपरान्त अपग्रह-अनिष्ट समझना चाहिए । प्रधानमन्त्रीको पीड़ा, अनेक प्रकारके रोग, सुभिक्ष एवं चूहोंका प्रकोप उस वर्षमें समभाना चाहिए ॥२७-२५</p>
+<p>आढकानि तु द्वात्रिंशदाद्रीयाआपि निर्दिशेत्।</p>
+<p>दुर्भित्तं व्याधिमरणं सस्यधातमुपद्रवम् ॥२६॥</p>
+<p>श्रावणे प्रथमे मासे 'वर्ष वा न च वर्षति ।</p>
+<p>प्रोष्ठपदं च वर्षित्वा शेषकालं न वर्षति ॥३०॥</p>
+<p>यदि प्रथम वर्षा आर्द्रामें हो तो ३२ आढक प्रमाण उस वर्ष जलकी वर्षा होती है। उस वर्ष दुर्भिक्ष, नाना प्रकारकी व्याधियाँ, मृत्यु और फसलको वाधा पहुँचानेवाले अनेक प्रकारके १. मेघः मु० । २. नवतिं मु० । ३. विनिदिशेत् मु० । ४. मुद्रित प्रतिमें 'चेमं सुभिचमारोग्यं' पाठ मिलता है। ५. तदाऽप्यपग्रहं विन्दात् वासराणि चतुरंशः मु०। ६. बहुव्याधि विनिदिंशेत् । ७. सुभिद्यं चैव विज्ञेयं दंष्ट्रिणः प्रवलास्तथा । म. अभिनिदिशेत् मु० । १. वर्षित्वा न च वर्षति, वर्षच्चेव पुनः पुनः मु० C. ।</p>
+<p>दशमोऽध्यायः उपद्रव होते हैं । आवण मासके प्रथम पत्त-कुष्ण पत्तमें अनेक बार वर्षा होती है, किन्तु भाद्रपद मासमें एक बार जल वर्षता है, फिर वर्षा नहीं होती ॥२६~३०॥</p>
+<p>आढकान्येकनवतिं विन्द्याचैव पुनर्वसौ ।</p>
+<p>सस्यं निष्पद्यते चित्रं व्याधिश्र प्रवलां भवेत् ॥३१॥</p>
+<p>यदि पुनर्वसु नच्त्रमें प्रथम वर्षा हो तो ८१ आढक प्रमाण उस वर्ष जलकी वर्षा होती है, उस वर्ष धान्य-अनाज शीघ्र ही उत्पन्न होता है । और रोगोंका जोर रहता है ॥३१॥</p>
+<p>चत्वारिंशच हे वाऽपि जानीयादाढकानि च</p>
+<p>पुष्येग मन्दवृष्टिश्व निम्ने वीजानि वापयेत् ॥३२॥</p>
+<p>पत्तमश्वयुजे चापि पत्तं प्रोष्ठपदे तथा।</p>
+<p>अपग्रहं विजानीयात् बहुलेऽपि प्रवर्षतिँ ॥३३॥</p>
+<p>पुष्य नच्चत्रमें प्रथम वर्षा हो तो ४२ आढक प्रमाण जल वर्षता है। वर्षा मन्द-मन्द धीरे-धीरे होती है, अतः निम्न स्थानों पर बीज बोनेसे अच्छी फसल उत्पन्न होती है। आश्विन और भाद्रपद मासमें ऋष्ण पत्तमें अपग्रह-अनिष्ट होता है तथा वर्षा भी इन्हीं पत्तोंमें होती है ॥३२-३३॥</p>
+<p>ेचतुष्पष्टिमाढकानीह तदा वर्षन्ति वासवः ।</p>
+<p>यदा श्लेषाञ्च कुरुते प्रथमे च प्रवर्षणम् ॥३४॥</p>
+<p>सस्यधातं विजानीयात् व्याधिभिश्चोद्केन तु ।</p>
+<p>साधवो दुःखिता ज्ञेया प्रोष्ठपदमपग्रहः ॥३४॥</p>
+<p>यदि आश्लेषा नचत्रमें प्रथम जलकी वर्षा हो तो उस वर्ष ६४ आढक प्रमाण जलकी वर्षा होती है। फसलमें रोग अनेक प्रकारके लगते हैं, नाना प्रकारके रोगोंसे जनतामें आतड़ व्याप्त रहता है, साधुओंको अनेक प्रकारके कष्ट होते है तथा भाद्रपद मासमें अपग्रह-अनिष्ट होता है ॥३४-३४॥</p>
+<p>मधासु खारी विज्ञेया सस्यानाञ्च समुद्भवः ।</p>
+<p>कुचिन्याधिश्र बलवाननीतिश्र तु जायते ॥३६॥</p>
+<p>यदि मधा नच्त्रमें प्रथम जलकी वर्षा हो तो सवारी प्रमाण-१६ द्रोण जलकी वर्षा उस वर्ष होती है और अनाजकी उत्पत्ति खुब होती है। पेटके नाना प्रकारके रोग उत्पन्न होते हैं और न्याय-नीतिका प्रचार होता है ॥३६॥</p>
+<p>फाल्गुनीषु च पूर्वासु यदा देवः प्रवर्षति ।</p>
+<p>खारी तदाऽऽदिशेत् पूर्णां तदा स्त्रीणां सुखानि च ॥३७॥</p>
+<p>सस्यानि फलवन्ति स्युर्वाणिज्यानि दिशन्ति च।</p>
+<p>अपग्रहश्वतुस्त्रिशच्छावणे सप्तरात्रिकः ॥३८॥<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">1</a></sup></p>
+<p>भद्रबाहसंहिता 900</p>
+<p>यदि पूर्वाफाल्गुनी नज्ञत्रमें प्रथम वर्षा हो तो उस वर्ष खारी प्रमाण-१६ द्रोण जलकी वर्षा होती है। स्त्रियोंको अनेक प्रकारका सुख प्राप्त होता है। ऊषि और वाणिज्य दोनों ही फसल होते हैं। २४ दिनोंके पश्चात् अर्थात् आवणमासमें ७ दिन व्यतीत होने पर अपग्रह- अनिष्ट होता है ॥३७-३८॥</p>
+<p>उत्तरायां तु फाल्गुन्यां पष्टिसप्त च निर्दिशेत ।</p>
+<p>आढकानि समित्तं च त्रेममारोग्यमेव च ॥३६॥</p>
+<p>बहुजा दीना शीलाश्व धर्मशीलाश्व साधवः ।</p>
+<p>अपग्रहं विजानीयात् कार्तिके द्वादशाहिकम् ॥४०॥</p>
+<p>उत्तराफाल्गुनी नज्ञत्रमें प्रथम वर्षा हो तो उस वर्ष ६७ आढक प्रमाण जलकी वर्षा होती है तथा सुभिन्न, क्षेम और आरोग्यकी प्राप्ति होती है। सभी मनुष्योंमें दानशीलता और साधुओंके धर्मशोलताकी वृद्धि होती है। कात्तिक मासमें १२ दिन व्यतीत होने पर अपग्रह- अनिष्ट होता है ॥३१-४०॥</p>
+<p>पञ्चाशीतिं विजानीयात् हस्ते प्रवर्षणं यदा ।</p>
+<p>तदा निम्नानि वाप्यानि पञ्चवर्णं च जायते ॥४१॥</p>
+<p>सङ्ग्रामाश्रानुवर्धन्ते शिल्पिकानां सुखोत्तमम् ।</p>
+<p>आवणाश्वयुजे3 मासि3 तथा कार्तिकमेव च ॥४२॥</p>
+<p>अपग्रहं विजानीयान्मासि मासि दशाहिकम् ।</p>
+<p>चौराश्च बलवन्तः स्युरुत्पद्यन्ते च पार्थिवाः ॥४३॥</p>
+<p>हस्त नज्ञमें जब प्रथम वर्षा होती है तो २५ आढक प्रमाण जल उस वर्ष वर्षता है। निम्न स्थानोंकी वापियाँ-वावड़ियाँ पंचवर्णात्मक हो जाती हैं। इस वर्षमें युद्धकी युद्धि होती है, शिल्पियोंको उत्तम सुख प्राप्त होता है। आवण, आश्विन और कात्तिक इन तीनों महीनोंमेंसे प्रत्येक महीनेमें १० दिन तक अपग्रह-अनिष्ट समझना चाहिए। चोर, सेना-योदा और नृपतियोंकी उत्पत्ति होती है अर्थात् उक्त वर्षमें चोरों की, सैनिकोंकी और नृपतियोंकी उत्पत्ति होती है ॥४१-४३॥</p>
+<p>द्वात्रिंशमाढकानि स्युश्वित्रायाञ्चं प्रवर्षणम् ।</p>
+<p>चित्रं विन्दात् तदा सस्यं चित्रं वर्षं प्रवर्षतिः ॥४४</p>
+<p>निम्नेषु वापयेदु वीजं स्थलेषु परिवर्जयेतु ।</p>
+<p>मध्यमं तं विजानीयाद् भद्रवाहुवचो यथा ॥४४॥</p>
+<p>चित्रा नच्नत्रमें जिस वर्ष प्रथम वर्षा होती है, उस वर्ष २२ आढक प्रमाण जलकी वर्षा होती है। अनाजको उत्पत्ति भी विचित्र रूपसे होती है और यह वर्ष भी विचित्र ही होता है। इस वर्ष निम्न स्थानों-आर्द्र स्थानोंमें बीज बोना चाहिए, ऊँचे स्थलोंमें नहीं, क्योंकि यह वर्ष मध्यम होता है, ऐसा भद्रवाह स्वामीका वचन है ॥४४-४४॥</p>
+<p>१. दानशीलाश्च मनुजा मु० । २. युजौ मु० । ३. मासौ मु० । ४. मासे मासे मु० । ५. वर्षण बदा मु० । ६. विनिर्दिशेत् मु० ।</p>
+<p>909</p>
+<p>दशमोऽध्यायः</p>
+<p>द्वात्रिंशदाढकानि स्युः स्वातौ स्याचेत् प्रवर्षणम् ।</p>
+<p>वायरमिरनावृष्टिः वर्षमेकं तु वर्षति ॥४६॥</p>
+<p>स्वाती नज्ञमें प्रथम वर्षा हो तो ३२ आढक प्रमाण वृष्टि होती है। इस वर्षमें एक ही महीने तक जलकी वर्षा होती है। वायु चलता है तथा अनावृष्टि होती है ॥४६॥</p>
+<p>विशाखासु विजानीयात् खारिमेका न संशयः ।</p>
+<p>सस्यं निष्पद्यते चापि वाणिज्यं पीड्यते तदा ॥४७॥</p>
+<p>अपग्रहं त विजानीयाद दशाहं प्रौष्ठपादिकम् ।</p>
+<p>चेमं सभिचमारोग्यं तां समा नाऽत्र संशयः ॥४८॥</p>
+<p>विशाखामें प्रथम वृष्टि हो तो एक खारीप्रमाण-१६ द्रोण निस्सन्देह जल वरसता है। फसल बहुत अच्छी होती है तथा व्यापार भी निर्बाधरूपसे चलता है। भाद्रपदमासमें दश दिन जाने पर अपग्रह-अनिष्ट होता है। यों इस वर्षमें निस्सन्देह क्षेम, सुभित्त, आरोग्यकी स्थिति होती है ॥४७-४८॥</p>
+<p>जानीयादनुराधायां खारिमेकां प्रवर्षणम् ।</p>
+<p>"तदा समिचं सचेमं परचकं प्रशाम्यति ॥४६॥</p>
+<p>दरं प्रवासिका यान्ति धर्मशीलाश्र मानवाः ।</p>
+<p>मैत्री च स्थावरा ज्ञेया शाम्यन्ते चेतयस्तदा ॥४०॥</p>
+<p>यदि अनुराधा नज्ञत्रमें प्रथम जल वर्षा हो तो एक खारी प्रमाण-१६ द्रोण प्रमाण जल उस वर्ष बरसता है। क्षेम, सुभिन्न और आरोग्य रहते हैं तथा परशासन भी शान्त रहता है। इस वर्ष दूरके प्रवासी भी वापस लौट आते हैं, सभी व्यक्ति धर्मात्मा रहते हैं। मित्रता स्थिर होती है तथा भय और आतङ्क नष्ट हो जाते हैं ॥४६-४०॥</p>
+<p>ज्येष्ठायामाढकानि स्युर्देशश्चाष्टौ विनिर्दिशेत् ।</p>
+<p>स्थलेषु वापयेद् वीजं तदा भृदाहविद्रवम् ॥ १॥</p>
+<p>ज्येष्ठा नज्ञमें प्रथम वर्षा हो तो १८ आढक प्रमाण जलकी वर्षा होती है। स्थलमें बीज वोने पर भी फसल उत्तम होती है; किन्तु भूकम्प, भूदाह, आदि उपद्रव भी होते हैं। तात्पर्य यह है कि ज्येष्टा नचत्रकी प्रथम वर्षा फसलके लिए उत्तम है ॥४१॥</p>
+<p>मुलेन खारी विज्ञेया सस्यं सर्वं समृद्धचते ।</p>
+<p>एकमूलानि पीडयन्ते 'वर्द्धन्ते तस्करा अपि ॥ १२॥</p>
+<p>मूल नज्ञमें प्रथम वर्षा हो तो एक खारी प्रमाण जल वरसता है और सभी प्रकारके अनाजोंकी उत्पत्ति खुब होती है। सैनिक-योद्धा पीड़ा प्राप्त करते हैं तथा चौरोंकी वृद्धि<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">2</a></sup></p>
+<p>भद्रबाहसंहिता 902</p>
+<p>एतद् व्यासेन कथितं समासाच्छूयतां पुनः।</p>
+<p>भद्रबाहुवचः श्रुत्वा मतिमानवधारयेत् ॥५३॥</p>
+<p>यह विस्तारसे वर्णन किया है, संक्षेपमें पुन सुनिये। भद्रबाहुके वचनोंको सुनकर वुद्धिमानोंको उनका अवधारण करना चाहिए ॥४३॥</p>
+<p>दात्रिंशदाढकानि स्यः नक्रमासेषु निर्दिशेत ।</p>
+<p>समच्त्रे द्विगुणितं तत् त्रिगुणं वाहिकेषु च ॥५४॥</p>
+<p>नकमास-अावणमासमें ३२ आढक प्रमाण वर्षा हो तो समक्षेत्रमें फसल दुगुनी और निम्न स्थल-आई स्थलोंमें तिगुनी फसल होती है ॥४४॥</p>
+<p>उल्कावत् साधनं चात्र वर्पणं च विनिर्दिशेत् ।</p>
+<p>शुभाऽशुभं ैतदा वाच्यं सम्यग् ज्ञात्वा यथाविधिं ॥ ४ ॥</p>
+<p>उल्काके समान वर्षणकी सिद्धि भी कर छेनी चाहिए तथा सम्यक् प्रकार जानकरके शभाशभ फलका निरूपण करना चाहिए ।।५४॥</p>
+<p>इति भद्रवाहके संहितायां महानै मित्तशास्त्रे सकलमारसमुच्चयवर्षगं</p>
+<p>नाम दशमोऽध्यायः परिसमाप्तः।</p>
+<p>विवेचन-वर्षाका विचार यद्यपि पूर्वोक्त अध्याओंमें भी हो चुका है, फिर भी आचार्य विशेष महत्ता दिखलानेके लिए पुनः विचार करते हैं प्रथम वर्षा जिस नज्ञमें होती है, उसीके अनुसार वर्षाके प्रमाणका विचार किया गया है। आचार्य ऋषिपत्रने निम्नप्रकार वर्षाका विचार किया है।</p>
+<p>यदि मार्गशीर्ष महीनेमें पानी वरसता है तो ज्येष्ठके महीनेमें वर्षाका अभाव रहता है। यदि पौषमासमें विजली चमक कर पानी वरसे तो आपाढ़के महीनेमें अच्छी वर्षा होती है। माध और फाल्गून महीनोंके शुक्लपत्तमें तीन दिनों तक पानी बरसता रहे तो छठवें और नौवें महीनेमें अवश्य पानी बरसता है। यदि प्रत्येक महीनेमें आकाशमें वादल आच्छादित रहें तो उस प्रदेशमें अनेक प्रकारकी बीमारियाँ होती हैं। वर्षके आरम्भभें यदि कृत्रिका नज्ञमें पानी वरसे तो अनाजको हानि होती है और उस वर्षमें अतिवृष्टि या अनावृष्टिका भी योग रहता है। रोहिणी नज्ञमें प्रथम वर्षा होने पर भी देशकी हानि होती है तथा असमयमें वर्षा होती है, जिससे फसल अच्छी नहीं उत्पन्न होती। अनेक प्रकारकी व्याधियाँ तथा अनाजकी मँहगी भी इस नज्ञमें पानी बरसनेसे होती है। परस्परमें कलह और विसंवाद भी होते हैं। मृगाशर नज्ञमें प्रथम वर्षा होनेसे अवश्य सुभिन्न होता है। फसल भी अच्छी उत्पन्न होती है। यदि सूर्य नन्त्र मुगशिर हो तो खण्डवृष्टि होती है तथा कृषिमें अनेक प्रकारके रोग भी लगते हैं। इस नज्ञकी वर्षा व्यापारके लिए भी उत्तम नहीं है। राजा या प्रशासकको भी कष्ट होते हैं। मन्त्रीपुत्र या किसी बड़े अधिकारीकी मृत्य भी दो महीनेमें होती है। आर्द्री नचत्रमें प्रथम जलकी वर्षी हो तो खण्डवृष्टिका योग रहता है, फसल साधारणतया आधी उत्पन्न होती है। चीनी, गृड, और मधुका भाव सस्ता रहता है। श्वेत रंगके पदार्थांमें कुछ मँहगो आती है। पुनर्वसु नज्ञमें प्रथम</p>
+<p>१. समासेन पुनः श्रणु । २. त्रिगुणं वाधितेषु च मु० । ३. ततो मु० । ४. क्रमम् मु० ।</p>
+<p>903</p>
+<p>दशमोऽध्यायः वर्षा हो तो एक महीने तक लगातार जल बरसता है। फसल अच्छी नहीं होती तथा बोया गया बोज भी मारा जाता है। आश्विन और कार्त्तिकमें वर्षाका अभाव रहता है और सभी वस्तएँ प्रायः मँहगी होती हैं, लोगोंमें धर्माचरणकी प्रवृत्ति होती है, यद्यपि रोग-व्याधियोंके लिए उक्त प्रकारका वर्ष अत्यन्त अनिष्टकर होता है, सर्वत्र अशान्ति और असन्तोप दिखलाई पड़ता है; फिर साधारण जनताका ध्यान धर्मसाधन की ओर अवश्य जाता है। पुष्य नज्ञमें प्रथम जल वर्षा होने पर समयानुकूल जलकी वर्षी एक वर्ष तक होती रहती है, कृषि बहुत उत्तम होती है, खाद्यात्री के सिवाय फलों और मेवोंकी अधिक उत्पत्ति होती है। प्रायः समस्त वस्तुओंके भाव गिरते हैं। जनतामें पूर्णतया शान्ति रहती है, प्रशासक वर्गको समृद्धि बढ़ती है। जनसाधारणमें परस्पर विश्वास और सहयोगकी भावनाका विकास होता है। यदि आश्लेषा नज्ञमें प्रथम जलकी वर्षा हो तो वर्षा उत्तम नहीं होती, फसलकी हानि होती है, जनतामें असन्तोष और अशान्ति फैलती है। सर्वत्र अनाजकी कमी होनेसे हाहाकार व्याप्त हो जाता है। अग्निभय और शास्त्रभयका आतङ्क उस प्रदेशमें अधिक रहता है। चोरो और ऌटका व्यापार अधिक बढ़ता है। दैन्यता और निराशाका संचार होनेसे राष्ट्रमें अनेक प्रकारके दोष प्रविष्ठ होते हैं। यदि इस नत्रत्रमें वर्षाके साथ ओले भी गिरें तो जिस प्रदेशमें इस प्रकारकी वर्षी हुई है, उस प्रदेशके लिए अत्यन्त भय- कारक समझना चाहिए। उक्त प्रदेशमें प्लेग, हैजा जैसी संक्रामक बीमारियाँ अधिक बढ़ती हैं, जनसंख्या घट जाती है। जनता सब तरहसे कष्ट उठाती है। आरलेषा नक्त्रमें तेज बायुके साथ वर्षा हो तो एक वर्ष पर्यन्त उक्त प्रदेशको कष्ट उठाना पड़ता है, धूल और कंकड़ पत्थरोंके साथ वर्षा हो तथा चारों ओर वादल मँडलाकार बन जावें, तो निश्चयतः उस प्रदेशमें अकाल पड़ता है तथा पशुओंको भी हानि होती है और अनेक प्रकारके कप्ट उठाने पड़ते हैं। प्रशासक वर्गके लिए उक्त प्रकारकी वर्षा भो कष्टकारक होती है।</p>
+<p>यदि मचा और पूर्वाफाल्गुनोमें प्रथम वर्षा हो तो समयानुकूछ वर्षा होती है, फसछ भी उत्तम होती है। जनतामें सब प्रकारका अमन-चैन व्याप्त रहता है। कलाकार और शिल्पियोंके लिए उक्त नक्षत्रोंकी वर्षा कष्टप्रद है तथा मनोरंजनके साधनोंकी कमी रहती है। राजनैतिक और सामाजिक दृष्टिसे उक्त नज़त्रोंकी वर्षा साधारण फल देती है। देशमें सभी प्रकारकी समृद्धि वढ़ती है और नागरिकमें अभ्युदयकी वृद्धि होती है । यद्यपि उक्त नच्चत्रोंकी वर्षा फसलकी वृद्धिके लिए शभ है, पर आन्तरिक शान्तिमें बाधक होती है। भीतरी आनन्द प्राप्त नहीं हो पाता और आन्तरिक अशान्ति बनी ही रह जाती है। उत्तराफाल्गुनी और हस्त नच्चत्रमें प्रथम वर्षा होनेसे सुभिन्न और आनन्द दोनोंकी ही प्राप्ति होती है। वर्षा प्रचुर परिमाणमें होती है, फसलकी उत्पत्ति भी अच्छी होती है। विशेषतः धानकी फसल खुव होती है। पशु पत्तियोंको भी शान्ति और सुख मिलता है। तृण और धान्य दोनोंकी उपज अच्छी होती है। आर्थिक शान्तिके विकासके लिए उक्त नचत्रोंके वर्षी होना अत्यन्त शुभ है। गुड़को फसल बहुत अच्छी होती है तथा गुड़का भाव भी सस्ता रहता है। जूटकी फसल साधारण होती है, इसका भाव भी आरम्भमें सस्ता, पर आगे जाकर तेज हो जाता है। व्यापारियोंके छिए भी उक्त नज्ज़ोंकी वर्षा सखदायक होती है। साधारणतः व्यापार बहुत ही अच्छा चलता है। देशमें कल-कारखानोंका विकास भी अधिक होता है। चित्रा नज्ञमें प्रथम जलकी वर्षी हो तो वर्षी अत्यन्त कम होती है, परन्तु भाद्रपद और आश्विनमें वर्षाका योग अच्छा रहता है। स्वातो नज्ञत्रमें प्रथम वर्षा होनेसे मामूळी वर्षा होती है। आवण मासमें अच्छा पानी वरसता है, जिससे फसल अच्छी हो जाती है। कार्त्तिको फसल साधारण हो रहती है, पर चैत्री फसल अच्छी हो जाती है: क्योंकि उक्त नज्ञकी वर्षा आश्विनमासमें भी जलकी वर्षाका योग उत्पन्न करती है। यदि विशाखा और अनुराधा नक्षत्रमें प्रथम जलकी वर्षा हो तो उस वर्षमें खुब जलकी वर्षा होती है।</p>
+<p>भद्रबाहसंहिता 108 तालाव और पोखरे प्रथम जलकी वर्पासे ही भर जाते हैं। धान, गेहूँ, जुट और तिलहनकी फसल विशेषरूपसे उत्पन्न होती है । व्यापारके लिए यह वर्ष साधारणतया अच्छा होता है । अनुराधामें प्रथम वर्षा होनेसे गेहूँमें एक प्रकारका रोग लगता है जिससे गेहूँकी फसल मारी जाती है। यद्यपि गन्नाकी फसल बहुत ही अच्छी उत्पन्न होती है। व्यापारकी दृष्टिसे अनुराधा नज्ञ- की वर्षा बहुत उत्तम है। इस नचुत्रमें वर्षा होनेसे व्यापारमें उन्नति होती है। देशका आर्थिक विकास होता है तथा कला-कौशलकी भो उन्नति होती है । ज्येष्ठ नज्ञमें प्रथम वर्षा होनेसे पानी बहुत कम बरसता है, पशुओंको कष्ट होता है। तृणकी उत्पत्ति अनाजकी अपेचा कम होती है, जिससे पालत पशुओंको कष्ट उठाना पड़ता है । मवेशीका माल सरता भी रहता है । दूध- की उत्पत्ति भो कम होती है, उक्त प्रकारकी वर्षा देशकी आर्थिक चतिको द्योतिका है। धन- धान्यकी कमी होती है, संक्रामक रोग बढते हैं। चेचकका प्रकोप विशेषरूपसे होता है। सम- शीतोष्णवाले प्रदेशोंको मौसम बदल जानेसे यह वर्षा विशेष कष्टकी सचिका है । तिलहन और तैलका भाव मँहगा रहता है, घृतकी भी कमी रहती है तथा प्रशासक और बड़े धनिक व्यक्तियों- को भी कष्ट उठाना पड़ता है। सेनामें परस्पर विरोध और जनतामें अनेक प्रकारके उपद्रव होते हैं । साधारण व्यक्तियोंको अनेक प्रकारके कष्ट उठाने पडते हैं । आश्विन और भाद्रपदके महीनों- में केवल सात दिन वर्षा होती है तथा उक्त प्रकारकी वर्षा फाल्गन मासमें घनघोर वर्षाकी सचना देती है जिससे फसल और अधिक नष्ट होती है। चैत्रके महीनोंमें जल वरसता है तथा ज्येष्ठमें भयंकर गर्मी पड़ती है जिससे महान कष्ट होता है।</p>
+<p>यदि मूळ नचत्रमें प्रथम वर्षा हो तो उस वर्ष सभी महीनोंमें अच्छा पानी बरसता है। फसल भी अच्छी उत्पन्न होती है। विशेषरूपसे भाद्रपद और आश्विनमें समय पर उचित वर्षा होती है, जिससे दोनों ही प्रकारकी फसलें बहुत अच्छी उत्पन्न होती हैं। व्यापारके लिए भी उक्त प्रकारकी वर्षा अच्छी होती है। खनिज पदार्थ और वन-सम्पत्तिकी बुद्धिके लिए उक्त प्रकारकी वर्षा बहुत अच्छी होती है। मूल नज्ञत्रकी वर्षा यदि गर्जनाके साथ हो तो माघमें भी जलकी वर्षा होती है। विजुली अधिक कड़के तो फसलमें कमी रहती है। शान्त और सुन्दर मन्द-मन्द वायुके चलते हुए वर्षा हो तो सभी प्रकारकी फसलें अत्युत्तम होती हैं। धानकी उत्पत्ति अत्यधिक होती है। गाय बैळ आदि मवेशीको भी चावल खानेको मिलते हैं। चावलका भाव भी सरता रहता है। गेहूँ, जौ और चनाकी फसल भी साधारणतः उत्तम होती है। चनेका भाव अन्य अनाजोंकी अपेक्षा मँहगा रहता है तथा दालवाले सभी अनाज महँगे होते हैं। यद्यपि इन अनाजोंकी उत्पत्ति भी अधिक होती है फिर भी इनका मूल्य वृद्धिंगत होता है। उत्तरायाढा नक्षत्रमें प्रथम वर्षो हो तो अच्छी वर्षा होती है तथा हवा भी तेजीसे चलती है। इस नचत्रमें वर्षा होनेसे चैत्रवाली फसल वहत अच्छी होती है, अगहनी धान भी अच्छा होता है: किन्तु कार्त्तिकी अनाज कम उत्पन्न होते हैं। नदियोंमें बाढ आती है, जिससे जनताको अनेक प्रकारके कष्ट सहन करने पडते हैं। भाइपद और पौपमें हवा चलती है, जिससे फसलको भी चति होती है। अवण नच्त्रमें प्रथम वर्षा हो तो कार्त्तिकमासमें जलका अभाव और अवशेष महीनोंमें जलकी वर्षा अच्छी होती है। भाद्रपदमें अच्छा जल बरसता है, जिससे धान, मकई, ज्वार और बाजराकी फसलें भी अच्छी होती है। आहिवनमें जलकी वर्षा शुक्ल पत्तमें होती है जिससे फसल अच्छी हो जाती है। गेहूँमें एक प्रकारका कोड़ा लगता है, जिससे इसकी फसलमें चति उठानी पड़ती है। उत्तम प्रकारको वर्षा आश्विन, कार्त्तिक और चैत्रके महीनोंमें रोगोंकी सचना भी देती हैं। छोटे बचोंको अनेक प्रकारके रोग होते हैं। स्त्रियोंके लिए यह वर्षा उत्तम है, उनका सम्मान बढता है तथा वे सब प्रकारसे शान्ति प्राप्त करती हैं। धनिष्ठा नचल्रमें जलकी प्रथम वर्षा होने पर पानी आवण, भाद्रपद, आश्विन, कार्त्तिक, माध और वैशाखमें</p>
+<p>दशमोऽध्यायः</p>
+<p>904 खब बरसता है। फसल कहीं-कहीं अतिवृष्टिके कारण नष्ट भी हो जाती है। आर्थिक दृष्टिसे उक्त प्रकारकी वर्षा अच्छी होती है । देशके वैभवका भी विकास होता है । यदि गर्जन-तर्जनके साथ उक्त नचत्रमें वर्षा हो तो उपर्युक्त फलका चतुर्थांश फल कम समझना चाहिए । व्यापारके लिए भी उक्त प्रकारकी वर्षा मध्यम है । यद्यपि विदेशोंसे व्यापारिक सम्बन्ध बढ़ता है तथा प्रत्येक वस्तुके व्यापारमें लाभ होता है। धनिष्ठा नज्ञत्रके आरम्भमें ही जलकी वर्षी हो तो फसल उत्तम और अन्तिम तीन घटियोंमें जल बरसे तो साधारण फल होता है और वर्षा भी मध्यम ही होती है। शतभिपा नचत्रमें जलकी प्रथम वर्षो हो तो बहुत पानी बरसता है। अगहनी फसल मध्यम होती है, पर चैती फसल अच्छी उपजती है। व्यापारमें हानि उठानी पड़ती है, जूट और चीनीके व्यापारमें साधारण लाभ होता है। पूर्वाभाद्रपद नक्षत्रके आरम्भकी पाँच घटियोंमें जल बरसे तो फसल मध्यम और वर्षा भी मध्यम होती है। माघ मासमें वर्षाका अभाव होनेसे चैती फसलमें कमी आती है। यद्यपि चातुर्मासमें जल खुब वरसता है, फिर भी फसलमें न्यूनता रह जाती है। अन्तिमकी घटियोंमें जलकी वर्षी होनेसे अगहनमें पानीकी वर्षा होती है, फसल भी अच्छी उत्पन्न होती है। धानकी फसलमें रोग लग जाते हैं, फिर भी फसल मध्यम हो ही जाती है । यदि उक्त नचत्रके मध्य भागमें वर्षा हो तो अधिक जलकी वर्षा होती है तथा आवश्यकतानुसार जल वरसनेसे फसल बहुत उत्तम होती है। व्यापारियोंके लिए उक्त प्रकारकी वर्षो हानि पहुँचानेवाळी होती है। यदि उत्तराभाद्रपद विद्ध पूर्वाभाद्रपदमें वर्षा आरम्भ हो तो शासकोंके लिए अशुभ कारक होती है तथा देशकी समृद्धिमें भी कमी आती है।</p>
+<p>उत्तराभाद्रपद नज्ञमें प्रथम वर्षा हो तो चातुर्मासमें अच्छी वर्षा होती है। फसल अधिक वृष्टिके कारण कुछ बिगड़ जाती है। कात्तिक मासमें आनेवाली फसलोंमें कमी होती है। चैती फसल अच्छी होती है। ज्वार और वाजराकी उत्पत्ति बहुत कम होती है। उत्तराभाद्रपदके प्रथम चरणमें वर्षा आरंभ होकर बन्द हो जाय तो कार्त्तिकमें पानी नहीं बरसता, अवशेष महीनोंमें वर्षा होती है। फसल भी उत्तम होती है। द्वितीय चरणमें वर्षा होकर तृतीय चरणमें समाप्त हो तो वर्षा समयानुकूल होती है और फसल भी उत्तम होती है। यदि उत्तराषाढ़ाके तृतीय चरणमें वर्षा हो तो चातुर्मासमें वर्षा होनेके साथ मार्गशीर्ष और माघमासमें भी पर्याप्त वर्षा होती है। चतुर्थचरणमें वर्षा आरम्भ हो तो भाद्रपद मासमें अत्यल्प पानी बरसता है। आश्विनमासमें साधारण वर्षा होती है। माघमें वर्षा होनेके कारण गेहूँ और चनेकी फसल बहुत अच्छी होती है। रेवती नज्ञत्रमें वर्षा आरम्भ हो तो अनाजका भाव ऊँचा जाता है, वर्षा साधा- रणतः अच्छी होती है । श्रावणमासके शुक्छपत्तमें केवछ पाँच दिन ही वर्षा होनेका योग रहता है। भाद्रपद और आश्विनमें यथेष्ट जल बरसता है। भाद्रपद मासमें वस्त्र और अनाज मँहगे होते हैं। कार्त्तिक मासके अन्तमें भी जलकी वर्षी होती है। रेवती नज्ञके प्रथम चरणमें वर्षी होनेपर चातुर्मासमें यथेष्ट वर्षा होती है तथा पौष और माघमें भी वर्षा होनेका योग रहता है। वस्तओंके भाव अच्छे रहते हैं। गुड़के व्यापारमें अच्छा लाभ होता है। देशमें सुभिन्न और सख-शान्ति रहती है। यदि रेवती नच्त्र लगते ही वर्षा आरम्भ हो जाय तो फसल के लिए मध्यम है: क्योंकि अतिवृष्टिके कारण फसल खराब हो जाती है। चैती फसल उत्तम होती है, अगहनोमें भी कमी नहीं आती; केवल कार्त्तिकीय फसलमें कमी आती है। मोटे अनाजोंकी उत्पत्ति कम होती है । आवणके महीनेमें प्रत्येक वस्तु मँहगी होती है । यदि रेवती नज़त्रके तृतीय चरणमें वर्षा हो तो भाद्रपद मास सुखा जाता है; केवल हल्की वर्षा होकर रुक जाती है। आश्विनमासमें अच्छी वर्षा होती है, जिससे फसल साधारणतः अच्छी हो जाती है। आवणसे आश्विनमास तक सभी प्रकारका अनाज मँहगा रहता है। अन्य वस्तुओंमें साधारण लाभ होता है। घीका भाव इस वर्षमें अधिक ऊँचा रहता है। मवेशीकी भी कमी रहती है, मवेशीमें</p>
+<p>भद्रवाहसंहिता 908 एक प्रकारका रोग फैळता है, जिससे मवेशीकी चति होती है। द्वितीय चरणके अन्तमें वर्षा आरम्भ होनेपर वर्षके लिए अच्छा फलादेश होता है । गेहूँ, चना और गुड़का भाव प्राय: सस्ता रहता है, केवल मूल्यवान् धातुओंका भाव ऊँचा उठता है। खनिज पदार्थोंकी उत्पत्ति इस वर्षमें अधिक होती है तथा इन पदार्थों के व्यापारमें भी लाभ रहता है। रेवती नज्ञके तृतीय चरणमें वर्षा हो तो प्रायः अनावृष्टिका योग समझना चाहिए। आवणके पाँच दिन, भादोंमें तीन दिन और आश्विनमें आठ दिन जलकी वर्षा होती है। फसल निकुष्ट श्रेणीकी उत्पन्न होती है, वस्तुओंके भाव मँहगे रहते हैं। देशमें अशान्ति और ऌट-पाट अधिक होती है। चतुर्थ चरणमें वर्षा होनेसे समयानुकूल पानी बरसता है, फसल भी अच्छी होती है। व्यापा रियोंके लिए भी यह वर्षा उत्तम होती है। यदि रेवती नज्ञका क्षय हो और अश्विनीमें वर्षा आरम्भ हो तो इस वर्ष अच्छी वर्षा होती है; पर मनुष्य और पशुओंको अधिक शीत पड़नेके कारण महान कष्ट होता है। फसलको भी पाला मारता है। यदि अश्विनी नच्चत्रके प्रथम चरणमें वर्षा आरम्म हो तो चातुर्मासमें अच्छी वर्षा होती है, फसल भी अच्छी उत्पन्न होती है। विशे- षतः चैती फसल बड़े जोरकी उपजती है तथा मनुष्य और पशुओंको सुख-शान्ति प्राप्त होती है। यद्यपि इस वर्ष वाय और अग्निका अधिक प्रकोप रहता है। फिर भी किसी प्रकारकी वड़ी चति नहीं होती है। ब्रीष्म ऋतुमें छ अधिक चलती है, तथा इस वर्ष गर्मा भी भीषण पड़ती है। देशके नेताओं में मतभेद एवं उपद्रव होते हैं। व्यापारियों के लिए उक्त प्रकारकी वर्षा अधिक लाभदायक होती है। प्रथम चरणके लगते ही वर्षा आरम्भ हो और समस्त नज्ञके अन्त तक वर्षा होती रहे तो वर्ष उत्तम नहीं रहता है। चातुर्मासके उपरान्त जल नहीं बरसता, जिससे फसल अच्छी नहीं होती। तृतीय चरणमें वर्षा होने पर पौषमें वर्षाका अभाव तथा फाल्गुनमें वर्षा होती है। इस चरणमें वर्षाका आरम्भ होना साधारण होता है। वस्तुओंके भाव नीचे गिरते हैं। आश्विनमाससे वस्तुओंके भावोंमें उन्नति होती है। व्यापारियोंको अशान्ति रहती है, वाजारभाव प्रायः अस्थिर रहता है । चतुर्थचरणमें वर्षा आरम्भ होने पर इस वर्ष उत्तम वर्षा होती है । सभी प्रकारके अनाज अच्छी तादादमें उत्पन्न होते हैं। भरणीनज्ञत्रमें वर्षा आरम्भ हो तो इस वर्ष प्रायः वर्षाका अभाव रहता है या अल्प वर्षा होती है। फसलके लिए भी उक्तनज्ञमें जलकी वर्षी होना अच्छा नहीं है। अनेक प्रकारकी बीमारियाँ भी उक्तनज्ञत्रमें वर्षा होने पर फैलती हैं। यदि भरणीका ज्ञय हो और कृत्तिका भरणीके स्थान पर चल रहा हो तो प्रथम वर्षाके लिए बहुत उत्तम है। भरणीका प्रथम और तृतीय चरण अच्छे हैं, इनके वर्षा होने पर फसल प्रायः अच्छी होती है तथा जनतामें शान्ति रहती है। यद्यपि उक्त चरणमें वर्षा होने पर भी जलकी कमी ही रहती है, फिर भी फसल हो जाती है। द्वितीय और चतुर्थ चरणमें वर्षी हो तो वर्षा के अभावके साथ फसलका भी अभाव रहता है। प्रायः सभी वस्तुएँ मँहगी हो जाती हैं, व्या- पारियोंको भी साधारण ही लाभ होता है। नाना प्रकारकी व्याधियाँ भी फैलती है।</p>
+<p>यहाँ वर्षका आरम्भ श्रावण कृष्ण प्रतिपदाको मानना होगा तथा उसके वाद ही या उसी दिन जो नज्ञत्र हो उसके अनुसार उपयुक्त कमसे फलाफल अवगत करना चाहिए। समस्त वर्षका फल आवणकृष्ण प्रतिपदासे ही अवगत किया जाता हैं।</p>
+<p>वर्षाका प्रमाण निकालनेका विशेष विचार--जिस समय सूर्य रोहिणी नज्ञत्रमें प्रवेश करे, उस समय चार घड़ा सुन्दर स्वच्छ जल मँगावे और चतुष्कोण घरमें गोवर या मिट्टीसे लिप कर पवित्र चौक पर चारों घड़ोंको उत्तर, पूर्व, दत्तिण और पश्चिम कमसे स्थापित कर दे और चन जलपूरित घड़ोंको उसी स्थान पर रोहिगी नजत्र पर्यन्त १५ दिन तक रखे, उन्हें तनिक भी अपने स्थानसे इधर-उधर न उठावे। रोहिणी नज्ञत्रके वीत जाने पर उत्तर दिशावाले घड़ेके जलका निरोच्चग करे। यदि उस घड़ामें पूर्णवार समस्त जल मिले तो आवणभर खुव वर्षा होगी। आधा खाली होवे तो आधे महीने वृष्टि और चतुर्थांश जल अवरोष हो तो चौथाई वर्षा एवं जलसे शत्य घडा देखा जाय तो आवणमें वर्षाका अभाव सममना चाहिए। तात्पर्य यह है कि उत्तर दिशाके घडेके जलप्रमाणसे ही आवणमें वर्षाका अनुमान लगाया जा सकता है। जितना कम जल घड़ेमें रहेगा, उतनी ही कम वर्षा होगी । इसी प्रकार पूर्व दिशाके घड़ेसे भाद्रपद मासकी वर्षा, दत्तिण दिशाके घडेसे आश्विन मासकी वर्षा, और पश्चिमके घडेके जलसे कार्त्तिककी वर्षाका अनुमान करना चाहिए । यह एक अनुभुत और सत्य वर्षा परिज्ञानका नियम है ।</p>
+<p>चित्र</p>
+<p>पूर्व-भाइपद</p>
+<p>वेदी या चतुष्कोण घर का भाग</p>
+<p>दचिण</p>
+<p>कात्तिक-पश्चिम</p>
+<p>वर्षाका विचार रोहिणी चक्रके अनुसार भी किया जाता है। 'वर्षप्रवोध'में मेघविजय प्राणिने इस चक्रका उल्लेख निम्न प्रकार किया है।</p>
+<p>राशिचकं लिखित्वादौ मेपसंकान्ति भादिकम् ।</p>
+<p>अष्टाविंशतिकं तत्र लिखेन्नचत्रसङ्कले॥</p>
+<p>सन्धी द्वयं जलं दद्यादन्यन्नैकैकमेव च।</p>
+<p>चत्वारः सागरास्तत्र सन्धयश्चाष्टसंख्यया ॥</p>
+<p>श्रङ्गाणि तत्र चत्वारि तटान्यष्टौ स्मृतानि च।</p>
+<p>रोहिणी पतिता यत्र ज्ञेयं तत्र श्रभाशभम् ॥</p>
+<p>जाता जलप्रदस्येषा चन्द्रस्य परमप्रिया ।</p>
+<p>समुद्रति महाबृष्टिस्तटे बृष्टिश्च शोभना ॥</p>
+<p>पर्वते विन्दमात्रा च खण्डवृष्टिश्च सन्धिषु ।</p>
+<p>सन्धौ बणिक गृहे वासः पर्वते कुम्भकृदगृहे ॥</p>
+<p>मालाकारगृहे सिन्धौ रजकस्य गृहे तटे ।</p>
+<p>अर्थात सर्यकी मेष संक्रान्तिके समय जो चन्द्रनचुत्र हो, उसको आदिकर अट्टाईस नचुत्रों को क्रमसे स्थापित करना चाहिए। इनमें दो-दो श्रंगमें, एक-एक नत्तत्र सन्धिमें, और एक-एक तटमें स्थापित करे । यदि उक्त कमसे रोहिणी समुद्रमें पड़े तो अधिक वर्षा, शृहमें पड़े तो थोड़ी वर्षा. सन्धिमें पड़े तो वर्षाभाव और तटमें पड़े तो अच्छी वर्षा होती है। यदि रोहिणी नचत्र मन्धिमें हो तो वैश्यके घर, पर्वत पर हो तो कुम्हारके घर, सिन्धुमें हो तो मालीके घर और तटमें हो तो धोबीके घर रोहिणीका वास समझना चाहिए। रोहिणीचकमें अश्विनी नज्ञत्रके स्थान पर मेप सर्यसंकान्तिका नचत्र रखना होगा।</p>
+<p>वर्षका विशेष विचार एवं अन्य फलादेश-यदि माधमासमें मेघ आच्छादित रहें और</p>
+<p>भद्रबाहसंहिता 105</p>
+<p>रोहिणी-चक्र</p>
+<p>सन्धि रोहिणी</p>
+<p>उत्तरा भाइपद सन्धि</p>
+<p>STATES.</p>
+<p>सिन्ध</p>
+<p>ALL ALL</p>
+<p>Ballate</p>
+<p>अधिनी</p>
+<p>कृत्तिका शतभिषा सन्धि</p>
+<p>रेवती</p>
+<p>भरणी</p>
+<p>पुनदंसु</p>
+<p>धनिष्टा</p>
+<p>तत्र</p>
+<p>सिन्ध</p>
+<p>पुच्य</p>
+<p>सिन्ध</p>
+<p>आश्लेपा</p>
+<p>अभिजित</p>
+<p>গ্ৰবগ</p>
+<p>मधा तट</p>
+<p>उत्तरापाडा तट पूर्वांपाड़ा सन्धि</p>
+<p>Berleieren</p>
+<p>सिन्ध</p>
+<p>स्वाती</p>
+<p>अनु-</p>
+<p>चित्रा</p>
+<p>तन्य हस्त</p>
+<p>विशाखा</p>
+<p>राधा</p>
+<p>उयेषा सन्धि चैत्रमें आकाश निर्मल रहे तो पृथ्वीमें धान्य अधिक उत्पन्न हों और वर्षा अधिक मनोरम होती है। चैत्र शुक्लपत्तमें आकाशमें बादलोंका छाया रहना शुभ समभा जाता है। यदि चैत्र शुक्ला पंचमीको रोहिणी नज्ञत्र हो और इस दिन बादल आकाशमें दिखलायी पड़ें तो निश्चयसे आगामी वर्ष अच्छी वर्षा होती है। सुभिन्न रहता है तथा प्रजामें सुख-शान्ति रहती है। सूर्य जिस समय या जिस दिन आर्द्रामें प्रवेश करता है, उस समय या उस दिनके अनुसार भी वर्षा और समिज्ञका फल ज्ञात किया जाता है। आचार्य मेघ महोदय गार्गने लिखा है कि सूर्य रविवारके दिन आर्द्री नक्षत्रमें प्रवेश करें तो वर्षाका अभाव या अल्पवृष्टि, देशमें उपद्रव, पशुओंका नाश, फसलकी कमी, अन्नका भाव मँहगा एवं देशमें उपट्रव आदि फल घटित होते हैं। सोमवारको आर्द्रोमें रविका प्रवेश हो तो समयानुकूल यथेष्ट वर्षा, सुभिक्ष, शान्ति, परस्पर मेल-मिलापकी वृद्धि, सहयोगका विकास, देशकी उन्नति, व्यापारियोंको लाभ, तिलहनमें विशेष लाभ, वस्त- व्यापारका विकास एवं घृत सस्ता होता है। मंगलवारको आर्द्रोमें रविका अवेश हो तो देशमें धनकी हानि, अग्निभय, कलह-विसंवादोंकी वृद्धि, जनतामें परम्पर संघर्ष, चोर-छुटेरोंकी उन्नति, साधारण वर्षा, फसलमें कमी और वन एवं खनिज पदार्थोंकी उत्पत्तिमें कमी होती है। बुधवारको आर्द्रामें सूर्यका प्रवेश हो तो अच्छी वर्षा, सुभिन्न, धान्य भाव सस्ता, रस भाव मँहगा, खनिज पदार्थोंकी उत्पत्ति अधिक, मोती-माणिक्यकी उत्पत्तिमें वृद्धि, घृतकी कमी, पशुओंमें रोग और देशका आर्थिक विकास होता है । गुरुवारके दिन आर्ट्रामें सूर्यका प्रवेश हो तो अच्छी वर्षा, सुभिन्न, अर्थ वृद्धि, देशमें उपद्रव, महामारियोंका प्रकोप, गुड़-गेहूँका भाव मँहगा तथा अन्य प्रकारके अनाजोंका भाव सस्ता; शुक्रवारमें प्रवेश हो तो चातुर्मासमें अच्छी वर्षा, पर माधमें वर्षाका अभाव तथा कार्त्तिकमें भी वर्षाकी कमी रहती है। इसके अतिरिक्त फसलमें साधारणतः रोग, पशुओंमें व्याधि और अग्निभय एवं शनिवारको प्रवेश हो तो दुष्काल, वर्षाभाव या अल्पवृष्टि, असमय पर अधिक वर्षा, अनावृष्टिके कारण जनतामें अशान्ति, अनेक प्रकारके रोगोंकी वृद्धि, धान्यका अभाव और व्यापारमें भी हानि होती है। वर्षाका परिज्ञान रविका आर्द्रोमें प्रवेश होनेमें किया जा सकेगा। पर इस बातका ध्यान रखना होगा कि प्रवेशके समय चन्द्र नच्चत्र कौन सा है ? यदि चन्द्र नच्चत्र मृदु और जलसंज्ञक हो तो निश्चयतः अच्छी वर्षा होती है और उम्र तथा अग्नि संज्ञक नचुत्रोंमें जलकी वर्षा नहीं होती। प्रातःकाल आर्द्रामें प्रवेश होने पर सुभिक्ष और साधारण वर्षा, मध्याह्नकालमें प्रवेश होने पर चातुर्मासके आरम्भमें वर्षा, मध्यमें कमी और अन्तमें अल्पवृष्टि एवं सन्ध्या समय प्रवेश होने पर अतिवृष्टि या अनावृष्टिका योग रहता है। रात्रिमें जब सूर्य आर्द्रामें प्रवेश करता है, तो उस वर्ष वर्षा अच्छी होती है, किन्तु फसल साधारण ही रहती है। अन्नका भाव निरन्तर ऊँचा-नीचा होता रहता है। सबसे उत्तम समय मध्य रात्रिका है, इस समयमें रवि आर्ट्रामें प्रवेश करता है तो अच्छी वर्षा और धान्यकी उत्पत्ति उत्तम होती है। जब सूर्यका आईमों प्रवेश हो उस समय चन्द्रमा केन्द्र या त्रिकोणमें प्रवेश करे अथवा चन्द्रमाकी दृष्टि हो तो पृथ्वी धान्यसे परिपूर्ण हो जाती है। जिस प्रहके साथ सूर्यका इत्यशाल सम्बन्ध हो, उसके अनुसार भी फलादेश घटित होता है। मंगल, चन्द्रमा और शनिके साथ यदि सूर्य इत्थशाल कर रहा हो तो उस वर्ष घोर दुर्भिच तथा अतिवृष्टि या अनावृष्टिका योग समऋना चाहिए । गुरुके साथ यदि सूर्यका इत्थशाल हो तो यथेष्ट वर्षा, सुभिक्ष और जनतामें शान्ति रहती है। व्यापारके लिए भी यह योग उत्तम है। देशका आर्थिक विकास होता है। बुधके साथ सूर्यका इत्यशाल हो तो पशुओंके व्यापारमें विशेष लाभ, समयानुकूल वर्षा धान्यकी वृद्धि और सुख-शान्ति रहती है। शुक्रके साथ इत्थशाल होने पर चात्रमासमें कुछ तीस दिन वर्षा होती है।</p>
+<p>प्रश्नलग्नानुसार वर्षाका विचार-यदि प्रश्नलग्नके समयमें चौथे स्थानमें राहु और शनि हों तो उस वर्षमें घोर दुभिन्न होता है तथा वर्षाका अभाव रहता है। यदि चौथे स्थानमें मंगल हो तो उस वर्ष वर्षा साधारण ही होती है और फसल भी उत्तम नहीं होती । चौथे स्थानमें गुरु और शुक्रके रहटेसे वर्षा उत्तम होती है । चन्द्रमा चौथे स्थानमें हो तो श्रावण और भाद्रपदमें अच्छी वर्षा होती है; किन्तु कार्तिकमें वर्षाका अभाव और आश्विनमें कुल सात दिन वर्षा होती है। हवा वहत तेज चलती है, जिससे फसल भी अच्छी नहीं हो पाती। यदि प्रश्नलग्नमें गुरु हो और एक या दो ग्रह उच्चके चतुर्थ, सप्तम, दशम भावमें स्थित हों तो वर्ष बहुत हो उत्तम होता है। समयानुसार यथेष्ट वर्षा होतो है, गेहूँ, चना, धान, जौ, तिलहन, गन्ना आदि की फसल बहत अच्छी होती है। जूटका भाव ऊपर उठता है तथा इसकी फसल भी बहुत अच्छी रहती है। व्यापारियोंके लिए वर्ष बहुत ही अच्छा रहता है। यदि प्रश्नलम्नमें कन्याराशि हो तो अच्छी वर्षा, पूर्वीय हवाके साथ होती है। वर्षमें कुछ ६० दिन वर्षा होती है, फसल भी अच्छी होती है। मनुष्य और पशुओंको सुख-शान्ति मिछती है। केन्द्र स्थानोंमें शुभ प्रह हों तो सभिज्ञ और वर्षा होती है। जिस दिशामें कर यह हों अथवा शनि देखें तो उस दिशामें अवश्य दुर्भिज्ञ होता है । यदि वर्षाके सम्वन्धमें प्रश्न करनेवाला पाँचों अँगुलियोंको स्पर्श करता 990 हुआ प्रश्न करे तो अल्पवर्षा, फसलकी जति एवं अँगुठेका स्पर्श करता हुआ प्रश्न करे तो साधा- रण वर्षा होती है। यदि वर्षाके प्रश्नकालमें पुच्छक सिरका स्पर्श करता हुआ प्रश्न करे तो आहिवनमें वर्षाभाव तथा अन्य महीनोंमें साधारण वर्षा; कानका स्पर्श करता हुआ प्रश्न करे तो साधारण वर्षा, पर भाद्रपदमें कुल दस दिन वर्षा; आँखोंको मलता हुआ प्रश्न करे तो चातु- र्मासके सिवा अन्य महीनोंमें वर्षाका अभाव तथा चातुर्मासमें भी कुछ सत्ताईस दिन वर्षा; घुटनोंका स्पर्श करता हुआ प्रश्न करे तो सामान्यतया सभी महीनोंमें वर्षा, फसल उत्तम जनता- का आर्थिक विकास, कला-कौशलकी बुद्धि; पेटका स्पर्श करता हुआ प्रश्न करे तो साधारण वर्षा, आवण और भाद्रपदमें अच्छी वर्षा, फसल साधारण, देशका आर्थिक विकास, अग्निभय, जल- भय, बाढ आनेका भय; कमरका स्पर्श करता हुआ प्रश्न करे तो परिमित वर्षा, धान्यको सामान्य उत्पत्ति, अनेक प्रकारके रोगोंकी वृद्धि, वस्तुओंके भाव मँहगे; पाँवका स्पर्श करता हुआ प्रश्न करे तो श्रावणमें वर्षाकी कमी, अन्य महीनोंमें अच्छी वर्षा, फसलकी अच्छी उत्पत्ति, जौ और गेहूँकी विशेष उपज एवं जंघाका स्पर्श करता हुआ प्रश्न करे तो अनेक प्रकारके धान्योंकी उत्पत्ति, मध्यम वर्षा, देशमें समृद्धि, उत्तम फसल और देशका सर्वाङ्गीण विकास होता है। प्रश्नकालमें यदि मनमें उत्तेजना आवे, या किसी कारणसे कोधादि आ जावे तो वर्षाका अभाव समझना चाहिए। यदि किसी व्यक्तिको प्रश्नकालमें रोते हुए देखें तो चातुर्मासमें अच्छी वर्षा होती है, किन्तु फसलमें कमी रहती है। व्यापारियोंके लिए भी यह वर्ष उत्तम नहीं होता। प्रश्नकालमें यदि काना व्यक्ति भी वहाँ उपस्थित हो और वह अपने हाथसे दाहिने कानको खुजला रहा हो तो घोर दुभिज्ञकी सूचना समझनी चाहिए। विकृत अंगवाला किसी भी प्रकारका व्यक्ति वहाँ रहे तो वर्षाको कमी ही समझली चाहिए। फसल भी साधारण ही होती है। सौम्य और सन्दर व्यक्तियोंका वहाँ उपस्थित रहना उत्तम माना जाता है। the believe of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set o if where all an and an and a series of the series and the series of the series of the tentine office in the survey many way for a direct react matter tenting tander and and the first main and all and the set of the set of the set of the</p>
+<p>LE riets into and min an familier un fift mostantene refer forme-rife martik antick sie walle eige die niefen führ eine i 3 men vermitten an eine mitten mit eine eine eine eine eine eine eine ei वार और राजने राजनी क्या कार्यों देखी है । बह्यमा बीचे स्थानी ही सीर त्या, जी में साह हरने THE REAL PROPERTY OF THE REAL PROPERTY AND AND AND AND AND AND AND AND AND AND AT TOTALT OF A THE PARTY OF THE PARTY OF A THE PARTY OF THE PARTY OF ter et and an en an anne anne anne anne an es an an an an an an THE REAL PROPERTY AND AND AND AND AND AND AND AND AND AND entropy breathing and 1 if that there they are the statisticant its taxy tenter finite and an and the well and the second of a law for the the second state of the second state of the second state of the second state of the second state of the second state of the second state of the second state of the second state of the second state of the second state of th the relation where will state with the state of the state of the state of the state the state of the second second second spectrum second second second second second second second second second second second second second second second second second second second second second second second second second</p>
+<p>Liber Ib</p>
+<p>एकादशोऽध्यायः</p>
+<p>अर्थातः सम्प्रवच्त्यामि गन्धर्वनगरं तथा ।</p>
+<p>शुभाऽशुभार्थभृतानां 'निर्ग्रन्थस्य च भाषितम् ॥१॥</p>
+<p>अब गन्धर्वनगरका फलादेश कहता हुँ, जिस प्रकार पूर्वाचार्योंने प्राणियोंके शुभाशुभका निरूपण किया है, उसी प्रकार यहाँ पर भी फल अवगत करना चाहिए ।। १।।</p>
+<p>पूर्वसूरे यदा धोरं गन्धर्वनगरं भवेत् ।</p>
+<p>THUMPER !!</p>
+<p>नागराणां वधं विन्दात् तदा घोरमसंशयम् ॥२॥</p>
+<p>यदि सूर्योदयकालमें पूर्व दिशामें गन्धर्वनगर दिखलाई दे तो नागरिकोंका वध होता है, इसमें सन्देह नहीं है ॥२॥</p>
+<p>अस्तमायाति दीप्तांशौ गन्धर्वः नगरं भवेतु ।</p>
+<p>यायिनां च तु अयं विन्दाद् तदा घोरमुपस्थितम् ॥३॥</p>
+<p>यदि सूर्यके अस्तकालमें गन्धर्वनगर दिखलाई दे तो यायी-आक्रमणकारीके लिए घोर भयकी उपस्थिति सचित करता है ॥३॥</p>
+<p>रक्तं गन्धर्वनगरं दिशं दीप्तां यदा भवेत् ।</p>
+<p><em>Scan pages 174–189 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p178-1">
+<p>१. बलवान् विदुः मु० । २. -न्यथ मु० । ३. मासे मु० । ४. प्रवर्षणम् मु० । ५. ३४ संख्याका रलोक मुद्रित प्रतिमें नहीं है। ६. विन्दात् मु० । ७. च तत्मुखम् मु० ।&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-1">
+<p>होती है ॥४२॥</p>
+<p>१. वायुवृष्टिरनावृष्टिमासमेकं च वर्षति मु॰ । २. खारिरेव न संशयः मु॰ । ३. सस्यं सम्पद्येत् सब वाणिज्यं पीड्यते न हि मु०। ४. खारिं प्रवर्षणं यद्य मु०। ५. क्षेमं सुभिइमारोग्यं मु०। ६. चतुःपष्टिं मु० । ७. विद्वाः मु० । म. विजानीयात् मु० । १. चौराश्च प्रवलाश्च ये मु० ।&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-13.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. नवमोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. नवमोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-15.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. एकादशोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. एकादशोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

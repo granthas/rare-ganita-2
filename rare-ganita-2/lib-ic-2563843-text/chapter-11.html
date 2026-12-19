@@ -1,0 +1,736 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-11.html">
+<link rel="prev" href="chapter-10.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. सप्तमो ऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8">Chapter 8: सप्तमो ऽध्यायः<a class="headerlink" href="#chapter-8" title="Permanent link">&para;</a></h1>
+<h2 id="81">8.1 सप्तमो ऽध्यायः<a class="headerlink" href="#81" title="Permanent link">&para;</a></h2>
+<p>१. स्विह मु० C. I २. वादित्ये मु० I ३. जायिनाम् मु० C. I ४. वादित्ये मु० I भ. गतो मू० I ६. चा मु० C. 1 ७. यथावहा मु० B. जयंकराः मु० C. 1 द. यथावहा मु० B. जयंकरा मु० C. 1 १. कुर्यात् वद्तिणा च पराजयम् मु० । १०. तु मु० ।</p>
+<p>आग्नेयी अग्निमाख्याति नैऋती राष्ट्रनाशिनी ।</p>
+<p>वायव्या प्रावृषं हन्यात ईशानी च शुभावहा ॥=॥</p>
+<p>अग्निकोणको सन्ध्या अग्निभय कारक, नैऋ त्य दिशाकी सन्ध्या देशका नाश करनेवाली, वायकोणकी सन्ध्या वर्षाकी हानिकारक एवं ईशानकोणकी सन्ध्या शुभ होती है ॥८॥</p>
+<p>एवं सम्पत्कराद्येषुं नच्चत्रेष्वपि निर्दिशेत ।</p>
+<p>जयं सा कुरुते सन्ध्या साधकेषु सम्रत्थिता ॥६॥ इसी प्रकार सम्पत्तिका लाभ आदि करानेवाले नजत्रोंमें भी निर्देश करना चाहिए, इस प्रकारकी सन्ध्या साधकको जयप्रदा होती है। तात्पर्य यह है कि साधक पुरुषको नच्न्त्रोंमें भी शाभ सम्ध्याका दिखाई देना जयप्रद होता है ॥१॥</p>
+<p>उदयास्तमनेऽर्कस्य यान्यआण्यग्रतो भवेत् ।</p>
+<p>सप्रभाणि सरश्मीनि तानि सन्ध्या विनिर्दिशेत् ॥१०॥</p>
+<p>सूर्यके उदयास्तके समय बादलोंपर जो सूर्यकी प्रभा पड़ती है, उस प्रभासे बादलोंमें नाना प्रकारके वर्ण उत्पन्न हो जाते हैं, उसीका नाम सन्ध्या है ॥१०॥</p>
+<p>अभ्राणां यानि रूपाणि सौम्यानि विक्रतानि च।</p>
+<p>सर्वाणि तानि सन्ध्यायां तथैव प्रतिवारयेत् ॥११॥</p>
+<p>अभ्र अध्यायमें जो उनके अच्छे और बुरे फल निरूपित किये गये हैं, उस सबको इन सन्ध्या अध्यायमें भी लागू कर लेना चाहिए ॥११॥</p>
+<p>एवमस्तमने काले या सन्ध्या सर्व उच्यते।</p>
+<p>RIBUS</p>
+<p>लत्त्रणं यत्ं तुं सन्ध्यानां शुभं वा यदि वाऽशुभम् ॥१२॥</p>
+<p>उपर्युक्त सूर्योदयकी सन्ध्याके लज्जण और शुभाशुभ फलानुसार अस्तकालकी सन्ध्याका भी शभाशभ फल अवगत करना चाहिए ॥१२॥</p>
+<p>स्निग्धवर्णमती सन्ध्या वर्षदा सर्वशो भवेत् ।<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">1</a></sup></p>
+<p>सप्तमोऽध्यायः</p>
+<p>प्रतिखर्यागमस्तत्र शकचापरजस्तथा।</p>
+<p>सन्ध्यायां यदि दृश्यन्ते सद्यो वर्षे प्रयच्छति ॥१४॥</p>
+<p>प्रतिसूर्यका आगमन हो, वहाँ पर इन्द्रधनुष रजोयुक्त सन्ध्यामें दिखलाई पड़े तो तत्काल वर्षा होती है ॥१४॥</p>
+<p>सन्ध्यायामेकरश्मिस्तु यदा सृजति भास्करः ।</p>
+<p>उदितोऽस्तमितो चापि विन्दाद् वर्षम्रुपस्थितम् ॥१६॥</p>
+<p>सन्ध्यामें सूर्य उदय या अस्तके समयमें एक रश्मिवाला दिखलाई पड़े तो तत्काल वर्षा होती है ॥१६॥</p>
+<p>आदित्यपरिवेषस्त सन्ध्यायां यदि दृश्यते ।</p>
+<p>वर्षं महदु विजानीयादु भयं वाऽथे प्रवर्षणे ॥१७॥</p>
+<p>सन्ध्यामें सूर्यके परिवेष दिखलाई दें तो भारी वर्षा होती है अथवा भय होता है। तालय यह है कि सन्ध्याकालमें सूर्यका परिवेष दिखलाई देना शुभ नहीं माना जाता है। इसका फला- देश अच्छा नहीं होता। वर्षा भी होती है तो अधिक होती है जिससे मनुष्य और पशुओंको कष्ट ही होता है ॥१७॥</p>
+<p>त्रिमण्डलपरिचिप्तो यदि वा' पश्चमण्डलः।</p>
+<p>सन्ध्यायां दृश्यते सूर्यो महावर्षस्य सम्भवः ॥१=॥</p>
+<p>यदि सुर्य सन्ध्यामें तीन मंडल अथवा पाँच मंडलसे घिरा हुआ दिखाई दे तो महा वर्षाका होना संभव होता है ॥१=॥</p>
+<p>द्योतयन्ती दिशः सर्वा यदा सन्ध्या प्रदृश्यते ।</p>
+<p>महामेघस्तदा विन्दादु भद्रवाहुवचो यथा ॥१६॥</p>
+<p>सब सन्ध्याओंमें प्रकाशमान मलमलाहट युक्त सन्ध्या दिखाई दे तो बड़ी भारी वर्षा होती है, ऐसा भद्रवाहका वचन है ॥११॥</p>
+<p>सरस्तडागप्रतिमाकूपकुम्भनिभा च या।</p>
+<p>यदा परयतिं सुस्निग्धा सा सन्ध्या वर्षदा स्मृतां ॥२०॥</p>
+<p>सरोवर, तालाव, प्रतिमा, कृप और कुम्भ सहश स्निग्ध सन्ध्या यदि दिखाई दे तो वर्षा होगी, ऐसा जानना चाहिए ॥२०॥</p>
+<p>धूम्रवर्णा बहुच्छिद्रा खण्डपापसमा यदा ।</p>
+<p>या सन्ध्या दृश्यते नित्यं सा तु राज्ञो भयङ्करा ॥२१॥</p>
+<p>धुम्र वर्णवाली, छिद्रयुक्त, खण्डरूप सन्ध्या यदि नील दिखाई दे तो वह राजाको भय- कारक है ॥२१॥</p>
+<p>१. सधवं मु०। २.-३. चाऽवधणे पुनः मु० A. । ४. अथवा मु०। ५. महावृत्तस्य मु०। ६. महामेवं मु० । ७. दृश्यति मु० । म. शिवा मु० C. ।</p>
+<p>THE MAN THE TANK OF THE TANK</p>
+<p>भद्रबाहसंहिता</p>
+<p>द्विपदाश्वतृष्पदाः कराः पत्तिणश्चं भयङ्कराः ।</p>
+<p>सन्ध्यायां यदि दृश्यन्ते भयमाख्यान्त्युपस्थितम् ॥२२॥</p>
+<p>कर स्वभाववाले द्विपद, चतुष्पद और पक्षीगणके सहश बादल यदि सन्ध्याकालमें दिख- लाई दे तो भय उपस्थित होता है ॥२२॥</p>
+<p>अनावृष्टिभयं रोगं दुर्भित्तं राजविद्रवम् ।</p>
+<p>रूचायां विकृतायां च 'सन्ध्यामभिनिदिंशेत ॥२३॥</p>
+<p>सन्ध्यामें बादछ रूज्ञ और विकृतरूप दिखाई दें तो अनावृष्टि, भय, रोग, दुर्भिक्ष और राजाका उपद्रव होता है ॥२३॥</p>
+<p>विंशतियोंजनानि स्युविंद्युद्धाति च सुप्रभा।</p>
+<p>ततोऽधिकं तु स्तनितं अम्रं यत्रैव दृश्यते ॥२४॥</p>
+<p>पञ्चयोजनिका सन्ध्या वायुवर्षं च द्रतः । ATTOOL STATE</p>
+<p>त्रिरात्रं' सप्तरात्रं" च सद्यो वा पाकमादिशेत ॥२४॥</p>
+<p>विजलोकी प्रभा बीस योजन-- ५० कोश परसे दिखाई दे तथा इससे भी अधिक दूरीसे बादल दिखलाई दें तो बायु और वर्षा भी इतने ही योजनकी दूरी तक दिखलाई देती हैं। यदि सन्ध्या पाँच योजन-वीस कोशसे दिखलाई दे तो वायु और वर्षा भी इतनी ही दूरीसे दिख- लाई पड़ती है। उपर्युक्त चिह्नोंका फल तीन या सात रात्रिमें मिलता है। तात्पर्य यह है कि जब वीस कोशकी दूरीसे सन्ध्या और अस्सी कोशकी दूरीसे विदात्रभा और अभ्र-वादल दिखलाई देते हैं, तब वर्षों भी उस स्थानके चारों ओर अस्सी कोश या बीस कोशकी दूरीमें वरसती है। यह फलादेश तीन या सात दिनोंमें प्राप्त होता है ॥२४-२४॥</p>
+<p>उल्कावत साधनं सबँ सन्ध्यायामभिनिदिंशेत् । र ययो तह</p>
+<p>अतः परं प्रवच्यामि मेघानां तनिबोधत ॥२६॥</p>
+<p>उल्का अध्यायके समान सन्ध्याके सब छत्तण और फल समझना चाहिए। जिस प्रकार अशुभ और दुर्भाग्य आकृतिवाली उल्काएँ देश, समाज, व्यक्ति और राष्ट्रके लिए हानिकारक समभी जाती हैं, उसी ब्रकार सन्ध्याएँ भी। अब आगे मेघका फल और लज्जण निरूपित किया जाता है, उसे अवगत करना चाहिए ॥२६॥<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">2</a></sup></p>
+<p>सप्तमोऽध्यायः</p>
+<p>विवेचन-प्रतिदिन सूर्यके अर्धास्त हो जानेके समयसे जब तक आकाशमें नज्ञ भली भाँति दिखाई न दें तब तक सन्ध्या काल रहता है, इसी प्रकार अर्धोदित सूर्यसे पहले तारा दर्शन तक सन्ध्याकाल माना जाता है । सन्ध्या समय बार-बार ऊँचा भयंकर शब्द करता हुआ सग प्रामके नष्ट होनेकी सूचना करता है । सेनाके दत्तिण भागमें स्थित सृग सूर्यके सम्मुख महान् शब्द करें तो सेनाका नाश समझना चाहिए। यदि पूर्वमें प्रातः सन्ध्याके समय सूर्यकी ओर मुख करके मृग और पत्तियोंके शब्दसे युक्त सन्ध्या दिखलाई पड़े तो देशके नाशकी सूचना मिलती है। दक्षिण दिशामें स्थित मृग सूर्यकी ओर मुख करके शब्द करें तो शत्रुओं द्वारा नगर महण किया जाता है। गृह, वृत्त, तोरण मथन और धूलिके साथ मिट्टीके ढेलोंको भी उड़ानेवाला पवन प्रवल वेग और भयंकर रूखे शब्दसे पद्तियोंको आकान्त करें तो अशुभकारी सन्ध्या होती है। सन्ध्याकालमें मन्द पवनके प्रवाहसे हिलते हुए पलाश अथवा मधुर शब्द करते हुए विहङ्ग और मृग निनाद करते हों तो सन्ध्या पूज्य होती है। सन्ध्याकालमें दण्ड, तडित, मत्स्य, मंडल, परिवेष, इन्द्रधनुष, ऐरावत और सुर्यको किरणें इन सबका स्निग्ध होना शोघ ही वर्षाको छाता है। दूटी-फूटी, ज्ञोण, विध्वस्त, विकराल, कुटिल, बाईँ ओरको मुकी हुई छोटी-छोटी और मलिन सर्य किरणें सन्ध्याकालमें हों तो उपद्रव या युद्ध होनेकी सूचना समझनी चाहिए । उक्त प्रकारकी सन्ध्या वर्षावरोधक होती है। अन्धकारविहीन आकाशमें सुर्यकी किरणोंका निर्मल, प्रसन्न, सीध। और प्रदत्तिणके आकारमें भ्रमण करना संसारके मंगलका कारण है। यदि सूर्यरश्मियाँ आदि, मध्य और अन्तगामी होकर चिकनी, सरल, अखण्डित और श्वेत हों तो वर्षा होती है। कृष्ण, पीत, कपिश, रक्त, हरित आदि विभिन्न वर्णौंकी किरणें आकाशमें व्याप्त हो जायँ तो अच्छी वर्षी होती है तथा एक सप्ताह तक भय भी बना रहता है। यदि सन्ध्या समय सूर्यकी किरणें ताम्र रंगकी हों तो सेनापतिकी मृत्यु, पीले और लाल रंगके समान हों तो सेनापतिको दुःख, हरे रंगकी होनेसे पशु और धान्यका नाश, धूम्रवर्णकी होनेसे गायोंका नाश, मंजीठके समान आभा और रंगदार होनेसे शस्त्र व अग्निभय, पीत हों तो पवनके साथ वर्षा, भस्मके समान होनेसे अनावृष्टि और मिश्रित एवं कल्माप रंग होनेसे वृष्टिका ज्ञीणभाव होता है। सन्ध्याकालीन धूल दुपहरियाके फूल और अंजनके चूर्णके समान काली होकर जब सूर्यके सामने आती है, तब मनुष्य सैकड़ों प्रकारके रोगोंसे पीड़ित होता है। यदि सन्ध्याकालमें सूर्यकी किरणें श्वेत रंगकी हों तो मानवका अभ्युदय और उसकी शान्ति सचित होती है। यदि सूर्यकी किरणें सन्ध्या समय जल और पवनसे मिलकर दण्डके समान हो जायँ, तो यह दण्ड कहलाता है। जब यह दण्ड विदिशाओंमें स्थित होता है तो राजाओंके लिए और जब दिशाओंमें स्थित होता है तो द्विजातियोंके लिए अनिष्टकारी है। दिन निकलनेसे पहले और मध्य सन्धिमें जो दण्ड दिखलाई दे तो शस्त्रभय और रोगभय करनेवाला होता है, शुक्लादि वर्णका हो तो बाद्यणोंको कप्रकारक, भयदायक और अर्थविनाश करनेवाला होता है।</p>
+<p>आकाशमें सूर्यके ढकनेवाले दहीके समान किनारेदार नोले मेघको अभ्रतरु कहते हैं। यह पीछे रंगका मेघ यदि नीचेकी ओर मुख किये हुए माऌम पड़े तो अधिक वर्षा करता है। अभ्रतरु शत्रुके ऊपर आक्रमण करनेवाले राजाके पीछे-पीछे चलकर अकस्मात् शान्त हो जाय तो यवराज और मन्त्रीका नाश होता है।</p>
+<p>नील कमल, वैड्र्य और पद्मकेसरके समान कान्तियुक्त, वायुरहित सूर्यकी किरणोंको प्रकाशित करे तो घोर वर्षो होती है। इस प्रकारकी सन्ध्याका फल तीन दिनोंमें प्राप्त हो जाता है। यदि सन्ध्याके समय गन्धर्वनगर, कुहासा और धूम छाये हुए दिखलाई पड़े तो वर्षाकी कमी होती है। सन्ध्याकालमें शस्त्र धारण किये हुए नर रूपधारीके समान मेघ सूर्यके सम्मुख छिन्न-</p>
+<p>भद्रवाहसंहिता भिन्न हों तो शत्रुभय होता है। शुक्छवर्ण और शुक्छ किनारेवाले मेघ सन्ध्या समयमें सूर्यको आच्छादित करें तो वर्षा होनेका योग समझना चाहिए। सूर्यके उदयकालमें शुक्ल वर्णकी परिधि दिखलाई दे तो राजाको विपद होती है, रक्तवर्णसे सेनाको और कनकवर्णकी हो ते। बल और पुरुपार्थकी बृद्धि होती है। यदि प्रातःकालीन सन्ध्याके समय सूर्यके दोनों ओरकी परिधि, यदि शरीरवाळी हो जाय तो बहुत सा जल वरसता है और सब परिधि दिशाओंको घेर ले तो जलका कण भी नहीं वरसता । सन्ध्या कालमें मेघ, ध्वज, छत्र, पर्वत, हस्ती और घोड़ेका रूप धारण करें तो जयका कारण हैं और रक्तके समान लाल हों तो युद्धका कारण होते हैं। पलालके धुएँके समान स्निग्ध मूर्तिधारी मेघ राजा लोगोंके बलको बढाते हैं। सन्ध्याकालमें सुर्यका प्रकाश तीइण आकार हो या नीचेकी ओर मुके आकारका हो तो मंगल होता है । सर्यके सम्मुख होकर पत्ती, गीदड़ और मृग सन्ध्याकालमें शब्द करें तो सुभित्तका नाश होता है, प्रजामें आपसमें संघर्ष होता है और अनेक प्रकारसे देशमें कलह एवं उपद्रव होते हैं।</p>
+<p>यदि स्योदयकालमें दिशाएँ पीत, हरित और चित्र-विचित्र वर्णकी मालूम हों तो सात दिनमें प्रजामें भयंकर रोग, नील वर्णकी मालम हो तो समय पर वर्षा और कृष्ण वर्णकी मालम हो तो बालकोंमें रोग फैलता है। यदि सायंकालीन सन्ध्याके समय द्त्तिण दिशासे मेघ आते हुए दिखलाई पड़ें तो आठ दिनों तक वर्षामाव, पश्चिम दिशासे आते हुए मालूम पड़ें तो पाँच दिनोंका वर्षाभाव, उत्तर दिशासे आते हुए माऌम पड़ें तो खब वर्षा और पूर्व दिशासे आते हुए मेघ गर्जन सहित दिखलाई पड़ें तो आठ दिनों तक घनघोर वर्षा होने की सचना मिलती है। प्रात:कालीन और सायंकालीन सन्ध्याओंके वर्ग एक समान हों तो एक महीने तक मशाला और तिलहनका भाव सरता, सुवर्ण और चाँदीका भाव महँगा तथा वर्ण परिवर्तन हो तो सभी प्रकारकी वस्तओंके भाव नीचे गिर जाते हैं।</p>
+<p>ज्येष्ठ कुष्ण प्रतिपदाकी प्रातःकालीन सन्ध्या श्वेतवर्णकी हो तो आषाढ़में अष्ठ वर्षा, लाल वर्णकी हो तो आषाढमें वर्षाका अभाव और आवणमें स्वल्प वर्षा, पीतवर्णकी हो तो भी आपाड में समयोचित वर्षा एवं विचित्र वर्णकी हो तो आगामी वर्षा ऋतुमें सामान्य रूपसे अच्छी वर्षा होती है। उक्त तिथिको सायंकालीन सन्ध्या श्वेत या रक्त वर्णकी हो तो सात दिनके उपरान्त वर्षा एवं मिश्रित वर्णकी हो तो वर्षा ऋतुमें अच्छी वर्षा हीती है। ज्येष्ठ कृष्ण द्वितीयाको प्रातः- कालीन सन्ध्या श्वेत वर्णकी हो तो वर्षा ऋतुमें अच्छी वर्षा होती है। ज्येष्ठ कृष्ण द्वितीयाको प्रातःकालीन सन्थ्या श्वेत वर्णकी हो और पूर्व दिशासे बादल घुमड़कर एकत्र होते हुए दिख- लाई पड़ें तो आषाढ़में वर्षाका अभाव और वर्षा ऋतुमें भी अल्प वर्षा तथा सायंकालीन सन्ध्या में बादलोंकी गर्जना सुनाई पड़े या बूँदा-बूँदी हो तो घोर दुर्भित्तका अनुमान करना चाहिए। उक्त प्रकारकी सन्ध्याएँ व्यापारमें लाभ सुचित करती हैं। सट्टेकेव यापारियोंके लिए उत्तम फल देती हैं। वस्तओंके भाव प्रतिदिन ऊँचे उठते जाते हैं। सभी चिकने पदार्थ और तिलहन आदि पदार्थोंका भाव कुछ सरता होता है। उक्त सन्ध्याका फछ एक महीने तक प्राप्त होता है। यह सन्ध्या जनतामें रोगको उत्पन्नकारक होती है। ज्येष्ठ कृष्ण तृतीयाका जय हो और इस दिन चत्यीं पंचमी तिथिसे विद्ध हो तो उक्त तिथिकी प्रातःकाळीन सन्ध्या अत्यन्त महत्त्वपूर्ण होती है। यदि इस प्रकारकी सन्ध्यामें अर्धोदयके समय सूर्यके चारो ओर नीलवर्णका मंडलाकार परिवेप दिखलाई पड़े तो माघ और फाल्गुन मासमें भूकम्प होनेकी सूचना समझनी चाहिए। इन दोनों महीनोंमें मुकम्पके साथ और भी प्रकारकी अनिष्ट घटनाएँ घटित होती हैं। अनेक स्थानोंपर जनतामें संघर्ष होता है, गोलियाँ चलती हैं और रेल या विमान दुर्घटनाएँ भी घटित होती हैं। आकाशसे ओले बरसते हैं तथा किसी प्रसिद्ध व्यक्तिकी मृत्यु दुर्घटना द्वारा होती है। एक बार राज्यमें क्रान्ति होती है तथा ऐसा लगता है कि राज्य-परिवर्तन ही होनेवाला है। चैत्र में जाकर जनतामें आत्म-विश्वास उत्पन्न होता है तथा सभी लोग प्रेम और श्रद्धाके साथ कार्य करते हैं। यदि उक्त प्रकारकी सन्ध्याका वर्ण रक्त और श्वेत मिश्रित हो तो यह सन्ध्या सुकाल तथा समयानुकूल वर्षा और अमन चैनको सूचना देती है। यदि उक्त प्रकारको सन्ध्याको उत्तर दिशासे सुमेरु पर्वतके आकारके बादल उठें और वे सूर्यको आच्छादित कर लें तो विश्वमें शान्ति समझनी चाहिए। सायंकालीन सन्ध्या यदि इस दिन हँसमुख माल्रम पड़े तो आपाढमें खुब वर्षा और रोती हई माऌम पड़े तो वर्षाभाव जानना चाहिए।</p>
+<p>उयेष्ठ कृष्णा पष्टीको आश्लेपा नत्तत्र हो और सायंकालीन सत्थ्या रक्तवर्ण भारवर रूप हो तो आगामो वर्ष अच्छी वर्षां होनेको सूचना समझनी चाहिए। इस सन्ध्याके दर्शक मीन, कर्क और मकर राशिवाले व्यक्तियोंको कष्ट होता है और अवशेष राशिवाले व्यक्तियोंका वर्ष आनन्दपूर्वक व्यतीत होता है। प्रातःकाळीन सन्ध्या इस तिथिकी रक्त, श्वेत और पीत वर्णको उत्तम मानी गई है और अवशेष वर्णकी सन्ध्या हानिकारक होती है। ज्येष्ठ कृष्ण सप्तमीको उदयकालीन सन्ध्यामें सिंह आकृतिके बादल दिखलाई पड़ें तो वर्षाभाव और निरभ्र आकाश हो तो यथोचित वर्षा तथा श्रेष्ठ फसल उत्पन्न होती है। सायं सम्ध्यामें अग्निकोणकी ओर रक्त वर्णके बादल तथा उत्तर दिशामें श्वेतवर्णके बादल सूर्यको आच्छादित कर रहे हों तो इसका फल देशके पूर्व भागमें यथोचित जलबृष्टि और पश्चिम भागमें वर्षाकी कमी तथा सवर्ण, चाँदी, मोती, माणिक्य, हीरा, पद्मराग, गोमेद आदि रत्नोंकी कीमत तीन दिनोंके पश्चात् ही बढती है। वस्त्र और खाद्यान्नका भाव कुछ नीचे गिरता है। ज्येष्ठ कृष्ण अष्टमीको भी प्रातःसन्ध्या निरभ्र और निर्मल हो तो आषाढ़ कृष्ण पत्तमें वर्षा होती है। यदि यह सन्ध्या मेघाच्छन्न हो तो वर्षा- भाव रहता है तथा आषाढका महीना प्रायः सुखा निकल जाता है। उक्त तिथिको सायं सन्ध्या- मिश्रित वर्ण हो तो फसल उत्तम होती है तथा व्यापारमें लाभ होता है। ज्येष्ठकृष्णा नवमीकी प्रातःसन्ध्या रक्तके समान लालवर्णकी हो तो घोर दुर्भिचली सूचक तथा सेनामें विद्रोह कराने- वाली होती है। सायंकालीन सन्ध्या उक्त तिथिको श्वेतवर्णकी हो तो समिज और सकालकी सचना देती है। यदि उक्त तिथिको विशाखा या शतभिषा नक्षत्र हो तथा इस तिथिका चय हो तो इस सत्ध्याकी महत्ता फलादेशके लिए अधिक बढ जाती है। क्योंकि इसके रंग, आकृति और सौम्य या दुर्भग रूप द्वारा अनेक प्रकारके स्वभाव-गुणानुसार फछादेश निरूपित किये गये हैं। यदि ज्येष्ठ कृष्ण दशमीकी प्रातःकालीन सन्ध्या स्वच्छ और निरभ्र हो तो आपाढ़में खूब वर्षा एवं आवणमें साधारण वर्षा होती है । सायं सन्ध्या स्वच्छ और निरभ्र हो तो सुभिज्ञकी सूचना देती है। ज्येष्ठकृष्णा एकादशीको प्रातःसन्ध्या धूम्र वर्णकी माऌम हो तो भय, चिन्ता और अनेक प्रकारके रोगोंकी सचना समझनी चाहिए। इस तिथिकी सायं सन्ध्या स्वच्छ और निरभ्र हो तो. आषाढ़में वर्षाकी सूचना समझ लेनी चाहिए। ज्येष्ठ कृष्णा द्वादशीकी प्रातःसन्ध्या भारवर हो और सायं सन्ध्या मेघाच्छन्न हो तो सुभिज्ञकी सूचना समझनी चाहिए। ज्येष्ठ कृष्णा त्रयोदशीकी प्रातः सन्ध्या निरभ्र हो तथा सायं सन्ध्याकालमें परिवेष दिखलाई पड़े तो आवणमें वर्षा, भाद्रपदमें जलकी कमी एवं वर्षा ऋतुमें खाद्यान्नोंकी महँगी समझ लेनी चाहिए। यदि ज्येष्ठ कृष्ण चतुर्दशीकी सन्ध्याएँ परिघ या परिधिसे युक्त हों तथा सूर्यका त्रिमंडलाकार परिवेष दिखलाई पड़े तो महान अनिष्टकी सूचना समझनी चाहिए। ज्येष्ठ कृष्णा अमावास्या और शुक्ला प्रतिपदा इन दोनों तिथियोंकी दोनों ही सन्ध्याएँ छिद्र युक्त विकृत आकृतिवाली और परिवेष या परिघ युक्त दिखलाई दें तो वर्षा साधारण होती है और फसल भो साधारण ही होती है। इस प्रकारकी सन्ध्या तिलहन, गुड़ और वस्त्रकी विशेष उपजकी सूचना देती है। ज्येष्ठ मासकी अवशेष तिथियोंकी सन्ध्याके वर्ण-आकृतिके अनुसार फलादेश अवगत करना चाहिए। आपाड मासमें कृष्णप्रतिपदा की सन्ध्या विशेष महत्वपूर्ण हैं। इस दिन दोनों ही सन्ध्या स्वच्छ, निरभ्र और सौम्य दिखलाई पड़ें तो सभित्त नियमतः होता है। नागरिकोंमें शान्ति और सख व्याप्त होता है । यदि इस दिनकी किसी भी सन्ध्यामें इन्द्रधनुष दिखलाई पड़े तो आपसी उपद्रवोंकी सचना समझनी चाहिए । आपाढ मासकी अवशेष तिथियोंकी सन्ध्याका फल पूर्वोक्त प्रकारसे ही समम्मना चाहिए। खच्छ, सौम्य और श्वेत, रक्त, पीत और नीळवर्णकी सन्ध्या अच्छा फल सचित करती है और मलिन, विकृत आकृति तथा छिद्र यक्त सन्ध्या अनिष्ट फल सचित करती है। the star of president a sector drawing more topical the transmission of the president of the president of the president of the president of the president of the president of the president of the president of the president the second second and the second second second second second second second second second second second second s to the all all and a case that the many many and the plane we present CONTRACT AND AND A CONTRACTORS IN F DATA DITUDE THE N IN DITUDE AND the party of the second second second second second second second second second second second second second second second second second second second second second second second second second second second second second se in all the set and the set of the set of the set of the set of the set of the THE S OF IN CAR ANTINETING THE STATE STREET, WITHIN THE THE WAY AND while the first was being both they are also glober articles from the fact are which appears then every start at a second start and the rait of the start tertificite state and and the state of the state of the state of the state of the state of the state of the state and they wanted the set of the training of the set of the set of the set of the set of the set of the set of the and the minimum and the to be many the sales to the the to the the sales To state the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the time wind light out of the second of the first of the second second second second second second second second second second second second second second second second second second second second second second second second manufacture and the local later of the second second second second second second second second second second second second second second second second second second second second second second second second second second s inter in the second state of the second state of the second state in the second state in the second state of the parties of the photoe of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of th The Press for a fail of the state of the second of the second of the contras are finance to desire the new many of comparis default non-refer the same the title has and all and the state it is in a same there when the most test, (mile in call there are in walks in draw the same is and a second and a second where an infinite and and a second many failed as and in sectors of the laderers when the 1 will be the state of the state of the sector of the sector of the sector of the sector of the sector of the sector of the sector of the sector of the sector of the sector of the sector whether the second states of the second states of the second states and the second states and the second states and the second states and the second states and the second states and the second states and the second states they improve in our descent while a limit of the limit is what your man And the state wat the solution of the solution of the solution of the באור אריון לויות לויידים לליון לוי לו להיתי לוה לו חות איירים להיות היווי איירים ליוויי איאמער אל אין אירא איראל אין אייער איירא אייראין איירא איירא איירא איירא איירא איירא איירא איירא איירא איירא אי settle fammelenes on all find and set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the s יוואי דו דריק ובאראויין קאו עי ידר באר בארי או געווי באר און אין אין אויין אין אין אין אויין אין אין אין אין א anfe 1.4. At anne there and the same the same provide the state and a The reader of the second of the second of the second second second second second second second second second second second second second second second second second second second second second second second second second s</p>
+<p>DI STUDIE</p>
+<p>Hell PPT</p>
+<p>अष्टमोऽध्यायः IL SHAN INT IFF</p>
+<p>अतः परं प्रवच्यामि मेघानामपि लच्चणम् ।</p>
+<p>प्रशस्तमप्रशस्तं च यथावदनुपूर्वशः ॥१॥</p>
+<p>सन्ध्याका लचण और फल निरूपण करनेके उपरान्त अब मेघोंके लचण और फलका प्रति- पादन करते हैं। ये दो प्रकार के होते हैं-प्रशस्त-शभ और अप्रशस्त-अशभ ॥१॥</p>
+<p>यदाजननिभो मेघः शान्तायां दिशि दृश्यते।</p>
+<p>स्निग्धो मन्दगतिश्वापि तदा विन्दाद् जलं शुभम् ॥२॥</p>
+<p>यदि अंजनके समान गहरे काले मेघ पश्चिम दिशामें दिखलाई पड़ें और ये चिकने तथा मन्द गतिवाले हों तो बहुत जलकी वर्षा होती है ।।२।।</p>
+<p>ँपीतपुष्पनिभो यस्त यदा मेघः सम्रत्थितः ।</p>
+<p>शान्तायां यदि दृश्येत स्निग्धो वर्षं तदच्यते ॥३॥</p>
+<p>पीले पुष्पके समान स्निग्ध मेध पश्चिम दिशामें स्थित हों तो जलकी वृष्टि तत्काल कराते हैं । इस प्रकारके मेघ वर्षाके कारण माने जाते हैं ॥३॥</p>
+<p>रक्तवणों यदा मेघः शान्तायां दिशि दृश्यते ।</p>
+<p>स्निग्धो मन्तगतिश्वापि तदा विन्दाज्जलं शुभम् ॥४॥</p>
+<p>लाल वर्णके मेघ स्निग्ध और मन्द्गतिवाले पश्चिम दिशामें दिखलाई दें तो बहुत जलकी वर्षा होती है ॥४॥ ALS ALL PRINT PROPERTY.</p>
+<p>शुक्लवर्णो यदा मेघः शान्तायां दिशि दृश्यते ।</p>
+<p>स्निग्धो मन्दगतिश्वापि निवृत्तः स जलावहः ॥॥॥</p>
+<p>रवेत वर्णके स्निग्ध और मन्द गतिवाले मेध पश्चिम दिशामें दिखलाई दें तो जितना जल उनमें रहता है उतनी वर्षा करके वे निवृत्त हो जाते हैं ॥४॥</p>
+<p>स्निग्धाः सर्वेषु वर्णेषु स्वां दिशं संसता यदा ।</p>
+<p>'स्ववर्णविजयं क्रयुदिंच शान्तास ये स्थिताः ॥६॥</p>
+<p>यदि पश्चिम दिशामें स्थित मेघ स्निग्ध हों तो सब वर्णोंकी विजय करते हैं और अपने- अपने वर्णके अनुसार अपनी-अपनी दिशामें रिनग्ध मेघ स्थित हों तो वर्णके अनुसार जय करते हैं ।। ६॥</p>
+<p>त्तत्रिय</p>
+<p>वेश्य</p>
+<p>जाति</p>
+<p>त्राह्मण</p>
+<p>श्रद्र</p>
+<p>जाति वर्ण</p>
+<p>पीत</p>
+<p>श्वेत</p>
+<p>कण्ण</p>
+<p>रक्त</p>
+<p>दत्तिण</p>
+<p>पश्चिम</p>
+<p>जाति दिशा</p>
+<p>पूर्व</p>
+<p>उत्तर 3. देव: मू० । २. ३ और ४ संख्या वाले श्लोक मुद्रित प्रतिमें नहीं हैं । ३. विज्ञेय: मू० C. । ४. जयावहः मु० C. । ५. सवर्ण मु० ।</p>
+<p>यथास्थितं शुभं 'मेघमनुपश्यन्तिं पचि्णःं ।</p>
+<p>जलाशया जलधरास्तदा विन्द्याजलं शभम ॥७॥</p>
+<p>यदि शभ मेघ पत्तिगण और जलाशय रूप दिखलाई दें तो अच्छी वर्षा होती है और यह वर्षा फसलको अधिक लाभ पहुँचाती है ॥७॥</p>
+<p>स्निग्धवर्णाश्च ते(ये) मेधा स्निग्धनादाश्च ते(ये)सदा ।</p>
+<p>मन्दगाः समहतीश्व ये(ते) सर्वत्र जलावहाः ॥=॥</p>
+<p>यदि स्निग्ध - सौम्य, मृदुल शब्दवाले, मन्द गतिवाले और उत्तम मुहूर्तवाले मेघ दिखाई पड़ें तो सर्वत्र जलकी वर्षा होती है ॥ ....</p>
+<p>सुगन्धगन्धा ये मेघाः सुस्वराः स्वादुसंस्थिताः ।</p>
+<p>मधरोदकाश्च ये मेघा जलाय जलदास्तथा ॥१॥</p>
+<p>सगन्ध-केशर और कस्तूरीके समान गन्धवाले, मनोहर गर्जनवाले, स्वादु रसवाले, मीठे जलवाले मेघ समुचित जलकी वर्षा करते हैं ॥ १॥</p>
+<p>मेघा' यदाऽभिवर्षन्ति प्रयाणे पृथिवीपतेः ।</p>
+<p>मधरा" मधरेणैव" तदा सन्धिभविष्यति ॥१०॥</p>
+<p>राजाके आक्रमणके समय मनोहर और मधुर शब्दवाले मेघ वर्षा करें तो यद न होकर परस्पर सन्धि हो जाती है ॥१०॥</p>
+<p>पृष्ठतो वर्षतः श्रेष्ठं" अग्रतो विजयङ्करम् ।</p>
+<p>मेघाः कुर्वन्ति ये दूरे सगर्जित-सविद्युतः ॥१ १॥</p>
+<p>राजाके प्रयाणके समय यदि मेघ दूरी पर गर्जना और विजली सहित वृष्टि करें और प्रम भाग पर हों तो श्रेष्ठ जानना चाहिए और अग्रभाग पर हों तो विजयप्रद समझना चाहिए ॥११॥</p>
+<p>मेघशब्देन महता यदा निर्याति पार्थिवः।</p>
+<p>प्रष्ठतो गर्जमानेन ैतदा जयति दुर्जयम् ॥१२॥</p>
+<p>यदि राजाके प्रयाणके समय पीछेके मार्गसे मेघ बड़ी गर्जना करें तो दुर्जय शत्रुकी विजय भी संभव हो जाती है ॥१२॥</p>
+<p>मेवशब्देन महता यदा तिर्यग् प्रधावति ।</p>
+<p>न तत्र जायते सिद्धिरुभयोः" परिसैन्ययोः " ॥१३॥</p>
+<p>यदि आक्रमण कालमें मेघ सम्मुख या प्रष्ठ भागमें गर्जना न कर तिर्यक् वायें या दायें भागमें गर्जना करें तो यायी और स्थायो इन दोनों ही सेनाओंको सिद्धि प्राप्त नहीं होती अर्थात दोनों ही सेनाएँ परस्परमें भिडन्त करती हुई असफल रहती हैं ॥१३॥<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">3</a></sup></p>
+<p>अष्टमोऽध्यायः</p>
+<p>194</p>
+<p>मेघा यत्राभिवर्षन्ति स्कन्धावार समन्ततः ।</p>
+<p>सनायका विद्रवते सा *चमूर्नात्र संशयः ॥१४॥</p>
+<p>मेघ जिस स्थानपर मुसलाधार पानी वर्षावें वहाँ पर नायक और सेना दोनों ही रक्तरंजित होते हैं, इसमें कुछ भी सन्देह नहीं हैं ॥१४॥</p>
+<p>रूचा वाताः प्रकृवंन्ति व्याधयो विष्टगन्धितः ।</p>
+<p>कुशब्दाश्र विवर्णाश्र मेघो वर्षं न कुर्वते ॥१४॥</p>
+<p>रूक्ष वायु विष्ठा गन्धके समान गन्धवाली बहती हो तो व्याधि उत्पन्न करती है । कुशब्द- कठोर शब्द और विक्रत वर्णवाली हो तो मेघ जलकी वर्षा नहीं करते ॥१४॥</p>
+<p>सिंहा" शृगालमार्जारा व्याघ्रमेघाः द्रवन्ति येः ।</p>
+<p>महता भीम शब्देन रुधिरं वर्षन्ति ते घनाः ॥१६॥</p>
+<p>जो मेघ सिंह, सियार, बिल्ली, चीताकी आकृतिवाला होकर वरसें और भारी कठोर गर्जना करें तो इस प्रकारके मेघोंका फल रुधिरकी वर्षा करना है ।।१६।।</p>
+<p>पत्तिणश्चापि कव्यादा वा पश्यन्तिः सम्रत्थिताः ।</p>
+<p>मेघास्तदाऽपि रुधिरं वर्षं वर्षन्ति ते घनाः ॥१७॥</p>
+<p>यदि मांसमज्ञी पश्चियां-गृद आदि पत्तियोंकी आकृतिवाले मेघ तथा उड़ते हुए पचियोंकी आक्रतिवाले मेघ दिखलाई पड़ें तो वे रुधिरकी वर्षा करते हैं ॥१७॥</p>
+<p>अनावृष्टिभयं घोरं दर्भित्तं मरणं तथा।</p>
+<p>निवेदयन्ति ते मेघा ये भवन्तीदृशा'3 दिवि ४ ॥१=॥</p>
+<p>उपर्युक्त अशुभ आकृतिवाले मेघ अनावृष्टि, घोरभय, दुर्भिन्त, मृत्यु आदि फलोंको करने- वाले होते हैं। अर्थात् मांसभज्ञी पशु और मांसभज्ञी पज्ञियोंकी आकृतिवाले मेघ अत्यन्त अशुभ सूचक होते हैं ॥१८॥</p>
+<p>तिथौ "महर्त्तकरणे नचत्रे शकुने" शुभे"।</p>
+<p>सम्भवन्ति यदा मेघाः पापदास्ते भयङ्कराः ॥१६॥</p>
+<p>अशुभ तिथि, मुहूर्त, करण, नज्ञ और शकुनमें यदि मेघ आकाशमें आच्छादित हों तो भयंकर पापका फल देनेवाले होते हैं ॥ ११॥</p>
+<p>एवं लत्तणसंयुक्ताश्रम्ं वर्षन्ति ये घनाः ।</p>
+<p>चम्रं सनायकां सवां हन्तुमाख्यान्ति सवंशः ॥२०॥</p>
+<p>यदि उपर्युक्त आकृति और लज्ञणवाले मेघ युद्धस्थलमें स्थित सेनापर बहुत वर्षा करें तो सेना और उसके नायक सभी मारे जाते हैं ॥२०॥</p>
+<p><em>Scan pages 144–153 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p145-1">
+<p>10 10 123</p>
+<p>"सर्वा वीथिगता वाऽपि सुनचत्रा" विशेषतः ॥१३॥</p>
+<p>स्निग्ध वर्णकी सन्ध्या वर्षा देनेवाली होती है; वीथियोंमें प्राप्त और विशेषकर शुभ न चुत्रों- वाली सन्ध्या वर्षाको करती हैं ॥ १३॥</p>
+<p>'र्वरात्रपरिवेषा' े सविद्युत्परिखायुता ।सरश्मीे सर्वतः' सन्ध्या' सद्यो वर्षं प्रयच्छति ॥१४॥</p>
+<p>पूर्व रात्रि-पिछली बीती हुई रात्रिको परिवेप हो और परिखायुक्त बिजली हो तथा सब ओर रश्मि सहित सन्ध्या हो तो तत्काल वर्षा होती है ॥१४॥</p>
+<p>१. वर्षणं मू०। २. संयुक्त रागेषु मु० C. । ३. विनतानि मु० C. । ४. सा सन्ध्या मु० Co । भ, प्रतिचारयेत् मु०। ६.-७.-म. उद्ये चापि मु० C.। १. स्थावराणां शुभाऽशुभम् मु० C.। १०, च मु० 1 ११, सर्वं मु० C. 1 १२, नचत्राणि मु० 1 १३. सर्वरात्रि मु० 1 १४. सपरिवेषा मु० C. 1 १५. सविद्यता मु॰ A. 1 १६. सुररिम मु॰ C. 1 १७. सर्वशः मु॰ 1 १८. सर्वसम्ध्यायां मु॰ C. 1&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>इति नैर्घन्थे भद्रबाहके निमित्ते सन्ध्यालक्षरणं नाम सप्तमोऽध्यायः ।।७॥ १. पचिणस्तु मु० । २. सन्ध्यायां विनिदिंशेत् , मु० । ३. स्वनितम् मु० । ४. त्रिरात्रां मु० । ५. सप्तरात्रां मु० । विशेष नोट-मुद्रित प्रतिमें रलोक-संख्या २२, २३ में व्यतिकम मिलता है।&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>1. अन्ने मु॰ C. I २. पश्यति मु॰ C. I ३. द्विणः मु॰ C. I ४. शिवम् मु॰ I अ. मुखरा मु॰ A. सुस्विनाः मु॰ C. I ६. मधुरतोया मु॰ C. I ७. ज्ञेया मु॰ C. I म. जलदा मु॰ C. I ह. सचो मु॰ A. 1 90. मधुरान् 1 99. सुस्वरानेव 1 92. अहिं मु० A. मेथं मु० C. 1 93. राजमान मु० A. नहमा 1 १४. युद्रम्भयोः मू० । १५. परिसैन्ययोः मू० ।&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-10.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. षष्ट्रोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. अष्टमोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,739 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-24.html">
+<link rel="prev" href="chapter-23.html">
+<link rel="next" href="chapter-25.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>21. विंशतितमो ऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#211" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-24.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-21">Chapter 21: विंशतितमो ऽध्यायः<a class="headerlink" href="#chapter-21" title="Permanent link">&para;</a></h1>
+<h2 id="211">21.1 विंशतितमो ऽध्यायः<a class="headerlink" href="#211" title="Permanent link">&para;</a></h2>
+<p>विंशतितमो ऽध्यायः</p>
+<p>राहुचारं प्रवच्यामि चेमाय च सुखाय च ।</p>
+<p>द्वादशाङ्गविद्धिः प्रोक्तं निग्रेन्थेस्तत्त्ववेदिभिः ॥१॥</p>
+<p>द्वादशाङ्गके वेत्ता निर्मन्ध मुनियोंके द्वारा प्रतिपादित राहुचारको कल्याण और मुखके लिए निरूपण करता हूँ ॥१॥</p>
+<p>श्वेतो रक्तरच पीतरच विवर्णः कृष्ण एव च।</p>
+<p>त्राह्मण-चत्र-वैश्यानां विजाति-शूद्रयोर्मतः ॥२॥</p>
+<p>राहुका श्वेत, रक्त, पीत और कृष्ण वर्ण कमशः त्राह्मण, चत्रिय, वैश्य और शू ट्रोंके लिए शुभाशुभ निमित्तक माने गये हैं॥२॥</p>
+<p>षण्मासाः प्रकृतिज्ञेया ग्रहणं वार्षिकं भयम् ।</p>
+<p>त्रयोदशानां मासानां पुररोधं समादिशेत् ॥३॥</p>
+<p>चतुर्दशानां मासानां विन्द्याद् वाहनजं भयम् ।</p>
+<p>अथ पश्चदशे मासे वालानां भयमादिशेत् ॥४॥</p>
+<p>षोडशानां तु मासानां महामन्त्रिभयं वदेतु ।</p>
+<p>अष्टादशानां मासानां विन्दादु राज्ञस्ततो भयम् ॥॥॥</p>
+<p>एकोनविंशकं पर्वविंशं कृत्वा नृपं वधेत ।</p>
+<p>अतः परं च यत् सर्वं विन्दात् तत्र कलिं भुवि ।।६॥</p>
+<p>राहुकी प्रकृति छः महीने तक, प्रहण एक वर्ष तक भय उत्पन्न करता है, विक्वत प्रहण तेरह महीने तक नगरका अवरोध होता है, चौदह महीने तक वाहनका भय और पन्द्रह महीने तक खियोंको भय होता है। सोलह महीने तक महामन्त्रियोंको भय, अठारह महीने तक राजाओं- को भय, उन्नीस महीने या बीस महीने तक राजाओंका वध होता है। इससे अधिक समय तक फल प्राप्त हो तो पृथ्वीपर कलियुगका ही प्रभाव जानना चाहिए ॥३-६॥</p>
+<p>पञ्चसंवत्सरं घोरं चन्द्रस्य ग्रहणं परम् ।</p>
+<p>विग्रहं तु परं विन्दात् सर्यद्वादशवार्षिकम् ॥७॥</p>
+<p>चन्द्रप्रहणके पश्चात् पाँच वर्ष संकटके और सूर्यप्रहणके बाद बारह वर्ष संकटके होते हैं ।।७॥</p>
+<p>यदा प्रतिपदि चन्द्रः प्रकृत्या विकृतो भवेत् ।</p>
+<p>अथ भिन्नो विवर्णो वा तदा ज्ञेयो ग्रहागमः ॥=॥</p>
+<p>जब प्रतिपदा तिथिको चन्द्रमा प्रकृतिसे विकृत हो और भिन्न वर्णका हो तो प्रहागम जानना चाहिए ॥ आ</p>
+<p>विंशतितमोऽध्यायः</p>
+<p>लिखेदु रश्मिभिर्भुयो वा यदाऽऽच्छाद्येत भास्करः ।</p>
+<p>पूर्वकाले च सन्ध्यायां ज्ञेयो राहुस्तदागमः ॥ १॥</p>
+<p>यदि सूर्य किरणोंके द्वारा स्पर्श करे अथवा पूर्वकालकी सन्ध्यामें सूर्यके द्वारा आच्छादन हो तो राहुका आगम सममना चाहिए ॥१॥</p>
+<p>पश-व्याल-पिशाचानां सर्वतोऽपरदचिणम् ।</p>
+<p>तुल्यान्यआणि वातोल्के यदा राहुस्तदाऽऽगमः ॥१०॥</p>
+<p>राहुके आगम होनेपर पशु, सर्प, पिशाच आदि दत्तिणसे चारों ओर दिखलायी पड़ते हैं, तथा समान मेघ, वायु और उल्कापात भी होता है ॥१०॥</p>
+<p>सन्ध्यायां तु यदा शीतं अपरेसासनं ततः ।</p>
+<p>सूर्यः पाण्डुश्चला भूमिस्तदा ज्ञेयो ग्रहागमः ॥११॥</p>
+<p>जब सन्ध्यामें शीत हो, अन्य समयमें उष्णता हो, सूर्य पाण्डुवर्ण हो, भूमि चल हो तो महागम समझना चाहिए ॥११॥</p>
+<p>सरांसि सरितो वृत्ता वल्ल्यो गुल्म-लतावनम् ।</p>
+<p>ैसौम्यआंश्ववले बुचा राहुईंयस्तदाऽऽगमः ॥१२॥</p>
+<p>तालाव, नदी, वृत्त, लता, वन, सौम्य कान्तिवाले हों और वृत्त चंचल हो तो राहुका आगम समझला चाहिए ॥१२॥</p>
+<p>छादयेच्चन्द्र-स्यौं च यदा मेघा सिताम्बरा ।</p>
+<p>सन्ध्यायां च तदा इयं राहोरागमनं घुवम् ॥१३॥</p>
+<p>जब सन्ध्याकालमें आकाशमें मेघ चन्द्र और सूर्यको आच्छादित करदें, तब राहुका अग- मन समभला चाहिए ॥१३॥</p>
+<p>報義司 計画家 旧名社</p>
+<p>एतान्येव तु लिङ्गानि भयं कुर्युरपर्वणि ।</p>
+<p>वर्षासु वर्षदानि स्युर्भद्रबाहुवचो यथा ॥१४॥</p>
+<p>उक्त चिह्न अपर्व-पूर्णिमा और अमावास्यासे भिन्नकालमें भय उत्पन्न करते हैं। वर्षा ऋत वर्षा करनेवाले होते हैं, ऐसा भद्रबाहुस्वामीका वचन है ॥१४॥</p>
+<p>शुक्लपचे द्वितीयायां सोमश्टर्झ उतदा प्रभम् ।</p>
+<p>स्फुटिताग्रं द्विधा वाऽपि विन्दाद् राहुस्तदाऽऽगमम् ॥१ ४॥ जव शुक्छ पत्तकी द्वितीयामें चन्द्रश्रंग शुभ हो अथवा उस श्रंगके टूटकर दो हिस्से दिख-छायी पड़ते हों, तब राहुका आगमन समझना चाहिए ॥१४॥</p>
+<p>चन्द्रस्य चोत्तरा कोटी ँद्वे शृङ्गे दृश्यते यदा ।</p>
+<p>धुम्रो विवर्णो ज्वलितस्तदा राहोर्ध्र वागमः ॥१६॥</p>
+<p>जब चन्द्रमाकी उत्तर कोटिमें दो शृंग दिखलायी पड़े और चन्द्र धूम्र, विक्ठत वर्ण और ज्वलित दिखलायी पड़े, उस समय निरचयसे राहुका आगम जानना चाहिए ॥१६॥</p>
+<p>१. सौस्वन्ना मु० । २. सिताम्बरे मु० । ३. यदा शुभम मु० । ४. द्विश्वक्नं मु० ।</p>
+<p>भद्रबाहसंहिता 250</p>
+<p>द्चिणा मेचकाभा तु कपोतग्रहमादिशेत् ।</p>
+<p>कपोतमेचकाभा तु कोटी ग्रहमुपानयेत् ॥३३॥</p>
+<p>यदि चन्द्रमाकी दक्तिण कोटि--दक्तिण शृङ्ग मेचक आभा हो तो कपोतरंगका प्रहण होता है और कपोत-मेचक आभा होनेपर प्रहण का भी वैसा रंग होता है ॥३३॥</p>
+<p>'पीतोत्तरा यदा कोटिर्दचिणः रुधिरप्रभः ।</p>
+<p>कपोतग्रहणं विन्दात पूर्व पश्चात् सितप्रभः ॥३४॥</p>
+<p>यदि अष्टमी तिथिको चन्द्रमाकी उत्तरकी कोटि-किनारा लाल हो और दत्तिणका किनारा रुधिर जैसा हो तो कपोतरंगके प्रहणकी सूचना समझनी चाहिए तथा अन्तमें श्वेतप्रभा समझनी चाहिए ॥३४॥</p>
+<p>पीतोत्तरा यदा कोटिर्दुचिणो रुधिरप्रभः ।</p>
+<p>कपोतग्रहणं विन्दाद् ग्रहं पश्चात् सितप्रभम् ॥३४॥</p>
+<p>यदि चन्द्रमाका उत्तरी किनारा पीछा और दक्षिणी रुधिरके समान हो तो कपोत रंगका ग्रहण सममतना चाहिए तथा अन्तिम समयमें श्वेतप्रभा सममतनी चाहिए ॥३४॥</p>
+<p>यतोऽअस्तनितं विन्दात् मारुतं करकाशनी ।</p>
+<p>रुतं वा अयते किञ्चित् तदा विन्दाद् ग्रहागमम् ॥३६॥</p>
+<p>जब बादल गर्जना करे, वायु, ओले और बिजली गिरे तथा किसी प्रकारका शब्द सुनाई पड़े तो ब्रहागम होता है ॥३६॥</p>
+<p>मन्दचीरा यदा वृत्ताः सर्वदिक् कछषायते ।</p>
+<p>कीडते च अयदा वालस्ततो विन्दाद् ग्रहागमम् ॥३७॥</p>
+<p>जब वृक्ष अल्पक्षीर वाले हों, सभी दिशाएँ कलुषित दिखलायी पड़ें, इस प्रकारके समयमें बालक खेलते हों तो उस समय प्रहागम जानना चाहिए। यहाँ सर्वत्र प्रहसे तात्पर्य प्रहण- से है ॥३७॥</p>
+<p>ऊदुर्ध्वं प्रस्पन्दते चन्द्रश्चित्रः संपरिवेष्यते ।</p>
+<p>करुते मण्डलं स्पष्टस्तदा विन्दाद् ग्रहागमम् ॥२=॥</p>
+<p>यदि चन्द्रमा ऊपरकी ओर स्पन्दित होता हो, विचित्र प्रकारके परिवेषसे वेष्टित, स्पष्ट मंडलाकार हो तो प्रहणका आगमन समझना चाहिए ॥३८॥</p>
+<p>यतो विषयघातंश्च यतश्च पशु-पचि्णः ।</p>
+<p>तिष्ठन्ति मण्डलायन्ते ततो विन्द्याद् ग्रहागमम् ॥३६॥</p>
+<p>यदि देशका आघात हो और पशु-पत्ती मण्डलाकार होकर स्थित हों तो प्रहणका आग- मन समझना चाहिए ।।३६॥</p>
+<p>पाण्डर्वा द्वावलीढो वा चन्द्रमा यदि दृश्यते ।</p>
+<p>ेव्याधितो हीनरश्मिश्च यदा तत्त्वे निवेशनम् ॥४०॥<sup id="fnref:p357-1"><a class="footnote-ref" href="#fn:p357-1">1</a></sup></p>
+<p>253</p>
+<p>विंशतितमोऽध्यायः</p>
+<p>यदि चन्द्रमा पाण्डु या द्विगुणित चवाया हुआ दिखलाई पड़े, व्यथित और हीन किरण माल्यम पड़े तो चन्द्रप्रहण होता है ॥४०॥</p>
+<p>ततः प्रबध्यते वेषस्ततो विन्द्याद् ग्रहागमम् ।</p>
+<p>यतो वा मुच्यते वेषस्ततअन्द्रो विमुच्यते ॥४१॥</p>
+<p>जिस परिवेषसे चन्द्रमा प्रवाधित हो, उससे प्रहण होता है और जिससे चन्द्रमा छोड़ा जाय उससे चन्द्रमा मुक्त होता है ॥४१॥</p>
+<p>गृहीतो विष्यते चन्द्रो वेषमावेव विष्यते ।</p>
+<p>यदा तदा विजानीयात् पण्मासाद्ग्रहणं पुनः ॥४२॥</p>
+<p>जब चन्द्रप्रहणके समय चन्द्रमा अपना फटा-टूटा वेप प्रकट करे तो छः महीने पश्चात् पुनः चन्द्रप्रहण सममता चाहिए ॥४२॥</p>
+<p>अत्युद्धच्छति आदित्यं यदा गृह्येत चन्द्रमाः । भयं तदा विजानीयात् ब्राह्मणानां विशेषतः ॥४३॥</p>
+<p>सूर्यको ओर जाते हुए चन्द्रमाका ग्रहण हो तो त्राह्मणोंके लिए भय सममला चाहिए ॥४३॥</p>
+<p>अग्रतरासेविते चन्द्रो दृश्यते कनकप्रभा ।</p>
+<p>भयं तदा विजानीयादमात्यानां विशेषतः ॥४४॥</p>
+<p>जब प्रातःकालमें चन्द्रमा स्वर्णकी आभावाला माल्म हो तो भय होता है और विशेष- रूपसे अमात्योंके लिए भय-आतंक होता है ॥४४॥</p>
+<p>मध्याह्ने तु यदा चन्द्रो गृह्यते कनकप्रभः ।</p>
+<p>च्त्रियाणां नृपाणां च तदा भयमुपस्थितम् ॥४४॥</p>
+<p>मध्याह्रमें यदि चन्द्रमा कनकप्रभ माळ्म हो तो चत्रिय और राजाओंके छिए भय होता है ॥४५॥</p>
+<p>ेंयदा मध्यनिशायां तु राहुणा गृह्यते शशी ।</p>
+<p>भयं तदा विजानीयात् वैश्यानां सम्रपस्थितम् ॥४६॥ जब मध्य रात्रिमें राहु चन्द्रमाको प्रस्त करता है तब वैश्योंके लिए भय होता है ॥४६॥</p>
+<p>नीचावलम्बी सोमस्तु यदा गृह्येत राहुणा ।</p>
+<p>सूर्प्याकारं तदाऽऽनत्तं मरुकच्छं च पीडयेत ॥४७॥</p>
+<p>नीच राशिस्थ चन्द्रमा-वृश्चिक राशिस्थ चन्द्रमाको जब राहु यस्त करता है तो सूर्पा- कार, आनर्त्त, मरु और कच्छ देशोंको पीड़ित करता है ॥४७॥</p>
+<p>अल्पचन्द्रं च द्वीपाश्च म्लेच्छाः पूर्वापरा दिजाः ।</p>
+<p>दीचि्ताः चत्रियामात्याः शूद्राः पीडामवाप्नुयुः ॥४८॥</p>
+<p>यदि अल्पचन्द्रका प्रहण हो तो श्वीन आदि द्वीप, म्लेच्छ, पूर्व-पश्चिम निवासी द्विज, मुनि- साधु, क्षत्रिय, अमात्य और शुद्र पीड़ाको प्राप्त होते हैं ॥४८॥</p>
+<p>१. यतः मु॰ । २. प्रत्युतमुत्तम् मु॰ । ३. उपस्थितम् मु॰ । ४. प्रातराशे यदा सोमो गृहाते राहुणाऽऽवृतः मु० । ५. व्यावृते यदि मध्याह्ने ( मध्याह्ने ) मु० । Distant Inthe Still</p>
+<p>यतो राहुग्रंसेचन्द्रं ततो यात्रां निवेशयेत् ।</p>
+<p>वृत्ते निवर्तते यात्रा यतो तस्मान्महद् भयम् ॥४६॥</p>
+<p>जब राहु द्वारा चन्द्रमहण होता है तो यात्राका विनाश समझता चाहिए। चन्द्रमहणके दिन यात्रा करनेवाला व्यक्ति यों ही वापस लौट आता है, अतः यात्रामें भय है ॥४६॥</p>
+<p>गृत्तीयादेकमासेन चन्द्र-सयौँ यदा तदा ।</p>
+<p>रुधिरवणेसंसक्ता सङ्ग्रामे जायते मही ॥५०॥</p>
+<p>जब एक ही महीनेमें चन्द्रमहण और रूर्यम्रहण दोनों हो तो पृथ्वीपर युद्ध होता है और पृथ्वी रक्त-रंजित हो जाती है ॥५०॥</p>
+<p>चौराश्च यायिनो म्लेच्छा घ्नन्ति साधूननायकान् ।</p>
+<p>विरुध्यन्ते गणाश्चापि नृपाश्च विषये चराः ॥५१॥</p>
+<p>उक्त दोनों प्रहणोंके होनेपर चोर, यायी, म्लेच्छ, साधु और नेताओंकी हत्या करते हैं तथा देश-विशेषमें दूत, राजा और गणोंको रोक लिया जाता है ॥ ४१ ॥</p>
+<p>थतोत्साहं तु हत्वा तु राजानं निष्क्रमते शशी ।</p>
+<p>तदा चेमं सुभिच्छ मन्दरोगांथ निर्दिशेत् ॥ १२॥</p>
+<p>चन्द्रमा पहले राहुको परास्त कर निकल आवे तो क्षेम, सुभिन्न तथा रोगोंकी मन्दता होती है ॥४२॥</p>
+<p>पुर्वं दिशि तु यदा हत्वा राहुः निक्रमते शशी।</p>
+<p>रूचो वा हीनरश्मिर्वा पूर्वो राजा विनश्यनि ॥४३॥</p>
+<p>जब राहु पूर्व दिशामें चन्द्रमाका भेदनकर निकले और चन्द्रमा रूज्ञ तथा हीन किरण माछम पड़े तो पूर्व देशके राजाका विनाश होता है ॥४३॥</p>
+<p>द्चिणामेदने गर्भं दाचिणात्यांश्व पीडयेत्।</p>
+<p>उत्तरामेदने चैव नाविकांश्च जिघांसति ॥५४॥</p>
+<p>द्त्रिण दिशामें गर्भके भेदन होनेसे दाक्षिणात्य-द्त्रिण निवासियांको कष्ट और उत्तर गर्भका भेदन होनेसे नाविकोंका घात होता है ॥५४॥</p>
+<p>निश्वलः सुप्रभः कान्तो यदा निर्याति चन्द्रमाः ।</p>
+<p>राज्ञां विजय-लाभाय तदा ज्ञेयः शिवङ्करः ॥ ४ ॥</p>
+<p>निश्चल और सुन्दर कान्तिवाला चन्द्रमा जव चन्द्रमहणसे निकलता है तो राजाओंको जयलाभ और राष्ट्रमें सर्वशान्ति होती है ॥४५॥</p>
+<p>एतान्येव तु लिङ्गानि चन्द्रे इयानि धीमता।</p>
+<p>कृष्णपत्ते यदा चन्द्रः शुभो वा यदि वाऽशुभः ॥५६॥</p>
+<p>उपर्युक्त चिह्नांको चन्द्रमामें अवगतकर बुद्धिमान् व्यक्तियोंको शुभाशुभ जानना १. पूर्व हन्तुं यदा हत्वा राजानः मु० । रूचो वा हीनरश्मिर्वा पूर्वो राजा विनश्यति । २. श्लोक संख्या ५२ मुद्रित प्रतिमें नहीं है । ३. सूर्ये मु० । चाहिए। जब चन्द्रमा ऋष्णपत्तमें शुभ या अशुभ होता है तो उसके अनुसार फल घटित होता है ॥५६॥</p>
+<p>उत्पाताश्च निमित्तानि शकुन - लच्नणानि च।</p>
+<p>पर्वकाले यदा सन्ति तदा राहोध वागमः ॥५७॥</p>
+<p>जव पूर्वकालमें उत्पात, निमित्त, शकुन और लज्ञण घटित होते हैं, तब निश्चय राहुका आगमन-प्रहण होता है ॥४७॥</p>
+<p>रक्तो राहुः शशी स्यों हन्युः चत्रान् सितो द्विजान् ।</p>
+<p>पीतो वैश्यान् कृष्णः शुद्रान् द्विवर्णांस्तु जिघांसति ॥ भ्र =॥</p>
+<p>जब लाल रंगके राहु, सूर्य और चन्द्रमा हों तो चत्रियोंका हनन, श्वेत वर्णके होनेपर दिजोंका हनन, पीतवर्णके होनेपर वैश्योंका हनन और ऊष्णवर्णके होनेपर शुद्र और वर्णसंकरों का हनन होता है ॥५८॥</p>
+<p>चन्द्रमाः पीडितो हन्ति नचत्रं यस्य यद्यतः ।</p>
+<p>रूचः पापनिमित्तथ विकृतथ विनिर्गतः ॥५६॥</p>
+<p>रूज्, पाप निमित्तक, विकृत और पीड़ित चन्द्रमा निकल कर जिस नज्ञत्रका घात करता है, उस नचत्रवालोंका अशुभ होता है ॥४६॥</p>
+<p>प्रसन्नः साधुकान्तश्च दृश्यते सुप्रभः शशी ।</p>
+<p>यदा तदा नृपान् हन्ति प्रजां पीतः सुवर्चसा ॥६०॥</p>
+<p>जब प्रहणसे छूटा हुआ चद्रमा प्रसन्न, सुन्दर कान्ति और सुप्रभावाला दिखलायी पड़े तो राजाओंका घात करता है। पीत और तेजस्वी दिखलायी पड़े तो प्रजाका घात करता है ॥६०॥</p>
+<p>राज्ञो राहुः प्रवासे यानि लिङ्गान्यस्य पर्वणि ।</p>
+<p>यदा गच्छेत प्रशस्तो वा राजा राष्ट्रविनाशनः ॥६१॥</p>
+<p>पर्वकालमें-पूर्णिमाको अस्त होनेपर राहुके जो चिह्न प्रकट हों, उनमें वह प्रशस्त दिख- लायी पड़े तो राजा और राष्ट्र का विनाश होता है ॥६१॥</p>
+<p>यतो राहप्रमथने ततो यात्रा न सिध्यति।</p>
+<p>प्रशस्ताः शकुना यत्र सुनिमित्ता सुयोषितः ॥६२॥</p>
+<p>शुभ शकुन और श्रेष्ठ निमित्तोंके होनेपर भी राहुके प्रमथन-अस्थिर अवस्थामें रहनेपर यात्रा सफल नहीं होती है ॥६२॥</p>
+<p>राहुश्च चन्द्रश्च तथैव सूर्यो यदा न स्युः सर्वे परस्परध्नाः।</p>
+<p>काले च राहुर्भजते खीन्द्रोः तदा सुमिन्नं विजयश्व राज्ञः ॥६३॥</p>
+<p>राहु, सूर्य और चन्द्र परस्पर घात न करे तथा समयपर सूर्य और चन्द्रमाका राहयोग करे तो राजाओंको विजय और राष्ट्रमें सुभिन्न होते हैं ॥६३॥</p>
+<p>इति नैर्मन्थे भद्रवाहुके निमित्ते संहिते राहुचारं नाम विशतितमोऽध्यायः ॥२०॥</p>
+<p>אות אין אות או שעא אופו ב</p>
+<p>१. तमः मू० । २. -योजिताः मु० । विवेचन-द्वादश राशियोंके अमणानुसार राहुफल-जिस वर्ष राहु मीन राशिका रहता है, उस वर्ष बिजलीका भय रहता है। सैकड़ों व्यक्तियोंकी मृत्यु विजलीके गिरनेसे होती है। अन्नकी कमी रहनेसे प्रजाको कष्ट होता है। अन्नमें दूना-तिगुना लाभ होता है। एक वर्ष तक दुर्भिज्ञ रहता है, तेरहवें महीनेमें सुभिन्न होता है। देशमें गृहकलह तथा प्रत्येक परिवारमें अशान्ति वनी रहती है। यह मीन राशिका राह बंगाल, उड़ीसा, उत्तरीय बिहार, आसामको लोड अवशेष सभी प्रदेशोंके लिए दुर्भिच्कारक होता है। अन्नकी कमी अधिक रहती है, जिससे प्रजाको भूखमरीका कष्ट तो सहन करना ही पड़ता है साथ ही आपसमें संघर्ष और ऌट-पाट होनेके कारण अशान्ति रहती है। मीन राशिके राहुके साथ शनि भी हो तो निश्चयतः भारतको दुर्भित्त का सामना करना पड़ता है। दाने-दानेके लिए मुँहताज होना पड़ता है। जो अन्नका संग्रह करके रखते हैं, उन्हें भी कष्ट उठाना पड़ता है। कुम्भ राशिमें राहु हो तो सन, सूत, कपास, जूट आदि के सख्रयमें लाभ रहता है। राहुके साथ मंगल हो तो फिर जूटके व्यापारमें तिगुना-चौगुना होता है। व्यापारिक सम्बन्ध भी सभी लोगोंके बढ़ते जाते हैं। कपास, रूई, सूत, वस्त, जूट, सन, पाट तथा पाटादिसे बनी वस्तुओंके मूल्यमें महँगी आती है। कुम्भ राशिमें राहु और मंगलके आरम्भ होते ही छ: महीनों तक उक्त वस्तुओंका संग्रह करना चाहिए। सातवें महीनेमें वेंच देनेसे लाभ रहता है। कुम्भ राशिके राहमें वर्षा साधारण होती है, फसल भी मध्यम होती है तथा धान्यके व्यापारमें भी लाभ होता है। खाद्यान्नोंकी कमी राजस्थान, वम्बई, गुजरात, मध्य प्रदेश एवं उड़ीसामें होती है। वंगालमें भी खाद्यात्रोंकी कमी आती है, पर दुष्कालकी स्थिति नहीं आने पाती । पंजाब, बिहार और मध्य भारतमें उत्तम फसल उपजती है । भारतमें कुम्भ राशिका राह खण्डवृष्टि भी करता है। शनिके साथ राह कुम्भ राशिमें स्थित रहे तो प्रजाके लिए अत्यन्त कष्टकारक हो जाता है। दुभित्तके साथ खून-खरावियाँ भी कराता है। यह संघर्ष और युद्धका कारण होता है। विदेशोंसे सम्पर्क भी बिगड़ जाता है, सन्धियोंका महत्त्व समाप्त हो जाता है। जापान और वर्मामें खाद्यान्नकी कभी नहीं रहती है। चीनके साथ उक्त राहकी स्थितिमें भारतका मैत्री सम्बन्ध हढ़ होता है। मकर राशिमें राहुके रहनेसे सूत, कपास, रूई, वस्त्र, जूट, सन, पाट आदिका संग्रह तीन महीनों तक करना चाहिए। चौथे महीनेमें उक्त वस्तुओंके वेचनेसे तिगुना लाभ होता है। ऊनी, रेशमी और सूती वस्नोंमें पूरा लाभ होता है। मकरका राहु गुड़में हानि कराता है तथा चीनी और चीनीसे निर्मित वस्तुओंके व्यापारमें भी पर्याप्त हानि होती है। खायान्नकी स्थिति कुछ सुधर जाती है, पर कुम्भ और मकर राशिके राहुमें खाद्यान्नोंकी कमी रहती है। मकर राशिके राहुके साथ शनि, मंगल या सूर्यके रहनेसे वस्त्र, जूट और कपास या सूतमें पंचगुना लाभ होता है। वर्षा भी साधारण ही हो पाती है, फसल साधारण रह जाती है, जिससे देशमें अन्नका संकट बना रहता है। मध्यभारत और राजस्थानमें अन्नकी कमी रहती है, जिससे वहाँके निवासियोंके लिए कष्ट होता है। घनु राशिके राहु में मवेशीके व्यापारमें अधिक लाभ होता है । घोड़ा, खच्चर, हाथी एवं सवारीके सामान-मोटर, साईकिल, रिक्सा आदिमें भी अधिक लाभ होता है। जो व्यक्ति मवेशीका संचय तोन महीनों तक करके चौथे महीनेमें मवेशीको वेचता है, उसे चौगुना तक छाभ होता है। मशीनके वे पार्टस जिनसे मशीनका सीधा सम्वन्ध रहता है, जिनके बिना मशीनका चलना कठिन हो नहीं, असंभव है, ऐसे पार्टसोंके व्यापारमें लाभ होता है। जनसाधारणमें ईर्ष्या, उद्वेग और वैमनस्यका प्रचार होता है।</p>
+<p>वुश्चिक राशिमें राहू मंगलके साथ स्थित हो तो जूट और वस्त्रके व्यवसायमें अधिक लाभ होता है। वृश्चिक राशिमें राहुके आरंभ होनेके पाँच महीनों तक वस्तुओंका संग्रह करके छठवें महीनेमें वस्तुओंके वेचनेसे दुगुना या तिगुना लाभ होता है। खाद्यान्नोंकी उत्पत्ति अच्छी होती है तथा वर्षा भी उत्तम होती है। आसाम, बंगाल, बिहार, पंजाब, पश्चिमी पाकिस्तान, जापान, अमेरिका, चीनमें उत्तम फसल उत्पन्न होती है। अनाजके व्यापारमें साधा- रण लाभ होता है। द्विण भारतमें फसल उत्तम नहीं होती है। नारियल, सुपाड़ी और आम, इमली आदि फलोंकी फसल साधारण होती है। वस्त्र-ज्यवसायके लिए उक्त प्रकारका राह अच्छा होता है। तुलाराशिमें राहु स्थित हो तो दुर्भिच्न पड़ता है, खण्डवृष्टि होती है। अन्न, घी, तैल, गुड़, चीनी आदि समस्त खाद्य परार्थोंकी कमी रहती है। मवेशीको भी कष्ट होता है तथा मवेशीका मूल्य घट जाता है। यदि तुला राशिमें राहु उसी दिन आवे, जिस दिन तुलाकी संकान्ति हुई हो, तो भयंकर दुष्काल पड़ता है। देशके सभी राज्यों और प्रदेशोंमें खाद्यान्नोंकी कमी पड़ जाती है। तुलाराशिके राहुके साथ शनि, मंगलका रहना और अनिष्टकर होता है। पंजाव, बंगाल और आसाममें अन्नकी कमी रहती है, दुष्कालके कारण सहस्रों व्यक्ति भूखसे छटपटाकर अपने प्राण छोड़ देते हैं। कन्याराशिका राहु होनेसे विश्वमें शान्ति होती है। अन्न और वस्त्रका अभाव दूर हो जाता है। लौंग, पीपल, इलायची और काली मिर्चके व्यवसायमें मनमाना लाभ होता है। जब कन्या राशिका राहु आरंभ हो उस समयसे लेकर पाँच महोनों तक उक्त पदार्थोंका संग्रह करना चाहिए, पश्चात् छठवें महीनेमें उन पदार्थोंको वेच देनेसे अधिक लाभ होता है। चीनी, गुड़, घी और नमकके व्यवसायमें भी साधारण लाभ होता है। सोना, चाँदीके व्यापारमें कन्याके राहुके छः महीनेके पश्चात् लाभ होता है। जापान, जर्मनी, अमे- रिका, इंगलैण्ड, चीन, रूस, मिस्र, इटली आदि देशोंमें खाद्यान्नोंकी साधारण कमी होती है। वर्मामें भी अन्नकी कमी हो जाती है। सिंह राशिका राहु होनेसे सुभिन्न होता है। सोंठ, धनिया, हल्दी, काली मिर्च, संधा नमक, पीपल आदि वस्तुओंके व्यापारमें लाभ होता है। अन्नके व्यव- सायमें हानि होती है। गुड़, चीनी और घी के व्यवसायमें समर्घता रहती है। तेलका भाव तेज हो जाता है। सिंहका राह राजनैतिक स्थितिको सुहढ़ करता है। देशमें नये भाव और नये विचारोंकी प्रगति होती है। कलाकारोंको सम्मान प्राप्त होता है तथा कलाका सर्वाङ्गीण विकास होता है। साहित्यकी उन्नति होती है। सभी देश शिचा और संस्कृतिमें प्रगति करते हैं। कर्क राशिके राहमें सोना, चाँदी, ताँवा, छोहा, गेहूँ, चना, जौ, ज्वार, बाजरा आदि पदार्थ सस्ते होते हैं तथा सुभिन्न और सुवृष्टि होती है। जनतामें सुख-शान्ति रहती है। यदि कर्क राशिके राहुके साथ गुरु हो तो राजनैतिक प्रगति होती है। देश का स्थान अन्य देशोंके बीच श्रेष्ठ माना जाता है। पंजाब, बंगाल, बिहार, बम्बई, मध्यभारत, मध्य प्रदेश, उत्तर प्रदेश, दिल्ली और हिमांचल प्रदेशके लिए यह राहु बहुत अच्छा है, इन स्थानोंमें वर्षा और फसल दोनों ही उत्तम होती हैं। आसाममें बाढ़ आनेके कारण अनेक प्रकारकी कठिनाइयाँ उत्पन्न होती हैं। जुटके व्यापारमें साधारण लाभ होता है। जापानमें फसल बहुत अच्छी होती हैं; किन्तु भूकम्प आनेका भय सर्वदा बना रहता है। कर्क राशिका राहु चीन और रूसके लिए उत्तम नहीं है, अव- रोष सभी राष्ट्रोंके लिए उत्तम है। मिथुन राशिके राहुमें भी सभी पदार्थ सस्ते होते हैं। अन्नादि पदार्थोंकी उत्पत्ति भी अच्छी होती है। तथा सभी देशोंमें सुकाल रहता है। वृषराशिके राहमें अन्नकी कुछ कमी पड़ती है। घी, तेल, तिलहन, चन्दन, केशर, कस्तूरी, गेहूँ, जौ, चना, चावल, ज्वार, मका, बाजरा, उड़द, अरहर, मूँग, गुड़, चीनी आदि पदार्थींके संचयमें लाभ होता है। मेष राशिके राहमें यदि एक ही मासमें सूर्य और चन्द्रप्रहण हो तो निश्चयतः दुर्भित्त पड़ता है। बंगाल, बिहार, आसाम और उत्तर प्रदेशमें उत्तम वर्षा होती है, दक्तिण भारतमें सध्यम वर्षा तथा अवशेष प्रदेशोंमें वर्षाका अभाव या अल्प वर्षा होतो है। यदि राहके साथ शनि और मंगल हों तो वर्षाका अभाव रहता है। अनाजकी उत्पत्ति भी साधारण ही होती है। देशमें खाद्यान्न संकट होनेसे कुछ अशान्ति रहती है। निम्न श्रेणीके व्यक्तियोंको अनेक प्रकारके कष्ट होते हैं।</p>
+<p>राहु द्वारा होनेवाले चन्द्रग्रहणका फल-मेष राशिमें चन्द्रप्रहण हो तो मनुष्योंको पीडा होती है। पहाड़ी प्रदेश, पंजाब, दिल्ली, दक्षिणभारत, महाराष्ट्र, आन्ध्र, वर्मा आदि प्रदेशोंके निवासियोंको अनेक प्रकारकी बीमारियोंका सामना करना पड़ता है। मेपराशिके प्रहणमें शहर और वर्णसंकरोंको अधिक कष्ट होता है। लाल रंगके पदार्थोंमें लाभ होता है। वृष राशिके प्रहणमें गोप, मवेशी, पथिक, श्रीमन्त, धनिक और श्रेष्ठ व्यक्तियोंको कष्ट होता है। इस प्रहणसे फसल अच्छी होती है, वर्षा भी मध्यम ही होती है। खनिज पदार्थ और मशालोंकी उत्पत्ति अधिक होती है। गायोंकी संख्या घटती है, जिससे घी, दूधकी कमी होने लगती है। राजनैतिक दृष्टिसे उथल-पुथल होते हैं । ग्रहण पड़नेके एक महीनेके उपरान्त नेताओंमें मनमुटाव आरम्भ होता है तथा सर्व प्रदेशोंके मन्त्रिमण्डलोंमें परिवर्तन होता है। मिथुन राशि पर चन्द्र- प्रहणके साथ यदि सूर्यप्रहण भी हो तो कलाकारों, शिल्पियों, वेश्याओं, ज्योतिषियों एवं इसी प्रकारके अन्य व्यवसायियोंको शारोरिक कष्ट होता है । इटली, मिस्र, ईरान आदि देशोंमें तथा विशेषतः मुस्टिम राष्ट्रोंमें अनेक प्रकारसे अशान्ति रहती है। वहाँ अन्न और वस्नकी कमी रहती है तथा गृहकलह भी उत्पन्न होती है। उद्योग-धन्धोंमें रुकावट उत्पन्न होती है। वर्मा, चीन, जापान, जर्मन, अमेरिका, इंगळेण्ड और रूसमें शान्ति रहती है। यद्यपि इन देशोंमें भी अर्थसंकट बढ़ता हुआ दिखलायो पड़ता है, फिर भी शान्ति रहती है। भारतके लिए भी उक्त राशि पर दोनों प्रहणोंका होना अहितकारक होता है। कर्क राशि पर चन्द्रप्रहण हो तो गर्दभ और अहीरोंको कष्ट होता है। कवाली, नागा तथा अन्य पहाड़ी जातिके व्यक्तियोंके लिए भी पर्याप्त कष्ट होता है। नाना प्रकारके रोग उत्पन्न होते हैं तथा आर्थिक संकट भी उनके सामने प्रस्तुत रहता है। यदि इसी राशि पर सूर्यमहण भी हो तो चत्रियोंको कष्ट होता है। सैनिक तथा अस्त्रसे व्यवसाय करनेवाले व्यक्तियोंको पीड़ा होती है। चोर और डाकुओंके लिए अत्यन्त भय होता है। सिंहराशिके प्रहणमें वनवासी दुःखी होते हैं, राजा और साहूकारोंका धन जय होता है। क्रुपकोंको भी मानसिक चिन्ताएँ रहती हैं। फसल अच्छी नहीं होती तथा फसलमें नाना प्रकारके रोग लग जाते हैं। टिड्री, मुसोंका भय अधिक रहता है। कठोर कार्योंसे आजीविका अर्जन करनेवाळोंको छाभ होता है। व्यवसायियोंको हानि उठानी पड़ती है। कन्या राशिके प्रहणमें शिल्पियों, कवियों, साहित्यकारों, गायकों एवं अन्य छछित कछाकारोंको पर्याप्त कष्ट रहता है। आर्थिक संकट रहनेसे उक्त प्रकारके व्यवसायियोंको कष्ट होता है। छोटे-छोटे दुकानदारोंको भी अनेक प्रकारके कष्ट होते हैं। बंगाल, आसाम, विहार, पंजाब, उत्तरप्रदेश, बम्बई, दिल्ली, मद्रास और मध्यप्रदेशमें फसल साधारण होती है। आसाममें अन्नकी कमी रहती है तथा पंजावमें भी अन्नका भाव महँगा रहता है। यदि कन्या राशि पर चन्द्रप्रहणके साथ सूर्यप्रहण भी हो तो बर्मा, लंका, श्याम, चीन और जापानमें भी अन्नकी कमी पड़ जाती है। वस्त्रके व्यापारमें अधिक लाभ होता है। जूट, सन, रेशम, कपास, रुई और पाटके भाव प्रहणोंके दो महीनेके पश्चात् अधिक बढ़ जाते हैं। मिट्टीका तेल, पेट्रोल, कोयला आदि पदार्थोंकी कमी पड़ जाती है। यदि कन्याराशिके चन्द्रग्रहण पर मंगळ या शनिकी दृष्टि हो तो अनाजोंकी और अधिक कमी पड़ जाती है। तुला राशि पर चन्द्रप्रहण हो तो साधारण जनतामें असन्तोप होता है। गेहूँ, गुड़, चीनी, घी और तेलका भाव तेज होता है। व्यापारियोंके लिए यह प्रहण अच्छा होता है, उन्हें व्यापारमें अच्छा लाभ होता है। पंजाब, ट्रावंकोर कोचीन, मलावारको छोड़ अवशेष भारतमें अच्छी वर्षो होती है। इन प्रदेशोंमें फसल भी अच्छी नहीं होती है। मवेशीको कष्ट होता है तथा बिहार और उत्तर प्रदेशके निवासियोंको अनेक प्रकारकी बीमारियोंका सामना करना पड़ता है। घो, गुड, चीनी, काळी मिर्च, पीपछ, सॉठ, धनिया, इल्दी आदि पदार्थीका भाव भी महँगा होता है। छोहेके व्यवसायियोंको दूना छाभ होता है। सोना और चाँदीके व्यापारमें साधारण लाभ होता है। ताँवा और पीपलके भाव अधिक तेज होते हैं। अस्त्र-शस्त्र तथा मशीनोंका मूल्य भी बढ़ता है। वृश्चिकराशि पर चन्द्रप्रहण हो तो सभी वर्णके व्यक्तियोंको कष्ट होता है। पंजाब निवासियोंको हैजा और चेचकका प्रकोप अधिक होता है। बंगाल, बिहार और आसाममें विषेळे ज्वरके कारण सहस्रों व्यक्तियोंकी मृत्यु होती है। सोना, चाँदी, मोती, माणिक्य, हीरा, गोमेद, नीलम आदि रत्नोंके सिवा साधारण पापाण, सीमेण्ट और चूनाके भाव भी तेज होते हैं। घी, गुड़ और चीनीका भाव सस्ता होता है। यदि वृश्चिक राशिपर चन्द्रप्रहण और सूर्यप्रहण दोनों हों तो वर्षाकी कमी रहती है। फसल भी सम्यक् रूपसे नहीं होती है, जिससे अन्नकी कमी पड़ती है। धनुराशिपर चन्द्रमहण हो तो वैद्य, डाक्टर, व्यापारी, घोड़ों एवं यवनोंको शारीरिक कष्ट होता है। धनुराशिके प्रहणमें देशमें अर्थसंकट व्याप्त होता है, फसल उत्तम नहीं होती है। खनिज पदार्थ, वन और अन्न सभीकी कमी रहती है। फल और तरकारियोंकी भी चति होती है। यदि इसी राशिपर सूर्यप्रहण हो और शनिसे दृष्ट हो तो अटकसे कटक तक तथा हिमालयसे कन्याकुमारी तकके देशोंमें आर्थिक संकट रहता है। राजनीतिमें भी उथल-पुथल होते हैं। कई राज्योंके मन्त्रिमंडलोंमें परिवर्तन होता है। मकर राशिपर चन्द्रप्रहण हो तो नट, मन्त्रवादी, कवि, लेखक और छोटे-छोटे व्यापारियोंको शारीरिक कष्ट होता है। कुम्भराशिपर प्रहण होनेसे अमीरोंको कष्ट तथा पहाड़ी व्यक्तियोंको अनेक प्रकारके कष्ट होते हैं। आसाममें भूकम्प भी होता है। अग्निभय, शस्त्रभय और चोरभय समस्त देशको विपन्न रखता है। मीन राशिपर चन्द्रमहण होनेसे जलजन्तु, जलसे आजीविका करनेवाले, नाविक एवं अन्य इसी प्रकारके व्यक्तियोंको पीडा होती है।</p>
+<p>नज्ञत्रानुसार चन्द्रग्रहणका फल-अश्विनी नज्ञत्रमें चन्द्रग्रहण हो तो दालवाले अनाज मूँग, उड़द, चना, अरहर आदि महँगे; भरणीमें प्रहण हो तो श्वेत वस्नोंके तीन मासमें छाभ, कपास, रुई, सूत, जूट, सन, पाट आदिमें चार महीनोंमें लाभ और कृत्तिकामें हो तो सुवर्ण, चाँदी, प्रवाल, मुक्ता, माणिक्यमें लाभ होता है। उक्तदिनोंके नज्ञत्रोंमें प्रहण होनेसे वर्षा साधारणतः अच्छी होती है। खण्डवृष्टिके कारण किसी प्रदेशमें वर्षा अच्छी और किसीमें कम होती है। रोहिणी नच्नत्रमें प्रहण होनेपर कपास, रूई, जूट और पाटके संप्रहमें लाभ; सृगशिर नच्नत्रमें प्रहण हो तो छाख, रंग एवं चार पदार्थोंमें छाभ; आर्द्रामें प्रहण हो तो घी, गुड़ और चीनी आदि पदार्थ महँगे; पुनर्वसु नक्षत्रमें प्रहण हो तो तैल, तिलहन, मूँगफली और चनामें लाभ; पुष्य नज्ञमें प्रहण हो तो गेहूँ, चावल, जौ और ज्वार आदि अनाजोंमें लाभ; मधा, पूर्वाफाल्गुनी, उत्तराफाल्गुनी और हस्त, इन चार नच्नत्रोंमें प्रहण हो तो चना, गेहूँ, गुड़ और जौमें लाभ; चित्रामें प्रहण होनेसे सभी प्रकारके धान्योंमें लाभ, स्वातीमें प्रहण होनेसे तीसरे, पाँचवें और नौवें महीनेमें अन्नके व्यापारमें लाभ; विशाखा नज्ञमें प्रहण होनेसे छठवें महीनेमें कुलथी, काली मिर्च, चीनी, जीरा, धनिया आदि पदार्थोंमें लाभ; अनुराधामें नौवें महीनेमें वाजरा, कोदो, कंगुनी और सरसोंमें लाभ, ज्येष्ठा नज्ञत्रमें प्रहण होनेसे पाँचवें महीनेमें गुड़, चीनी, मिश्री आदि पदार्थोंमें लाभ; मूल नचत्रमें प्रहण होनेसे चावलोंमें लाभ; पूर्वाषाढ़ा नक्षत्रमें प्रहण होनेसे वस्त्र-व्यवसायमें लाभ, उत्तराषाढ़ा नज्ञत्रमें प्रहण होनेसे पाँचवें मासमें नारियल, सुपाड़ी, काजू, किसमिस आदि फलोंमें लाभ; अवण नज्ञमें प्रहण होनेसे मवेशियांके व्यापारमें लाभ; धनिष्ठा नच्चत्रमें प्रहण होनेसे उड़द, मूँग, मोठ आदि पदार्थों के व्यापारमें लाभ; शतभिषा नक्षत्रमें प्रहण होनेसे चनामें लाभ, पूर्वा- भाद्रपदमें प्रहण होनेसे पीड़ा, उत्तराभाद्रपदमें ग्रहण होनेसे तीन महीनोंमें नमक, चीनी, गुड़ आदि पदार्थींके व्यापारमें विशेष लाभ होता है।</p>
+<p>विद्ध फल-राहुका शनिसे विद्ध होना भय, रोग, मृत्यु, चिन्ता, अन्नाभाव एवं अशान्ति THE सूचक है। मंगलसे विद्व होनेपर राहु जनकान्ति, राजनीतिमें उथल-पुथल एवं युद्ध होते हैं। वध या शक्से विद्ध होनेपर राह जनताको सख, शान्ति, आनन्द, आमोद-प्रमोद, अभय और आरोग्य प्रदान करता है। चन्द्रमासे राह विद्ध होनेपर जनताको महान कष्ट होता है। प्रत्येक प्रहका बिद्ध रूप सप्तशलाका या पंचशलाकाचकसे जानना चाहिए। tertific with success to a line or first a train this way prove the most off tomotion form in in this sector. for THE WAR IS THE OF A MUST STATE OF A SALARS HERE er und unservisiente fürf vermalte neue frei sie einer unter im The far a knight for a figure we call one port white the fight the party same Brouts in the second with the state of a state of the state of the second state of the second state of the first state of the second state of the second state of the second state of the second state of the second state of the principal property of a series which have been and the performance and towner traffic over the second of a first the dear last bills on east bill beige un emifilite erhilte fin mit für bie eine alle er bie eine eine bei eine bei eine bernin an frem a solid fielden is forest total the field desite was repared second they a more than a the particular a terrar of the distance of the which altering mentions are an another to the second print and a first second</p>
+<p>1 This will be the second and the second for sint frank in firster while home - regulation welling a sense tester beit alles 113 fil in war unwit fran Sing parts man we and Serre (11 14 House of the with the state of this and this and the series n anne first frite one fähren erforten i Straffe witz fielten inne ande erforten i Straffe there will be there have a from the Sh of the second more from the pine finde fier and and an in an anticipate term allinear on the second for the ting firm time and forth and the bar frage the start and a start with get אמשלו שר כל או הצריעותם, שללאו שנוי שוור שמוחד וניער גירו לא אישר אין אין אין אין אין אין אין אין אין אין vielenter ander verbinden bei einen bei bei bei bei bei bei bei bei bei bei the set of the set of the state of the set of the set of the set of the set of the set of the faither work thing was shown and the little and and a state the start will and the same and the second the second second fefte mit fiert than and the benerit the set inter the their staff allow rough and, finder sole allo and aver and THE AREA DATA THAT THE SHEET THE THE THE AREA THAT THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY THE PARTY T will some makes all their our dynamics and they would be</p>
+<p>Participa mite score lorges offering mile tops</p>
+<p>एकविंशतितमो ऽध्यायः 16 THE MUSICE कोणजान् पापसम्भूतान् केतून् वच्यामि ज्योतिषि ।</p>
+<p>मृदवो दारुणाश्चैव तेषामासं निबोधत ॥१॥</p>
+<p>हे ज्योतिषी ! पापके कारण कोणमें उत्पन्न हुए केतुओंका वर्णन कहुँगा । मृद और दारुण होनेके अनुसार उनका फल समझना चाहिए ॥ १ ॥</p>
+<p>एकादिषु शतान्तेषु वर्षेषु च विशेषतः ।</p>
+<p>केतवः सम्भवन्त्येवं विषमाः पूर्वपापजाः ॥२॥</p>
+<p>एकादि सौ वर्षोंमें पूर्व पापके उदयसे विषम केतु उत्पन्न होते हैं। इन विषम केतुओंका फल विषम ही होता है ॥ २ ॥</p>
+<p><em>Scan pages 355–365 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p357-1">
+<p>रक्तोत्तरा सितकोटिर्दंचिणा स्याद् यदाष्टमी । कपोतप्रहमाख्याति ुप्वंपरचात् सितप्रभम् ॥ मु॰ । २. भवेत् सु० । ३. यतो सु० । ४. -रवायतयः सु० । ५. व्यथितो सु० ।&#160;<a class="footnote-backref" href="#fnref:p357-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-23.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 20. एकोनविंशतितमो ऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-25.html" class="md-footer__link md-footer__link--next" aria-label="Next: 22. एकविंशतितमो ऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

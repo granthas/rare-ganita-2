@@ -1,0 +1,1060 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2563843-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>प्रस्तावना - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">भद्रबाहु संहिता (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भद्रबाहुसंहिता
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ट्रोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतितमो ऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्वाविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रयोविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पत्रविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षड्विंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. सप्तविंशतितमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. परिशिष्टाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्लोकानामकारादानुकमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">प्रस्तावना<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">प्रस्तावना<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>स्पष्ट संकेत मिलता है। इसी अध्यायके १-१० श्लोक भी लचगशाखपर प्रकाश डालते हैं। 'लोष्ठमर्दी तृणच्छेदी' (४,७१) में शकुनोंकी ओर संकेत किया गया है । आकालिक अनध्यायोंका विवेचन करते हुए 'विद्यत्-स्तनितवर्षेषु महोल्कानां च सम्छवे' (४, १०३) 'निर्घाते भूमिचलने ज्योतिषां चोपसर्जने'' (४, १०५), "नीहारे वाणशके" (४, ११३) एवं "पांसुवर्षे दिशां दाहे" (४,११५) का उल्लेख किया है। ये सभी रलोक शकुनोंसे सम्बन्ध रखते हैं। अतः अनध्याय प्रकरण संहिताका विकसित रूप है। "न चोत्पातनिमित्ताभ्यां न नज्ञाङ्गविद्यया" (१,५०) में उत्पात, निमित्त, नजत्र और अंगविद्याका वर्णन आया है । अतएव मनुस्मृतिमें संहिताशाखके बीजसूत्र प्रचुर परिमाणमें विद्यमान हैं ।</p>
+<p>याज्ञवल्क्य स्मृतिमें नवग्रहों हा स्पष्ट उल्ठेख वर्तमान है। क्रान्तिवृत्तके द्वादश भागोंका भी निरूपण किया गया है, इस कथतसे मेपादि द्वादश राशियोंकी सिद्धि होती है। आदकाल अध्यायमें वृद्धियोगका भी कथन है, इससे संहिता शास्त्रके २७ योगोंका समर्थन होता है। याज्ञवल्क्य स्मृतिके प्रायश्चित्त अध्यायमें---- "प्रहसंयोगजैः फलैः" इत्यादि वाक्यों द्वारा प्रहोंके संयोगजन्य फलेंका भी कथन किया गया है। किस नचत्रमें किस कार्यको करना चाहिए, इसका वर्णन भी इस प्रन्थमें विद्यमान है। आचाराध्यायका निम्न रलोक, जिसपरसे सातों वारोंका अनुमान विद्वानोंने किया है, बहुत प्रसिद्ध है ।</p>
+<p>सर्यः सोमो महीपत्रः सोमपुत्रो बृहस्पतिः ।</p>
+<p>शुकः शनैश्वरो राहुः केतुश्चैते प्रहाः स्मृताः ॥</p>
+<p>महाभारतमें संहिता शास्त्रकी अनेक वा र्रोका वर्णन मिलता है। इसमें युग पद्ति मनुस्मृति जैसी हों है। सत युगादिके नाम, उनमें विधेय कृत्य कई जगह आये हैं। कल्पकाल का निरूपण शान्तिपर्वके १८३ वें अध्यायमें विस्तारसे किया गया है। पद्धवर्थात्मक युगका कथन भी उपलब्द है। संवरसर, परिवस्सर, इदावस्सर, अनुवस्सर एवं इद्रस्सर इन पाँच युगसम्बन्धो पाँच वर्षोंमें क्रमशः पाँचों पाण्डवोंकी उत्पत्तिका वर्णन किया गया है---</p>
+<p>अनुसंवत्सरं जाता अपि ते कुरुसत्तमाः।</p>
+<p>पाण्डपत्रा व्यराजन्त पद्धसंवत्सरा इव ॥</p>
+<p>---अ० प०, अ० १२४-२४</p>
+<p>पाण्डवोंको वनवास जानेके उपरान्त कितना समय हुआ, इसके सम्बन्धमें भोषम दुर्योधनसे कहते हैं---</p>
+<p>तेषां कालातिरेकेण ज्योतिषां च व्यतिकमात् !</p>
+<p>पछमे पछमे वर्षे द्वी मासावुपजायतः॥</p>
+<p>एषामभ्यधिका मासाः पद्ध च द्वादश चपाः ।</p>
+<p>त्रयोदशानां वर्षाणामिति मे वर्तते मतिः ॥ --वि॰ प० अ० ४२।३-४।</p>
+<p>इन रलोकोंमें पाँच वपौंमें दो अधिमासवा जिक्र किया गया है। सिद्धान्त ज्योतिपके प्रन्थोंके प्रणयनके पूर्व संहिताप्रन्थोंमें अधिमालका निरूपण होने छगा था। गणितागत अधिमास अधिरोप और अधिशुद्धिका विचार होनेके पूर्व पाँच वर्षोंमें दो अधिमासोंकी कल्पना संहिताके विषयके अन्तर्गत है।</p>
+<p>महाभारतके अनुशासन पर्वके १४ वें अध्यायमें समस्त नचत्रोंकी सूची देकर बतलाया गया है कि किस नचत्रमें दान देनेसे किस प्रकारका पुण्य होता है। महाभारतकालमें प्रत्येक मुहर्त्तका नामकरण भी व्यवहत होता था तथा प्रत्येक मुहूत्तेका सम्बन्ध भिन्न-भिन्न धार्मिक कार्योंसे शुभाशुमके रूपमें माना जाता था। इस प्रन्थमें २७ नचत्रींके देवताओंके स्वभावानुसार विधेय नचत्रके भावी शुभ एवं अशुभका निर्णय किया गया है। शुभ नचत्रोंमें ही विवाह, युद्ध एवं यात्रा करनेकी प्रथा थी। युधिष्ठिरके जन्म समयका वर्णन करते हुए कहा गया है---</p>
+<p>चन्द्रसमारोहे मुहूर्त्तेऽभिजिदष्टमे ।</p>
+<p>ऐन्द</p>
+<p>दिवो मध्यगते सूर्य तिथी पूर्णति पूजिते ॥</p>
+<p>भद्रबाहसंहिता</p>
+<p>अर्थात् आश्विन ग्रुक्ला पञ्चमीके दोपहरको अष्टम अभिजित सहर्त्तमें, सोमवारके दिन उपेष्टा नचत्रमें जम्म हआ । महाभारतमें कुछ ग्रह अधिक अरिष्टकारक बतलाये गये हैं; विशेषत: शनि और मंगलको अधिक दृष्ट कहा है। मंगल लाल रंगका समस्त प्राणियांको अशान्ति देनेवाला और रक्तपात करनेवाला सममा जाता था। केवल गुरु ही शुभ और समस्त प्राणियोंको सख-शान्ति देनेवाला बताया गया है। प्रहोंका ग्रम नचत्रोंके साथ योग होना प्राणियोंके लिए कल्याणदायक माना गया है। उद्योगपर्वके १४ वें अध्यायके अन्तमें ग्रह और नचत्रांके अश्रभ योगोंका विस्तारसे वर्णन किया गया है। अतिकृणने जब कर्णसे भेंट की, तब कर्णने इस प्रकार प्रह-स्थितिका वर्णन किया--"शनैश्वर रोहिणी नज्ञमें मंगलको पीडा दे रहा है. ज्येष्ठा नचत्रमें मंगळ वकी होकर अनुराधा नामक नचत्रसे योग कर रहा है। महापात संज्ञक यह चित्रा नज्ञको पीड़ा दे रहा है। चन्द्रमाके चिह्न विपरीत दिखाई पडते हैं और राह सर्यको प्रसित करना चाहता है"।</p>
+<p>शल्यधधके समय प्रातःकालका वर्णन निम्न प्रकार किया गया है---</p>
+<p>भूगस नुधरापुत्रौ शशिजेन समन्वितौ ॥</p>
+<p>अर्थात--शुक, मंगल और बुध इनका योग शनिके साथ अत्यन्त अशुभकारक है। वर्तमान संहिताग्रन्थोंमें भो बुध और शनिका योग अत्यन्त अग्रभ माना जाता है । महाभारतमें १३ दिनका पद्य अश्मकारक कहा गया है---</p>
+<p>चतुर्दशीं पञ्चदशीं भूतपूर्वां त षोडशीम ।</p>
+<p>इमां तु नाभिजानेऽहममावस्यां त्रयोदशीम् ॥</p>
+<p>चन्द्रसूर्यावुभौ अस्तावेकमासीं त्रयोदशीम् ।</p>
+<p>अर्थात्--व्यासजी अनिष्टकारी झहोंकी स्थितिका वर्णन करते दुए कहते हैं कि १४, १५ एवं १६ दिनोंके पच होते थे; पर १२ दिनोंका पच इसी समय आया है तथा सबसे अधिक अनिष्टकारी तो एक ही मासमें सुर्यंग्रहण और चन्द्रग्रहणका होना है और यह ग्रहणयोग भी त्रयोदशीके दिन पड़ रहा है, अतः समस्त प्राणियोंके लिए भयोत्पादक है । महाभारतसे यह भी ज्ञात होता है कि उस समय व्यक्तिके सुख-दुख, जीवन-मरण आदि सभी प्रह-नचत्रोंकी गतिसे सम्बद माने जाते थे।</p>
+<p>कौटिल्यके अर्थशास्त्रके दशवें प्रकरणमें युद्धविषयक शकुन, जय-पराजय बोसक निमित्तोंका वर्णन है। यात्रा सम्बन्धां शकुनोंका सविस्तर विवेचन भी मिलता है।</p>
+<p>हर्पंचरितमें वाणने काव्य शैलीका आश्रय लेकर हर्पके प्रयाणके फलस्वरूप शत्रुओंमें होनेवाले दुनि- मित्तोंकी एक लम्बी सुची दी है। इस सुचीसे स्पष्ट है कि वाणके समयमें संहिताशासका पूर्णतया विकास हो गया था। बताया गया है---</p>
+<p>१. यमराजके दुतोंकी दृष्टिकी तरह काले हिरण इधर-उधर दौडने लगे ।</p>
+<p>२. ऑगनमें मधुमक्खियोंके छत्तोंसे उड़कर मधुमक्खियाँ भर गई ।</p>
+<p>३. दिनमें श्वगाली मुँह उठाकर रोने लगी ।</p>
+<p>४. जंगली कबूतर घरोंमें आने लगे</p>
+<p>उपवनवृत्तोंमें असमयमें पुष्प-फल दिखलाई पहने लगे ।</p>
+<p>६. सभास्थानके सम्मोंपर बनी हुई शालमझिकाओंके आँस बहने लगे ।</p>
+<p>७. योदाओंको दर्पणमें अपने ही सिर धड़से अलग होते हुए दिखलाई पड़े।</p>
+<p>म. राजमहिपियोंकी चढ़ामणिमें पैरोंके निशान प्रकट हो गये।</p>
+<p>ह. चेटियोंके हाथके चमर छटकर गिर गये।</p>
+<p>१०. हाथियोंके गण्डस्थल भौरोंसे शून्य हो गये ।</p>
+<p>१९. घोड़ोंने मानो यमराजकी गन्धसे हरे धानका खाना छोड़ दिया ।</p>
+<p>प्रस्तावना</p>
+<p>१२. सन-सन कंकण पहने हए बालिकाओंके ताल देकर नचानेपर भी मन्दिर-मयूरोंने नाचना</p>
+<p>छोड दिया।</p>
+<p>१३. रातमें कत्ते मुँह उठाकर रोने लगे ।</p>
+<p>18. रास्तोंमें कोटवी--मक्तकेशी नग्न खियाँ घमती हई दिखलाई पड़ीं।</p>
+<p>14. महलोंके फशॉमें चास निकल आई ।</p>
+<p>१६, योदाओंकी खियोंके मुखका जो प्रतिबिग्ध मधुपात्रमें पडता था उसमें विधवाओं जैसी एक</p>
+<p>वेणी दिखाई पड़ने लगी।</p>
+<p>१७, भूमि काँपने लगी।</p>
+<p>१ -. शूरोंके शरीर पर रक्तकी बूँ दें दिखाई पड़ीं, जैसे वधदण्ड प्राप्त व्यक्तिका शरीर लालवन्दनसे</p>
+<p>सजाया जाता है।</p>
+<p>१६, दिशाओंमें चारों ओर उल्कापात होने लगा ।</p>
+<p>२०. भयंकर संसावातने प्रत्येक घरको सकसोर डाला ।</p>
+<p>वाणने १६ महोत्पात, ३ दुनिंमित्त और २० उपलिङोंका वर्णन किया है। यह वर्णन संहिताशाख- का विकसित विषय है।</p>
+<p>उपयुक्त विवेचनसे यह स्पष्ट है कि संहिताशास्त्रके विषयोंका विकास अधववेदसे आरम्भ होकर सूत्रकालमें विशेष रूपसे हुआ । ऐतिहासिक महाकाव्य प्रन्थों तथा अन्य संस्कृत साहित्यमें भी इस विषयके अनेक उदाहरण उपलब्ध हैं। इस शाखमें सुर्यादि प्रहोंकी चाल, उनका स्वभाव, विकार, प्रमाण, वर्ण, 🗸 किरण, ज्योति, संस्थान, उदय, अस्त, मार्ग, वक, अतिवक, अनवक, नचत्रविभाग और कृमंका सब देशोंमें फल, अगस्यकी चाल, सप्तपियोंकी चाल, नचत्रव्युह, प्रहर्श्यगाटक, प्रहयुद्ध, प्रहसमागम, परिवेष, परिध, उल्का, दिग्दाह, भूकम्प, गन्धर्वनगर, इन्द्रधनुप, वास्तुविद्या, अंगविद्या, वायसविद्या, अन्तरचक, स्रगचक, अश्वचक, प्रासादलचण, प्रतिमालचण, प्रतिमाप्रतिष्ठा, घृतलचण, कम्बललचण, खङ्गलचण, पट- लज्जा, कुक्कुटलज्ञण, कूर्मलज्जण, गोलज्जण, अजालज्ञण, अश्वलज्जण, खी-पुरुष लज्जण, यात्रा शकुन, रणयात्रा शकुन, पुवं साधारण, असाधारण सभी प्रकारके शुभाशुभोंका विवेचन अन्तर्भुत होता था। स्वप्न और विभिन्न प्रकारके शकुनोंको भी संहिता शास्त्रमें स्थान दिया गया था। फलित ज्योतिपका यह अंग केवल पंचाङ ज्ञान तक ही सोमित नहीं था, किन्तु समस्त सांस्कृतिक विषयोंकी आलोचना और निरूपणकाल भी इसमें शामिल हो गया था। संहिताशाखका सबसे पहला ग्रन्थ सन् ५०५ ई० के वराहमिहिरका बहुत् संहिता नामका ग्रन्थ मिछता है। इसके पश्चात् नारद संहिता, रावणसंहिता, वशिष्ठ संहिता, वसन्तराजशाकुन, अद्भुतसागर आदि ग्रन्थोंकी रचना हुई ।</p>
+<p>जैन ज्योतिषका विकास</p>
+<p>जैनागमकी इष्टिसे ज्योतिपशास्त्रका विकास विद्यानुवादाङ्ग और परिकमॉसे हुआ है । समस्त गणित- सिद्धान्त ज्योपित परिकमॉमें अंकित है और अष्टाङ्ग निमित्तका विवेचन विद्यानुवादाङ्गमें किया गया है। पट्खण्डागम धवलाटीकोमें रौद्र, श्वेत, मैत्र, सारभट, दैत्य, वैरोचन, वैश्वदेव, अभिजित्, रोहण, बल, विजय, नैक्रेंय, वरुण, अर्यमन् और भाग्य ये पन्द्रह मुहुर्त्तं आये हैं। मुहूत्तोंकी नामावली वीरसेन स्वामीकी अपनी नहीं है, किन्तु पूर्व परम्परासे रलोकोंको उन्होंने उद्धत किया है। अतः मुहर्त्त चर्चा पर्यांक्ष प्राचीन है। प्रश्नव्याकरणमें नचत्रोंके फलोंका विशेष ढंगसे निरूपण करनेके लिए इनका कुल, उपकुछ और कुछोपकुछोंमें विभाजन कर वर्णन किया है। यह वर्णन-प्रणाली संहिताशास्त्रके विकासमें</p>
+<p>१-देखें-धवला टीका ४ जिल्द, ३१८ पू०।</p>
+<p>भद्रबाहसंहिता अपना महत्त्वपूर्ण स्थान रखता है । वताया गया है कि-- "धनिष्ठा उत्तराभाइपद, अश्विनी, कृत्तिका, स्गशिरा, पुष्य, मधा, उत्तराफाल्गुनी, चित्रा, विशाखा, मूल एवं उत्तराषाढ़ा ये नचत्र कुल संज्ञक; अवण, पूर्वाभाद्रपद, रेवतो, भरणी, रोहिणी, पुनर्वसु, आश्टेपा, पूर्वाफाल्गुनी, हस्त, स्वाति, ज्येष्ठा एवं पूर्वापाड़ा ये नचत्र उपकुल संज्ञक और अभिजित्, शतभिषा, आर्द्रा एवं अनुराधा कुलोपकुल संज्ञक हैं।" यह कुलोपकुलका विभाजन पूर्णमासांको होनेवाले नचत्रांके आधार पर किया गया है। अभियाय यह है कि आवण मासके धनिष्ठा, अवण और अभिजित् ; भाइपद मासके उत्तराभाइपद, पूर्वाभाइपद और शतभिपा; आश्विन मासके अश्विनी और रेवती; कात्तिक मासके कृत्तिका और भरणी; अगहन या मार्गशीर्ष मासके स्रगशिरा और रोहिणी; पौप मासके पुष्य, पुनर्वसु और आर्द्रा; माघ मासके मधा और आश्छेपा; फाल्गुनी मासके उत्तराफाल्गुनी और पूर्वाफाल्गुनी, चैत्र मासके चित्रा और हस्त; वैशाख मासके विशाखा और स्वाति; ज्येष्ठ मासके ज्येष्ठा, मूल और अनुराधा एवं आपाड़ मासके उत्तरापाड़ा और पूर्वापाड़ा नचत्र बताये गये हैं। प्रत्येक मासकी पूर्णमासीको उस मासका प्रथम नचत्र कुल संज्ञक, दूसरा उपकुल संज्ञक और तीसरा कुलोपकुल संज्ञक होता है । इस वर्णनका प्रयोजन उस महीनेके फलादेशसे सम्बन्ध रखता है । इस प्रन्थमें ऋतु, अयन, मास, पच, नचत्र और तिथि सम्बन्धी चर्चाएँ भी उपलब्ध हैं।</p>
+<p>समवायाइमें नचत्रोंकी ताराएँ, उनके दिशाद्वार आदिका वर्णन है। कहा गया है--- "कत्ति- आइया सत्त णक्खत्ता पुत्वदारिआ । महाइया सत्तणकखत्ता दाहिण दारिआ । अणुराहाइआ सत्त णक्खत्ता अवदारिया । धणिहाइआ सत्तणक्खत्ता उत्तरदारिआ ।”-सं॰ अं० सं० ७ सू॰ ४</p>
+<p>अर्थात् कृत्तिका, रोहिणां, सृगशिरा, आर्दा, पुनर्वसु, पुष्य और आश्लेषा ये सात नचत्र पूर्व द्वार, मघा, प्वांफाल्गुनी, उत्तराफाल्गुनी, इस्त, चित्रा, स्वाति और विशाखा द्खिण द्वार; अनुराधा, उयेष्ठा, मूल पूर्वांपाड़ा, उत्तरापाड़ा, अभिजित् और अवण ये सात नचत्र पश्चिम द्वार एवं धनिष्ठा, शतभिषा, पूर्वाभाद- पद, उत्तराभाइपद, रेवती, अश्विनी और भरणी ये सात नचत्र, उत्तर द्वार वाले हैं। समवायाङ्ग ११६, रा४, २१२, ४१२, ४१६, और ६१७ में आई हुई ज्योतिष चर्चा भी महत्त्वपूर्ण है ।</p>
+<p>ठाणाइमें चन्द्रमाके साथ स्पर्शयोग करनेवाले नचत्रोंका कथन किया है। बताया गया है --- "कृत्तिका, रोहिणी, पुनर्वसु, मधा, चित्रा, विशाखा, अनुराधा और ज्येष्ठा ये आठ नचत्र स्पर्श योग करने- वाले हैं।" इस योगका फल तिथिके अनुसार बतलाया गया है। इसी प्रकार नचग्रोंकी अन्य संज्ञाएँ तथा उत्तर, पश्चिम, द्विण और पूर्ध दिशाकी ओरसे चन्द्रमाके साथ योग करनेवाले नचत्रोंके नाम और उनके फल विस्तार पूर्वक बतलाये गये हैं। अष्टांग निमित्तज्ञानकी चर्चाएँ भी आगम प्रन्थोंमें मिलती हैं। गणित और फल्ति ज्योतिपकी अनेक मौलिक बातोंका संग्रह आगम ग्रन्थोंमें है।</p>
+<p>फुटकर ज्योतिषचर्चाके अलावा स्रयंप्रज्ञसि, चन्द्रप्रज्ञसि, ज्योतिषकरण्डक, अंगविज्ञा, गणिविज्ञा, मण्डलप्रवेश, गणितसारसंग्रह, गणितस्त्र, गणितशास्त्र, जोइसार, पञ्चाङ्गनयन विधि, इष्टतिथि सारणी,</p>
+<p>१-ता कहँते कुला उवकुला कुलावकुला अहितेति वदेज्जा। तत्थ खलु इमा बारसकुला बारस उपकुला चत्तारि कुलावकुला पण्णत्ता । बारसकुला तं बहा—धणिहा कुलं, उत्तराभद्दवयाकुलं, अस्तिणी कुतं, कत्तियाकुलं, मिगसिरकुलं, पुरसोकुलं, महाकुलं, उत्तरापम्गुणीकुलं, चित्ताकुलं, विसाहाकुलं, मूलोकुलं, उत्तरासाणकुळं ॥ बारस उवकुला पण्णत्ता तं जहा सवणो उवकुलं, पुल्वभद्दवया उवकुलं रेवति उवकुलं, भरगि उवकुलं, रोहिणी उवकुलं, पुणवसु उवकुलं, असलेसा उवकुलं, पुव्वप्रमुणी उवकुलं, हत्थो उवकुलं, साति उवकुलं, जेहा उवकुलं, पुञ्चासादा उवकुलं ॥ चत्तारि कुलावकुलं पण्णत्ता तं जहा-अभिजिति कुलाव- सतभिसवा कुलावकुलं, कुलं, अदाकुलावकुलं अणुगहा कुलावकुलं ॥—पु॰ का॰ १०, ५</p>
+<p>२-अह नवखत्ताणं चेदेण सदि पमट्टं जोगं जोएइ तं० कत्तिया, रोहिणी, पुणवस्मु, महा, चित्ति, विसाहा, अणुराहा जिहा-ठा० ८, सू १००</p>
+<p>प्रस्तावना लोकविजय यन्त्र, पञ्चाङ्गतस्व, केवलज्ञानहोरा, आयज्ञानतिलक, आयसझाव, रिष्टसमुचय, अर्घकाण्ड, ज्यो- तिप प्रकाश, जातकतिलक, केवलज्ञानप्रश्नचूडामणि, नचत्र चुडामणि, चन्द्रोन्मीलन और मानसागरी आदि सैकडों प्रन्थ उपलब्ध हैं।</p>
+<p>विषय-विचारकी इष्टिसे जैनाचायाँके ज्योतिपको प्रधानतः दो भागोंमें विभक्त किया है। एक गणित-सिद्धान्त और दूसरा फलित-सिद्धान्त । गणित सिद्धान्त द्वारा प्रहोंकी गति, स्थिति, वकी मागी, मध्यफल, मन्दफल, सुबमफल, कुज्या, त्रिज्या, वाण, चाप, व्यास, परिधि फल एवं केन्द्रफल आदिका प्रतिपादन किया गया है । आकाश मण्डलमें विकीर्णित तारिकाओंका प्रहोंके साथ कव कैसा सम्बन्ध होता है, इसका ज्ञान भी गणित प्रक्रियासे ही संभव है। जैनाचायाँने भूगोलिक प्रन्थोंमें 'ज्योतिलोंकाधिकार' नामक एक प्रथक अधिकार देकर ज्योतिषी देवोंके रूप, रंग, आकृति, अमणमार्ग आदिका विवेचन किया है। यों तो पार्टागणित, बाजगणित, रेखागणित, त्रिकोणमिति, गोलीय रेखागणित, चापीय एवं वकीय त्रिकोणमिति, प्रतिभागणित, श्वङ्गोन्नति गणित, पञ्चाङ्गनिर्माणगणित, जन्मपत्रनिर्माण गणित, प्रइयुति, उदयास्त सम्बन्धी गणितका निरूपण इस विषयके अन्तर्गत किया गया है।</p>
+<p>फलित सिद्धान्तमें तिथि, नचत्र, योग, करण, वार, ग्रहस्वरूप, ग्रहयोग जातकके जन्मकालीन ग्रहोंका फल, मुहर्च, समयशुद्धि, दिक्शुद्धि, देशशुद्धि आदि विषयोंका परिज्ञान करनेके लिए फ़ुटकर चर्चाओं के अतिरिक्त वर्षप्रबोध, ग्रहभाव प्रकाश, बेहाजातक, प्रश्नशतक, प्रश्न चत्विंशतिका, लग्नविचार, ज्योतिष- ररनाकर प्रभृति प्रन्थोंको रचना जैनाचायौंने की है। फलित विपयके विस्तारमें अष्टाइनिमित्तज्ञान भी शामिल है और प्रधानतः यहां निमित्त ज्ञान संहिता विषयके अन्तर्गत आता है। जैनइष्टिमें संहिता- ग्रन्थोंमें अष्टाङ्ग निमित्तके साथ आयुर्वेद और क्रियाकाण्डको भी स्थान दिया है। ऋषिपुत्र, माधनन्दी, अकलंक, भट्टवोसरि आदिके नाम संहिता ग्रन्थोंके प्रणेताके रूपमें प्रसिद्ध हैं । प्रश्नशाख और सामुद्रिक शाखका समावेश भी संहिता शाखमें किया है।</p>
+<p>अष्टाङ निमित्त</p>
+<p>जिन लचणोंको देखकर भूत और भविष्यत्में घटित हई और होनेवाली घटनाओंका निरूपण किया जाता है, उन्हें निमित्त कहते हैं । न्यायशास्त्रमें दो प्रकारके निमित्त माने गये है-कारक और सूचक । कारक निमित्त वे कहलाते हैं, जो किसी वस्तको सम्पन्न करनेमें सहायक होते हैं, जैसे घड़ेके लिए कुग्हार निमित्त है और पटके लिए जुलाहा । जुलाहे और कुम्हारकी सहायताके विना घट और पट रूप कार्योंका वनना संभव नहीं। दूसरे प्रकारके निमित्त सुचक हैं, इससे किसी वस्तु या कार्यकी सुचना मिलती है, जैसे सिगनलके छक जानेसे रेलगाडीके आनेकी सूचना मिलती है। ज्योतिप शाखमें सूचक निमित्तींकी विशेष- ताओंपर विचार किया गया है तथा संहिता प्रत्थोंका प्रधान प्रतिपाद्य विषय सुचक निमित्त ही हैं । संहिता शाख मानता है कि प्रत्येक घटनाके घटित होनेके पहले प्रकृतिमें विकार उत्पन्न होता है: इन प्राकृतिक विकारोंकी पहिचानसे व्यक्ति भावी ग्रभ-अशुभ घटनाओंको सरलता पूर्वक जान सकता है। प्रह नचत्रादिकी गति विधिका भत भविष्यत और वर्तमान कालीन कियाओंके साथ कार्यकारण भाव सम्बन्ध स्थापित किया गया है । इस अव्यभिचरित कार्यकारण भावसे भूत, भविष्यत्की घटनाओंका अनुमान किया है और इस अनुमानज्ञानको अव्यभिचारी माना है। स्यायशास्त्र भी मानता है कि सुपरीचित अव्यभिचारी कार्यकारण भावसे ज्ञात घटनाएँ निर्दोष होती हैं । उत्पादक सामग्रीके सदोप होनेसे ही अनुमान सदोप होता है । अनुमान की अव्यभिचारिता सुपरीचित निर्दोष उत्पादक सामग्रीपर निर्भर है। अतः ग्रह या अन्य प्राकृतिक कारण किसी व्यक्तिका इष्ट अनिष्ट सम्पादन नहीं करते, बल्कि इष्ट या अनिष्टरूपमें घटित होनेवाली भावी घटनाओंकी सूचना देते हैं । संक्षेपमें ग्रह कर्मफलके अभिव्यक्षक हैं । ज्ञानावरणीय, दर्शनावरणीय आहि आठ कम तथा मोहनायके दर्शन और चरित्रमोहके भेदोंके कारण कमाँके प्रधान १ भेद जैनागमम वताये</p>
+<p>गये हैं । प्रधान नौ प्रह इन्हीं कमोंके फंलोंकी सूचना देते हैं । प्रहोंके आधारपर व्यक्तिके बन्ध, उदय और</p>
+<p>सखकी कमंप्रवृतियोंका विवेचन भी किया जा सकता है। किसी भी जातककी जन्मकुण्डलीकी प्रहस्थितिके</p>
+<p>साथ गोचर प्रहकी स्थितिका समन्वयकर उक्त बातें सहजमें कही जा सकती हैं। अतः ज्योतिपशाखमें</p>
+<p>अस्यभिचारी सूचक निमित्तोंका विवेचन किया गया है। इन्हीं सूचक निमित्तोंके संहितायन्थोंमें आठ भेद</p>
+<p>किये गये हैं---ज्यअन, अंग, स्वर, भौम, छन्न, अन्तरिच, छच्चण एवं स्वप्न।</p>
+<p>व्यञ्जन--तिल, मस्सा, चट्टा आदिको देखकर शुमाशुभका निरूपण करना व्यञ्जन निमित्तज्ञान है। साधारणतः पुरुषके शरीरमें दाहिनी ओर तिल, मस्सा, चट्टा शुभ समका जाता है और नारीके शरीरमें इन्हीं व्यंजनोंका बाई ओर होना शुभ है। पुरुपकी हथेलोमें तिल होनेसे उसके भाग्यकी वृद्धि होती है। पदतलमें होनेसे राजा होता है, पितृरेखापर तिलके होनेसे विष हारा कष्ट पाता है। कपालके दक्षिण- पार्श्वमें तिल होनेसे धनवान् और सम्आन्त होता है। वामपार्श्व या भौंहमें तिलके होनेसे कार्यनाश और आशा भंग होती है। दाहिनी ओर की भौंहमें तिल होनेसे प्रथम उन्नमें विवाह होता है और गुणवती परनी प्राप्त होती है। नेत्रके कोनेमें तिल होनेसे व्यक्ति शान्त, विनीत और अध्यवसायी होता है। गण्ड- स्थल या कपोलसे तिल होनेसे व्यक्ति मध्यमवित्तवाला होता है । परिश्रम करने पर ही जीवनमें सफलता मिलती है। इस प्रकारके व्यक्ति प्राय: स्वनिमित ही होते हैं। गलेमें तिलका रहना दु:ख सचक है। कण्टमें तिलके होनेसे विवाह द्वारा भाग्योदय होता है, सुसरालसे हर प्रकारकी सहायता प्राप्त होती है। वचस्थलके दचिण भागमें तिल होनेसे कन्याएँ अधिक उत्पन्न होती हैं और व्यक्ति प्रायः यशस्वी होता है। दचिण,पज़रमें तिलके होनेसे व्यक्ति कायर होता है। समय पड़ने पर मित्र और हितैपियोंको धोखा देता है । उदरमें तिल होनेसे व्यक्ति दीर्घंसूत्री और स्वाधी होता है । नासिकाके वामपारवमें तिल रहनेसे पुरुष धनहीन, मधपायी और मूर्ख होता है। वायीं ओरके कपोल पर तिल हो तो अटूट दाम्पत्य प्रेम होता है और सौभाग्यकी बृद्धि होती है। कानमें तिछ होनेसे भाग्य और यशकी बुद्धि होती है। नितम्बमें तिल होनेसे अधिक सन्तान प्राप्त होतां हैं, किन्तु सभी जीवित नहीं रहतीं । दाहिनी जाँधका तिल धनी होनेका सुचक है । बायीं जाँघका तिल दरिद और रोगी होनेकी सुचना देता है । दाहिने पैरमें तिल होनेसे व्यक्ति ज्ञानी होता है, आधी अवस्थाके परचात् संन्यासीका जीवन व्यतीत करता है। दाहिनी बाहमें तिल होनेसे दृद शरीर, धैर्यशाली एवं वायीं वाहुमें तिल होनेसे व्यक्ति कडोर प्रकृति कोधी और विश्वास- घातक होता है । इस प्रकारके तिलवाले व्यक्ति प्रायः डाकू या हत्यारे होते हैं ।</p>
+<p>यदि नारियोंके बायें कान, बायें कपोल, बायें कण्ठ अथवा बायें हाथमें तिल हो तो वे प्रथम प्रसवमें पुत्र प्रसव करती हैं। दाहिनी भौंहमें तिल रहनेसे गुणवान् पति लाभ करती हैं। बायीं छातीके स्तनके नीचे तिल रहनेसे बुद्मिती, प्रेमवती और सुखप्रसविनी होती हैं। हदयमें तिल होनेमें नारी सौभाग्यवती होती है। द्विण स्तनमें छोहितवर्णका तिल हो तो चार कन्याएँ और तीन पुत्र उत्पन्न होते हैं। वायें स्तनमें तिल या लाल कोई चिह्न हो तो वह स्ती एक पुत्र प्रसव कर विधवा हो जाती है। बगलमें सुदीर्घ तिल होनेसे नारी पतिश्रिया और पौत्रवती होती है। नखमें श्वेत बिन्दु हो, तो उसके स्वेच्छाचारिणी तथा कुछटा होनेको संभावना है। जिस खोकी नाक की नोकपर तिल या मस्सा हो; दन्त और जिह्ना काली हो तो वह स्त्री विवाहके दशवें दिन विधवा होती है। दचिण घुटने पर तिल होनेसे मनोहर पति लाभ होता है। दाहिनी बाहुमें हो तो पतिको सौभाग्यदायिनी तथा पीठमें तिल होनेसे सुलजग और पतिपरायण होती है। बायीं सुजामें तिल या मस्सा होनेसे खी मुखरा, कलहकारिणी और कटुभाषिणी होती है। बायें कंघे पर तिल रहनेसे चल्लला, व्यभि- चारिणी और असत्यभाषिणी होती है। नाभिके बायें भागमें तिल रहनेसे चज्रलता और नाभिके दाहिने भागमें तिल होनेसे सुलचणा होता है। मस्सों और चहों-लहसुनोंका शुभाशुभ फल भी तिलोंके समान ही समझना चाहिए । निमित्त शाखमें व्यंजनोंका विचार विस्तारपूर्वक किया है ।</p>
+<p>प्रस्तावना</p>
+<p>अंगनिमित्तज्ञान-हाथ, पाँव, ललाट, मस्तक और वच्चःस्थल आदि शरीरके अंगोंको देखकर शुभाशुभ फलका निरूपण करना अंगनिमित्त है। नासिका, नेत्र, दन्त, ललाट, मस्तक और वत्ताःस्थल ये छः अवयव उन्नत होनेसे मनुष्य सुलचणयुक्त होता है । करतल, पदतल, नयनप्रान्त, नख, ताल, अधर और जिह्वा ये सात अंग लाल हों तो शुभग्रद है। जिसकी कमर विशाल हो, वह बहुत पुत्रवानू होता है। जिसको भुजाएँ लम्बी होती हैं, वह व्यक्ति श्रेष्ठ होता है। जिसका हृदय विस्तीर्ण है, वह धन-धान्य- शाली और जिसका मस्तक विशाल है, वह मनुष्योंमें पूजनीय होता है। जिस व्यक्तिका नयनप्रान्त लाल है, लच्मी कभी उसका परित्याग नहीं कर सकती । जिसका शरीर तप्तकांचनके समान गौरवर्ण है, वह कभी भी निर्धन नहीं होता। जिसके दाँत बड़े होते हैं, वह कदाचित् ही मूर्ख होता है तथा अधिक लोमवाला व्यक्ति संसारमें सुखी नहीं हो सकता । जिसकी हथेली चिकनी और मुलायम हो, वह ऐश्वर्य भोग करता है। जिसके पैरका तलवा लाल होता है, वह सवारीका उपभोग सदा करता है। पैरके तलवोंका चिकना और अरुणवर्णका होना शभ माना गया है।</p>
+<p>जिस व्यक्तिके केश ताम्रवर्ण और लम्बे तथा घने हों वह पचीस वर्षकी अवस्थामें पागल या उन्मत्त हो जाता है। इस प्रकारके व्यक्तिको चालीस वर्षकी अवस्था तक अनेक कष्ट भोगने पड़ते हैं। जिस व्यक्तिकी जिह्वा इतनी लम्बी हो, जो नाकका अग्रभाग स्पर्श कर ले, तो वह योगी या मुमुक्ष होता है। जिसके दाँत विरल अर्थात् अलग-अलग हों और हँसनेपर गर्तचिह्न दिसाई दे, उस व्यक्तिको अन्य किसोका धन प्रास होता है और यह व्यक्ति व्यभिचारों भी होता है। जिस व्यक्तिके चिवक-ठोडीपर वाल न हों अर्थात जिसे दाड़ी नहीं हो तथा जिसकी छातीपर भी बाल न हों, ऐसा व्यक्ति धूर्त, कपटी और मायाचारी होता है । यह व्यक्ति अपने स्वार्थ-साधनमें बड़ा प्रवीण होता है । हाँ, बुद्धि और लब्मी दोनों ही उसके पास रहती हैं।</p>
+<p>मस्तकपर विचार करते समय बताया गया है कि मस्तकके सम्बन्धमें चार बातें विचारणीय हैं--- बनावट, नसजाल, विस्तार और आभा । बनावटसे विचार, विद्या और धार्मिकताके मापका पता चलता है। मस्तककी हडियाँ यदि इद, स्निग्ध और सुडौल हैं तो उपयुक्त गुणोंकी मात्रा और प्रकारमें विशेषता रहती है । बेडंगी बनावट होनेपर उत्तम गुणोंका अभाव और दुर्गुणोंकी प्रधानता होती है ।</p>
+<p>नस-जाल-मस्तकके नसजालसे विद्या, विचार और प्रतिभाका परिज्ञान होता है । विचारशील व्यक्तियोंके माथेपर सिकुड़न और प्रन्थियाँ देखी जाती हैं। रेखाविहीन चिकना मस्तक प्रमाद, अज्ञान और ठापरवाहीका सुचक है ।</p>
+<p>विस्तारमें मस्तककी लम्बाई चौड़ाई, ऊँचाई और गहराई सम्मिलित है। मस्तक नीचेकी ओर चौड़ा हो और ऊपरकी ओर छोटा हो तो व्यक्ति मक्ही होता है। नीचे चपटे और चौड़े माधेमें विचार कार्यशक्ति और कल्पनाकी कमी तथा उदारताका अभाव रहना है । ऐसा व्यक्ति उत्साही होता है, परन्त उसके कार्य वे सिर-पैरके होते हैं । चौड़ा और ढाल मस्तक होनेपर व्यक्ति चालाक, चतुर और पेटके प्राय: मलिन होते हैं। उन्नत और चौड़े ललाटवाले व्यक्ति विद्वान् होते हैं। यदि सीधे और चौकोर मस्तकके जपरी भागमें कोण ( Angles ) बन रहे हों और गोलाई लिये हो तो व्यक्ति हठीला और इड होता है । यदि गोलाई न हो और सीधा हो तो विचार और कर्ममें अकर्मण्य होता है । ऊँचा, सीधा और आभापूर्ण ललाट लेखकों और कवियों और अर्थशाखियोंका होता है। चौड़ा मस्तक होनेसे व्यक्ति जीवनमें द:खां नहीं होता ।</p>
+<p>आभा-मस्तकको आभाका वही महत्त्व है, जो किसी सुन्दर वने मकानमें रंगाई और प्रताईका होता है । आभा रहनेसे व्यक्तिके व्यक्तित्वका विकास इष्टिगोचर होता है । जिस व्यक्तिका मस्तक आभा- रहित होता है, वह दरिद्र, दुःखी और अनेक प्रकारके रोगोंसे पीड़ित रहता है।</p>
+<p>ओठोंपर विचार करते समय कहा गया है कि मोटे ओठोंवाला व्यक्ति मूख, दुराग्रही और दराचारी होता है । आर्थिक इष्टिसे भी यह व्यक्ति कष्ट उठाता है । छोटे मुँहमें अधिक पतले ओठ कंज्सी, दरिवता</p>
+<p>भद्रबाहसंहिता और चिन्ताके सूचक हैं। सरस, सुन्दर और आभायुक्त पतले ओठ होनेपर व्यक्ति विद्वान्, धनी, सुखी और प्रिय होता है। गोलमुखमें गर्दन गोल और इष्टि निचेप चुमता हुआ होनेपर व्यक्तिको अविचारो और स्वेच्छाचारी समऋना चाहिए । ओठोंमें डिलाव, लटकाव और मुड़ाव अनाचार और अविचारके चोतक हैं । डीले और लटके ओठ होनेसे व्यक्तिका शिथिलाचारी, निर्धन और चंचल प्रकृतिका होना व्यक्त होता है। सरस ओठ होनेसे दयालुता, परोपकारवृत्ति, सहदयता एवं स्निग्धता व्यक्त होती है। रूच ओठ अजीर्ण, उवर. रोग एवं दारिद्रवको प्रकट करते हैं।</p>
+<p>दाँतोंके सम्बन्धमें विचार करते हुए बताया गया है कि चमकोले दाँतवाला व्यक्ति कार्यशील और उत्साही होता है। छोटे होनेपर भी पंक्तियद्ध और स्वच्छ दाँत व्यक्तिके विचारवान और उत्साही होनेकी सूचना देते हैं । ऊपरके दाँतोंमें बांचके दो दाँत जो अपेचाकृत बड़े होते हैं-अपेचाकृत अधिक महत्वपूर्ण हैं। जिस मुखमें ये दाँत स्वभावतः खुले रहते हों, स्वच्छ और आभायुक्त हों एवं मुखामा मनोज्ञ हो तो उत व्यक्तिमें शील, सीजन्य और नम्नताका गुण अवश्य होता है। उक्त प्रकारके दाँतवाला ब्यक्ति व्यापारमें प्रमुत धनाजन करता है।</p>
+<p>गर्दनके पिछुछे भागको पिछुछा मस्तक और अगले भागको कण्ठ कहते हैं। पिछुले मस्तकमें सुन्दर भराव और गठाव हो तो व्यक्तिका स्वावलम्यन और स्वाभिमान प्रकट होता है। इस प्रकारका व्यक्ति अस्तिम जीवनमें अधिक धनी बनता है और गाईस्थिक सुसका आनन्द लेता है। यदि सिरका पिछला भाग चिकना और शिखा भागके सम स्तरपर हो, बीचमें गहराई न हो तो ऐसा व्यक्ति विषयी, गाईस्थिक- कायों में अनुरक्त एवं निर्धन होकर बृदावस्था में कष्ट प्राप्त करता है। गर्दन सीधी, गठा, इड और भरी होनेसे व्यक्ति विचारशील, अष्ठ राजकमँचारी एवं अष्ठ न्यायाधीश होता है । इस प्रकारके व्यक्ति जीवनके प्रत्येक क्षेत्रमें अधिक सफल होते हैं।</p>
+<p>स्वियोंके अंगोंका शुभाशुभत्व बतलाते हुए कहा है कि जिस स्वीकी मध्यमाहुलो दूसरी अँगुलियोंसे मिली हो, वह सदा उत्तम भोग भोगती है, उसका एक भी दिन दुःखसे नहीं बीतता । जिसका अँगुष्ठ गोल और मांसल हो तथा अग्रभाग उन्नत हो, वह अनुल सुख और सौभाग्यका सम्भोग करती है । जिसकी अँगुलियाँ लम्बी होती हैं, वह प्रायः कुलटा और जिसकी अँगुलियाँ पतलो होती हैं, वह प्रायः निर्धन होती हैं।</p>
+<p>जिस खीके पैरके नख स्निग्ध, समुबत, ताम्रवण, गोलाकार और सुन्दर होते हैं तथा जिसके पैरके तलवे उन्नत होते हैं, वह राजमहिपी या राजमहिपीके तुल्य सुख भोगनेवाली होती है। जिसके घुटने मांसल तथा गोल हैं, वह सौभाग्यशालिनी होती है। जिसके जानु या घुटनेमें मांस नहीं, वह दरचरित्रा और दरिदा होती है। जिसके हृदयमें लोभ नहीं, जिसका वचःस्थल नीचा नहीं, किन्तु समतल है, वह स्त्रां ऐश्वयंशालिनी और सौभाग्यवती होती है। जिस स्त्रीके स्तन द्रयका मूल भाग मोटा है और उपरि- भाग क्रमशः पतला होता गया है, वह बाल्यकालमें सुख भोगती है, पर अन्तमें दुःखी होती है। जिस स्रोंके नीचेकी पंक्तिमें अधिक दाँत हों तो उसकी माताकी सृत्यु असमयमें ही हो जाती है। किसी भी स्त्रीकी नासिकाके अग्रभागका स्थूल होना, मध्य भागका नीचा होना या उन्नत होना अशुभ कहा गया है। ऐसी खी असमयमें विधवा होती है ।</p>
+<p>जिस खीकी औसे गायकी औसीकी तरह पिंगलवर्णकी हो, वह खी गविता होती है। जिसकी ऑख कबूतरको तरह हैं, वह दुश्शीला होती है और जिसकी आँखें रक्तवर्णकी हैं, वह पतिघातिनी होती है। जिस खांकी वायीं आँख कानी हो, वह दुश्चरित्रा और जिसकी दाहिनी आँख कानी हो, वह वन्ध्या होती है । सुन्दर और सुडील आँखवाली नारी सुखी रहती है ।</p>
+<p>जिस खीका शरीर लम्बा हो तथा उसमें लोभ और शिरा-नसें दिखलाई दें, वह रोगिणी होती है। जिसके औंह या छछाटमें तिछ हो, वह पूर्ण सुखी जीवन व्यतीत करती है। श्यामवर्णकी नारीके विंगलकेश अत्यन्त अशुभ माने गये हैं । ऐसी नारी पति और सन्तान दोनोंके लिए कष्टदायक होती है ।</p>
+<p>प्रस्तावना चौड़े वचस्थलवाली नारी प्रायः विथवा होती है। जिसके पैरकी तर्जनी, मध्यमा अथवा अनामिका भूमिका स्पर्शं नहीं करतीं, वह सुखी और सौभाग्यशालिनी होती है।</p>
+<p>जिस नारीकी ठोड़ी मोटी, लम्बी या छोटी होती है, वह नारी निर्लंउज, तुच्छ विचारवाली, भावक और संकीण हृदयकी होती है। गहरी ठोडीवाली नारियोंमें अधिक कामकता रहती है, घरमें नारियाँ मिलनसार, यशस्विनी और परिवारमें सभीकी प्रिय होती हैं। गठी ठोडीवाली नारियाँ कार्यकशल, सखी और सन्तानसे युक्त होती हैं । इस प्रकारकी नारियाँ जीवनमें सुखका ही अनुभव करती हैं. इन्हें किसी भी प्रकारकी कठिनाई प्राप्त नहीं होती है । ठोड़ीकी आकृति सीधी, टेडी, उठी, नुकीली, चौकोर, लम्बी, छोटी, चपटी, गहरी, गठी, फूली और मोटी इस प्रकार बारह तरहकी बतलाई गई है। मस्तक, नाक और आँख आदिके सुन्दर होने पर भी ठोड़ीकी भही आकृति होने से नर या नारी दोनोंको जीवनमें कष्ट उठाने पडते हैं। भही आकृतिवाला व्यक्ति ज़रवीर होता है। नारी भयंकर आकृतिकी हो तो वह भी पुरुषके कायाँको वडी तत्परतासे करती है।</p>
+<p>अंगनिमित्त शास्त्रमें शरीरके समस्त अंगोंकी बनावट, रूप-रंग तथा उनके स्पर्शका भी विवेचन किया गया है। बताया गया है कि जिस पुरुष या नारीके पर भई और मोटे होते हैं, उसे मजदरी सदा करनी पड़ती है । इस प्रकारके पैरवाला व्यक्ति सदा शासित रहता है । जिसका छलाट विस्तृत हो, पैर पतले और सुन्दर हों, हाथकी हथेली लाल हो, चेहरा गोल हो, वचःस्थल चौड़ा हो और नेत्र गोल हों, वह व्यक्ति खी या पुरुष कोई भी हो, शासकका काम करता है । आर्थिक अभाव उसे जीवनमें कभी भी कष्ट नहीं दे सकता है।</p>
+<p>स्वरनिमित्त-चेतन प्राणियोंके और अचेतन वस्तुओंके शब्द सुनकर शुभाशुभका निरूपण करना स्वरनिमित्त कहलाता है। पोदकीका 'चिलिचिलि' इस प्रकारका शब्द सुनाई पड़े तो लाभकी सूचना समझनी चाहिये 'चिकुचिक्र' इस प्रकारका शब्द सुनाई पड़े तो बुलानेके लिए सुचना समझनी चाहिए । पोदकीका 'कोतुकीतु' शब्द कामनासिदिका सुचक, 'चिरिचिरि' शब्द कष्टसुचक, और 'चच' शब्द विनाश का सचक होता है।</p>
+<p>इस निमित्तमें काक, उल्छ, बिल्ली, कुत्ता आदिके शब्दोंका विशेष रूपसे विचार किया जाता है। कौवेका कठोर शब्द कष्टदायक और मघुर शब्द शुभ देनेवाला होता है । दीप्त दिशामें स्थित होकर कठोर शब्द करे तो कार्यंका विनाश होता है; रात्रिमें दीस दिशामें मुख कर शान्त शब्द करे तो कार्य-सिदिका सचक. सुर्योद्यके समय पूर्व दिशामें सुन्दर स्थानमें बैठ कर काक मधुर शब्द करे तो वैरीका नाश, चिन्तित कार्यसिद्धि एवं खी-रत्नलाभ होता है । प्रभातकालमें काक अग्निकोणमें सुम्दर देशमें स्थित हो शब्द करता है, तो विजय, धनलाभ, खी-रत्नकी प्राप्ति: दचिणमें शब्द करे तो अत्यन्त कष्ट: इसी दिशामें स्थित काक कठोर शब्द करे तो रोगीकी मृत्य, मधुर शब्द करे तो इष्ट-जन समागम, धन-प्राप्ति, अनेकके सम्मान: प्रभावकालमें पश्चिम दिशामें शब्द करे तो निश्चय वर्षा, सुम्दर वस्तुओंकी प्राप्ति, किसी उत्तम राजकर्मचारी का समागमः वायव्यकोणमें काक बोले तो अल्न-वस्त्रकी प्राप्ति, प्रियव्यक्तिका आगमनः उत्तर दिशामें शब्द करे तो अतिकष्ट, सर्पभय, दरिइता; ईशान दिशामें काक बोले तो व्याधि, रोगीका मरण पूर्व आकाशमें स्थित होकर काक मधुर शब्द करे तो अभीष्ट फलकी प्राप्ति होती है। पूर्व दिशामें स्थित काक प्रथम प्रहरमें सुन्दर शब्द बोले तो चिन्तित कार्यकी सिद्धि, प्रचुर धन-लाभ: अग्निकोणमें स्थित होकर काक बोछे तो खीछाम, मित्रताकी प्राप्ति एवं दचिण दिशामें बोछे तो खीछाम, सौख्यप्राप्ति, नैक्तरयकोणमें बोछे तो मिष्टानप्राप्ति एवं पश्चिम दिशामें बोले तो जलकी वर्षा, अतिथि आगमन एवं कार्यसिद्धिकी सचना मिलती है।</p>
+<p>दसरे प्रहरमें काक पूर्वदिशामें बोले तो पथिक आगमन, चौरभय और आकलता: अग्निकोणमें बोले तो निश्चय कलह, प्रिय आगमनका अवण, खीप्राप्ति और सम्मानलाभ: नैऋत्य कोणमें बोले तो प्राणभय. खी-भोजनलाभ, सर्वरोग विनाश और जन-समागम; पश्चिममें बोले तो अभ्युदयका सुचक; वायव्य कोणमें</p>
+<p>भद्रबाहसंहिता बोले तो चोरीका भय: उत्तर दिशामें बोले तो धन-लाभ और इष्ट-जन-समागम: ईशान दिशामें बोले तो त्रास एवं आकाशमें बोळे तो मिष्टान्न-लाभ, राजानुग्रह-लाभ और कार्यसिद्धि होती है।</p>
+<p>उल्लका दिनमें बोलना अत्यन्त अशुभ माना जाता है। रात्रिमें कठोर शब्द उल्लू करे तो भय- प्राप्ति, अनिष्टसूचक, आधि-ब्याधि सुचक तथा मधुर शब्द करे तो कार्यसिदि, सम्मानलाभ और एक वर्षके भीतर धनप्राप्तिको सचना समझनी चाहिए ।</p>
+<p>मुर्गा, हाथी, मोर और श्वगाल कर शब्द करें तो अनेक प्रकारके भय, मधुर शब्द करनेसे इष्टलाभ तथा अति मधुर शब्द करनेसे धनादिका शीघ्र लाभ होता है। श्रगालका दिनमें बोलना अशुभ माना गया है। दिनमें श्रगाल कर्कश ध्वनि करे तो आधि-व्याधिकी सूचना समझनी चाहिए। कबूतर और तोते का रुदन शब्द सबँदा अशुभकारक माना गया है। बिल्लीका पश्चिम दिशामें स्थित होकर रुदन करना अत्यन्त अशुभ सममा जाता है। पूर्व दिशामें बिल्लीका बोलना साधारणतया शुभ सममा जाता है। वास्तविक फलादेश ककेश, मधुर और मध्यम ध्वनिके अनुसार शुभाशुभ फलके रूपमें समझना चाहिए । बिल्लीका तीन बार जोरसे बोलना या रोना और चौथी बार धीरेसे बोलकर या रोकर चुप हो जाना श्रोताके अत्यधिक अनिष्टसुचक है। गाय, बैल, भैंस, बकरी इनकी मधुर, कोमल, कर्कश एवं मध्यम ध्वनियोंके अनुसार फलादेशोंका निरूपण किया गया है । रोनेकी ध्वनि तथा इँसनेकी ध्वनि सभी पशु-पत्तियोंकी अशुभ मानी गयी है। मधुर और सहा ध्वनि, जो कर्णकट न हो, शुभ होती है। फलोंसे युक्त हरेभरे बुचपर स्थित होकर पचियोंका बोलना शुभ और सुखे बुच या काठके डेर पर स्थित होकर बोलना अशभ होता है।</p>
+<p>भौम निमित्त-भूमिके रंग, चिकनाहट, रूखेपन आदिके द्वारा शुभाशुभत्व अवगत करना भौम निमित्त कहलाता है। इस निमित्तसे गृहनिर्माण योग्य भूमि, देवालय निर्माण योग्य भूमि, जलाशय निर्माण योग्य भूमि आदि बातोंकी जानकारी प्राप्त की जाती है। भूमिके रूप, रस, गन्ध और स्पर्श द्वारा उसके शभाशभत्वको जाना जाता है।</p>
+<p>भूमिके नीचेके जलका विचार करते समय बताया गया है कि जिस स्थानकी मिही पाण्ड और पीतवर्णकी हो तथा उसमेंसे शहद जैसी गन्ध निकलती हो तो वहाँ जल निकलता है अर्थात सवा तीन पुरुष नीचे खोदनेसे जलका स्रोत मिल जाता है । नीलकमलके रंगकी मिट्टी हो तो उसके नीचे खारा जल समझना चाहिए । कपोतवर्णके समान स्तिका होनेसे भी खारे जलका खोत मिलता है । पीतवर्णकी सुत्तिकासे दूधके समान गन्ध निकले तो निश्चयतः मीठे जलका स्रोत समझना चाहिए । परन्तु यहाँ इस बातका भी ध्यान रखना आवश्यक है कि मिट्टी चिकनी होनी चाहिए; रूचवर्णकी मिट्टी होनेसे जलका अभाव या अख्यजल निकलता है। धुन्नवर्णकी मिटी रहनेसे भी उसके नीचे जलका स्रोत रहता है।</p>
+<p>घर बनानेके लिए श्वेत, रक्त, पीत और कृष्णवर्णकी भूमि, जिसमेंसे घी, रक्त, अन्न और मद्यके समान गन्ध निकलती हो, ग्रुभ होती है। मधुर, कपायली, आम्ल और कट्ठ रसवाली भूमि घर बनानेके छिए शुभ होती है। दुर्गन्ध युक्त भूमिमें घर बनानेसे अनिष्ट होता है, शत्रुभय, धन विनाश एवं नाना प्रकारके संक्लेश होते हैं । मंजीठेके समान रक्तवर्णकी भूमि अशुभ है । मूँगके समान हरितवर्णकी भूमिम भी घर बनाना अश्रम होता है। जिस स्थानकी सृत्तिकासे पुष्पके समान गन्ध निकले या ध्रपके समान गन्ध आती हो और श्वेत या पीतवर्णकी मुत्तिका हो, उस स्थान पर घर बनवाना शुभ होता है । अग्निके समान छाछवर्णको भूमिमें घर बनवाना निषिद्ध है। यदि इस भूमिका स्पर्श छतके समान चिकना हो और महवेके समान गन्ध निकलती हो तो यह भूमि भी घर बनानेके लिए शुभ होती है। मटमैले वर्णकी भूमिसे यदि मुहें जैसी गन्ध आवे तो कभी भी उस भूमिमें घर नहीं बनवाना चाहिए । वर्णकी इष्टिसे श्वेत और पीत वर्णकी भूमि तथा गन्वकी इष्टिसे मयु, घृत, दुग्ध और भातकी गन्धवाली भूमि तथा घत, दही और शहदके समान स्पर्शवाली भूमि घर बनानेके लिए शभ मानी जाती है। किस प्रकारकी भूमिके नीचे कौन-कौन पदार्थ हैं यह भी भूमिके गणितसे निकाला जाता है ।</p>
+<p>प्रस्तावना</p>
+<p>किसी भी मकानमें कहाँ अस्थि है और कहाँ पर धन-धान्यादि हैं, इसकी जानकारी भी भूमि गणितके अनुसार की जाती है। ज्योतिप शाखके विषयोंमें ऐसे कई प्रकारके गणित हैं, जो भूमिके नीचेकी वस्तओं पर प्रकाश डालते हैं। बताया गया है कि जिस स्थानकी सिटी हाथीके सदके समान गन्धवाली हो. या कमलके समान गन्धवाली हो और जहाँ प्रायः कोयल आया जाया करती है और गोहदने अपना निवास बनाया हो, इस प्रकारकी भूमिमें नीचे स्वर्णादि द्रव्य रहते हैं । दधके समान गन्धवाली भूमिके नीचे रजत, मध और प्रथिवीके समान गन्धवाली भूमिके नीचे रजत और तास्त, कवतरकी बीटके समान गन्धवाली अमिके नीचे पत्थर और जलके समान गन्धवाली अमिके नीचे अस्थियाँ निकलती हैं। जिस भूमिका वर्ण सदा एक तरहका नहीं रहे. निरन्तर बदलता रहे और मटाके समान गन्ध निकले उस भूमिके नीचे सोना या रान अवश्य रहते हैं। कदली वृचके चारके समान जहाँसे गन्ध निकलती हो तथा मधर रस हो, उस भूमिके नीचे रजत-चौंदी या चाँदीके सिक्के निकलते हैं।</p>
+<p>छिन्ननिमित्त-वस्त, शस्त, आसन और छन्नादिको छिदा हआ देखकर शुभाशुभ फल कहना छिन्न निमित्तज्ञानके अन्तर्गत है। बताया गया है कि नये वस्त, आसन, शख्या, शख्, जूना आदिके नौ भाग करके विचार करना चाहिए । वसके कोणोंके चार भागोंमें देवता, पाशान्त-मलभागके दो भागोंमें मनुष्य और मध्यके तीन भागोंमें राचस बसते हैं। नया वस्त्र या उपयुक्त नयी वस्तुओंमें स्याही, गोबर, कीचड़ आदि लग जाय, उपयुक्त वस्तुएँ जल जायँ, फट जायँ, कट जायँ तो अश्रम फल समझना चाहिए । कुछ पुराना वस्त्र पहनने पर जल या कट जाय तो सामान्यतया अग्रभ होता है। राजसके भागोंमें वस्त्रमें छेद हो जाय तो वस्त्रके स्वामीको रोग या मृत्य होती है. मनुष्यभागोंमें छेद हो जाने पर पुत्र-जन्म होता है तथा वैभवशाली पदार्थोंकी प्राप्ति होती है। देवताओंके भागोंमें छेद होने पर धन, ऐश्वय, वैभव, सम्मान एवं भोगोंकी प्राप्ति होती है । देवता, मनुष्य और राचस इन तीनोंके भागोंमें छेद हो जाने पर अत्यन्त अनिष्ट होता है।</p>
+<p>बंकपची, मेडक, उल्छ, कपोत, काक, मांसभची गुधादि, जम्बुक, गधा, ऊँट और सपंके आकारका छेद देवताभागमें होने पर भी वखभोक्ताको मत्यतल्य कष्ट भोगना पडता है। इस प्रकारके छेद होनेसे धनका विनाश भी होता है। देवताभागके अतिरिक्त अल्य भागोंमें छेद होने पर तो वखभोक्ताको नाना प्रकारकी आधि-व्याधियाँ होनेकी सूचना मिलती है। अपमान और तिरस्कार भी अनेक प्रकारके सहन करने पहते हैं। छत्र, ध्वज्ञ, स्वस्तिक, विख्वफल-वेल, कलश, कमल और तोरणादिके आकारका छेद राचसभागमें होनेसे लच्मीकी प्राप्ति, पद-बुद्धि, सम्मान और अन्य सभी प्रकारके अभीष्ट फल प्राप्त होते हैं।</p>
+<p>वस्त धारण करते समय उसका दाहिना भाग जल जाय या फर जाय तो वस्त्रभोक्ताको एक महीनेके भीतर अनेक प्रकारकी बीमारियोंका सामना करना पडता है । बायें कोनेके जलने या कटनेसे बीस दिनमें घरमें कोई न कोई आत्मीय व्यक्ति रोगसे पीडित होता है तथा वखमोक्ताको अत्यधिक मानसिक ताप उठाना पडता है। ठीक मध्यमें वस्त्रके जलने या कटनेसे व्यक्तिको शारीरिक कष्ट, धननाश और पद-पद पर अपमानित होना पडता है । वखका वखके मूछ भागमें जलना या कटना साधारणतः शुभ है । अग्रभागमें वखका चिन्न-भिन्न होना साधारणतः ठीक समझना चाहिए । वखको धारण करनेके दिनसे लेकर दो दिनों तक छिन्न-भिन्न होनेके शभाशभत्वका विचार करना आवश्यक माना गया है। धारण करनेके तत्वण ही वस्त्र जल या कट जाय तो उसका फल तत्काल और अवश्य प्राप्त होता है । धारण करनेके एकाध दिन बाद यदि वस्त्र जले, कटे या फटे तो उसका फल अखल्प होता है। गर्ग आदि आचायोंका मत है कि वखके श्रभाशभत्वका विचार वस्त्र धारण करनेके एक प्रहर तक ही करना ज्यादा अच्छा होता है। एक प्रहरके पश्चात् वस्त्र प्ररातन हो जाता है, अतः उसके शुभाशुभत्वका कुछ भी प्रभाव नहीं पडता। वस्तमें किसी पदार्थंका दाग लगना भी अशुभ माना गया है। गोदग्ध या मधुके दागको शुभ बताया है।</p>
+<p>भद्रबाहसंहिता</p>
+<p>नये वस्त्रोंमें कुत्तां, टोपी, कमीज, कोट आदि उपर पहने जानेवाले वस्त्रोंका विचार प्रमुख रूपसे करना चाहिए तथा श्रमाश्रम फल ऊपरी वस्तोंके जलने-कटनेका विशेष रूपसे होता है । धोती, मोजा, पायजामा, पेण्ट आदिके जलने-कटनेका फल अत्यल्प होता है। सबसे अधिक निकृष्ट टोपीका जलना या फटना कहा गया है। जिस व्यक्तिकी टोपी धारण करते ही फट जाय या जल जाय तो वह व्यक्ति मृत्यु तुल्य कष्ट उठाता है । टोपीके ऊपरी हिस्साका जलना जितना अशुभ होता है, उतना नीचेके हिस्साका जलना नहीं । रविवार, मंगल और शनिवारको नवीन वस्त्र धारण करते ही जल या कट जाय तो विशेष कष्ट होता है। सोमवार और ग्राकवारको नये वखके जलने या कटनेसे सामान्य कष्ट तथा गुरुवार और वधवारको वखका जलना भी अशभ है।</p>
+<p>अन्तरित्त-प्रह नचत्रोंके उदयास्त द्वारा शुभाशुभका निरूपण करना अन्तरित्त निमित्त है। शुक, बुध, मंगल, गुरु और शनि इन पाँच प्रहोंके उदयास्त द्वारा ही शुभाशुभ फलका निरूपण किया जाता है। यतः सूर्य और चन्द्रमाका उदयास्त प्रतिदिन होता है, अतएव शुभाशुभ फलके लिए इन प्रहोंके उदयास्त विचारकी आवश्यकता नहीं पहती है। यद्यपि सुये और चन्द्रमाके उदयास्तके समय दिशाओंके रंग-रूप तथा इन दोनों प्रहोंके विम्वकी आकृति आदिके विचार द्वारा श्रभाशमत्वका कथन किया गया है, तो भी गणित कियामें इनके उदयास्तको विशेष महत्ता नहीं दी गई है। निमित्तज्ञानी उक्त पाँचों प्रहोंके उदयास्तसे हो फलादेशका कथन करते हैं। वास्तवमें इन प्रहोंका उदयास्त विचार है भी महत्त्वपूर्ण ।</p>
+<p>शुक अश्विनी, मृगशिरा, रेवती, हस्त, पुष्य, पुनर्वस, अनुराधा, अवण और स्वाति नचत्रमें उदयको / प्राप्त हो तो सिन्धु, गुजर, आसाम, महाराष्ट्र और बंगालमें अशान्ति, महामारी एवं आपसी संघर्ष होते हैं। पूर्वाफाल्गुनी, पूर्वावाड़ा, पूर्वाभाइपद, उत्तराफाल्गुनी, उत्तरापाड़ा, उत्तराभाइपद, रोहिणी और भरणी इन नचत्रोंमें शुक्रका उदय होनेसे गुजरात, पंजाबमें दुभिंच तथा विहार, बंगाल, आसाम आदि पूर्वोक्त राज्योंमें दुर्भिच होता है । वी और धान्यका भाव समस्त देशोंमें कुछ महँगा होता है । क्रत्तिका. मधा, आरलेपा, विशाखा, शतभिषा, चित्रा, ज्येष्ठा, धनिष्टा और मूल नचत्रोंमें शुक्रका उदय हो तो दचिण भारतमें सभिन्न, पूर्णतया वर्षा तथा उत्तर भारतमें वर्षांकी कमी रहती है । फसल भी उत्तर भारतमें बहत अच्छी नहीं होती । आरलेपा, भरणी, विशाखा, पूर्वाभाइपद और उत्तराभाइपद इन नचत्रोंमें शुक्रका उदय होना समस्त भारतके लिए अश्रभ कहा गया है । चीन, अमेरिका, जापान और रूसमें भी अशान्ति रहती है।</p>
+<p>मेप राशिमें शनिका उदय हो तो जलवृष्टि, सुख, शान्ति, धार्मिक विचार, उत्तम फसल और परस्पर सहानुभूतिकी उत्पत्ति होती है। वृष राशिमें शनिका उदय होनेसे तृणकाष्ठका अभाव, घोड़ोंमें रोग, साधारण वर्षा और सामान्यतः पशुरोगोंकी वृद्धि होती है। मिथुन राशिमें शनिका उदय हो तो प्रचुर परिमाणमें वर्षा, उत्तम फलल और सभी पदार्थ सस्ते होते हैं । कर्क राशिमें शनिका उदय होनेसे वर्षाका अभाव, रसोंकी उत्पत्तिमें कमी, वनोंका अभाव और खाद्य वस्तुओंके भाव महँगे होते हैं । सिंह राशिमें शनिका उदय होना अशुभकारक होता है। कन्यामें शनिका उदय होनेसे धान्यनाश, अहपवर्षा, व्यापारमें लाभ और आभिजात्य- वर्गके व्यक्तियांको कष्ट होता है । तुला और वृश्विक राशिमें शनिका उदय हो तो महावृष्टि, धनका विनाश, बाढ़का भय, और गेहूँकी फसल कम होती है। धनु राशिमें शनिका उदय हो तो नाना प्रकारकी वीमारियाँ देशमें फैलती हैं। मकरमें शनिका उदय हो तो प्रशासकींमें संघर्ष, राजनीतिक उलट-फेर एवं लोहा महँगा होता है। कुम्भ राशिमें शनिका उदय हो तो अच्छी वर्षा, अच्छी फसल और व्यापारियोंको लाभ होता है। मोन राशिमें शनिका उदय होना अल्प वर्षाकारक, नाना प्रकारके उपद्रवोंका सुचक तथा फसलकी कमीका सचक है।</p>
+<p>मेप राशिमें गुरुका उदय होनेसे दुभिन्न, मरण, संकट और आकस्मिक दुर्घटनाएँ उत्पन्न होती हैं। वृषमें उदय होनेसे सुभिष होती है । मिथुनमें उदय होनेसे वेश्याओंको कष्ट, कलाकार और व्यापारियोंको</p>
+<p>प्रस्तावना भी कष्ट होता है। कर्कमें गुरुके उदय होनेसे यथेष्ट वर्षा; कम्यामें उदय होनेसे साधारण वर्षा; तुलामें गुरुके उदय होनेसे विलासके पदार्थं महँगे; बुश्चिकमें उदय होनेसे दुर्भिच; धनु-मकरमें उदय होनेसे उत्तम वर्षा, व्याधियोंका बाहल्य: कुम्भमें उदय होनेसे अतिवृष्टि, अन्नका भाव महँगा और मोनमें गुरुका उदय होनेसे अशान्ति और संघर्ष होता है।</p>
+<p>पौष, आपाइ, आवण, वैशाख और माघ मासमें बुधका उदय होना अशुभ एवं आधिन, कात्तिक और ज्येष्टमें बुधका उदय होनेसे शुभ होता है। पूर्व दिशामें बुधका उदय होना अशुभ और पश्चिम दिशामें शुभ माना जाता है। संगलका शनिकी राशिमें उदय होना अशुभ माना जाता है और शुक, गुरु तथा अपनी राशियोंमें उदय होना शुभ कहा गया है। कन्या और मिथुन राशिमें उदय होना साधारण है।</p>
+<p>प्रहोंके अस्तका विचार करते हुए कहा गया है कि अश्विनी, सुगशिरा, हस्त, रेवती, पुष्य; पुनर्वसु, अनुराधा, अवण और स्वाति नचत्रमें शुकका अस्त होना इटली, रोम, जापानमें मूकम्पका चोतक; वमां, रयाम, चीन और अमेरिकाके लिए सुख शान्ति सुचक तथा रूस और भारतके लिए साधारण शान्तिप्रद होता है। इन नचत्रोंमें शुकास्त होनेके उपरान्त एक महीने तक अस महँगा विकता है, परचात कछ सस्ता होता है। घी, तेल, जुट, आदि पदार्थ सस्ते होते हैं। कृत्तिका, मघा, आश्लेपा, विशाखा, शत- भिषा, चित्रा, ज्येष्टा, धनिष्टा और मूल नचत्रमें शुक अस्त हो तो भारतमें विप्रह, मुललिम राष्ट्रोंमें शान्ति, इंगलैण्ड और अमेरिकामें समता, चीनमें सुभिन्न, वर्मामें उत्तम फसल और भारतमें साधारण फसल होती हे । पूर्वाभादपद, पूर्वाफाल्गुनी, पूर्वापाडा, उत्तराफाल्गुनी, उत्तराभादपद, उत्तरापाडा, रोहिणी और भरणी नचत्रोंमें शुक्रका अस्त होना पंजाब, दिल्ली, राजस्थान, विन्ध्यप्रदेशके लिए सुभिचदायक और वंगाल, आसाम तथा बिहारके लिए साधारण सुभिचदायक होता है। शुकका मध्य राग्निमें अस्त होना तथा आश्लेषा विद्व मधा नचत्रमें उदय होना अत्यन्त अश्रम कारक माना गया है।</p>
+<p>मेपमें शनि अस्त हो तो धान्य भाव तेज, वर्षा साधारण, जनतामें असन्तोष और आपसी सगडे होते हैं । वृप राशिमें शनि अस्त हो तो पशुओंको कष्ट, देशके पशुधनका विनाश और मनुष्योंमें संकामक रोग उत्पन्न होते हैं। मिथुन राशिमें शनि अस्त हो तो जनताको कष्ट, आपसी द्वेप और अशान्ति होती है। कर्क राशिमें शनि अस्त हो तो कपास, सूत, गुड़, चाँदी, घी अत्यन्त महँगे होते हैं । कन्या राशिमें शनिके अस्त होनेसे अच्छी वर्षा; तुला राशिमें शनि अस्त हो तो अच्छी वर्षा; वृश्चिक राशिमें शनि अस्त हो तो उत्तम फसलः धनु राशिमें शनिके अस्त होनेसे खी-वचोंको कष्ट, उत्तम वर्षा और उत्तम फसलः मकर राशिमें शनिके अस्त होनेसे सुख, प्रचण्ड पवन, अच्छी फसल, राजिनीतिक स्थितिमें परिवर्तन और पश-धन की बढि: कम्भ राशिमें शनिके अस्त होनेसे शांत-प्रकोप और पशुओंकी हानि एवं मीन राशिमें शनिके अस्त होनेसे अधर्मका प्रचार होता है। सन्ध्याकालमें भरणी नचत्रपर शनिका अस्त होना अत्यन्त अश्रभ सुचक माना गया है।</p>
+<p>मेवमें गुरु अस्त हो तो थोड़ी वर्षां, विहार, बंगाल और आलाममें सुभिच, राजस्थान और पंजावमें दष्काछ: वृषमें अस्त हो तो दुर्भिच, द्चिण भारतमें अच्छी फसल और उत्तर भारतमें खण्डवृष्टि; मिथुनमें अस्त हो तो घृत, तैल, लवण आदि पदार्थ महँगे, और महामारीका प्रकोप; कर्कमें अस्त हो तो सुभिच, इशल, कल्याण और समृदि: सिंहमें अस्त हो तो युद्ध, संवर्ष, राजनैतिक उलटफेर और धनका नाश: कन्यामें अस्त हो तो क्षेम, सुभिन्न, आरोग्य और उत्तम फसल; तुलामें अस्त हो तो पीड़ा, द्विजोंको विशेष कष्ट, धान्य महँगा; वृश्विकमें अस्त हो तो धनहानि और शखभय; धनु राशिमें अस्त हो तो भय, आतंक, नाना प्रकारके रोग और साधारण फसल; मकरमें अस्त हो तो उदद, तिल, सूँग आदि धान्य महँगे, कुम्भ में अस्त हो तो प्रजाको कष्ट एवं मीन राशिमें गुरु अस्त हो तो सुभिन्न, अच्छी वर्षा, धान्यभाव सस्ता और अनेक प्रकारको समुद्धि होती है। गुरुका कर प्रहोंके साथ अस्त या उदय होना अग्रम है। शम ग्रहोंके साथ अस्त या उदय होनेसे शुभ-फल प्राप्त होता है।</p>
+<p>वुधका कर नचत्रोंमें अस्त होना तथा कर प्रहों के साथ अस्त होना अशुभ कहा गया है । मंगलका शनि क्षेत्रकी राशियोंमें अस्त होना अशुभयुचक है। जब मंगल अपनी राशिके दीप्तांशमें अस्त या उदय को प्राप्त करता है तो श्राभफल प्राप्त होता है।</p>
+<p>प्रहोंके अस्तोद्यके समान मार्गी और वक्रीका भी विचार करना चाहिए । इस निमित्तज्ञानमें समस्त प्रहोंके चार प्रकरण गर्भित है। प्रहोंकी विभिन्न जातियोंके अनुसार शुभाशुभ फलका निरूपण भी इसी निमित्तज्ञानके अन्तर्गत किया गया है । शनिका कर नचत्र पर बकी होना और सुदुछ नचत्र पर उदय हो जाना अश्रम है। कोई भी ग्रह अपनी स्वाभाविक गतिसे चलते समय एकाएक वक्री हो जाय तो अशुभ फल होता है।</p>
+<p>लज्ञणनिमित्त-स्वस्तिक, कलश, शंख, चक्र आदि चिह्नोंके द्वारा एवं हस्त, मस्तक और पद- तलको रेखाओं द्वारा शुभाशुमका निरूपण करना लचणनिमित्त है। करलचणमें बताया गया है कि मनुष्य लाभ-हानि, सुख-दःख, जीवन-मरण, जय-पराजय एवं स्वास्थ्य-अस्वास्थ्य रेखाओंके बलसे प्राप्त करता है। पुरुषोंके छच्चण दाहिने हाथसे और खियोंके बायें हाथकी रेखाओंसे अवगत करने चाहिए । यदि प्रदेशिनी और मध्यमा अंगुलियोंका अन्तर सघन हो-वे एक दूसरेसे मिली हों और मिलनेसे उनके बीचमें कोई अन्तर न रहे. तो बचपनमें सुख होता है । यदि मध्यमा और अनामिकाके बीच सघन अन्तर हो तो जवानीमें सुख होता है। लम्बी अँगुलियाँ दीर्घजीवियांको, सीधी अंगुलियाँ सुन्दरोंकी, पतली बुद्धिमानोंको और चपटी दसरोंकी सेवा करनेवालोंकी होती है। मोटी अंगुलियोंवाले निर्धन और बाहरकी ओर कुकी अंगलियोंवाले आत्मचाती होते हैं । कनिष्टा और अनामिकामें सचन अन्तर हो तो यदापेमें सख प्राप्त होता है। सभी अँगुलियाँ जिसकी सघन होती हैं वह धन-धान्ययुक्त सुखी और कर्त्तव्यशील होता है। जिनकी अँगुलियोंके पर्व लम्बे होते हैं, वे सौभाग्यवान और दीर्घजीवी होते हैं।</p>
+<p>स्पर्शं करनेमें उष्ण, अरुणवर्ण, पसीनारहित, सघन ( छिद्र रहित ) अँगुलियोंवाला, चिकना. चमकदार, मांसल, छोटा, लम्बी अंगुलियोंवाला, चौड़ा एवं ताम्र नखवाला हाथ प्रशंसनीय माना गया है। इस प्रकारके हाथवाला व्यक्ति जीवनमें धनी, सुखी, ज्ञानी और नाना प्रकारके सम्मानोंसे यक्त होता हैं। जिनके हाथकी आकृति बन्दरके हाथकी आकृतिके समान कोमल, लम्बी, पतली, नुकीली हथेलीवाली होती है वे धनिक होते हैं। व्याघ्रके पंजेकी आकृतिके समान हाथवाले मनुष्य पापी होते हैं। जिसके हाथ कुछ भी काम नहीं करते हुए भी कठोर प्रतीत हों और जिसके पाँव बहुत चलने-फिरने पर भी कोमल दीख पडें, वह मनुष्य सुखी होता है तथा जीवनमें सबदा सुखका अनुभव करता है।</p>
+<p>हाथ तीन प्रकारके बताबे गये हैं-जुकीला, समकोण-चौकोर और गोल-पतली चपटी अंगुलियां के अप्रकी आकृतिवाला । जो देखनेमें नुकीला-लम्बी-लम्बी नुकीली अंगुलियाँ, करतल भाग उच्चत, मांसल- युक्त, ताम्रवर्णका हो, वह व्यक्तिके धनी, सुखी और ज्ञानी होनेकी सूचना देता है । नुकीला हाथ उत्तम मनुष्योंका होता है। यह सत्य है कि हस्तरेखाके विचारके पहले हाथको आक्ततिका विचार अवश्य करना चाहिए । सबसे पहिले हाथकी आकृतिका विचार कर लेना आवश्यक है । समकोण डाथकी अंगलियाँ साधारण लम्बी होती हैं। करतलस्थ रेखाएँ पीले रंगकी चौडी दीख पड़ती हैं। अंगुलियोंके अग्रभाग चौड़े-चौकोर होते हैं। अंगुलियाँ लम्बी करके एक दूसरीसे मिलाकर देखनेसे उनके बीचकी सन्धिमें प्रकाश दीख पड़ता है। अंगुलियांके नाचिके उच्चप्रदेश साधारण ऊँचे उठे हुए और देखनेमें स्पष्ट देख पडते हैं। हाथका स्पर्शं करनेसे हाथ कठिन प्रतीत होता है। अंगुलियाँ मोटी होती हैं, हाथका रंग पीला दिखलाई पड़ता है। उत्तम रेखाएँ उठी हुई रहती हैं। इस प्रकारके छच्चगोंसे युक्त हाथवाला व्यक्ति परिश्रमी, इड़ अध्यवसायां, कमंठ, निष्कपट, लोकप्रिय, परोपकारी, तर्कणाप्रधान, और शोधकार्यमें आग लेनेवाला होता है। यह हाथ मध्यम दर्जेंका माना जाता है। इस प्रकारके हाथवाला व्यक्ति बहुत बढ़ा धनिक नहीं हो सकता है।</p>
+<p>प्रस्तावना</p>
+<p>गोल, पतले और चपटे ढंगका हाथ निकुष्ट माना जाता है। इस प्रकारके हाथमें करतलका मध्य भाग गहरा, रेखाएँ चौड़ी और फैली हुई अँगुलियाँ छोटी या टेड़ी, अँगुठा छोटा होता है। जिस हाथकी अँगुलियाँ मोटो, इथे जीका रंग काला और अल्प रेखाएँ हों, वह हाथ साधारण कोटिका होता है। इस प्रकारके हाथवाले व्यक्ति परिश्रमी, अल्प सन्तोपी, मन्दवुद्धि और विशेष भोजन करनेवाले होते हैं। जिस् हाथमें टेड़ी-मेड़ी रेखाएँ रहती हैं, देखनेमें बदस्रत होता है और अँगुलियाँ भद्दी होती हैं, वह हाथ अशुभ माना जाता है । इस हाथवाला व्यक्ति सर्वदा जीवनमें कष्ट उठाता है ।</p>
+<p>जिस व्यक्तिके हाथका पिछला भाग मांसल, पुष्ट, कछुएकी पीठके समान उन्नत, नसोंसे रहित और रोम रहित होता है, वह व्यक्ति संसारमें पर्याप्त यश, विद्या, धन और भोगको प्राप्त करता है। रूच सिकुढ़ा कड़ा १ष्टमाग अशुभ सममा जाता है। जिस पृष्टभागकी नसें दिखलाई दें, केश हों वह जीवनमें कष्टोंकी सूचना देता है। हाथके पृष्ठ भागमें छः बातें विचारणीय मानी गयी हैं-उन्नत होना, अवनत होना, नसोंका दिखलाई पड़ना, नसोंका नहीं दिखलाई पड़ना, विस्तीर्ण होना और संकुचित या संकीर्ण होना ।</p>
+<p>हथेलीका विचार करते समय कहा गया है कि जिसकी हथेली स्निग्ध, उन्नत, मांसल, उभड़ी हई नसोंसे युक्त न हो, वह शुभ मानी जाती है । इस प्रकारकी हथेलीवाला व्यक्ति जीवनमें नानाप्रकारकी उन्नतियोंको प्राप्त करता है । जिनके हाथका या पाँवका तलवा सुदू होता है, वे लोग स्थिरकार्य करनेवाले होते हैं । कमलके गर्भके समान सुन्दर वर्ण और अखन्त सुकोमल दोनों हाथोंका होना उत्तम माना गया है। इस प्रकारके हाथवाला मनुष्य कठोरसे कठोर कार्य करनेमें समर्थ होता है। जिस मनुष्यके हाथमें प्राकृतिक रूपसे विकृति माखूम पड़े तो वह व्यक्ति अपने पदोंका अभ्युदय करता है । ऐसे लोगोंको वाहन सौख्य भी मिलता है। जिसको हथेली पीतवर्णकी हो, वह आगमाभ्यासी, श्वेतवर्णकी हथेलीवाला दरिदी तथा काले और नीले वर्णकी इथेलीवाला व्यक्ति दुरावारी होता है। जिस व्यक्तिकी हथेली सिकुड़ी, पतली और सल पड़ी हुई हों तो वह व्यक्ति मानसिक दुर्बलतावाला, डरपोक, बुद्धिहीन, अन्यायाचरण करनेवाला और चंचलस्वभाववाला होता है । बड़ा और लम्बा करतलभाग महत्वाकांची, असफल और नीरस व्यक्तिका होता है। इड़ करतल भाग हो तो चंचल तथा योग्य प्रकृतिवाला होता है। हथेलांका गहरा होना असफलताओंका सुचक है।</p>
+<p>जिसके नखोंका वर्ण तुप-भूसेके समान हो, वे पुरुपार्थहीन, विवर्णनखवाले परमुखापेची, चपटे और फटे नखवाले धनहीन, नीले रंगके नखवाले पापकार्यमें प्रवृत्त, दुराचारी, जिनके नख शिथिल हों वे दरिद्री होते हैं। छोटी अँगुलियोंवाले मनुष्य चालाक, साहसी, संकुचित स्वभावके और मनमाने कार्य करनेवाले होते हैं। इस प्रकारके व्यक्ति कवि, लेखक और प्रशासक भी होते हैं। लम्बी अँगुलियोंवाले मनुष्य दीर्धसूत्री, प्रमादी और अस्थिर विचारके होते हैं। लम्बी अँगुलियाँ यदि नुकीली हों तो व्यक्ति महत्त्वाकांची, परिश्रमी यशस्वी और धनी होता है। लहके समान पुष्ट अँगुलियोंवाले व्यक्ति ऐश-आराम भोगनेवाले, इद परिश्रमी, मिलनसार और सुख प्राप्त करनेकी चेष्टा करनेवाले होते हैं । लचीली अँगुलियों- वाले समझदार, अधिक खर्च करनेवाले, ऋण-प्रस्त और सम्मान प्राप्त करनेवाले होते हैं।</p>
+<p>जिसका अँगुठा इथेलीकी ओर कुका हुआ हो, अन्य अँगुलियाँ पशुके पंजेके समान हों, हथेली संकुचित और चपटी हो तो ऐसा मनुष्य अधिक तृष्णावाला होता है। जिसका अँगृठा पीछेकी ओर कुका हुआ हो, वह ब्यक्ति कार्यकुशल होता है। अँगूठेको इच्छाशक्ति, निम्रहशक्ति, कीत्ति, सुख और समृदिका चोतक माना गया है। अँगुठेके निमित्त द्वारा जीवनके भावी शुभाशुभका विचार किया जाता है।</p>
+<p>हस्तरेखाओंका विचार करते हुए कहा गया है कि आयु या भोगरेखा, मातृरेखा, पितृरेखा, उध्व- रेखा, मणिवन्धरेखा, शुकवन्धिनारेखा आदि रेखाएँ प्रधान हैं। जो रेखा कनिष्ठा अँगुलीसे आरम्भ कर तर्जनीके मुलाभिमुख गमन करती है, उसका नाम आयुरेखा है। कुछ आचार्य इसे भोगरेखा भी कहते हैं। आयुरेखा यदि छिन्न भिन्न न हो, तो वह ब्यक्ति १२० वर्ष तक जीवित रहता है। यदि यह रेखा कनिष्ठा अँ गुरूकि मूलसे अनामिकाके मूल तक विस्तृत हो तो ५०-६० वर्षकी आयु होती है। इस आयु- रेखाको जितनी अह रेखाएँ छिन्न-भिन्न करती हैं, उतनी ही आयु कम हो जाती है । इस रेखाके छोटी और मोटी होने पर भी व्यक्ति अख्यायु होता है । इस रेखाके श्वंखलाकार होनेसे व्यक्ति लम्पट और उत्साइहीन होता है । यह रेखा जब छोटी-छोटी रेखाआंसे कटी हुई हो, तो व्यक्ति प्रेममें असफल रहता है। इस रेखाके मूलमें वध स्थानमें शाखा न रहनेसे सन्तान नहीं होती। शनि स्थानके निग्नदेशमें मातृरेखाके साथ इस रेखाके मिल जाने पर हठात सृत्यु होती है । यदि यह रेखा श्रद्धलाकार होकर शनिके स्थानमें जाय तो व्यक्ति खी प्रेमी होता है।</p>
+<p>आयु रेखाकी बगलमें जो दूसरी रेखा तर्जनीके निग्न देशमें गई है, उसका नाम मात्रेखा है। यह रेखा शनि स्थान या शनि स्थानके नीचे तक छम्बी हो तो अकाछ मृत्यु होती है । जिस व्यक्तिकी मात और पितृ रेखा मिलती नहीं, वह विशेष विचार नहीं करता और कार्यमें शीघ्र ही प्रवृत्त हो जाता है। इस प्रकारकी रेखावाला व्यक्ति आत्माभिमानी, अभिनेता और व्याख्यान काड़नेमें पटु होता है। दो मातृरेखा रहनेसे सोभाग्यशाली, सत्परामर्शदाता और धनिक होता है तथा इस प्रकारके व्यक्तिको पैतक सम्पत्ति भी प्राप्त होती है । यदि यह रेखा टूट जाय तो मस्तकमें चोट लगती है तथा व्यक्ति अंगहीन होता है। यह रेखा लम्बी हो और हाथमें अन्य बहुत सी रेखाएँ हों तो यह व्यक्ति विपत्ति कालमें आत्म- दमन करनेवाला होता है । इस रेखाके मूलमें कुछ अन्तर पर यदि पित रेखा हो, तो वह मनुष्य परमुखा- पेची और डरपोक होता है । मातृरेखा हाथमें सरल भावसे न जाकर बुधके स्थानाभिमुखी हो तो वाणिज्य व्यवसायमें लाभ होता है। यदि यह रेखा कनिष्ठा और अनामिकाके बीचकी ओर आवे तो शिल्प द्वारा उन्नति लाभ होता है । यह रेखा रविके स्थानमें जाय, तो शिल्पविद्यानुरागी और यश:प्रिय व्यक्ति होता है। यह रेखा भाग्य रेखाको छेदकर शनि स्थानमें जाय तो मस्तकमें चोट लगनेसे सृत्यु होती है। आयु रेखाके समीप इसके होनेसे श्वास रोग होता है । इस रेखामें सादे बिन्दु होनेसे व्यक्ति वैज्ञानिक आविष्कर्त्ता होता है । मातृ रेखाके ऊपर यवचिह्न होनेसे व्यक्ति वायुरोगप्रस्त होता है । मातृ और पितृ दोनों रेखाओंके अत्यन्त छोटे होनेसे शीघ्र सृत्य होती है।</p>
+<p>जो रेखा करतल मुलके मध्यस्थलसे उठकर साधारणतः मात्रेखाका उध्वंदेश स्पर्श करती है, अथवा उसके निकट पहुँचती है, उसका नाम पिनृरेखा है। कुछ लोग इसे आयुरेखा भी कहते हैं। यह रेखा चौड़ी और विवर्ण हो, तो मनुष्य रूग, नीच स्वभाव, दुर्वछ और ईप्योन्वित होता है । दोनों हाधमें पितृरेखाके छोटी होनेसे व्यक्ति अल्पायु होता है । पितृरेखाके श्रङ्खलाकृति होनेसे व्यक्ति रुग्ण और दुर्वल होता है । दो पितृरेखा होनेसे व्यक्ति दार्घाय, विलासी, सुखी और किसी स्त्रीके धनका उत्तराधिकारी होता है । यह रेखा शाखा विशिष्ट हो तो नसें कमजोर होती हैं । पित्रेखासे कोई शाखा चन्द्रके स्थानमें जानेसे मूर्खतावरा अपव्यय कर व्यक्ति कष्टमें पड़ता है। यह रेखा टेडी होकर चन्द्र स्थानमें जाये, तो दीवंजीवी और इस रेखाकी कोई शाखा बुधके क्षेत्रमें प्रविष्ट हो तो व्यवसायमें उन्नति एवं शाखानशीलन में सुख्यातिलाभ होता है । पितृरेखामें दो रेखाएँ निकल कर एक चन्द्र और दूसरी शुक्रके स्थानमें जाये. तो वह मनुष्य स्वदेशका त्याग कर विदेश जाता है । चन्द्रस्थानसे कोई रेखा आकर पितरेखाको काटे. तो वह वातरोगी होता है। जिस व्यक्तिके दोनों हाथोंमें मातृ, पितृ और आयु रेखाएँ मिल गई हों, वह व्यक्ति अकस्मात् दुरवस्थाको प्राप्त करता है और उसकी मृत्यु भी किसी दुर्घटनासे होती है। पितृरेखा बढांगळिके निकट जाये तो व्यक्तिको सन्तान नहीं होती । पितृरेखामें छोटी-छोटी रेखाएँ आकर चतुरकोण उत्पन्न करें तो स्वजनोंसे विरोध होता है। तथा जीवनमें अनेक स्थानों पर असफलताएँ उपलब्ध होती हैं।</p>
+<p>जो सीधी रेखा पित्रेखाके मूलके समीप आरम्भ होकर मध्यमांगुलिकी ओर गमन करती है, उसे अर्ध्व रेखा कहते हैं। जिसकी अर्ध्वरेखा पितृरेखासे उठे, वह अपनी चेष्टासे सुख और सौभाग्य छाभ करता है। अर्ध्वरेखा इस्ततलके बीचसे उठकर बुध स्थान तक जाय तो वाणिज्य व्यवसायमें, ववतृतामें या विज्ञान- शाखमें उन्नति होती है। यह रेखा मणिबन्धका भेदन करे तो दुःख और शोक उपस्थित होता है। इस रेखाके हाथके बीचसे निकलकर रविके स्थानमें जानेसे साहित्य और शिख्प विद्यामें उन्नति होती है। यह रेखा मध्यमा अंगुलिसे जितनी ऊपर उठेगी, उतना ही शुभ फल होगा। ऊर्ध्वरेखा जिस स्थानमें टेदी होकर जायगी, उस व्यक्तिको उसी उम्रमें कष्ट होगा । इस रेखाके भग्न या छिन्न-भिन्न होनेसे नाना प्रकारकी घटनाएँ घटित होती हैं । इस रेखाके सरल और सुन्दर होनेसे व्यक्ति सुखी और दीवैजीवी जीवन व्यतीत करता है। शुक्र स्थानसे कई एक छोटी रेखा निकल कर पिनृरेखा और ऊर्ध्वरेखाके काटनेसे खी वियोग होता है।</p>
+<p>जिसके हाथमें ऊर्ध्वरेखा न रहे, वह व्यक्ति दुर्भाग्यशाली, उद्यम रहित और शिथिलाचारी होता है। इस रेखाके अस्पष्ट होनेसे उचम व्यर्थ होता है। इस रेखाके स्पष्ट और सरलभावसे शनिके स्थानमें जानेसे व्यक्ति दीर्घजीवी होता है । ख़ियोंके करतलमें और पादतलमें अर्ध्व रेखा होनेसे, वे चिर सधवा, सौभाग्यवती और पुत्र पौत्रवती होती हैं। जिस व्यक्तिके हाथमें यह रेखा होती है, वह ऐश्वर्यशाली और सुखी होता है। जिसकी तर्जनीसे लेकर मूल तक ऊर्ध्व रेखा स्पष्ट हो, वह राजदूत होता है। मध्यमा अंगुलोके मूलतक जिसकी ऊर्ध्व रेखा दिखाई दे, वह सुखी, विभवशाली और पुत्र-पौत्रादि समन्वित होता है।</p>
+<p>जिस व्यक्तिके मणिबन्धमें तीन सुस्पष्ट सरल रेखा हों, वह दीर्घजीवी, सुस्थ शरीरी और सौभाग्य- शाली होता है । रेखात्रय जितनी ही साफ और स्वच्छ होंगी, स्वास्थ्य उतना ही उत्तम होगा । मणिवन्ध रेखात्रयके बीचमें कुश चिह्न रहनेसे व्यक्ति कठिन परिश्रमी और सौभाग्यशाली होता है । मणिवन्धमें यदि एक तारिका चिह्न हो तो उत्तराधिकारीके रूपमें धनलाभ होता है, किन्तु यह चिह्न अस्पष्ट हो तो व्यक्ति परदाराभिलापी होता है। मणिवन्धके चन्द्रस्थानके ऊपरकी ओर जानेवाली रेखा हो तो समुद्र-यात्राका योग अधिक होता है। मणिबन्धसे कोई रेखा गुरुस्थानकी ओर जाय तो धनलाम होता है। इस रेखाके सरल होनेसे आयुवृदि होती है। पर यह रेखा इस बातकी भी सूचना देती है कि व्यक्तिकी मृत्यु जलमें हवनेसे न हो जाय । करलक्खणमें मणिवन्ध रेखाके सम्बन्धमें वताया गया है कि जिसके मणिवन्ध-कलाईपर तीन रेखाएँ हों, उसे धान्य, सुवर्ण और रत्नोंकी प्राप्ति होती है। उसे नाना प्रकारके आभूपणोंका उपभोग करनेका अवसर प्राप्त होता है । जिस व्यक्तिकी मणिवन्ध रेखाएँ मधुके समान पिंगल लालवर्णकी हों, तो वह पुरुष सुखी होता है। जिनका मणियन्थ गठा हुआ और इड़ हो वे राजा होते हैं, डॉला होनेसे हाथ काटा जाता है। जिसके मणिवन्थमें जवमालाकी तीन धाराएँ हों वह व्यक्ति एम० एल० ए० या मिनिस्टर होता है। प्रशासकके कायाँमें उसे पर्याप्त सफलता प्राप्त होती है। जिसके मणिवन्धमें यवमालाकी दो धाराएँ प्राप्त होती हैं, वह व्यक्ति अत्यन्त धर्मात्मा, चतुर, कार्यपटु और सुखी होता है। जज या मजिस्ट्रेटका पद उसे मिलता है। जिसके मणिवन्धमें यवमालाकी एक ही धारा दिखाई पड़े वह पुरुष धनी होता है। सभी लोग उसकी प्रशंसा करते हैं। जिस व्यक्तिके हाथकी तीनों मणिवन्ध रेखाएँ स्पष्ट और सरल हों, वह व्यक्ति जगन्मान्य, पूज्य और प्रतिष्ठित होता है ।</p>
+<p>तजना और मध्यमांग्छांके बांचसे निकछकर अनामिका और कनिष्ठाके मध्यस्थछतक जानेवाली रेखा शुकवन्धिनी कहलाती है। इस रेखाके भग्न या बहुशाखा विशिष्ट होनेपर मुच्छा रोग होता है। इस रेखा के स्थान-स्थानमें भग्न होनेसे मनुष्य लम्पट होता है। शुकवन्धिनी रेखाके होनेसे मनुष्य कभी विपादमें मग्न रहता है और कभी आनन्दमें । इस रेखाके बृहस्पति स्थानसे अद्धचन्द्राकार दो सीधी तरहसे बुधके स्थान तक जानेसे ब्यक्ति ऐन्द्रजालिक होता है और साहित्यिक भी होता है।</p>
+<p>रेखाओंके रक्तवर्ण होनेसे मनुष्य आमोदप्रिय, उग्रस्वभाव, रक्तवर्णमें कुछ कालिमा हो अर्थात् रक्तवर्ण रक्ताभ हो तो प्रतिहिंसापरायण, शठ, कोधी होता है। जिसकी रेखा पीछी होती है, वह उचाभिलापी, प्रतिहिंसापरायण तथा कर्मठ होता है। पाण्डुवर्णकी रेखाएँ होनेसे स्त्री स्त्रभावका व्यक्ति होता है।</p>
+<p>प्रहोंके स्थानोंका वर्णन करते हुए बतलाया गया है कि तर्जनी मूलमें गुरुका स्थान, मध्यमा अंगुलि- के मूलमें शनिका स्थान, अनामिका मूलदेशमें रविस्थान, कनिष्टाके मूलमें बुधस्थान तथा अंगूटेके मूलदेशमें शुकस्थान है । संगलके दो स्थान हैं-एक तर्जनी और अंगुठेके बीचमें पिनृरेखाके समाप्ति स्थानके नीचे और दूसरा बुध स्थानके नीचे और चन्द्रस्थानके ऊपर ऊर्ध्वरेखा और मातृरेखाके नीचे वाले स्थानमें । संगल स्थानके नीचेसे मणिबन्धके ऊपर तक करतलके पार्श्वभागके स्थानको चन्द्रस्थान कहते हैं।</p>
+<p>सुर्यंके स्थानके ऊँचा होनेसे व्यक्ति चंचल होता है, संगीत तथा अन्यान्य कलाविशारद और नये विषयोंका आविष्कारक होता है । रवि और बुधका स्थान उच होनेसे व्यक्ति विज्ञ, शास्त्रविशारद और सुवक्ता होता है । अत्युच होनेसे वह अपव्ययी, विलासी, अर्थलोभी और तार्किक होता है । रविका स्थान उँचा होनेसे व्यक्ति मध्यमाकृति, लम्बे केश, बड़े-बड़े नेत्र, किञ्चित् लम्बा मुखमंडल, सुन्दर शरीर और अंगुलियाँ लम्बी होती हैं। रविके स्थानमें कोई रेखा न होने पर व्यक्तिको नाना दुर्घटनाओंका सामना करना पड़ता है। जिसके हाथका उच्च सूर्यक्षेत्र बुधक्षेत्रकी ओर मुक रहा हो, तो उसका स्वभाव नम्र होता है । ब्यापारमें उन्नति करनेवाला, अर्थशास्त्रका अपूर्वं विद्वान् एवं कलाप्रिय होता है । जिसके हाथका उच स्रयंक्षेत्र शनिचेत्रकी ओर कुका हुआ हो, तो वह धनाव्य और अनेक प्रकारके भोग-विलासोंमें रत रहता है। स्यंचेत्र यदि गुरुक्षेत्रकी ओर कुका हुआ हो तो व्यक्ति दयाल, गुणी, न्यायप्रिय, सःयवादी, परोपकारी, गुरुवनोंका भक्त, सुनंदर आकृतिवाला, बुद्धिमान, मधुरभाषी, कलाकौशलमें अभिरुचि रखने- वाला, धामिक और सन्तानवाला होता है। मंगलक्षेत्रकी ओर कुके रहनेसे व्यक्ति सदाचारी, ज्ञानी, साहित्यकार, शिल्पकला विशारद, वैज्ञानिक और कुशल डाक्टर होता है।</p>
+<p>चम्द्रस्थान उच होनेसे मनुष्य संगीतप्रिय, भगवद्रक, विषण्ण और चिन्तायुक्त होता है। इस प्रकारका व्यक्ति प्रायः संसारसे विरक्त होता है और संन्यासीका जीवन व्यतीत करता है ।</p>
+<p>पित्रेखाके सन्निकटस्थ मंगलका स्थान उच्च हो तो वह व्यक्ति असीम साइसी, विवादप्रिय और विशिष्ट बुद्धिमान होता है। हस्त पार्श्वस्थ मंगलस्थान उच्च होनेसे वह व्यक्ति अन्याय कार्यमें प्रवृत्त नहीं होता तथा थार, नम्र, धासिंक, साइसी और इदप्रतिज्ञ होता है । दोनों स्थान समान उच होनेसे वह व्यक्ति उम्र स्वभाव सम्पन्न, कामातुर, निष्ठुर और अत्याचारी होता है। मंगलस्थानके नीचे होनेसे व्यक्ति. भीरु, मन्दबुद्धि और पुरुषार्थहोन होता है । मंगलका स्थान कठिन होनेसे स्थावर सम्पत्तिकी वृद्धि होती है। मंगल उच्चका सर्वाङ्ग सुन्दर रूपमें हो तो व्यक्ति मिल या अन्य बड़े-बड़े उद्यांग धन्धांको करता है। मंगल मनुष्यकी कार्य-चमताकी सुचना देता है।</p>
+<p>बुधका स्थान उच्च होनेसे शास्त्रज्ञानमें परायण, भाषणमें पट्र, साहसी, परिश्रमी, पर्यटनशील और कम अवस्थामें ही विवाह करनेवाला होता है । बुध जिसका उचका हो और साथ ही चन्द्रमा भी उचका हो तो व्यक्ति लेखक, कवि या साहित्यकार बनता है। सफल नेता भी इस प्रकारकी रेखावाला व्यक्ति होता है। कम्या सन्तान इस प्रकारके व्यक्तिको अधिक उत्पन्न होती हैं। कुछ आचायौंका अभिमत है कि जिसके हाथमें बुध उचका हो, वह व्यक्ति डाक्टर या अन्य प्रकारका वैज्ञानिक होता है । ऐसे व्यक्तियांको नयी-नयी वस्तुओंके गुण-दोप आविष्कारमें अधिक सफलता मिलती है। बुधका पर्वत नीचेकी ओर मुका हो और मंगलका पर्वंत उज्जत हो तो व्यक्ति नेता होता है।</p>
+<p>गुरुका स्थान अखुच होनेसे व्यक्ति अधार्मिक और अहंकारी होता है । इस व्यक्तिमें शासन करनेकी अपूर्व जमता होती है । न्याय और व्याकरण शाखके ज्ञाता उच्च स्थानीय व्यक्ति होता है । गुरुके प्वतके निम्न होनेसे व्यक्ति दुराचारी, दुःखी और लम्पट होता है ।</p>
+<p>शकका स्थान अत्युच होनेसे व्यक्ति लम्पट, लज्जाहीन और व्यभिचारी होता है। उच होनेसे सौम्दर्य प्रिय, नृत्य गीतानुरक्त, कलाविज्ञ, धनी और शिख्य विद्यामें पटु होता है । शुक्रके स्थानके निम्न होनेसे व्यक्ति स्वाधी, आलसी और रिपुदमनकारी होता है। एक मोटी रेखा शुक्रके स्थानसे निकलकर पित रेखाके ऊपर होता हुई मंगल स्थानमें जाये तो व्यक्तिको दमा और खाँसीका रोग होता है। शक- स्थानसे शनिस्थान तक यदि रेखा जाय तथा यह रेखा श्वंखलायुक्त हो तो व्यक्तिका विवाह बड़ी कठिनाईसे होगा । शुक्र और गुरु दोनोंके स्थानोंके उन्नत होनेसे संसारमें प्रसिद्धि प्राप्त करता है ।</p>
+<p>शनिके स्थानके उच्च होनेसे व्यक्ति अख्यभाषी, कलाप्रिय, एकान्तप्रिय, विचारक, दार्शनिक और भाग्यशाली होता है i शनि स्थानके नीचे होनेसे व्यक्ति भावुक, कमजोर और दुर्भाग्यशाली होता है। शनि और बंध दोनों स्थानोंके उच्च होनेसे व्यक्ति कोधी, चोर और अधामिंक होता है ।</p>
+<p>इस निमित्तमें योगोंका विचार करते हुए बताया गया है कि जिस पुरुषकी नाभि गहरी हो, नासिकाका अग्रभाग सीधा हो, वच्चःस्थल रक्तवर्ण और पैरके तलवे कोमल तथा रक्तवर्णके हां, वह सम्राट् के तुख्य प्रभावशाली होता है । ऐसा व्यक्ति अनेक प्रकारके सुख भोगता है तथा मन्त्री, नेता या किसी संस्थाका निर्देशक होता है। जिसकी हथेलीके मध्य कड़ा, अश्व, मुदंग, वृच, स्तम्भ या दण्डका चिह्न होतो वह व्यक्ति समृदिशालां, धनां, सुखी और अद्भुत प्रभावशाली होता है। जिसका ललाट चौड़ा और विशाल, नेत्र कमछदछके समान, मस्तक गोछ, और सुजाएँ जानुपर्यन्त हों, वह व्यक्ति नेता, राजमान्य, पूज्य, शक्तिशाली और सुखी होता है। जिसके हाथमें फुलकी माला, घोड़ा, कमलपुष्प, धनुष, चक्र, ध्वजा, रथ और आसनका चिह्न हो वह जीवनमें सदा आनन्द भोगता है, उसके घरमें रूप्मीका निवास सदा रहता है।</p>
+<p>जिसके हाथकी सुय रेखा, मस्तकरेखासे मिली हो और मस्तकरेखासे स्पष्ट, सीधी होकर उपर गुरुकी ओर कुकनेसे वहाँ चतुष्कोण बन जाय वह प्रधानमन्त्री या मुख्य नेता होता है, जिसके हाथके सूर्य गुरु पर्वंत उच्च हों और शनि एवं बुध रेखा पुष्ट, स्पष्ट और सीधी हो वह राज्यपाल या गवर्नर होता है। जिसके हाथके शनिपर्वत पर त्रिशूल चिह्न हो, चन्द्र रेखाका भाग्यरेखासे शुद्ध सम्बन्ध हो या भाग्यरेखा हथेलीके मध्यसे प्रारम्भ होकर उसकी एक शाखा गुरुपर्वत पर और दूसरी सूर्यपर्वत पर जाय वह उच राज्याधिकारी और गुणप्राही होता है। जिसके हाथके गुरु और मंगलपर्वत उच्च हों तथा मस्तकरेखामें सर्पका चिह्न हो या बुधांगली जुकीली और लम्बी हो एवं नख चमकदार हों, वह राजदूत बनता है । जिसके बायें हाथकी तर्जनी और कनिष्ठिकाकी अपेचा दाहिने हाथकी वे ही अंगलियाँ मोटी और बड़ी हों, मंगल पर्वत अधिक ऊँचा उठा हो और सुर्य रेखा प्रवल हो वह जिलाधीश या कमिश्नर होता है। जिसके हाथके गरु, शनि, सुय और बुध पर्वत उच्च हों, अंगलियाँ लग्बी होकर उनके उपरी भाग मोटे हों, सुर्यरेखा प्रवल हो और मध्यमांगलीका दसरा पर्य लम्बा हो, वह शिचाविभागका उच्चपदाधिकारी होता है।</p>
+<p>जिसके हाथकी हृदयरेखा और मस्तकरेखाके बीच एक चौड़ा चतुष्कोग हो, मस्तकरेखा सीधो और स्वच्छ हो, बधांगलीका प्रथम पर्व लम्बा हो, गरुकी अंगली सीधी हों तथा सूर्य पर्वत उठा हो वह दयालु स्यायाधीश होता है। जिसकी अंगलियाँ लम्बी और आस-पास सटी हों, अंगुठा लम्बा और सीधा हो, मस्तकरेखा सीधी और सर्पाक्रतिकी हो तथा हथेली चपटी हो तो व्यक्ति बैरिस्टर या बकील होता है।</p>
+<p>जिसके हाथका गरुपवत और तर्जनी लम्बी हो, चन्द्रपवत उच्च हो तथा बुधांगुली जुकीली हो, साथ ही मस्तकरेखा लम्बी और नीचे कुकी हो तो वह व्यक्ति दर्शनशासका विद्वान होता है। जिसके शनि और गुरुक्षेत्र उच हों, शनि पर्वत पर त्रिकोण चिह्न हो और सुर्यरेखा शुद्ध हो तो वह व्यक्ति योगी या साधु होकर पूर्ण गौरव पाता है । जिसका अंगूठा मोटा और टेढ़ा हो, उसकी इच्छा शक्ति प्रवल होती है। जिसके हाथमें बडा चतुष्कोण या पुष्करणी रेखा हो, वह सब मनुष्योंमें श्रेष्ठ और सबका स्वामी होता है। इथेलीके मध्यमें कलश, स्वस्तिक, सूग, गज, मग्स्य आदिके चिह्न शुभ माने जाते हैं।</p>
+<p>अंगुठेके मलमें जितनी स्थल रेखाएँ हों उतने भाई और जितनी सुचम रेखाएँ हों उतनी बहिन होती हैं । अंगूठेके अधोभागमें जिसके जितनी रेखाएँ हों, उसके उतने ही पुत्र होते हें । जितनी रेखाएँ स्वम होती हैं उतनी ही कन्याएँ होती हैं। जितनी रेखाएँ छिन्न-भिन्न होती हैं, उतनी सन्तानें मृत और जितनी रेखाएँ अखण्ड और सम्पूर्ण होती हैं उतने वालक जीवित रहते हैं।</p>
+<p>स्पध्ननिमित्त-स्वप्त द्वारा शुभाशुभका वर्णन करना इस निमित्तज्ञानका विषय है । इष्ट, अत, अनुभूत, प्रायित, कल्पित, भाविक और दोपज इन सात प्रकारके स्वग्नोमेंसे भाविक स्वप्नका फल यथार्थ निकलता है। स्वम भी कर्मफलका सुचक है, आगामी शुभाशुभ कर्मफलकी सुचना देता है। सुचक निमित्तोंमें स्वप्तका भी महत्वपूर्ण स्थान है। स्वप्नोंका फलादेश इस ग्रन्थके २६ वें अध्यायमें तथा परिशिष्ट- रूपमें अंकित ३० वें अध्यायमें विस्तारके साथ लिखा गया है। अतः यहाँ स्वप्नोंका फलादेश नहीं लिखा जा रहा है।</p>
+<p>निमित्तज्ञानका अङ्गभूत प्रश्नशास्त्र-प्रश्नशास्त्र निमित्तज्ञानका एक प्रधान अंग रहा है। इसमें धातु, मूल, जीव, नष्ट, मुष्टि, लाभ, हानि, रोग, सृत्यु, भोजन, शायन, जम्म, कर्म, शल्यानयन, सेनागमन, नदियोंकी बाढ़, अबुष्टि, अतिबृष्टि, अनावुष्टि, फसल, जय-पराजय, लाभालाभ, विद्यासिदि, विवाह, सन्तान लाभ, यशप्राप्ति एवं जीवनके विभिन्न आवश्यक प्रश्नोंका उत्तर दिया गया है । जैना- चायोंने अष्टांग निमित्तपर अनेक ग्रन्थ लिखे हैं। प्रस्तुत प्रश्नशास्त्र निमित्तज्ञानका वह अंग है जिसमें बिना किसी गणित कियाके त्रिकालकी वातें बतलायी जाती हैं। ज्ञानदीपिकाके प्रारम्भमें कहा है-</p>
+<p>भूतं भव्यं वर्तमानं शुभाशुभनिरीचणम् ।</p>
+<p>पञ्चप्रकारमार्गं च चतुष्केन्द्रवलावलम् ॥</p>
+<p>आरूढछत्रवर्गं चाभ्युद्यादिवळावलम्।</p>
+<p>क्षेत्रं दृष्टिं नरं नागीं युग्मरूपं च वर्णकम् ॥</p>
+<p>मृगादिनररूपाणि किरणान्योजनानि च।</p>
+<p>आयूरसोदयाद्यक्र परीच्य कथयेद् बुधः ॥</p>
+<p>अर्थ-भूत, भविष्य, वर्तमान, शुभाशुभदृष्टि, पाँच मार्ग, चार केन्द्र, बलावल, आरूढ, लुग्न, वर्ण, उदयवल, अस्तवल, क्षेत्रदृष्टि, नर, नारी, नपुंसक, वर्ण, सूग तथा मनुष्यादिकके रूप, किरण, योजन, आयु, रस एवं उदय आदिकी परीचा करके फलका निरूपण करना चाहिए ।</p>
+<p>प्रश्ननिमित्तका विचार तीन प्रकारसे किया गया है-प्रश्नाचर-सिद्धान्त, प्रश्नलग्न-सिद्धान्त और स्वरविज्ञान-सिद्धान्त । प्रश्नाचर-सिद्धान्तका आधार मनोविज्ञान है; यतः बाह्य और आभ्यन्तरिक दोनों प्रकारकी विभिन्न परिस्थितियोंके आधीन मानवमनकी भीतरी तहमें जैसी भावनाएँ छिपी रहती हैं, वैसे ही प्रश्नावर निकलते हैं। अतः प्रश्नावरोंके निमित्तको लेकर फलादेशका विचार किया गया है।</p>
+<p>प्रश्न करनेवाला आते हा जिस वाक्यका उचारण करे, उसके असरोंका विश्लेपणकर प्रथम, हितीय, नतीय, चतुर्थं और पद्यम वर्गके अचरोंमें विभक्त कर लेना चाहिए, पश्चात् संयुक्त, असंयुक्त, अभिहित, अनभिहित, अभिघातित, आलिङ्गित, अभिधूमित और दग्ध प्रश्नाचरोंके अनुसार उनका फलादेश समझना चाहिए । प्रश्नप्रणालीके वर्गीका विवेचन करते हुए कहा है कि अ क च ट त प य श अथवा आ ए क च ट त प य श इन अचरोंका प्रयमवर्ग: आ ऐ स छ ठ थ फ र प इन अचरोंका द्वितीय वर्ग; इ ओ ग ज ड द व ल स इन अचरोंका तृतीय वर्ग; ई औ घ क ढ घ भ व ह इन अचरोंका चतुर्थ वर्ग और उ ऊ र ज ण न म अं अः इन अस्रोंका पद्मम वर्ग चताया गया है।</p>
+<p>प्रथम और तृतीयवर्गके संयुक्त अचर प्रश्नवाक्यमें हों तो वह प्रश्नवाक्य संयुक्त कहलाता है। प्रश्नवणोंमें आ इ.ए. ओ ये स्वर हों तथा क च ट त प य श ग ज ड द व ल स ये व्यंजन हों तो प्रश्न संयुक्त संज्ञक होता है। संयुक्त प्रश्न होनेपर प्रस्तुकका कार्य सिद्ध होता है। यदि प्रस्त्रुक लाभ, जय, स्वास्थ्य, सुख और शान्तिके सम्बन्धमें प्रश्न पूछने आया है तो संयुक्त प्रश्न होनेपर उसके सभी कार्य सिद होते हैं। यदि प्रश्न वर्णोंमें कई वगोंके अचर हैं अयवा प्रथम, तृतीय वर्गके अचरोंकी बहुछता होने पर भी संयुक्त ही प्रश्न माना जाता है । जैसे प्रच्छकके मुखसे प्रथम बाक्य कार्य निकला, इस प्रश्नवाक्य, का विश्लेपण कियासे क + जा + र + य + अ यह स्वरूप हुआ। इस विश्लेपणमें कू + य + अ ये अचर प्रथम वर्गके हैं तथा आ और र दितीय वर्गके हैं । यहाँ प्रथम वर्गके तीन वर्ण और दितीय वर्गके दो वर्ण हैं, अतः प्रथम और द्वितीय वर्गका संयोग होनेसे यह प्रश्न संयुक्त नहीं कहलावेगा ।</p>
+<p>यदि प्रश्नवाक्यमें संयुक्त वर्णोंकी अधिकता हो-प्रथम और नृतीय वर्गके वर्ण अधिक हों अथवा प्रश्नवाक्यका आरम्भ कि टि ति पि यि शि को चो टो तो यो शो ग ज ड द व ल स गे जे डे दे से अथवा a+1, a+1, a+2, a+2, a+1, a+2, a+4, a+4, a+1, a+1, a+2, a+2, a+4 च+ छ, च+ स, च+ छ, द+ ग, द+ ज, द+ इ, द+ द, द+ व, द+ छ, द+ स, त+ ग, त+ज, त+ड, त+द, त+ब, त+छ, त+स, द+ग, प+ज, द+ड, प+ब, प+छ, द+स, य+ग, य+ ज, य+ इ, य+द, य+ व, य+ छ, य+स, श+ग, श+ज, श+ इ, श्+द, श्+व, श्+छ, श्+स, ग्+क, ग्+च, ग्+द, ग्+त, ग्+प, ग्+य, ग्+श, ज+क, ज+च, ज+द, ज+प, ज+य, ज+थ, ड+क, ड+च, ड+द, ड+त, ड+प, 夏+ 夏, 夏+ 取, 夏+ 報, 夏+ 里, 夏+ 足, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, 夏+ 里, ब्+त, ब्+प, ब्+य, ब्+श, छ्+क्, छ्+च, छ्+ट्, छ्+त, छ्+प, छ्+य, छ्+श, स्+क, स्+च, स्+ट्, स्+त्, स्+प्, स्+य्, स्+श् से होता हो तो संयुक्त प्रश्नका फल श्रम होता है।</p>
+<p>प्रथम और द्वितीय वर्ग, द्वितीय और चतुर्थ वर्ग, तृतीय और चतुर्थ वर्ग एवं चतुर्थ और पंचम वर्गके वर्णोंके सिलनेसे असंयुक्त प्रश्न कहलाता है । प्रथम और द्वितीय वर्गांचरोंके संयोगसे-क ख, च छ, ट ठ, त थ, प फ, य र इत्यादि, तृतीय और चतुर्थं वर्गांचरोंके संयोगसे-खघ, छफ, ठढ, थथ, फम और र व इत्यादि: तृतीय और चतुर्थ वर्गाचरोंके संयोगसे-गघ, जम, डट, दध, बभ, बल इत्यादि एवं चतुर्थ और पंचम वर्गांचरोंके संयोगसे घड, कज, ढण, धन, भम इत्यादि विकल्प बनते हैं। असंयुक्त प्रश्न होनेसे फलको प्राप्ति बहत दिनोंके बाद होती है । यदि प्रथम और द्वितीय वर्गोंके अखरोंके मिलनेसे असंयुक्त प्रश्न हो तो धनलाभ, कार्यसफलता और राजसम्मान अथवा जिस सम्बन्धमें प्रश्न पूछा गया हो, उस फलको प्राप्ति तीन महीनोंके पश्चात् होती है । द्वितीय, चतुर्थ वर्गाचरोंके संयोगसे असंयुक्त प्रश्न हो, तो मित्रप्राप्ति, उत्सवबुद्धि, कार्यकाफल्यकी प्राप्ति छः महीनेमें होती है। तृतीय और चतुर्थ वर्गांचरोंके संयोगसे असंयुक्त प्रश्न हो, तो अख्प लाभ, पुत्रप्राप्ति, मांगल्यवृद्धि और प्रियजनोंसे सगढ़ा एक महीनेके अन्दर होता है । चतुर्थ और पंचम वर्गांचरोंके संयोगसे असंयुक्त प्रश्न हो, तो घरमें विवाह आदि मांगलिक उत्सवोंकी बुद्धि, स्वजनप्रेम, यशःप्राप्ति, महान् कार्योंमें लाभ और वैभवकी बुद्धि इत्यादि फलेंकी प्राप्ति शीव होती है।</p>
+<p>यदि प्रच्छक रास्तेमें हो, शयनागारमें हो, पालकीपर सवार हो, मोटर, साइकिल, घोड़े, हाथी आदि किसी भी सवारीपर सवार हो तथा हाथमें कुछ भी चीज न लिये हो, तो असंयुक्त प्रश्न होता है। यदि प्रच्छक पच्छिम दिशाकी ओर मुँह कर प्रश्न करे तथा प्रश्न करते समय कुसी, टेवुल, बॅच अथवा अन्य लकड़ीकी वस्तुओंको छता हुआ या नोंचता हुआ प्रश्न करे तो उस प्रश्नको भी असंयुक्त समझना चाहिए। असंयुक्त प्रश्नका फल प्रायः अनिष्टकर ही होता है।</p>
+<p>यदि प्रश्नवाच्यका आवाचर गा, जा, डा, दा, बा, ला, सा, गै, जै, डै, बै, लै, से, घि, भि, पि, थि, भि, वि, हि, को, सो, डो, वो, हो मेंसे कोई हो तो असंयुक्त प्रश्न होता है। इस प्रकारके असंयुक्त प्रश्नका फल अशभ होता है।</p>
+<p>प्रश्नकचांके प्रश्नाचरोंमें कख, खग, गघ, घड, चड, जम, मज, टठ, डढ, डण, तथ, थर, दथ, धन, पफ, बभ, भम, यर, रल, लव, वश, शप, और सह इन वणोंके क्रमशः विषयंय होने पर परस्परमें पूर्व और उत्तरवर्ती हो जाने पर अर्थात् खक, गख, घग, ड्य, छ्च, मज, जम, ठट, डट, टड, णट, थत, दय, धद, नध, फप, बफ, भव, मभ, रय, छर, वल, पश, सप और हस होने पर अभिहित प्रश्न होता है। इस प्रकारके प्रश्नाचरोंके होनेसे कार्यसिद्धि नहीं होती। प्रश्नवास्यके विश्लेपण करने पर पंचमवर्गके वर्णोंकी संख्या अधिक हो तो भी अभिहित प्रश्न होता है। प्रश्नवाच्यका आरम्भ उपयुंक्त अखरोंके संयोगसे निष्यस वर्गोंसे हो तो अभिहित प्रश्न होता है । इस प्रकारके प्रश्नका फल भी अशभ है ।</p>
+<p>अकार स्वर सहित और अन्य स्वरोंसे रहित अ क च त प य श ड ज ण न म ये प्रश्नाचर या प्रश्नवाक्यके आद्याचर हों तो अनभिहित प्रश्न होता है। अनभिहित प्रश्नाचर स्ववर्गांचरोंसे हों, तो व्याधि- पीड़ा और अन्य वर्गांचरोंमें हों तो शोक, सन्ताप, दःख भय और पीडा फल होता है। जैसे किसी व्यक्ति- का प्रश्नवास्य 'चमेली' है । इस वाक्यमें आद्याचरमें अ स्वर और च व्यंजनका संयोग है, द्वितीय वर्ण 'मे' में ए स्वर और म व्यंजनका संयोग है तथा तृतीय वर्ण ली में ई स्वर और ल व्यंजनका संयोग है। अतः च + अ + म + ए + छ + ई इस विश्लेपणमें अ + च + म ये तीन वर्ण अनभिहित, ई अभिधमित. ए आर्डिगित और ल अभिइत संज्ञक है । "परस्परं शोधयित्वा योऽधिकः स एव प्रश्नः" इस नियमके अनुसार यह प्रश्न अनभिहत हुआ; क्योंकि सबसे अधिक वर्ण अनभिहत प्रश्नके हैं। अथवा सुविधाके लिए प्रथम वर्ण जिस प्रश्नका जिस संज्ञकहो उस प्रश्नको उसी संज्ञक मान लेना चाहिए, किंग्तु वास्तविक फल जाननेके लिए प्रश्न वाक्यमें सबसे अधिक प्रश्नाचर जिस संज्ञक प्रश्नके हों, उसे उसी संज्ञक प्रश्न समकता चाहिए।</p>
+<p>प्रश्नअणीके सभी वर्ण चतुर्थवर्ग और प्रथमवर्गके हों अथवा पञ्चमवर्ग और द्वितीयवर्गके हों तो अभिघातित प्रश्न होता है। इस प्रश्नका फल अत्यन्त अनिष्टकर बताया गया है। यदि प्रच्छक कमर. हाथ, पैर और छाती खुजलाता हुआ प्ररन करे तो भी अभिवातित प्ररन होता है।</p>
+<p>प्रश्नवाक्यके प्रारम्भमें या समस्त प्रश्नवाक्यमें अधिकांश स्वर अ इ ए ओ ये चार हों तो आलिङ्गित प्ररन; आ ई ऐ औ ये चार हों तो अभिधूमित प्ररन और उ ऊ अं अः ये चार हों तो द्रस्य प्रश्न होता है। आलिङ्गित प्रश्न होने पर कार्यसिदि, अभिधूमित होने पर धनलाभ, कार्यसिद्धि, मित्रागमन एवं यशलाभ और दग्ध प्रश्न होने पर दुःख, शोक, चिन्ता, पीड़ा एवं धनहानि होती है। जब प्रस्तुक दाहिने हाथसे दाहिने अंगको खुजलाते हुए प्रश्न करे तो आलिङ्गित; दाहिने या बायें हाथसे समस्त शरीरको खुजलाते हुए प्ररन करे तो अभिधुमित प्ररन एवं रोते हुए नीचेकी ओर इष्टि किये हुए प्ररन करे तो द्रय प्रश्न होता है। प्रश्नाचरोंके साथ-साथ उपयुक्त चर्या-चेष्टाका भी विचार करना अत्यावश्यक है। यदि प्रश्नाचर आर्लिंगित हो और प्रच्छककी चेष्टा दग्ध प्रश्नकी हो ऐसी अवस्थामें फल मिश्रित कहना चाहिए । प्रश्न- वाक्य या प्रश्नवाक्यके आद्यवर्णका स्वर आर्छिंगित हो और चर्यां-चेष्टा अभिधूमित या दग्ध प्रश्नकी हो तो मिश्रित फल समझना चाहिए।</p>
+<p>उपयुंक आठ नियमों द्वारा प्रश्नोंका विचार करते समय उत्तरोत्तर, उत्तराधर, अधरोत्तर, अधराधर, अधरोत्तर, वर्गोत्तर, अन्तरोत्तर, स्वरोत्तर, गुणोत्तर और आदेशोत्तर इन भेदोंका भी विचार करना चाहिए । अ और कवर्ग उत्तरोत्तर, चवर्ग और टवर्ग उत्तराधर, तवर्ग और पवर्ग अधरोत्तर एवं यवर्ग और शवगं अधराधर होते हैं। प्रथम और तृतीय वर्गवाले अचर वर्गोत्तर, द्वितीय और चतुर्थं वर्गवाले अचर अधरोत्तर एवं पञ्चम वर्गवाले अत्तर दोनों-प्रथम और तृतीय मिला देनेसे कमशः वर्गोत्तर और वर्णाधर होते हैं। कगड च ज ज ट ड ण त द न प ब म य छ श स ये उन्नीस वर्ण उत्तरसंज्ञक, ख घ छ क ठ द थ ध क भ र व प ये चौद्ह वर्ण अधर संज्ञक, अ इ उ ए ओ अं ये वर्ण स्वरोत्तर संज्ञक, अ च त य उ ज द ल ये आठ वर्ण गुणोत्तर संज्ञक और कट प श ग ड ब ह ये आठ वर्ण गुणायर संज्ञक हैं।</p>
+<p>प्ररनकत्तीके प्रथम, तृतीय और पंचम स्थानके वाक्याचर उत्तर एवं द्वितीय और चतुर्थ स्थानके वाक्याचर अधर कह सकते हैं । यदि प्रश्नमें दीर्घांचर प्रथम, तृतीय और पंचम स्थानमें दोनों लाभ करने वाले होते हैं। शेप स्थानोंमें रहनेवाले हस्व और प्लुताचर दर्शन करनेवाले होते हैं। साधक इन प्रश्ना- चरों परसे जोवन, मरण, लाभ, अलाभ, जय, पराजय आदिको अवगत करता है।</p>
+<p>प्ररनशाखमें प्रश्न दो प्रकारके बताये जाते हैं---मानसिक और वाचिक । वाचिक प्रश्नमें प्रश्नकत्तां जिस बातको पूछना चाहता है, उसे ज्योतिपीके सामने प्रकट कर उसका फल ज्ञात करता है । परन्त</p>
+<p>प्रस्तावना मानसिक प्रश्नमें प्रच्छक अपने मनकी बात नहीं बतलाता है, केवल प्रतीकों-फल, पुष्प, नदी, पहाड़, देव आदिके नाम द्वारा ही पुच्छकके मनकी बात ज्ञात करनी पडती है।</p>
+<p>साधारणतः तीन प्रकारके पदार्थ होते हैं--जीव, धातु और मूल । मानसिक प्रश्न भी उक्त तीन ही प्रकारके हो सकते हैं। प्रश्नशास्त्रके चिन्तकोंने इनका नाम जीवयोनि, धातुयोनि और मूलयोनि रखा है। अ आ इ ए ओ अः ये छः स्वर तथा क ख ग घ च छ ज म टठ ड ठ य श ह ये पन्द्र व्यंजन इस प्रकार कुल २१ वर्ण जीव संज्ञक, उऊ अं ये तीन स्वर तथा तथ द ध प फ व भ व स ये दस व्यंजन इस प्रकार कुछ १३ वर्ण धातु संज्ञक और ई ऐ औ ये तीन स्वर तथा ड ज ण न म छ र प ये आठ व्यंजन इस प्रकार कुल ११ वर्ण मलसंजक है।</p>
+<p>जीवयोनिमें अ ए क च ट त प य श ये अचर द्विपद संज्ञक, आ ऐ ख छ ठ थ फ र प ये अचर चतुष्पद संज्ञक, इ ओ ग ज ड द व ल स ये अचर अपद संज्ञक और ई ओ घ म ठ घ फ व ह ये अचर पादसंकुछ संज्ञक होते हैं। द्विपद योनिके देव, मनुष्य, पत्ती और राजस ये चार भेद हैं। अ क ख ग घ ङ प्रश्नवर्णोंके होने पर देव योनि; च छ ज क ज ट ठ ड ढ ण प्रश्नवर्णोंके होने पर मनुष्य योनि; त थ द ध न प फ ब भ म के होने पर पशु योनि या पचियोनि और य र छ व श प स ह प्रश्नवणों के होने पर राचल योनि होती है। देवयोनिके चार भेद हैं-कल्पवासी, भवनवासी, व्यस्तर और ज्योतिषी। देवयोनिके वर्णोंसें आकारकी मात्रा होनेपर कल्पवासी, इकार मात्रा होने पर भवनवासी, एकार मात्रा होने पर व्यन्तर और ओकार मात्रा होने पर ज्योतिषक देवयोनि होती है।</p>
+<p>मनुष्ययोनिके त्राह्मण, इत्रिय, वैश्य, झूद और अन्त्यज ये पाँच भेद हैं। अ ए क च ट त प य श ये वर्ण बाह्मणयोनि संज्ञक, आ ऐ ख छ ठ थ फ र प ये वर्ण चत्रिय योनि संज्ञक; इ ओ ग ज ड द ब ल स ये वर्ण बैरययोनि संज्ञक; ई औ घ का ढ घ म व ह ये वर्ण शूदयोनि संज्ञक एवं उ ऊ ङ ज ण न म अं अः ये वर्णं अन्त्यजयोनि संज्ञक होते हैं। इन पाँचो योनियोंके वर्णोंमें यदि अ इ ए ओ ये मात्राएँ हों तो पुरुष और आ ई ऐ मात्राएँ हों तो स्त्री एवं उ ऊ अं अः ये मात्राएँ हों तो नपुंसक संज्ञक होते हैं। पुरुप, खी और नपुंसकमें भी आलिङ्गित होने पर गौर वर्ण, अभिभूमित होने पर श्याम और दग्ध होने पर कृष्ण वर्ण होता है। आलिङ्गित प्ररन होने पर वाल्यावस्था, अभिभूमित होने पर युवावस्था और दग्ध अरन होने पर वृद्धावस्था होती है। आलिङ्गित प्रश्न होने पर सम-न कद अधिक बढ़ा और न अधिक छोटा, अभिधूमित होने पर लम्बा और दुग्धप्ररन होनेपर कुब्जा या बौना होता है।</p>
+<p>त थ द ध न प्रश्नाइरोंके होने पर जलचर पद्दी और प फ ब भ म प्रश्नाइरोंके होने पर थलचर पचियोंकी चिन्ता समझनी चाहिए । राचस योनिके दो भेद हैं-कर्मज और योनिज । भूत, प्रेतादि राचस कमेंज कहलाते हैं और असुरादिको योनिज कहते हैं। तथ दधन प्रश्नाचरोंके होने पर कमेंज और श प स ह प्रश्नाचरोंके होनेपर योनिज राचसों की चिन्ता समझनी चाहिए ।</p>
+<p>चतुष्पद योनिके खुरी, नखी, दस्ती और श्रंगी ये चार भेद हैं। यदि प्रश्नाचरोंमें आ और ऐ स्वर हों तो खुरी; छ और ढ प्ररनाचरों में हों तो नखी, थ और फ प्रश्नाचरों में हों तो दन्ती एवं र और प मरनाचरोंमें हों तो श्रंगीयोनि होती है। खुरी योनिके झामचर और अरण्यचर ये दो भेद हैं। आ ऐ प्रशावरोंमें हों, तो ग्रामचर-धोड़ा, गधा, ऊँट आदि मवेशीकी चिन्ता और ख प्रश्नावरोंमें हों तो वन- चारी पश-हरिण, खरगोश आदि पशुओंकी चिन्ता समऋनी चाहिए ।</p>
+<p>अपदयोनिके जलवर और थलचर ये दो भेद हैं-प्ररनवाक्यमें इ ओ ग ज ड अजर हों तो जलचर-मछली, शंख, मकर आदिकी चिन्ता और द व ल स ये अचर हों तो सॉप, मेडक आदि थलचर अपदोंकी चिन्ता समझनी चाहिए ।</p>
+<p>पादसंकुल योनिके दो भेद हैं-अण्डज और स्वेदज । इ औ व फ ड ये प्रश्नावर अण्डज संज्ञक अमर, पतंग इत्यादि एवं ध भ व इ ये प्रश्नाचर स्वेदन संज्ञ -- जूँ, खटमल आदि हैं।</p>
+<p>धातुयोनिके भी दो भेद हैं-धाम्य और अधाम्य । त द प व अं स इन प्रश्नाचरोंके होने पर अधाम्य धातु योनि होती है । धाम्ययोनिके आठ भेद हैं-सुवर्ण, चाँदी, ताँबा, राँगा, काँसा, छोहा,सीसा, पित्तल । धाम्ययोनिके प्रकाराम्तरसे दो भेद हैं-वटित और अघटित । उत्तराचर प्रश्नवणोंमें रहने पर घटित और अधराचर रहने पर अघटित धातुयोनि होती है । घटित धातुयोनिके तीन भेद हैं-जीवाभरण- आभूषण, गुहाभरण-वर्तन और नाणक-सिक्के, नोट आदि । अ ए क च ट त प य श प्रश्नाचर हों तो हिपदाभरण-दो पैरवाले जीवोंके आभूषण होते हैं । इसके तीन भेद हैं-देवताभूषण, पचि आभूषण और मनुष्याभूषण । मनुष्याभरणके शिर्षाभरण, कर्णाभरण, नासिकाभरण, ग्रीवाभरण, हस्ताभरण, जंघाभरण और पादाभरण ये आठ भेद हैं । इन आभूषणोंमें मुकूट, खौर, सीसफूल आदि शिरपाभरण; कानोंमें पहने जानेवाले कुण्डल, पुरिंग आदि कर्णाभरण; नाकमें पहने जानेवाली लौंग, बाली, नय आदि नासिकाभरण; कण्ठमें पहने जानेवाली हॅंसुली, हार, कण्ठी आदि प्रीवाभरण; हाथोंमें पहने जानेवाले कंकण, अँगुठी, सुदरी, छरुठा, छाप आदि हस्ताभरण; जांघोंमें बाँधे जानेवाले घुधरू, छुद्रबण्टिका आदि जंघाभरण और पैरोमें पहने जानेवाले बिछुए, छुल्ला, पाजेब आदि पादाभरण होते हैं। क ग छ च ज ज ट ड ण त द न प ब म य ल श स प्रश्नाचरों के होने पर मनुष्याभरणकी चिन्ता एवं स घ छ क ठ ढ य ध फ भ र व प ह प्रश्नाचरोंके होनेपर खियोंके आभूपणोंकी चिन्ता समझनी चाहिए ।</p>
+<p>उत्तराचरवणौंके प्रश्नाचर होने पर दक्षिण अंगका आभूषण और अधराचर प्रश्नवणौंके होनेपर वाम अंगका आभूषण समझना चाहिए । अ क ख ग घ ड प्रश्नाचरोंके होने पर या प्रश्नवणोंमें उक्त प्रश्नाचरोंकी बहलता होनेपर देवोंके उपकरण छन्न, चमर आदि आभूषण और तथ दधन पफ ब भ म इन प्रश्नवणोंके होनेपर पचियोंके आभूषणोंकी चिन्ता समझनी चाहिए ।</p>
+<p>यदि प्रश्नवाक्यका आद्यवर्ण क गढ च ज ज ट ढ ण त द न प ब म य छ श स इन अन्तरों में से कोई हो तो हीरा, माणिक्य, सरकत, पद्मराग और मुँगाकी चिन्ता: ख घ छ स ठ ड थ ध फ भ र व प ह इन अचरोंमें से कोई हो तो हरितालं, शिला, पत्थर, आदिकी चिन्ता एवं उ ऊ अं अः स्वरोंसे युक्त ब्यंजन प्रश्नके आदिमें हो तो शर्करा, लवण, बाल आदिकी चिन्ता समझनी चाहिए । यदि प्रश्नवाक्यके आदिमें अ इ ए ओ इन चार मात्राओंमें से कोई हो तो हीरा, मोती, माणिक्य आदि जवाहरातको चिन्ता; आ ई ऐ औ इन मात्राओंमें से कोई हो तो शिला, पत्थर, सीमेन्ट, चुना, संगमरमर आदिकी चिन्ता एवं उ ऊ अं अः इन मात्राओंमें से कोई मात्रा हो तो चीनी, बाल, आदिकी चिन्ता कहनी चाहिए । मुष्टिका प्रश्नमें सुद्दीके अन्दर भी इन्हीं प्रश्नविचारोंके अनुसार योनिका निर्णयकर वस्तु बतलानी चाहिए ।</p>
+<p>मूलयोनिके चार भेद हैं-वृत्त, गुल्म, लता और वल्ली। यदि प्रश्नवाक्यके आद्यवर्णकी मात्रा आ हो तो वृच, ई हो तो गुल्म, ऐ हो तो छता और औ हो तो वल्छी समझनी चाहिए । पुनः मूछयोनिके चार भेद हैं---वल्कल, पत्ते, पुष्प और फल । प्रश्नवाक्यके आदिमें क च ट त वर्णोंके होने पर फलकी चिन्ता करनी चाहिए।</p>
+<p>जीव योनिसे मानसिक चिन्ता और मुष्टिगत प्रश्नोंके उत्तरोंके साथ चोरकी जाति, अवस्था, आकृति, रूप, कद, स्त्री, पुरुष एवं बालक आदिका पता लगाया जा सकता है । धातु योनिम चोरी गई वस्तका स्वरूप और नाम बताया जा सकता है । धातु योनिके विश्लेपणसे कहा जा सकता है कि अमक प्रकारकी वस्त चोरी गई है या नष्ट हुई है। इन योनियोंके विचार द्वारा किसी भी व्यक्तिको मनःस्थिति का सहजमें पता लगाया जा सकता है । प्रश्नशास्त्रका विवेचन करनेवाले व्यक्तिको उपयुक्त सभी प्रश्न संजाओंका परिज्ञान रहना चाहिए ।</p>
+<p>लाभालाभ सम्बन्धी प्रश्नोंका विचार करते हुए कहा है कि प्रश्नावरोंमें आलिक्तित अ इ ए ओ मात्राओंके होनेपर शीघ्र अधिक लाभ, अभिधूमित आ ई ऐ औ मात्राओंके होने पर अल्प लाभ एवं दरघ उ ऊ अं अः मात्राओंके होनेपर अलाभ एवं हानि होती है। उ ऊ अं अः इन चार मात्राओंसे संयुक्त क गडच ज ज टडण त द न प व भ य छ श स ये प्रश्नाचर हों तो बहुत छाभ होता है। आ ई ऐ औ मात्राओंसे संयुक्त क ग ड च ज ज ट ड ण त द न प ब भ य छ श स इन प्रश्नावरोंके होनेपर अल्प लाभ होता है। अ आ इ ए ओ मात्राओंसे संयुक्त उपयुक्त प्रश्नावरोंके होनेपर जीवलाभ और रुपया, पैसा, सोना, चौंदी, मोती, माणिक्य आदिका लाभ होता है। ई ए औ इ ज ण न म ल र प प्रश्नावर हों तो लकड़ी, बुच, कुसीं, टेवुल, पलंग आदि वस्तुओंका लाभ होता है।</p>
+<p>शुभाशुभ प्रकरणमें प्रधानतया रोगीके स्वास्थ्य लाभ एवं उसकी आयुका विचार किया जाता है। प्ररनवाक्यमें आद्यवर्ण आलिङ्गित मात्रासे युक्त हों तो रोगीका रोग यत्नसाध्य, अभिधूमित मात्रासे युक्त हो तो कष्ट साध्य और दग्ध मात्रासे संयुक्त संयुक्ताचर हों तो मृत्यु फल समझना चाहिए । प्रच्छकके प्रश्नाचरों में आदावण आ ई ऐ ओ मात्राऑसे युक्त संयुक्तावर हो तो पृच्छक जिसके सम्बन्धमें पूछता है उसकी दीर्घायु होती है। आ ई ऐ औ इन मात्राओंसे युक्त क ग ड च ज ज ट ड ण त द न प व म य छ श स वणों में से कोई भी वर्ण प्रश्नवाक्यका आदाहर हो तो लम्बी बीमारी भोगनेके बाद रोगी स्वास्थ्यलाभ करता है।</p>
+<p>प्रच्छकसे किसी फलका नाम पूछना तथा कोई एक अंक संख्या पूछनेके पश्चात् अंकसंख्याको द्विगुणा कर फल और नामके अचरोंकी संख्या जोड़ देनी चाहिए । जोड़नेके पश्चात् जो योग आवे, उसमें १३ जोड़कर १ का भाग देना चाहिए। १ शेपमें धनवृद्धि, २ में धनइय, ३ में आरोग्य, ४ में व्याधि, भ में स्त्री लाभ, ६ में बन्धु नाश, ७ में कार्यसिद्धि, म में मरण और १ शेषमें राज्यप्राप्ति होती है।</p>
+<p>कार्यंसिद्धि-असिद्धिका प्रश्न होनेपर पृच्छकका मुख जिस दिशामें हो उस दिशाकी अंकसंख्या ( पूर्व १, पश्चिम २, उत्तर ३, दच्चिग ४, ) प्रहर संख्या ( जिस प्रहरमें प्रश्न किया गया है, उसकी संख्या प्रातःकाल स्योंदयसे तीन घंटेतक प्रथम प्रहर, आगे तीन-तीन घण्टेपर एक-एक प्रहरकी गणना करनी चाहिए ), वार संख्या (रविवार १, सोम २, मङ्गल ३, बुध ४, बृहस्पति ५, शुक्र ६, शनि ७। और नचत्र संख्या ( अश्विनी १, भरणी २, कृत्तिका ३ इत्यादि गणना ) को जोड्कर योगफलमें आठका भाग देना चाहिए । एक अथवा पाँच शेप रहे तो शीघ्र कार्यसिद्धि, छुः अथवा चार शेपमें तीन दिनमें कार्यसिदि, तीन अथवा सात शेपमें विलम्बसे कार्यसिद्धि एवं एक अथवा आठ शेपमें कार्य असिदि होती है। हँसते हुए प्रश्न करनेसे कार्य सिद्ध होता है और उदासीनरूपसे प्रश्न करने पर कार्य असिद्ध रहता है । प्रच्छक से एकसे लेकर एकसौ आठ अंकके बीचकी एक अंक संख्या पूछनो चाहिए । इस अंक संख्यामें १२ का भाग देने पर १।७।१ शेषमें बिलम्बसे कार्य सिद्धि; =।४।१०।५ शेषमें कार्य नाश पूर्व २।६।११।० शेषमें शोध कार्यसिद्धि होती है। प्रच्छकसे किसी फुलका नाम पूछकर उसकी स्वर संख्याको व्यझन संख्यासे गुणा कर दे; गुणनफलमें प्रच्छुकके नामके अच्चरोंकी संख्या जोड्कर योगफलमें १ का भाग दे । एक शेषमें शाझ कार्यं सिदि; २।५।० में विलम्बसे कार्यसिदि और ४।६।द शेष में कार्यनाश तथा अवशिष्ट शेषमें कार्य मन्दगतिसे होता है पृच्छकके नामके अचरोंको दोसे गुणाकर गुणनफलमें ७ जोड़ दे। उस योगमें ३ का भाग देने पर सम शेषमें कार्यनाश और विषम शेषमें कार्यसिद्धि फल कहना चाहिए ।</p>
+<p>प्रच्छकके तिथि, वार, नचत्र संख्यामें गर्भिणीके नाम अचरोंको जोड़कर सातका भाग देनेमें एकाधिक शेषमें रविवार आदि होते हैं । रवि, भौम और गुरुवारमें पुत्र तथा सोम बुध और शुक्रवारमें कन्या उत्पन्न होती है । शनिवार उपद्रवकारक है ।</p>
+<p>इस प्रकार अष्टाङ्ग निमित्तका विचार हमारे देशमें प्राचीन कालसे होता आ रहा है। इस निमित्त ज्ञान द्वारा वर्षण, अवर्षण, सुभिच, दुर्भिच, सुख, दुःख, लाभ, अलाभ, जय, पराजय आदि वातोंका पहले से ही पता लगाकर व्यक्ति अपने लौकिक और पारलौकिक जीवनमें सफलता प्राप्त कर लेता है।</p>
+<p>अष्टाङ निमित्त और ग्रीस तथा रोमके सिद्धान्त</p>
+<p>जैनाचायाँने अष्टाङ्ग निमित्तका विकास स्वतन्त्र रूपसे किया है। इनकी विचारधारा पर प्रीस या रोमका प्रभाव नहीं है। ज्योतिषकरण्डकमें ( ई० पू० ३००-३५० ) लग्नका जो निरूपण किया गया है, उससे इस बातपर प्रकाश पड़ता है कि जैनाचायोंके ग्रीक सम्पर्कने पहले ही अष्टाङ्ग निमित्तका प्रतिपादन हआ था। बताया गया है-</p>
+<p>लग्नं च दक्खिणायविसुवे सुवि अस्स उत्तरं अयणे ।</p>
+<p>लग्गं साई विसुवेसु पंचसु वि दक्सिणे अयणे ॥</p>
+<p>इस पद्यमें अस्स यानी अश्विनी और साई अर्थात् स्वाति ये विषुवके लग्न बताये गये हैं। ज्योतिष- करण्डकमें विशेष अवस्थाके नचत्रोंको भी लग्न कहा है। यवनोंके आगमनके पूर्व भारतमें यही जैन लगनप्रणाली प्रचलित थी । प्राचीन भारतमें विशिष्ट अवस्थाकी राशिके समान विशिष्ट अवस्थाके नचत्रोंको भी लग्न कहा जाता था । उयोतिषकरण्डकमें व्यतीपात आनयन की जिस प्रक्रियाका वर्णन है वह इस वातकी साची है कि प्रीक सम्पर्कसे पूर्व ज्योतिषका प्रचार राशि, ग्रह, लग्न आदिके रूपमें भारतमें वर्तमान या। कहा गया है-</p>
+<p>अयणाणं संवंधे रविसोमाणं तु वे हि य जुगम्मि।</p>
+<p>जं हवइ भागछद्धं वइहया तत्तिया होन्ति॥</p>
+<p>बावत्तपरीयमाणे फलरासी इच्छित्तेउ जुगभे ए।</p>
+<p>इच्छियवइवायंपि य इदं आऊण आणे हि॥</p>
+<p>इन गाथाओंकी व्याख्या करते हुए मलयगिरिने लिखा है-"इह सुर्यचन्द्रमसौ स्वकीयेऽयने वर्तमानौ यत्र परस्परं व्यतिपततः स कालो व्यतिपातः, तत्र रविसमयोः युगे युगमध्ये यानि अयनानि तेवां परस्परं सम्बन्धे एकत्र मेलने कृते द्वाभ्यां भागो दियते । हते च भागे यद् भवति भागलव्धं तावन्तः तावस्त्रमाणाः युगे व्यतिपाताः भवन्ति ।”</p>
+<p>डक्ल्यू० डब्ल्यू० हण्टरने लिखा है- "आठवीं शतीमें अरब विद्वानोंने भारतसे ज्योतिपविद्या सीखी और भारतीय ज्योतिष सिदान्तोंका 'सिंद हिंद' के नामसे अरबीमें अनुवाद किया।" अरबी भाषामें लिखी गयी "आइन-उल-अंवा फितल कालुली अतुवा" नामक पुस्तकमें लिखा है कि "भारतीय विद्वानोंने अरवके अन्तर्गत बगदादको राजसभामें आकर ज्योतिप, चिकित्सा आदि शास्त्रोंकी शिचा दी थी। कर्क नामके एक विद्वान शक संवत् ६६४ में बादशाह अलमंसुरके दरवारमें ज्योतिष और चिकित्साके ज्ञानदानके निमित्त गये थे”।</p>
+<p>मैक्समूलरने लिखा है कि "भारतीयोंको आकाशका रहस्य जाननेकी भावना विदेशीय प्रभाववश उज़ूत नहीं हुई, बल्कि स्वतन्त्र रूपसे उत्पन्न हुई है। ४ अतएव स्पष्ट है कि अष्टाङ्ग निमित्त ज्ञानमें फलित ज्योतिपकी प्रायः सभी बातें परिगणित हैं । अष्टांग निमित्तने फलित सिद्धान्तोंको विकसित और पल्लवित किया है । भारतमें इसका प्रचार ई० सन्से पूर्वकी शताब्दियोंमें ही हो चुका था । फ्रान्सीसी पर्यंटक फ्रान्वीस बर्नियर भी इस बातका समर्थन करता है कि भारतमें इस विद्याका विकास स्वतन्त्ररूपसे हआ है।</p>
+<p>यह सत्य है कि अष्टांगनिमित्त विद्या भारतमें जन्मी, विकसित हुई और समृदिशाली हुई: पर चानकी धारा सभी देशोंमें प्रवाहित होती है । अतः ईस्वी सनूकी आरम्भिक शताव्दियोंमें ग्रीस और</p>
+<p>१. देखें-ज्योतिषकरगडक पू० २००-२०५। २. हंटर इंडियन-मैज़ेटियर-इंडिया पू० २१७। ३. ज्योतिष रत्नाकर प्रथम भाग मुमिका; ४. Vol. XIII Lecture in objections PP 130 रोममें भी निमित्तका विचार किया जाता था । यहाँ प्रीस और रोमका निमित्त विचार तुलनाके लिए उद्धत किया जायगा ।</p>
+<p>ग्रीस-इतिहासमें ऐसे अनेक उदाहरण हैं. जिनमें बताया गया है कि भूकम्प और ग्रहण येलो- पोनेसियन छडाईके पहछे हए थे । इसके सिवा एक्सरसेस प्रीससे होकर अपनी सेना छे जा रहा था, तब उसे हारका अनागत कथन पहलेसे ही ज्ञात हो गया था। प्रीक लोगोंमें विचित्र बातोंको यथा घोड़ीसे खरगोश का जन्म होना, खीको साँपके बच्चेका जन्म होना, मुरफाये फुलोंका सम्मुख आना, विभिन्न प्रकारके पचियों- के शब्दोंका सनना तथा उनका दिशा परिवर्तन कर दायें या बायें आना प्रसृति बातें युद्धमें पराजयकी सचक मानी जाती थीं । इस साहित्यमें शकुन और अपशकुनके सम्बन्धमें सुन्दर रचनाएँ हैं । फलित ज्योतिपके अंग राशि और प्रहोंके बारेमें प्रीकोंने आजसे कमसे कम दो हजार वर्ष पहले पर्यांत विचार किया था। भारतवर्षमें जब अष्टाङ्ग निमित्तका विचार आरम्भ हुआ, प्रोसमें भी स्वप्त, प्रश्न, दिक्शुद्धि, कालशुद्धि और देशशुद्धि पर विचार किया जाता था । इनके साहित्यमें सन्ध्या, उपा तथा आकाशमण्डलके विभिन्न परि- वर्तनसे घटित होनेवाली घटनाओंका जिक किया गया है।</p>
+<p>ग्रीकोंका प्रभाव रोमन सभ्यतावर भी पूरा पड़ा । इन्होंने भी अपने शकुन शासमें ग्रीकोंकी तरह प्रकृति परिवर्तन, विशिष्ट विशिष्ट ताराओंका उदय, ताराओंका टूटना, चन्द्रमाका परिवर्तित अस्वाभाविक रूपका दिखलाई पड़ना, ताराओंका लालवर्णका होकर सुर्थके चारों ओर एकत्र हो जाना, आगकी वड़ी-बड़ी चिनगारियोंका आकाशमें फैल जाना, इत्यादि विचित्र बातोंको देशके लिए हानिकारक बतलाया है । रोमके लोगोंने जितना ग्रीस से सीखा, उससे कहीं अधिक भारतवर्षसे ।</p>
+<p>वराइमिडिरकी पञ्चसिद्धान्तिकामें रोम और पौछस्य नामके सिद्धान्त आये हैं, जिनसे पता चछता है कि भारतवर्षमें भी रोम सिद्धान्तका प्रचार था। रोमके कई छात्र भारतवर्षमें आये और वर्षों यहाँके आचायाँके पास रहकर निमित्त और उयोतिषका अध्ययन करते रहे । वराइमिहिरके समयमें भारतमें अष्टांग- निमित्तका अधिक प्रचार था । ज्योतिषका उद्देश्य जीवनके समस्त आवश्यक विषयोंका विवेचन करना था । अतः अध्ययनार्थं आये हुए विदेशी विद्वान् छात्र अष्टांगनिमित्त और संहिताशास्त्रका अध्ययन करते थे। उस युगमें संहितामें आयुर्वेदका भी अन्तर्भाव होता था, राजनीतिके युद्ध सम्बन्धी दाव-पेंच भी इसी शाखके अम्तर्गत थे। अतः रोममें निमित्तोंका प्रचार विशेप रूपसे हुआ। गणित प्रक्रियाके विना केवल प्रकृति परिवर्तन या आकाशकी स्थितिके अवलोकनसे ही फल निरूपन रोममें हुआ है । शकुन और अपशकुनका विषय भी इसीके अन्तर्गत आता है। रोमके इतिहासमें ऐसी अनेक घटनाओंका निरूपण है जिनसे सिद्ध होता है कि वहाँ शकन और अपशकनका फल राष्ट्रको भोगना पड़ा था।</p>
+<p>इस प्रकार प्रीस, रोम आदि देशोंमें भारतके समान ही निमित्तोंका विचार होता था। इन दोनों देशोंके ज्योतिष सिद्धान्त निमित्तों पर आश्रित थे। सुभिच-दुर्भिच, जय-पराजय एवं यात्राके शकुनोंके सम्बन्धमें बैसा हो लिखा मिलता है, जैसा हमारे यहाँ है । प्राकृतिक और शारीरिक दोनों प्रकारके अरिष्टों- का विवेचन ग्रीस और रोम सिद्धान्तोंमें मिलता है। पत्नसिद्धान्तिकामें जो रोमक सिद्धान्त उपलब्ध है, उससे ग्रहगणितकी मान्यताओं पर भी प्रकाश पड़ता है ।</p>
+<p>भद्रसाहु संहिताका वर्ण्य विषय</p>
+<p>अष्टांग निमित्तोंका इस एक ही प्रन्थमें वर्णन किया गया है। यह प्रन्थ द्वादशांग वाणीके वेत्ता श्रुतकेवली भद्रवाहुके नामपर रचित है। इस प्रन्थके प्रारम्भमें बतलावा गया है कि प्राचीन कालमें मगध देशमें नाना प्रकारके बैभवसे युक्त राजगृह नामका सुन्दर नगर था। इस नगरमें राजगुणोंसे परिपूर्ण, नाना गणसम्पन्न सेनजित ( प्रसेनजित संभवतः विम्बसारका पिता ) नामका राजा राज्य करता था। इस नगरके बाहरी भागमें नाना प्रकारके वृत्त्रोंसे युक्त पाण्ड्रगिरि नामका पर्वत था। इस पर्वतके वच फल-फलोंसे युक्त सम्हदिशाली थे तथा इन पर पत्निगण सर्वथा मनोरम कलरव किया करते थे। एक समय श्रीभद्रवाह आचार्यं इसी पाण्डुगिरिपर एक ब्रुचके नीचे अनेक शिष्य-प्रशिष्योंसे युक्त स्थित थे, राजा सेनजितने नम्नी- भत होकर आचार्यसे प्रश्न किया-</p>
+<p>पार्थिवानां हितार्थाय भित्तूणां हितकाम्यया ।</p>
+<p>आवकाणां हितार्थाय दिव्यं ज्ञानं त्रवीहि नः ॥</p>
+<p>शभाशभं समुदभूतं श्रत्वा राजा निमित्ततः ।</p>
+<p>विजिगीपुः स्थिरमतिः सुखं याति महीं सदा ॥</p>
+<p>राजभिः पुजिताः सर्वे भिज्ञवो धर्मचारिणः ।</p>
+<p>विहरन्ति निरुद्धिग्नास्तेन राजाभियोजिताः ॥</p>
+<p>सखमाह्यं छचुमन्थं स्पष्टं शिष्यहितावहम् ।</p>
+<p>सर्वज्ञभाषितं तथ्यं निमित्तं तु त्रवीहि नः ॥</p>
+<p>इस प्रन्थमें उल्का, परिवेप, विद्यत्, अञ्च, सन्ध्या, मेघ, वात, प्रवर्षण, गन्धवनगर, गर्भछचण, यात्रा, उत्पात, ग्रहचार, ग्रहयुद्ध, स्वप्न, मुहूर्त्त, तिथि, करण, शकुन, पाक, ज्योतिष, वास्तु, इन्द्रसम्पदा, लचण, व्यक्षन, चिह्न, लग्न, विद्या, औषध प्रमृति सभी निमित्तोंके बलाबल, विरोध और पराजय आदि विषयोंके निरूपण करनेकी प्रतिज्ञा की है। परन्तु प्रस्तुत प्रन्थमें जितने अध्याय प्राप्त हैं, उनमें मुहूर्त्त तक ही वर्णन मिलता है। अवशेष विषयोंका प्रतिपादन २७ वें अध्यायसे आगे आनेवाले अध्यायोंमें हआ होगा।</p>
+<p>अद्वेय पं० जुगलकिशोरजी मुख्तार द्वारा लिखित जन्यपरीचा द्वितीय भागसे ज्ञात होता है कि इस ग्रन्थमें पाँच खण्ड और बारह हजार श्लोक हैं । वताया गया है---</p>
+<p>प्रथमो व्यवहाराख्यो ज्योतिराख्यो द्वितीयकः ।</p>
+<p>तृतीयोऽपि निमित्ताख्यश्चतुर्थोऽपि शरीरजः ॥१॥</p>
+<p>पद्धमोऽपि स्वराख्यश्च पद्धखण्डेरियं मता।</p>
+<p>द्वादशसहस्रं प्रमिता संहितेयं जिनोदिता ॥२॥</p>
+<p>व्यवहार, ज्योतिष, निमित्त, शरीर एवं स्वर ये पाँच खण्ड भद्रबाहु संहितामें हैं। इस ग्रन्थमें एक विलचण बात यह है कि पाँच खण्डोंके होनेपर दूसरे खण्डको मध्यम और तीसरे खण्डको उत्तर खण्ड कहा गया है।</p>
+<p>इस संस्करणमें हम केवल २७ अध्याय ही दे रहे हैं। ३०वाँ अध्याय परिशिष्ट रूपसे दिया जा रहा है। अतः २७ अध्यायोंके वर्ण्य विषय पर विचार करना आवश्यक है।</p>
+<p>प्रथम अध्याय में प्रन्थके वर्ण्य विषयोंकी तालिका प्रस्तुत की गयी है। आरम्भमें बताया गया है कि यह देश कृषिप्रधान है, अत: कृषिकी जानकारी-किस वर्ष किस प्रकारकी फसल होगी प्राप्त करना आवक और मुनि दोनोंके लिए आवश्यक था। यद्यपि मुनिका कार्य ज्ञान-ध्यानमें रत रहना है, पर आहार आदि कियाओंको सम्पन्न करनेके लिए उन्हें आवकोंके अधीन रहना पड़ता था, अतः सुभिन्न, दुभिंचकी जानकारी प्राप्त करना उनके लिए आवश्यक है। निमित्तशास्त्रका ज्ञान ऐहिक जीवनके व्यवहारको चलानेके लिए आवश्यक है। अतः इस अध्यायमें निमित्तोंके वर्णन करने की प्रतिज्ञा की गई है और वर्ण्य विषयोंकी तालिका दी गई है।</p>
+<p>दितीय अध्यायमें उल्का-निमित्तका वर्णन किया गया है। बताया गया है कि प्रकृतिका अन्यथा भाव विकार कहा जाता है; इस विकारको देखकर शुभाशुभके सम्बन्धमें जान लेना चाहिए । रातको जो तारे टूटकर गिरते हुए जान पड़ते हैं, वे उल्काएँ हैं । इस अन्धमें उल्काके धिष्ण्या, उल्का, अशनि, विद्यत् और तारा ये पाँच मेद हैं। उल्का फल १५ दिनोंमें, धिष्ण्या और अशनिका ४५ दिनोंमें पुवं तारा और वियुत्का छः दिनोंमें प्राप्त होता है । ताराका जितना प्रमाण है, उससे लम्बाईमें दूना धिष्ण्याका है। विचत नामवालो उल्का बड़ी कुटिल-टेडी-मेडी और शीघ्रगामिनी होती है। अशनि नामकी उल्का चकाकार होती है, पौरुषी नामको उल्का स्वभावतः लम्बी होती है तथा गिरते समय बढ़ती जाती है। ध्वज, मत्स्य, हाथी, पर्वत, कमल, चन्द्रमा, अश्व, तप्तरज और हंसके समान दिखाई पड़नेवाली उल्का शभ मानी जाती है । श्रीवत्स, वज्र, शंख और स्वस्तिकरूप प्रकाशित होनेवाली उल्का कल्याणकारी और सभिचदायक है। जिन उल्काओंके सिरका भाग मकरके समान और पूँछ गायके समान हो, वे उल्काएँ अनिष्ट सचक तथा संसारके लिए भयपद होती हैं । इस अध्यायमें संक्षेत्रमें उल्काओंकी बनावट, रूप-रंग आदिके आधारपर फलादेशका वर्णन किया है।</p>
+<p>तृतीय अध्यायमें-६१ रलोक हैं, इसमें विस्तारपूर्वक उल्कापातका फलादेश बताया गया है। ७ से ११ रलोकोंमें उल्काओंके आकार-प्रकारका विवेचन है । १६ वें रलोकसे १८ रलोकतक वर्णके अनुसार उल्काका फलादेश वर्णित है। बताया गया है कि अग्निकी प्रभावाली उल्का अग्निमय, मंजिष्ठके समान रंगवाली उल्का व्याधि और कृष्णवर्णकी उल्का दुर्भिचकी सूचना देती है। ११ वें श्लोकसे २१ वें श्लोक तक दिशाके अनुसार उल्काका फलादेश बतलाया गया है। अवशेष श्लोकोंमें विभिन्न इष्टिकोणोंसे उल्काका फलादेश वर्णित है। सुभिच, दुभिंच, जय, पराजय, हानि, लाभ, जीवन, मरण, सुख, दुःख आदि बातोंकी जानकारी उल्का निमित्तसे की जा सकती है । पापरूप उल्काएँ और पुण्यरूप उल्काएँ अपने-अपने स्वभाव- गुणानुसार इष्टानिष्टकी सूचना देती हैं । उल्काओंकी विशेष पहचान भी इस अध्यायमें वतलायी गयी है ।</p>
+<p>चौथे अध्यायमें परिवेष-का वर्णन किया गया है । परिवेष दो प्रकारके होते हैं-प्रशस्त और अप्रशस्त । इस अध्यायमें ३१ रलोक हैं । आरम्भिक रलोकोंमें परिवेप होनेके कारण, परिवेपका स्वरूप और आकृतिका वर्णन है । वर्षा ऋतुमें सूर्य या चन्द्रमाके चारों ओर एक गोलाकार अथवा अन्य किसी आकारमें एक मण्डल सा बनता है, यही परिवेप कहलाता है। चाँदी या कब्तरके रंगके समान आभा वाला चन्द्रमाका परिवेष हो तो जलकी वर्षां, इन्द्रधनुषके समान वर्णवाला परिवेष हो तो संग्राम या विग्रह की सचना, काले और नीले वर्णका चक परिवेप हो तो वर्णकी सूचना, पीत वर्णका परिवेप हो तो व्याधिकी सचना एवं भस्मके समान आकृति और रंगका चन्द्र परिवेप हो तो किसी महाभयकी सूचना समझनी चाहिए । उदयकालीन चन्द्रमाके चारों ओर सुन्दर परिवेप हो तो वर्षां तथा उदयकालमें चन्द्रमाके चारों ओर रूच और श्वेत वर्णका परिवेष हो तो चोरोंके उपद्रवकी सूचना देता है । सूर्यका परिवेष साधारणतः अग्रुभ होता है और आधि-ब्याधिको सुचित करता है। जो परिवेप नीलकंठ, मोर, रजत, दुग्ध और जलकी आभा वाला हो, स्वकालसम्भूत हो, जिसका वृत्त खण्डित न हो और स्निग्ध हो, वह सुभिन्न और मंगल करने वाला होता है । जो परिवेष समस्त आकाशमें गमन करे, अनेक प्रकारकी आभा वाला हो, रुधिरके समान लाल हो, रूखा और खण्डित हो तथा धनुप और श्रंगाटकके समान हो तो वह पापकारी भयप्रद और रोग सचक होता है । चन्द्रमाके परिवेपसे प्रायः वर्षा आताप का विचार किया जाता है और सूर्यके परिवेप से महत्वपूर्ण घटित होनेवाली घटनाएँ सचित होती हैं।</p>
+<p>पाँचवें अध्यायमें विद्यत्-का वर्णन किया है। इस अध्यायमें २५ श्लोक हैं। आरम्भमें सौदामिनी और बिजलीके स्वरूपोंका कथन किया गया है। विजली-निमित्तींका प्रधान उद्देश्य वर्षांके सम्बन्धमें जानकारी प्राप्त करना है। यह निमित्त फसलके भविष्यको अवगत करनेके लिए भी उपयोगी है। बताया गया है कि जब आकाशमें घने बादल छाये हों, उस समय पूर्व दिशामें बिजली कड़के और इसका रंग रवेत या पीत हो तो निश्चयतः वर्षी होती है और यह फल दूसरे ही दिन प्राप्त होता है । ऋतु, दिशा, मास और दिन या रातमें बिजलीके चमकानेका फलादेश इस अध्यायमें बताया गया है। विद्युत्के रूप, और मार्गका विवेचन भी इस अध्यायमें है तथा इसी विवेचनके आधार पर फलादेशका वर्णन किया गया है।</p>
+<p>छठवें अध्यायमें अभ्रलत्तण-का निरूपण है । इसमें ३१ श्लोक हैं, आरम्भमें मेवोंके स्वरूपका कथन है । इस अध्यायका प्रधान उद्देश्य भी वर्षांके सम्यन्धमें जानकारी उपस्थित करना है । आकाशमें विभिन्न आकृति और विभिन्न वणौंके मेघ छाये रहते हैं। तिथि, मास, ऋत्के अनुसार विभिन्न आकृतिके मेघोंका फलादेश बतलाया गया है। वर्षांकी सचनाके अलावा मेघ अपनी आकृति और वर्णके अनुसार राजाके जय, पराजय, यह, सन्धि, विग्रह आदिकी भी सचना देते हैं। इस अध्यायमें मेवोंकी चाल-ढालका वर्णन है, इससे भविष्यत्कालकी अनेक बातोंकी जानकारी प्राप्त की जा सकती है । मेघोंकी गर्जन-तर्जन ध्वनिके परिज्ञानसे अनेक प्रकारको बातोंकी जानकारी प्राप्त की जा सकती है।</p>
+<p>सातवाँ अध्याय सन्ध्या लज्ञण-है । इसमें २६ श्लोक हैं । इस अध्यायमें प्रातः और सायं सन्ध्याका लच्चण विशेष रूपसे बतलाया गया है तथा इन सन्ध्याओंका रूप आकृति और समयके अनुसार फलादेश बतलाया गया है । प्रतिदिन स्पर्वके अधौस्त हो जानेके समयसे जबतक आकाशमें नचत्र भली- भौति दिखलायों न दें तवतक सन्ध्याकाल रहता है; इसी प्रकार अधोंदित सुर्यसे पहले तारा दर्शनतक उदय सम्ध्याकाल माना जाता है । सुयौंदयके समयकी सम्ध्या यदि श्वेतवर्णकी हो और वह उत्तर दिशामें स्थित हो तो ब्राह्मणोंको भय देनेवाली होती है। सुर्योदयके समय लालवर्णकी सन्ध्या चत्रियोंको, पीतवर्णकी सन्ध्या वैश्योंको और कृष्णवर्णकी सन्ध्या छद्रोंको जय देती है। सन्ध्याका फल दिशाओंके अनुसार भी कहा गया है। अस्तकालकी सन्ध्याकी अपेचा उदयकालकी सन्ध्या अधिक महत्त्व रखती है। उदयकाल नानाप्रकारकी भावी घटनाओंकी सचना देता है। प्रस्तुत अध्यायमें उदयकालीन सम्ध्याका विस्तृत फलादेश बतलाया गया है । सन्ध्याके स्पर्श और रंगको पहचाननेके लिए कुछ दिन अभ्यास आवश्यक है ।</p>
+<p>आठवें अध्यायमें मेघोंका लत्तण-वतलाया गया है। इसमें २७ श्लोक हैं। इस अध्यायमें मेघोंकी आकृति, उनका काल, वर्ण, दिशा एवं गर्जन-ध्वनिके अनुसार फलादेशका वर्णन है। बताया गया है कि शरद्ऋतुके मेघोंसे अनेक प्रकारके शुभाशुभ फलकी सूचना, ग्रीब्मऋतुके मेघोंसे वर्षाकी सूचना एवं वर्णासतके मेघोंसे केवल वर्णांकी सचना मिलती है। मेघोंकी गर्जनाको मेघोंकी भाषा कहा गया है। मैंबोंकी भाषासे वैयक्तिक, सामाजिक और राष्ट्रीय जीवनकी अनेक महत्त्वपूर्ण बातें ज्ञातकी जा सकती हैं। पश, पत्नी और मनुष्योंकी बोलीके समान मेघोंकी भाषा-गर्जना भी अनेक प्रकारकी होती है । जब मेघ सिंहके समान गर्जना करें तो राष्ट्रमें विप्छव, सुगके समान गर्जना करें तो शस्त्रवृद्धि एवं हाथीके समान गर्जना करें तो राष्ट्रके सम्मानकी वृद्धि होती है । जनतामें भयका संचार, राष्ट्रकी आर्थिक चति एवं राष्ट्रमें नानाप्रकारकी व्याधियाँ उस समय उत्पन्न होती हैं, जब मेध विल्लोके समान गर्जना करते हों । खरगोश. सियार और विक्लीके समान मेचोंकी गर्जना अशुभ मानी गई है। नारियोंके समान कोमल और मधर गर्जना कलाकी उन्नति एवं देशकी समुद्धिमें विशेष सहायक होती है। रोते हुए मनुष्यकी ध्वनिके समान जब मेध गर्जना करें तो निश्वयतः महामारीकी सुचना समझनी चाहिए । मधुर और कोमल गर्जना शभ- फलदायक माना जाता है।</p>
+<p>नौंवें अध्यायमें वायुका वर्णन है। इस अध्यायमें ६५ रलोक हैं। इस अध्यायके आरम्भमें वायुकी विशेषता, उपयोगिता एवं स्वरूपका कथन किया गया है। वायुके परिज्ञान द्वारा भावी शुभाशुभ फलका विचार किया गया है । इसके लिए तीन तिथियाँ विशेष महत्त्वकी मानी गयी हैं । ज्येष्ठ पूर्णिमा. आयाडी प्रतिपदा और आपाडी धूणिमा । इन तीन तिथियोंमें वायुके परीचण द्वारा वर्षा, कृषि, वाणिज्य, रोग आदिकी जानकारी प्राप्तकी जाती है। आपाड़ी प्रतिपदाके दिन सूर्यांस्तके समयमें पूर्व दिशामें वाय चले तो आश्विन महीनेमें अच्छी वर्षा होती है तथा इस प्रकारके वायुसे आवण मासमें भी अच्छी वर्षा होनेकी सचना समझनी चाहिए । रात्रिके समय जब आकाशमें मेव छाये हों और धीमी वर्षा हो रही हो. उस समय पूर्व दिशामें वायु चले तो भाइपद मासमें अच्छी वर्षांकी सूचना समझनी चाहिए । श्रावण मासमें पश्चिमीय हवा, भाइपद मासमें पूर्वीय और आश्विनमें ईशान कोणकी हवा चले तो अच्छी वर्षांका योग समझना चाहिए तथा फसल भी उत्तम होती है। ज्येष्ठ पूर्णिमाको निरभ्र आकाश रहे और द्विण वायु चले तो उस वर्ष अच्छो वर्षा नहीं होती । ज्येष्ठ पूर्णिमाको प्रातःकाल सूर्योदयके समयमें पूर्वीय वायुके चलनेसे फसल खराब होती है, पश्चिमीयके चलनेसे अच्छी, दचिणीयसे दुष्काल और उत्तरीय वायुसे सामान्य फसलकी सूचना समझनी चाहिए ।</p>
+<p>दशवें अध्यायमें प्रवर्षण का वर्णन है । इस अध्यायमें ५५ रलोक हैं । इस अध्यायमें विभिन्न निमित्तों द्वारा वर्षांका परिमाण निश्चित किया गया है। वर्षा ऋतुमें प्रथम दिन वर्षा जिस दिन होती है, उसीके फलादेशानुसार समस्त वर्षकी वर्षांका परिमाण ज्ञात किया जा सकता है। अश्विनी, भरणी आदि २७ नचत्रोंमें प्रथम वर्षा होनेसे समस्त वर्षमें कुछ कितनी वर्षा होगी, इसकी जानकारी भी इस अध्यायमें बतलायी गयी है। प्रथम वर्षा अश्विनी नचत्रमें हो तो ४३ आढ़क जल, भरणीमें हो तो ११ आढ़क जल, कुत्तिकामें हो तो ५१ आडक, रोहिणीमें हो तो ११ आडक, सुगशिर नचग्रमें हो तो ११ आडक, आदमिं हो तो ३२ आढक, पुनर्वसुमें ११ आढक, पुष्यमें हो तो ४२ आढक, आश्लेपामें हो तो ६४ आढक, मधामें हो तो १६ दोण, पूर्वा फाल्ग्नॉमें हो तो १६ दोण, उत्तराफाल्ग्नीमें हो तो ६७ आढक, हस्तमें हो तो २५ आडक, चित्रामें हो तो २२ आडक, स्वातिमें हो तो ३२ आडक, विशाखामें हो तो १६ द्रोण, अनुराधामें हो तो १६ दोण, ज्येष्टामें हो तो १८ आढक और मूलमें हो तो १६ दोण जलकी वर्षा होती है। इस अध्यायमें पूर्वांपाड़ा, उत्तरापाड़ा, अवण; धनिष्ठा, शतभिषा; पूर्वाभाइपद, उत्तराभाइपद और रेवती नचत्रमें वर्षा होनेका फलादेश पहले कहा गया है । अतः ऐसा प्रतीत होता है कि यहाँ पूर्वापाडासे नचन्नकी गणना की गयी है।</p>
+<p>ग्यारहवें अध्यायमें गन्धवें नगरका वर्णन किया गया है। इस अध्यायमें ३१ रछोक हैं। इस अध्यायमें बताया गया है कि सुवौंद्यकालमें पूर्व दिशामें गन्धर्वनगर दिखलाई पड़े तो नागरिकोंका वध होता है। सुर्यंके अस्तकालमें गन्धवनगर दिखलाई दे तो आक्रमणकारियोंके लिए घोर भयकी सूचना समझनी चाहिए । रक्तवर्णका गन्धवनगर पूर्व दिशामें दिखलाई पड़े तो शस्त्रीत्पात, पीतवर्णका दिखलाई पड़े तो सत्य तुल्य कष्ट, कृष्णवर्णका दिखलाई पड़े तो मारकाट, श्वेतवर्णका दिखलाई पड़े तो विजय, कपिलवर्णका दिखलाई पड़े तो चोभ, मांजिष्ठ वर्णका दिखलाई पड़े तो सेनामें चोभ एवं इन्द्रधनुपके वर्णके समान वर्णवाला दिखलाई पड़े तो अग्निभय होता है। गन्धर्वनगर अपनी आकृति, वण, रचनासबिवेश एवं दिशाओंके अनुसार व्यक्ति, समाज और राष्ट्रके शुभाशुभ भविष्यकी सूचना देते हैं। शुभ्रवर्ण और सौम्य आकृतिके गन्धवनगर प्राय: ग्रम होते हैं । विकृत आकृतिवाले, कृष्ण और नीलवर्णके गन्धर्वनगर व्यक्ति, राष्ट्र और समाजके लिए अग्रभ सचक हैं। शान्ति, अशान्ति, आन्तरिक उपद्रव एवं राष्ट्रींके सन्धिविग्रहके सम्बन्धमें भी गन्धर्वनगरोंसे स्चना मिलती है।</p>
+<p>वारहवें अध्यायमें ३८ रछोकोंमें गर्भधारणका वर्णन किया गया है। मेघगर्भकी परीचा द्वारा वर्षांका निश्चय किया जाता है। पूर्व दिशाके मेघ जब पश्चिम दिशाकी ओर दौड़ते हैं और पश्चिम दिशाके मेघ पूर्व दिशामें जाते हैं, इसी प्रकार चारों दिशाओं में मेघ पवनके कारण अदला-बदली करते रहते हैं, तो मेंघका गर्भकाल जानना चाहिए । जब उत्तर ईशानकोण और पूर्व दिशाकी बायु द्वारा आकाश विसल, स्वच्छ और आनन्दयुक्त होता है तथा चन्द्रमा और सूर्य स्निम्ध, श्वेत और बहु घेरेदार होता है, उस समय भी मेचोंके गर्भधारणका समय रहता है । मेचोंके गर्भधारणका समय मार्गशीर्थ-अगहन, पीष, माघ और फाल्गुन है। इन्हीं महीनोंमें मेघ गर्भवारण करते हैं। जो व्यक्ति मेघोंके गर्भवारणको पहचान लेता है, वह सरखतापूर्वक वर्षाका समय जान सकता है। यह गणितका सिद्धान्त है कि गर्भधारणके ११% दिनके उपरान्त वर्षों होती है । अगहनके महीनेमें जिस तिथिको मेघ गर्भ धारण करते हैं, उस तिथिसे ठीक ११७वें दिनमें अवश्य वर्षा होती है । इस अध्यायमें गर्भवारणकी तिथिका परिज्ञान कराया गया है। जिस समय मेघ गर्भवारण करते हैं; उस समय दिशाएँ शान्त हो जाती हैं, पचियोंका कलरव सुनाई पडने लगता है । अगहनके महीनेमें जिस तिथिको मेघ सन्ध्याकी अरुणिमासे अनुरक्त और मण्डलाकार होते हैं, उसी तिथिको उनकी गर्भवारण किया समझनी चाहिए । इस अध्यायमें गर्भवारणकी परिस्थिति और उस परिस्थितिके अनुसार घटित होनेवाले फलादेशका निरूपण किया गया है।</p>
+<p>तेरहवें अध्यायमें यात्राके शकुनोंका वर्णन है। इस अध्यायमें १८६ रलोक हैं। इसमें प्रधान रूपसे राजाकी विजययात्राका वर्णन है, पर यह विजय यात्रा सर्वसाधारगकी यात्राके रूपमें भी वर्णित है। यात्राके शक्रनोंका विचार सर्व साधारणको भी करना चाहिए । सर्वप्रथम यात्राके लिए शुभमुहतका विचार करना चाहिए । प्रह, नचत्र, करण, तिथि, सुहुत, स्वर, छचण, व्यआन, उत्पात, साधुमंगछ आदि निमित्ती का विचार यात्राकालमें अवश्य करना चाहिए । यात्रामें तीन प्रकारके निमित्तों-आकाशसे पतित, भूमिपर दिखाई देनेवाले और शरीरसे उत्पन्न चेष्टाओंका विचार करना होता है। सर्वप्रथम पुरोहित तथा हवन किया द्वारा शकुनोंका विचार करना चाहिए । कौआ, सुपक और शूकर आदि पीछे की ओर आते हुए दिखाई पहें अथवा बाई ओर चिढ़िया उड़ती हुई दिखलाई पड़े तो यात्रामें कष्टकी सुचना समझनी चाहिए । बाह्मण, घोड़ा, हाथी, फल, अझ, दूध, दही, आम, सरसों, कमल, वख, वेश्या, बाजा, मोर, पपैया, नौला, बँधा हुआ पशु, ऊख, जलपूर्ण कलश, बैल, कन्या, रख, मझली, मन्दिर एवं पुत्रवती नारी का दर्शन यात्रारम्भमें हो तो यात्रा सफल होती है। सीसा, काजल, धुला वस्त्र, धोनेके लिए वस्त्र ले जाते हुए धोवी, घृत, मछ्ली, सिंहालन, मुगाँ, ध्वजा, शहद, मेवा, धनुप, गोरोचन, भरहाजपची, पालकी, वेदध्वनि, मांगलिक गायन ये पदार्थ सम्मुख आवें तथा विना जल-खाली घड़ा लिये कोई व्यक्ति पीछेकी ओर जाता दिखाई पड़े तो यह शकुन अखुत्तम है । बॉक खी, चमड़ा, धानका भूसा, पुआल, सुखी लकड़ी, अंगार, हिजड़ा, विष्ठाके लिए पुरुष या खी, तैल, पागलव्यक्ति, जटावाला संन्यासी व्यक्ति, तृण, संन्यासी, तैल मालिश किये बिना स्नानके व्यक्ति, नाक या कान कटा व्यक्ति, रुधिर, रजस्वला खी, गिरगिट, विल्लीका लड़ना या रास्ता काटकर निकल जाना, कीचड़, कोयला, राख, दुर्भंग व्यक्ति आदि शकुन यात्राके आरम्भमें अशुभ सममे जाते हैं। इन शकुनोंसे यात्रामें नाना प्रकारके कष्ट होते हैं और कार्य भी सफल नहीं होता है। यात्राके समयमें द्धि, मछली और जलपूर्ण कलश आना अत्यन्त शुभ माना गया है। इस अध्यायमें यात्राके विभिन्न शकुनोंका विस्तारपूर्वक विचार किया गया है। यात्रा करनेके पूर्व श्रम शकुन और मुहर्त का विचार अवश्य करना चाहिए । शुभ समयका प्रभाव यात्रापर अवश्य पड़ता है । अतः दिशाशूलका ध्यान कर शुभ समयमें यात्रा करनी चाहिए ।</p>
+<p>चौदहवें अध्यायमें उत्पातोंका वर्णन किया गया है। इस अध्यायमें १८२ रलोक हैं। आरम्भमें बताया गया है कि प्रत्येक जनपदको शुभाशुभकी सूचना उत्पातोंसे मिलती है। प्रकृतिके विपर्ययकार्य होनेको उत्पात कहते हैं । यदि शांतऋतुमें गर्मी पड़े और मोध्मऋतुमें कड़ाकेका सदी पड़े तो उक्त घटनाके नौ या दश महीनेके उपरान्त महान् भय होता है। पशु, पन्नी और मनुष्योंका अपने स्वभाव विपरीत आचरण दिखलायी पड़े अर्थात् पशुओंके पत्ती या मानव सन्तान हो और खियोंके पशु-पत्ती सन्तान हो तो भय और विपत्तिकी सूचना समझनी चाहिए । देवप्रतिमाओं द्वारा जिन उत्पातोंको सूचना मिळती है, वे दिव्य उत्पात, नचन्न, उल्का, निर्वात, पवन, विद्यत्पात, इन्द्र वनुष आदिके द्वारा जो उत्पात दिख- लायी पड़ते हैं, वे अग्तरिण; पार्थिव विकारों द्वारा जो विशेषताएँ दिखलायी पड़ती हैं, वे भौमोत्पात कहलाते हें। तार्थकर प्रतिमासे पसीना निकलना, प्रतिमाका हँसना, रोना, अपने स्थानसे इटकर दूसरी जगह पहुँच जाना, छुत्रभंग होना, छुत्रका स्वयमेव हिलना, चलना, कॉंपना आदि उत्पातोंको अत्यधिक अशुभ समझना चाहिए। ये उत्पात, व्यक्ति, समाज और राष्ट्र इन तीनोंके लिए अशुभ है। इन उत्पातोंसे राष्ट्रमें अनेक प्रकारके उपदव होते हैं । घरेलू संघर्ष भी इन उत्पातोंके कारण होते हैं । इस अध्यायमें दिव्य, अन्तरिज्ञ और भीम तीनों प्रकारके उत्पातोंका विस्तृत वर्णन किया गया है।</p>
+<p>पन्द्रहवें अध्यायमें शुक्राचार्यका वर्णन है । इसमें २३० रखोक हैं । इसमें शुकके गमन, उदय. अस्त, वक्री, मागी आदिके द्वारा भूत-भविष्यत्का फल, वृष्टि, अवृष्टि, भय, अग्निप्रकोप, जय, पराजय. रोग, धन, सम्पत्ति, आदि फलॉका विवेचन किया गया है। शुक्रके झहो मण्डलॉमें अमण करनेके फलका कथन किया है। शुक्रका नागवीथि; गजवीथि, ऐरावतवीथि, वृपवीथि, गोवीथि, जरदगववीथि, अजवीथि, स्रगवीथि और वैश्वानरवीथिमें अमण करनेका फलादेश बताया गया है । दाचिण, उत्तर, पश्चिम और पूर्व दिशाकी ओरसे शुक्रके उदय होनेका तथा अस्त होनेका फलादेश कहा गया है। अश्विनी, भरणी आदि नचत्रोंमें शुक्रके अस्तोद्यका फल भी विस्तार पूर्वक बताया गया है । शुक्रकी आरूड, दीप्त, अस्तंगत आदि अवस्थाओंका विवेचन भी किया गया है । शुक्रके प्रतिलोम, अनुलोम, उदयास्त, प्रवास आदिका प्रतिपादन भी किया गया है। इस अध्यायमें गणित क्रियाके विना केवल ग्राकके उदयास्तको देखनेसे ही राष्ट्रका शुभा- श्रभ ज्ञान किया जा सकता है।</p>
+<p>सोलहवें अध्यायमें शनिचारका कथन है। इसमें ३२ रलोक हैं। शनिके उदय, अस्त, आरूढ़, छत्र, दीस आदि अवस्थाओंका कथन किया गया है । कहा गया है कि अवण, स्वाति, हस्त, आर्द्रा, भरणी और पूर्वाफाल्गुनी नचत्रमें शनि स्थित हो, तो पृथ्वीपर जलकी वर्षा होती है, सुभिच, समर्घता- वस्तुओंके भावोंमें समता और प्रजाका विकास होता है। अश्विनी नच्चत्रमें शनिके विचरण करनेसे अरव, अरवारोही, कवि, बैच और मन्त्रियोंको हानि उठानी पडती है। शनि और चन्द्रमाके परस्पर वेध. परिवेष आदिका वर्णन भी इस अध्यायमें है । शनिके वकी और मार्गी होनेका फलादेश भी इस अध्यायमें कहा गया है।</p>
+<p>सत्रहवें अध्यायमें गुरुके वर्ण, गति, आधार, मागी, अस्त, उदय, वक आदिका फलादेश वर्णित है । इस अध्यायमें ४६ रखोक हैं । बृहस्पतिका कृत्तिका, रोहिणी, सृगशिर, आर्ड़ा, पुनवंस, पुष्य, आरलेपा, मधा और पूर्वाफाल्गुनी इन नौ नचत्रोंमें उत्तर मार्ग; उत्तराफाल्गुनी, हस्त, चित्रा, स्वाति, विशाखा, अनुराधा, ज्येष्ठा, मूळ और पूर्वापाड़ा इन नौ नच्न्त्रोंमें मध्यम मार्ग एवं उत्तरापाड़ा, अवण, धनिष्ठा, शतभिषा, पूर्वाभादपद, उत्तराभादपद, रेवती, अश्विनी और भरणी इन नौ नचत्रोंमें दचिण मार्ग होता है । इन मागौंका फलादेश इस अध्यायमें विस्तारपूर्वक निरूपित है । संवत्सर, परिवत्सर, इरावत्सर, अनु- वत्सर और इहत्सर इन पाँचों संवत्सरोंके नचत्रोंका वर्णन फलादेशके साथ किया गया है । गुरुकी विभिन्न दशाओंका फलादेश भी बतलाया गया है।</p>
+<p>अठारहवें अध्यायमें वृधके अस्त, उदय, वर्ण, प्रहयोग आदिका विस्तारपूर्वक वर्णन किया है। इस अध्यायमें ३७ रलोक हैं। बुध की सौम्या, विमिश्रा, संचिष्ठा, तीवा, घोरा, दुर्गा और माया इन सात प्रकारको गतियोंका वर्णन किया गया है। बुधकी सौम्या, विमिश्रा और संचिष्ठा गतियाँ हितकारी हैं। शेष सभी गतियाँ पाप गतियाँ हैं। यदि बुध समानरूपसे गमन करता हुआ शकटवाहकके द्वारा स्वाभाविक गतिसे नचत्रका लाभ करे तो यह बुधका नियतचार कहलाता है, इसके विपरीत गमन करनेसे भय होता है । बुधकी चारों दिशाओंकी वीथियोंका भी वर्णन किया गया है । विभिन्न महोंके साथ बुधका फलादेश बताया गया है।</p>
+<p>उन्नीसवें अध्यायमें ३९ रछोक हैं । इसमें मंगलके चार, प्रवास, वर्ण, दीप्ति, काष्ठ, गति, फल, वक और अनुवक्रका विवेचन किया गया है। मंगलका चार बीस महीने, वक्र आठ महीने और प्रवास चार महीनेका होता है । वक, कठोर, श्याम, ज्वलित , धूमवान, विवर्ण, कद और बायीं ओर गमन करने वाला मंगल सदा अग्रभ होता है । मंगलके पाँच प्रकारके वक बताये गये हैं-उष्ण, शोपमुख, व्याल, लोहित और लोहमुद्रगर । ये पाँच प्रधान वक्र हैं । मंगलका उदय सातवें, आठवें या नवें नचत्रपर हुआ हो और वह छौटकर गमन करने छगे तो उसे उष्ण वक कहते हैं । इस उष्णवकमें मंगछके रहनेसे वर्षा अच्छी होती है, विप कीट और अग्निकी बुद्धि होती है। जनताको साधारणतया कष्ट होता है। जब मंगल दशवें ग्यारहवें और बारहवें नचत्रसे लीटता है तो शोपमुख वक कहलाता है। इस वक्रमें आकाशसे जलकी वर्षा होती है। जब मंगल राशि परिवर्तन करता है, उस समय वर्षा होती है। यदि मंगल चौदहवें अथवा तेरहवें नचत्रसे लौट आवे तो यह उसका व्याल चक्र होता है, इसका फलादेश अच्छा नहीं होता । जब मंगल पन्द्रहवें या सोलहवें नवत्रसे लौटता है: तब लोहित वक कहलाता है । इसका फलादेश जलका अभाव होता है । जब मंगल सत्रहवें या अठारहवें नचत्रसे लौटता है, तब लोहमुद्गर कहळाता है । इस वक्रका फलादेश भी राष्ट्र और समाजको अहितकर होता है । इसी प्रकार मंगलके नचत्रभोगका भी चणन किया गया है।</p>
+<p>बीसवें अध्यायमें ६३ श्लोक हैं। इस अध्यायमें राहके गमन, रंग आदिका वर्णन किया गया है। इस अध्यायमें राहकी दिशा, वर्णन, गमन और नचत्रोंके संयोग आदिका फठादेश वर्णित है। चन्द्रग्रहण तथा ग्रहण की दिशा, नचत्र आदिका फल भी बतलाया गया है। नचत्रोंके अनुसार ग्रहगोंका फलादेश भी इस अध्यायमें आया है।</p>
+<p>टकीसवें अध्यायमें भूम रलोक हैं । इसमें केतुके नानाभेद, प्रभेद, उनके स्वरूप, फल आदि का विस्तार सहित वर्णन किया गया है । बताया गया है कि १२० वर्षमें पापके उदयसे विषम केत उत्पन्न होता है, इस केतुका फल संसारको उथल-पुथल करनेवाला होता है। जब विषम केतुका उदय होता है, तव विश्वमें युद्ध, रक्तपात, महामारी आदि उपद्रव अवश्य होते हैं । केतूके विभिन्न स्वरूपोंका वर्णन भी इस अध्यायमें फल सहित वर्णन किया है। अश्विनी आदि नचत्रोंमें उत्पन्न होनेपर केत्का फल विभिन्न प्रकारका होता है। कर नचग्रोंमें उत्पन्न होनेपर केतु भय और पीड़ा का सूचक होता है और सौम्य नचत्रोंमें केतुके उदय होनेसे राष्ट्रमें शान्ति और सुख रहता है । देशमें धन-धान्यकी वृद्धि होती है ।</p>
+<p>वाईसवें अध्यायमें २१ रलोक हैं। इस अध्यायमें सुर्यकी विशेष अवस्थाओंका फलादेश वर्णित है। सुर्यंके प्रवास, उदय और चारका फलादेश बतलाया गया है। लालवर्णका सुर्यं अख प्रकोप करनेवाला. पीत और लोहित वर्णका सूर्य व्याधि-सृत्यु देनेवाला और धूझवर्णका सूर्य भूखमरी तथा अनेक प्रकारके रोग उत्पन्न करनेवाला होता है । सूर्यंको उदयकालीन आकृतिके अनुसार भारतके विभिन्न देशोंके सुभिन्न और दुर्भिचका वर्णन किया गया है। स्वर्णके समान सुर्यका रंग सुखदायी होता है तथा इस प्रकारके सुर्यके दर्शन करनेसे व्यक्तिको सुख और आनन्द प्राप्त होता है ।</p>
+<p>तेईसवें अध्यायमें अम रलोक हैं। इसमें चन्द्रमाके वर्ण, संस्थान, प्रमाण आदिका प्रतिपादन किया गया है। स्निग्ध, रवेतवर्ण, विशालाकार और पवित्र चन्द्रमा शुभ समभा जाता है। चन्द्रमाका श्वंग-किनारा कुछ उत्तरकी ओर उठा हुआ रहे तो दस्युओंका घात होता है। उत्तर श्वंगवाला चन्द्रमा अश्मक, कलिंग, मालव, दचिण द्वीप आदिके लिए अशुभ तथा दचिण श्रंगोन्नतिवाला चन्द्र यवनदेश, हिमाचल, पांचाल, आदि देशोंके लिए अधुभ होता है। चन्द्रमाकी विभिन्न आकृतिका फलादेश भी इस अध्यायमें बतलाया गया है । चन्द्रमाकी गति, मार्ग, आकृति, वर्ण, मंडल, वीथि, चार, नचत्र आदिके अनुसार चन्द्रमाका विशेष फलादेश भी इस अध्यायमें वर्णित है।</p>
+<p>चौवीसवें अध्यायमें ४३ श्लोक हैं। इसमें प्रह युद्धका वर्णन है। प्रहयुद्धके चार भेद हैं--भेद. उल्लेख, अंशुमर्दन और अपसव्य । प्रहमेदमें वर्षाका नाश, सहद और कुलीनोंमें भेद होता है । उल्लेख युद्धमें शख्रभय, मन्त्रि विरोध और दुर्भिच होता है । अंशुमर्दन युद्धमें राष्ट्रीमें संघर्ष, अज्ञाभाव एवं अनेक प्रकारके कष्ट होते हैं । अपसब्य युद्धमें पूर्वीय राष्ट्रोंमें आन्तरिक संघर्ष होता है तथा राष्ट्रोंमें वैमनस्य भी बढ़ता है । इस अध्यायमें प्रहोंके नचत्रोंका कथन तथा प्रहोंके वर्णोंके अनुसार उनके फलादेशोंका निरूपण किया गया है । ग्रहोंका आपसमें टकराना धन-जनके लिए अग्रुभ सूचक होता है ।</p>
+<p>पचीसवें अध्यायमें ५० श्लोक हैं । इसमें प्रह, नजत्रोंके दर्शन हारा शुभाशुभ फलका कथन किया गया है। इस अध्यायमें प्रहोंके पदार्थोंका निरूपण किया गया है। प्रहोंके वर्ण और आकृतिके अनुसार पदार्थीके तेज, मन्द और समखका परिज्ञान किया गया है। यह अध्याय व्यापारियोंके लिए अधिक उपयोगी है।</p>
+<p>छुडवीसवें अध्यायमें स्वप्नका फलादेश वतलाया है। इस अध्यायमें ८६ रलोक हैं। स्वप्न निमित्तका वर्णन विस्तारके साथ किया गया है । धनागम, विवाह, मंगल, कार्यसिद्धि, जय, पराजय, हानि, लाभ आदि विभिन्न फलादेशोंकी सूचना देनेवाले स्वप्नोंका वर्णन किया गया है । इस अध्यायमें इष्ट, अत, अनुभूत, प्रार्थित, कहिपत और भाविक इन सात प्रकारके स्वप्नोंमेंसे केवल भाविक स्वप्नोंका विस्तार पूर्वक वर्णन किया गया है।</p>
+<p>सत्ताईसवें अध्यायमें कुल ११ श्लोक हैं । इस अध्यायमें वस्त, आसन, पादका आदिके छिन्न होनेका फलादेश कहा गया है। यह खिल निमित्तका विषय है। नवीन वस्त्र धारण करनेमें नच्चत्रोंका फलादेश भी बताया गया है। शुभ मुहूर्तमें नवीन वस्त्र धारण करनेसे उपभोक्ताका कल्याण होता है। मुहर्त्तका उपयोग तो सभी कायोंमें करना चाहिए ।</p>
+<p>परिशिष्टमें दिये गये ३० वें अध्यायमें अरिष्टोंका वर्णन किया गया है। सृखुके पूर्व प्रकट होने- वाले अरिष्टोंका कथन विस्तार पूर्वक किया है । पिण्डस्थ, पदस्थ और रूपस्थ तीनों प्रकारके अरिष्टोंका कथन इस अध्यायमें किया है । शरीरमें जितने प्रकारके विकार उत्पन्न होते हैं, उन्हें पिण्डस्थ अरिष्ट कहा गया है। यदि कोई अशुभ रुचजके रूपमें चन्द्रमा, सुर्य, दीपक या अन्य किसी वस्तुको देखता है तो ये सब अरिष्ट मुनियोंके द्वारा पदस्थ-बाह्य वस्तुओंसे सम्बन्धित कहलाते हैं । आकाशीय दिव्य पदार्थोंका शुभाशुभ रूपमें दर्शन करना, इत्ते, बिल्ली, कौका आदि प्राणियोंकी इष्टानिष्ट सूचक आवाजका सुनना या उनकी अन्य किसी प्रकारकी चेष्टाओंको देखना पदस्थ रिष्ट कहा गया है । पदस्थ रिष्टमें मृत्युकी सूचना दो-तीन वर्ष पूर्व भी मिल जाती है। जहाँ रूप दिखलाया जाय वहाँ रूपस्थ रिष्ट कहा जाता है। यह रूपस्थ अरिष्ट छायापुरुप, स्वप्नदर्शन, प्रत्यच, अनुमानजन्य और प्रश्नके द्वारा अवगत किया जाता है। छायादर्शन द्वारा आयुका ज्ञान करना चाहिए। उक्त तीनों प्रकारके अरिष्ट व्यक्तिकी आयुकी सचना देते हैं।</p>
+<p>भद्रदाहुसंहिताकी बृहत्संहितासे तुलना तथा ज्योतिष शास्त्रमें उसका स्थान</p>
+<p>भद्रबाहु संहिताके कई अध्याय विषयकी इष्टिसे बृहत्संहितासे मिलते हैं। भद्रवाहु संहिताके वसरे और तीसरे अध्याय बृहस्संहिताके ३३ वें अध्यायसे मिलते हैं । दूसरे अध्यायमें उल्काओंका स्वरूप वणित है और तीसरे अध्यायमें उल्काओंका फल वर्णित है। उल्काकी परिभाषा वर्णन कहते हुए कहा है-</p>
+<p>भौतिकानां शरीराणां स्वर्गात् प्रच्यवतामिह ।</p>
+<p>संभवरचान्तरिक्षे तु तज्ज्ञैहल्केति संज्ञिता ॥</p>
+<p>तत्र वारा तथा धिष्ण्यं विद्यचाशनिभिः सह ।</p>
+<p>उल्काविकारा बोद्धव्या ते पतन्ति निमित्ततः ॥</p>
+<p>अ० २ श्लो० ४-६</p>
+<p>इसी आशायको वराहमिहिरने निम्न श्लोकोंमें प्रकट किया है-</p>
+<p>दिवि भुक्तशुभकछानां पततां रूपाणि यानि तान्युल्काः ।</p>
+<p>धिष्ण्योल्काशनिविद्यत्ताए इति पख्रधा भिन्नाः॥</p>
+<p>अ० ३० रखो० १</p>
+<p>भद्रवाह संहिताके दूसरे अध्यायके म, १ श्लोक वाराहो संहिताके ३३ वें अध्यायके ३, ४ और म वें श्लोकके समान हैं। भाव साम्यके साथ अचर साम्य भी प्रायः मिलता है। भद्रबाहु संहिताके तीसरे अध्यायके ५, १, १६, १८, १९, ११ रलोक वाराही संहिताके २३ वें अध्यायके १, १०, १२, १५, १६, १८ और ११ वें श्लोकसे प्रायः मिलते हैं । भावकी इष्टिसे दोनों प्रन्थोंमें आश्चर्यजनक समता है ।</p>
+<p>अन्तर इतना है कि वाराही संहितामें जहाँ विषय वर्णनमें संक्षेप किया है, वहाँ भड़वाह संहितामें विषयका विस्तार है । प्रत्येक विषयको विस्तारके साथ सममानेकी चेष्टा की है । फठादेशोंमें भी कहीं कहीं अन्तर है, एक बात या परिस्थितिका फलादेश वाराही संहितासे भड़वाहु संहितामें प्रथक् है। कहीं कहीं तो यह पृथक्ता इतनी बढ़ गयी है कि फल विपरीत दिशाको ही दिसलाता है।</p>
+<p>परिवेपका वर्णन भड़वाह संहिताके चौथे अध्यायमें और वाराही संहिताके ३४ वें अध्यायमें है। भद्रवाह संहिताके इस अध्यायके ३ रे और सोलहवें श्लोकमें खण्डित परिवेपोंको अनिष्टकारी कहा गया है। चाँदी और तेलके समान वर्णवाले परिवेष सुभिन्न करनेवाले कहे गये हैं। यह कथन वाराही संहिताके ३४ वें अध्यायके ४ और ५ श्लोकसे प्रायः मिलता जलता है। परिवेष प्रकरणके म, १४, २०, २म, २६, २७, २म वें रलोक वाराही संहिताके २४ वें अध्यायके ६, १, १०, ९१, १२, १२, १४, १५ एवं २७ वें रलोकसे मिलते हैं । भावमें पर्याप्त साम्य है, दोनों ग्रन्थोंका फलादेश तुल्य है । परिवेषके नचत्र तिथियों एवं वणोंका फलकथन भद्रवाह संहितामें नहीं है, किन्तु वाराही संहितामें ये विषय कुछ विस्तृत और व्यवस्थित रूपमें वर्णित हैं। प्रकरणोंमें देवल विस्तार ही नहीं है, किन्तु विषयका गाम्भीय भो है। भद्र- बाहु संहिताके परिवेष अध्यायमें विस्तारके साथ पुनरुक्ति भी विद्यमान है।</p>
+<p>भद्रबाट संहिताका १२ वाँ अध्याय गर्भ छन्नणाध्याय है । इसके चौथे और सातवें श्लोकमें बताया गया है कि सात सात महीने और सात सात दिनमें गर्भ पूर्ण परिपक अवस्थाको प्राप्त होता है । वाराही संहितामें ( अ० २२ श्लो० ७ ) में ११५ दिन कहा गया है । अतः स्यूल रूपसे दोनों कथनोंमें अन्तर माखम पहता है. पर वास्तविकमें दोनों कथन एक हैं । भड़वाह संहितामें नाचत्र मास प्रहीत है, जो २७ दिनका होता है, अतः यहाँ ११६ दिन आते हैं। वाराहमिहिर गत ११५ दिन तथा वर्तमान ११६ वाँ दिन ही माना है, जो भड़वाद संहिताके नाचन्न मासके तुख्य है। गर्भका धारण और वर्षण प्रभाव सामान्य- तया एक हैं, परन्त भद्रबाह संहिताके कथनमें विशेषता है । भद्रबाह संहितामें गर्भधारणका वर्णन महीनों के अनुसार किया है। वाराही संहितामें यह कथन नहीं है।</p>
+<p>उत्पात प्रकरण दोनों ही संहिताओं है । भद्रबाह संहिताके चौदहवें अध्यायमें और वाराही संहिताके चियार्जासवें अध्यायमें यह प्रकरण है । भद्रवाहसंहितामें उत्पातोंके दिव्य, अन्तरिच और भौम ये तीन भेद किये हैं तथा इनका वर्णन बिना किसी क्रमके मनमाने ढंगसे किया है । इस प्रम्थके वर्णनमें किसी भी प्रकारका कम नहीं है। दिव्य उत्पातोंके साथ भौम उत्पातोंका वर्णन भी किया गया है। पर वाराही संहितामें अग्रभ, अनिष्टकारी, भयकारी, राजभयोत्पादक, नगरभयोत्पादक, सभिचदायक आदि का वर्णन सुव्यवस्थित ढंगसे किया है । लिंगवेकूत, अग्निवैकूत, बूचवैकूत, सस्यवैकूत, जलवैकूत, प्रसववैकूत, चतुष्पादवैकृत, वायव्यवैकृत, स्रगपश्ची विकार एवं शक्रध्वजेन्द्रकीलवैकृत इत्यादि विभागोंका वर्णन किया है। वाराइमिहिरका यह उत्पात प्रकरण भद्रवाहसंहिताके उत्पात प्रकरणकी अपेचा अधिक विस्तृत और व्ययस्थित है। यद्यपि वाराहमिहिरने केवल ३१ रलोकोंमें उत्पातका वर्णन किया है, किन्तु भद्रवाहसंहितामें १८२ श्लोकोंमें उत्पातोंका कथन किया गया है । उत्पातका छच्चण प्रायः दोनोंका समान है । "प्रकृतेयों विषयाँसः स उत्पातः प्रकीतिंतः' (भ० सं० १४,२) तथा वाराहने 'प्रकृतेरन्यत्वमृत्पातः' (वा० सं० ४६,१) इन दोनों छत्रणोंका ताल्पर्य एक ही है। राजमन्त्री, राष्ट्रसम्बन्धी, फछादेश प्रायः दोनों ग्रन्थोंमें समान है।</p>
+<p>शकचार दोनों ही ग्रन्थोंमें है । भद्रबाह संहिताके पन्द्रहवें अध्यायमें और वाराही संहिताके नौवें अध्यायमें यह प्रकरण आया है । उल्का, सन्ध्या, वात, गन्धवनगर आदि तो आकस्मिक घटनाएँ हैं, अतः दैनन्दिन शुभाशुभको अवगत करनेके लिए ग्रहाचारका निरूपण करना अत्यावश्यक है । यही कारण है कि संहिताकारोंने प्रहोंके वर्णनोंको भी अपने प्रन्थोंमें स्थान दिया है । राष्ट्रविष्ठव, राजभय, नगरभय, संग्राम, महामारी, अतिवृष्टि, अनावृष्टि, सुभिच, दुभिंच आदिका विवेचन प्रहोंकी गतिके अनुसार करना ही अधिक यक्ति संगत है । अतपुव संहिताकारोंने प्रहोंके चारको स्थान दिया है । शुकचारको अन्य प्रहोंकी अपेचा अधिक उपयोगी और बलवान कहा गया है।</p>
+<p>शुक्रके गमन मार्गको जो कि २७ नचत्रात्मक है और वीथियोंमें विभक्त किया गया है। नाग, गज, ऐरावत, वृपभ, गो, जरदगव, अज, सूग और बैरवानर ये वीथियाँ भद्रवाहसंहितामें आई हैं। ( १५ अ० ४४-४८ रलो० ) और नाग, गज, ऐरावत, वृषभ, गो, जरदगव, मृग, और दहन ये वीथियाँ वाराहो संहिता ( १ अ० १ रछो० ) में आई हैं । इन वीथियों में भद्रवाहसंहितामें अज नामकी वीथि एक नयी है तथा ऐरावतके स्थानपर ऐरावण और दहनके स्थानपर बैश्वानर वीथियाँ आई हैं। इस निरूपणमें केवल शब्दोंका अन्तर है, भावमें कोई अन्तर नहीं है। भद्रवाहुसंहितामें भरणीसे लेकर चार-चार नचत्रोंका एक-एक मंडल बताया गया है । कहा है-</p>
+<p>भरण्यादीनी चत्वारि चतुर्नचत्रकाणि हि ।</p>
+<p>षडेव मण्डलानि स्युस्तेषां नामानि लज्ञयेत् ॥</p>
+<p>चतुष्कं च चतुष्कछ पछकं त्रिकमेव च।</p>
+<p>पद्धकं षट्कविज्ञेयो भरण्यादौ तु भार्गवः ॥</p>
+<p>- भ० सं० १४ अ० ७,६ रठो०</p>
+<p>बाराही संहिताके ह वें अध्यायके १०, ११, १२, १३, १४, १५, १६, १७, १८, १६, २० रखोकमें उपयुक्त बातको ही कहा गया है । भद्रबाहसंहिताके अगले रलोकोंमें फलादेशका भी वर्णन किया गया है, जब कि वाराही संहितामें संडलके नचत्र और फलादेश साथ-साथ वर्णित हैं । शुकके मचत्र भेदन का फल दोनों प्रन्थोंमें रूपान्तर है । भद्रबाहसंहितामें कहा गया है कि शुक यदि रोहिणी नचत्रमें आरो- हण करे तो भय होता हैं। पाण्ड्य, केरल, चोल, करनाटक, चेदी, चेर और विदर्भ आदि देशोंमें पीड़ा और उपट्रव होता है। वाराही संहितामें सूगशिर नचन्नका भेदन या आरोहण अशुभ माना गया है। वाराही संहिताके शुक्रचारमें केवल ४५ रलोक हैं, जब कि भद्रवाहसंहितामें २३१ रलोक हैं। इसमें विस्तार पूर्वक शकके गमन, उदय और अस्त आदि का वर्णन किया है। वाराही संहिताकी अपेचा कई नई बातें हैं।</p>
+<p>भद्रबाह संहिता और वाराही संहितामें शनैश्वर चार नामक अध्याय आया है। यह भद्रवाह संहिता का १६वाँ अध्याय और वाराही संहिताका दसवाँ अध्याय है। वाराही संहिताका यह वर्णन भड़वाह संहिताके वर्णनको अपेचा अधिक विस्तृत और ज्ञानवर्धक है। वाराही संहिता में प्रत्येक नचत्रके भोगानुसार फलादेश कहा गया है, इस प्रकारके वर्णनका भद्रवाह संहितामें अभाव है। भद्रवाह संहितामें कहा गया है कि क़त्तिकामें शनि और विशाखामें गुरु हो तो चारों ओर दारणता व्याप्त हो जाती है तथा वर्षा खुब होती है। शनिके रंगका फलादेश लगभग समान है। भड़वाह संहितामें बताया गया है-</p>
+<p>रवेते सुभिक्षं जानीयात् पाण्डु-छोहितके भयम्।</p>
+<p>पीतो जनयते व्याधिं शस्त्रकोपख्न दारुणम् ॥</p>
+<p>कृष्णो शुष्यन्ति सरितो वासवश्च न वर्षति।</p>
+<p>स्तेहवानत्र ग्रहाति रूत्तः शोषयते प्रजाः ॥ भं०सं०अ० १६। श्लो० २६-२७</p>
+<p>वाराही संहितामें शनिके वर्णका फलादेश निम्न प्रकार बताया है-</p>
+<p>अण्डजहा रविजो यदि चित्रः जुद्भयकृद्यदि पीतमयूखः ।</p>
+<p>शस्त्रभयाय च रक्तवर्णी भस्मनिभो बहुवैरकरश्च ॥</p>
+<p>वैदुर्यकान्तिरमलः शुभद्ः प्रजानां बाणातसीकुसुमवर्णनिभश्च शस्तः ।</p>
+<p>पछ्वापि वर्णमुपगच्छति तत्सवर्णान् सूर्यात्मजः क्षपयतीति मुनिप्रवादः ॥</p>
+<p>वा० सं० अ० १०, रछो० २०-२१</p>
+<p>भं० सं० में कहा है कि रवेत शनिका रंग हो तो सुभिन्न, पाण्डु और छोहित रंगका होने पर भय एवं पीतवर्ण होने पर व्याधि और भयंकर शखकोप होता है। शनिके कृष्ण वर्ण होने पर नदियाँ सुख जाती हैं और वर्षा नहीं होती है। स्निग्ध होने पर प्रजामें सहयोग और रूच होने पर प्रजाका शोपण होता है।</p>
+<p>वाराही संहितामें यदि शनि अनेक रंगवाला दिखाई दे तो अंडज प्राणियोंका नाश होता है। पीतवर्ण होनेसे क्षुधा और भय होता है। समवर्ण होनेसे शस्त्रभय और भरमके समान रंग होनेसे अत्यन्त अशुभ होता है। यदि शनि चैदूर्यमणिके समान कान्तिमान् और निर्मल हो तो प्रजाका अत्यन्त अशुभ होता है। श्वेत, रक्त, पीत, कृष्ण और नानावर्ण हो तो बाह्यण, चत्रिय, बैश्य, श्रुद्ध और अन्यजोंका नाश करता है। तुलनात्मक दृष्टिसे विचार करने पर दोनों प्रन्थोंके शनिवर्ण फलमें पर्याप्त अन्तर है ।</p>
+<p>भद्रवाह संहितामें (१८, २०, २१, रलो०)में चन्द्र और शनिके योगका फलादेश बतलाया गया है, जो वाराही संहितामें नहीं है । संयोग फल भ० सं० का महत्त्वपूर्ण है और यह एक नवीन प्रकरण है ।</p>
+<p>बहरपति चारका कथन भ० सं० के १७ वें अध्यायमें और बा० सं० के द वें अध्यायमें आया है। निस्सन्देह भद्रवाहु संहिताका यह प्रकरण फलादेशकी इष्टिसे वाराही संहिताकी अपेचा महस्वपूर्ण है। यद्यपि विस्तारकी दृष्टिसे वाराही संहिताका यह प्रकरण भ० सं० की अपेचा बड़ा है। एकसे निमित्तोंका भी फलादेश समान नहीं है। उदाहरणके लिए कतिपय बाहरूपति संवत्सरोंका फलादेश दोनों प्रन्थोंसे उद्धत किया जाता है।</p>
+<p>माधमल्पोद्कं विद्यान् फाल्गुने दुर्भगाः ख्रियः ।</p>
+<p>चैत्रं चित्रं विजानीयात् सस्यं तोयं सरीखवाः ॥</p>
+<p>विशाखा नृपभेदश्च पूर्णतोयं विनिर्दिशेत् ।</p>
+<p>ज्येष्टा-मूले जलं पश्चाद् मित्र-भेदश्च जायते॥</p>
+<p>आषाढे तोयसङ्कीर्णं सरीसृपसमाकुलम् ।</p>
+<p>श्रावणे दंष्टिणश्चौरा व्यालाश्च प्रवलाः स्मृताः ॥</p>
+<p>भ० सं० १७ अ० २६-३१</p>
+<p>अर्थ-माध नामका वर्ष हो तो अल्प वर्षा होती है, फाल्गून नामका वर्ष हो तो स्नियोंका कुभाग्य बहता है, चैत नामके वर्षमें धान्य और जलकी वर्षा विचित्र रूपमें होती है तथा सरीखपोंकी बुद्धि होती है। वैशाख नामक संवरसरमें राजाओंमें मतभेद होता दे और जलकी अच्छी वर्षा होती है। ज्येष्ठ नामक वर्षमें अच्छी वर्षा होती है और मित्रोंमें मतभेद बढ़ता है। आपाड़ नामक वर्षमें जठकी कमी होतो है, पर कहीं कहीं अच्छी वर्षों भी होती है। आवण नामक वर्धमें दाँतवाले जन्त प्रवल होते हैं। भाद्र नामक संवरसरमें शखकोप, अग्निभय, मुच्छी आदि फल होते हैं और आश्विन नामक संवरसरमें सरीसपोंका अधिक भय रहता है।</p>
+<p>बाराडी संहितामें यही प्रकरण निम्न प्रकार मिलता है-</p>
+<p>शभक्रज्ञगतः पौषो निवृत्तवैराः परस्परं चितिपाः।</p>
+<p>दित्रिगणो धान्यार्घः</p>
+<p>पौष्टिककर्मप्रसिद्धिख्व ॥</p>
+<p>पितृपूजापरिवृद्धिर्माघे हार्दिञ्च सर्वभूतानाम् ।</p>
+<p>आरोग्यवृष्टिधान्यार्धसम्पदो</p>
+<p>मित्रलाभश्च ॥</p>
+<p>फाल्गने वर्ष विद्यात कचित कचित क्षेमवृद्धिसस्यानि ।</p>
+<p>दौर्भाग्यं प्रमदानां प्रबलाखौरा नृपाश्चोमाः ॥</p>
+<p>चैत्रे मन्दा बृष्टिः प्रियमन्नक्षेममवनिपा मृदवः ।</p>
+<p>वृद्धिस्त कोशधान्यस्य भवति पीडा च रूपवताम ॥</p>
+<p>वैशाखे धर्मपरा विगतभयाः प्रमुद्तिाः प्रजाः सनृपाः।</p>
+<p>यज्ञक्रियाप्रवृत्तिर्निष्पत्तिः सर्वसस्यानाम् ॥--वा० सं० ५ अ० ४-६ १छो०</p>
+<p>अर्थ-पौप नामक वर्षमें जगतका शुभ होता है, राजा आपसमें बेर भावका त्याग कर देते हैं। अनाजको कीमत दूनी या तिगुनी हो जाती है और पौष्टिक कार्यकी वृद्धि होती है। माघ नामके वर्षसं पित लोगोंकी पूजा बढ़ती है, सब प्राणियोंका मङ्गल होता है, आरोग्य, सुवृद्धि और धाम्यका मोल सम रहता है। फाल्गुन नामवाले वर्षमें किसी स्थानके वीच मंगल होता है, अलकी वृद्धि होती है, खियोंका कुमाग्य, चोरोंकी प्रवलता और राजाओंमें उप्रता होती है। चैत्र नामके वर्षमें साधारण वृष्टि होती है, राजाओंसें सन्धि, कोप और धान्यकी बुद्धि और रूपवान् व्यक्तियोंको पीड़ा होती है। वैशाख नामक वर्षमें राजा-प्रजा दोनों ही धर्ममें तत्पर रहते हैं, भयशून्य और हपित होते हैं, यज्ञ करते हैं और समस्त धान्य मली भौति उत्पन्न होते हैं। ज्येष्ठ नामक वर्षमें राजा लोग धर्मज्ञ और मेल-मिलापसे रहते हैं। आपाड़ नामक वर्षमें समस्त धान्य पैदा होते हैं, पर कहीं कहीं अनाइष्टि भी होती है। आवण नामक वर्षमें अच्छी फसल पैदा होती है । भाद्रपद नामक वर्षमें लताजातीय समस्त पूर्व धान्य अच्छी तरह पैदा होते हैं और आश्विन नामक वर्षमें अत्यन्त वर्षां होती है।</p>
+<p>तुलनात्मक दृष्टिसे विचार करनेपर दोनों वर्णनोंमें बहुत अन्तर है। विषय एक होने पर भी फल कथन करनेकी शैली भिन्न है । इस अध्यायमें गुरुकी विभिन्न गतियोंका फलादेश भी कहा गया है ।</p>
+<p>बुधाचार भ० सं० के १म वें अध्याय और वा० सं० के ७ वें अध्यायमें आया है। भ० सं० के<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">1</a></sup> 42-40) में हरे रंगका राह रोगसुचक: कपिल वर्णका राह मलेचोंका नाश एवं दुर्सिडसुचक; अरुग वर्णका राह दर्भिचयुचक: कपोत: अरुण, कपिछ वर्णका राह भयसुचक, पीत वर्णका वैश्योंका नाशसुचक, द्वौदल या हल्दीके समान वर्णवाला राह मरीसूचक एवं धुलि या लाल वर्णका राह चत्रियनाशक होता है। इस विवेचनसे स्पष्ट है कि राहके वर्णका फल वाराही संहिताका अधिक व्यापक होता है। बाराही संहिताके आरम्भिक २६-२७ रखोकोंमें जहाँ ग्रहणका ही कथन है, वहाँ भद्रवाह संहितामें आरम्भसे ही राइनिमित्तों पर विचार आरम्भ कर दिया है । वाराही संहिता ( ५: ४२-५२ ) ग्रहणके ग्रासके सब्य, अपसब्य, लेह, ग्रसन, निरोध, अवमर्द, आरोह, अझात, मध्यतम और तमोनय ये दस भेद बताये हैं तथा इनका छच्चण और फछादेश भी कहा गया है । भद्रवाह संहितामें प्रहणका फछ सावारण रूपसे कहा गया है, विशेष रूपसे तो राह और चन्द्रमाकी आकृति, रूप-रंग, चक-भंग आदि निमित्तींका ही वर्णन किया है। निमित्तोंकी इष्टिसे यह अध्याय वाराही संहिताके पाँचवें अध्यायकी अपेचा अधिक उपयोगी है।</p>
+<p>भद्रबाह संहिताके २१ वें अध्यायमें और वाराही संहिताके ११ वें अध्यायमें केतुचारका वर्णन आया है 1. वाराही संहितामें केतुओंका वर्णन दिव्य, अन्तरिच और भीम इन तीन स्थूल भेदोंके अनुसार किया गया है। केतुओंकी विभिन्न संख्यायें इसमें आयी हैं। भद्रवाह संहितामें इस प्रकारका विस्तृत वर्णन नहीं आया है। महवाह संहिता ( ३१; ६-७-१८ ) में केतुकी आकृति और वर्णके अनुसार फला- देश बताया गया है। केतूका गमन कृत्तिकासे लेकर भरणी तक दच्चिण, और उत्तर इन तीन दिशाओंमें जानना चाहिए । नी-नौ नचन्न तक केत एक दिशामें गमन करता है । वाराही संहिता ( ११; ५३-५१ ) में बताया है कि केत अश्विनी नचत्रका स्पर्श करे तो अश्मक देशका विनाश, भरणोमें किरातपति, कृत्तिकामें कलिंगराज, रोहिणीमें शूरसेन, सगशिरामें उशीनरराज, आर्ड्रामें मत्स्यराज, पुनर्वसमें अश्मकनाथ, पुष्यमें मगधाधिपति, आरलेपामें असिकेश्वर, मधा नचत्रमें अंगराज, पूर्वाफाल्गुनीमें पाण्ड्यनरपति, उत्तराफाल्गुनी में उजयिनी स्वामी, हस्तमें दण्डाधिपति, चित्रामें कुरुक्षेत्रराज, स्वातिमें काश्मार, विशाखामें इच्वाक. अनुराधामें पुण्डूदेश, ज्येष्टामें चकवतींका विनाश, मूलमें मद्रराज, एवं पूर्वापाड़ामें काशीपतिका विनाश होता है। इस प्रकार प्रत्येक नचत्रका फलादेश प्रथक्-प्रथक् रूपसे बताया गया है। केतुओंमें श्वेतकेतु और चुमकेतुका फल प्रायः दोनों प्रन्थोंमें समान है ।</p>
+<p>भद्रबाह संहिताके २२ वें अध्यायमें सूर्यचारका कथन है तथा यह प्रकरण वाराही संहिताके तीसरे अध्यायमें आया है। भद्रवाह संहिता (२२;२) में बताबा गया है कि अच्छी किरणोंवाला, रजतके समान कान्तिवाला, स्फटिकके समान निर्मल, महान् कान्तिवाला सूर्य राजकत्याण और समिच प्रदान करता है। वाराही संहिता ( ३; ४० ) में आया है कि निर्मल, गोलमण्डलाकार, दोई निर्मल किरगवाला. विकाररहित शरीरवाला, चिह्नरहित मण्डलवाला जगत्का कल्याण करता है। दोनोंकी तुलना करनेसे दोनोंमें बहुत साम्य प्रतीत होता है । स्पर्वके वर्णका कथन करते समय कहा गया है कि अमुक वर्णका सूर्य इष्ट या अनिष्ट करता है। इस प्रकरणमें भद्रवाहु संहिता ( २२; ३-४, १६-१७ ) और वाराही संहिता ( ३; २५, २१, ३० ) में बहुत कुछ साम्य है। अन्तर इतना ही है कि बाराही संहितामें इस प्रकरणका विस्तार किया गया है, पर भद्रबाहु संहितामें संक्षेप रूपसे ही कथन किया गया है।</p>
+<p>चन्द्रचारका कथन भद्रबाह संहिताके २१ वें अध्यायमें और वाराही संहिताके चौथे अध्यायमें आया है। भद्रवाह संहिता ( २३; ३, ४ ) में चन्द्र छड्रोबतिका जैसा विवेचन किया गया है, लगभग वैसा ही विवेचन वाराही संहिता ( ४; १६ ) में भी मिलता है। मद्रवाह संहिता ( २३; १५-१६ ) में इस्व, रूच और काला चन्द्रमा भयोत्पादक तथा स्निग्ध, शुक्ल और सुन्दर चन्द्र सुखोत्पादक तथा समृद्धिकारक साना गया है। श्वेत, पीत, सम और कृष्ण वर्णका चन्द्रमा कमशः बाह्यणादि चारों वर्णोंके लिए सखद साना गया है। सुन्दर चन्द्र सभीके लिए सुखदायक होता है। वाराही संहिता ( ४; २१-३०) में बताया गया है कि अस्मतुल्य रूखा, अरुण वर्ण, किरणहीन, स्यामवर्ण चन्द्रमा अयकारक पुवं संग्राम- सचक होता है । हिमकण, कुन्दपुष्प, स्फटिकमणिके समान चन्द्रमा जगत्का कल्याण करनेवाला होता है । उपयुंक दोनों वर्णन तुल्य हैं। भद्रवाहु संहितामें चन्द्र श्रंगोन्नतिका उतना विस्तार नहीं है, जितना विस्तार वाराही संहितामें है । तिथियोंके अनुसार विकृत वर्णके चन्द्रमाका जितना विस्तृत फठादेश भद्रबाह संहिता ( २३: १-१४ ) में आया है, उतना वाराही संहितामें नहीं । इसी प्रकार चन्द्रमामें अन्य प्रहोंके प्रवेशका कथन भड़बाह संहिता ( २३: १७-११ ) में अपने ढंगका है । चन्द्रमाकी वीथियोंका कथन भ० सं० ( २२: २५-३० ) में है, यह कथन वाराहके कथनसे भिन्न है।</p>
+<p>गृहयुद्धकी चर्चा भ० सं० के २४ वें अध्यायमें और वाराही संहिताके १७ वें अध्यायमें आयी है। इस विषयका निरूपण जितना विस्तारके साथ वाराही संहितामें आया है, उतना भड़वाह संहितामें नहीं । यद्यपि भडवाह संहिताके इस प्रकरणमें ४३ रलोक हैं और वाराही संहितामें २७ रलोक; पर विषयका प्रतिपादन जितना जमकर वाराही संहितामें हआ है, उतना भड़वाह संहितामें नहीं।</p>
+<p>उपर्यंक्त विवेचनसे यह स्पष्ट है कि भड़वाह संहिता विषय एवं भाषाशैलीकी दृष्टिसे उतनी व्यवस्थित नहीं है. जितनी वाराही संहिता । , भद्रवाह संहिताके दो-चार स्थल विस्तृत अवश्य हैं, पर एकाथ स्थल ऐसे भी हैं, जो स्पष्ट नहीं हुए हैं, जहाँ कुछ और कहनेकी आवश्यकता रह गयी है। एक बात यह भी है कि भद्रबाह संहितामें कथनकी पुनरुक्ति भी पायी जाती है। छन्दोभंग, व्याकरणदोष, शिथिलता पुवं विषय विवेचनमें अक्रमता आदि दोष प्रचुर मात्रामें वर्तमान हैं । फिर भी इतना सत्य है कि निमिलोंका यह संकलन किन्हीं इष्टियोंसे वाराही संहिताकी अपेवा उल्कृष्ट है। स्वप्न निमित्त एवं यात्रा निमित्तोंका वर्णन वाशही संहिताकी अपेचा अच्छा है। इन निमित्तोंमें विषय सामग्री भी प्रचुर परिमाणमें दी गयी है।</p>
+<p>भद्रवाहु संहिताका ज्योतिष शास्त्रमें महत्त्वपूर्णं स्थान माना जायगा । वसन्तराज शाकुन और अद्भुतसागर जैसे संकलित प्रन्थ विषय विवेचनकी इष्टिसे आज महस्वपूर्ण माने जाते हैं। इन प्रन्थोंमें निमित्तोंका साङ्गोपाङ्ग विवेचन वर्तमान है। प्रस्तुत भद्रवाह संहिता भी जितने अधिक विषयोंसे एक साथ परिचय उपस्थित करती है, उतने अधिक विषयोंसे परिचित करानेवाले ग्रन्थ ज्योतिपशास्त्रमें भरे पड़े हैं। वाराही संहिताके अतिरिक्त ऐसा एक भी ग्रन्थ नहीं है, जिसे हम भद्रवाहु संहिताकी तुलनाके लिए ले सकें। जैनज्योतिषके प्रन्थ तो अभी बहुत ही कम अपलब्ध हैं और जो उपलब्ध भी हैं उनका भी प्रकाशन अभी शेष है । अतः जैनज्योतिष-साहित्यमें इस प्रन्थकी समता करनेवाला कोई प्रन्थ नहीं है । प्रश्नाङ्ग पर जैनाचायौंने बहुत कुछ लिखा है, पर अष्टाङ्ग निमित्तके सम्यन्धमें एक ही प्रन्थमें बहुत लिखा गया है।</p>
+<p>अष्टाङ निमित्तका साङ्गोपाङ वर्णन इसी अकेले प्रन्थमें है। अभी इस प्रन्थका जितना भाग प्रकाशित किया जा रहा है, उतनेमें सभी निमित्त नहीं आते हैं। लचण और व्यझन विल्कुल छुटे हुए हैं। परन्तु इस प्रन्थके आद्योपान्त अवलोकनसे ऐसा लगता है कि इसके अन्तर्गत ये दो निमित्त भी अवश्य रहे होंगे तथा वास्तु-प्रासाद, मुत्तिं आदिके सम्बन्धमें भी प्रकाश डाला गया होगा । संक्षेपमें हम इतना ही कह सकते हैं कि जैनेतर ज्योतिपमें वाराही संहिताका जो स्थान है, वही स्थान जैन-ज्योतिपमें भद्रबाह संहिताका है। निमित्तज्ञानके विषयको इतने विस्तारके साथ उपस्थित करना इसी प्रन्थका कार्य है।</p>
+<p>भद्रवाह संहिताके रचयिता और उनका समय</p>
+<p>इस प्रन्थका रचयिता कौन है और इसकी रचना कब हुई है, यह अत्यन्त विचारणाय है। यह प्रम्थ भद्रबाहुके नाम पर लिखा गया है, क्या सचमुचमें द्वादशाङ्गवाणीके ज्ञाता अतकेवली भद्रबाहु इसके रचयिता हैं या उनके नाम पर यह रचना किसी दूसरेके द्वारा छिखी गयी है। परम्परासे यह बात प्रसिद्ध चली आ रही है कि भगवान वांतरागी, सबंज भाषित निमित्तानुसार अतकेवली भद्रवाहने किसी निमित्त- शास्त्रकी रचना की थी; किन्तु आज वह निमित्तशास्त्र उपलब्ध नहीं है। श्रतकेवली भद्रवाह वी० नि० संव १७५ में स्वर्गस्थ हुए, इनके ही शिष्य सम्राट् गुप्त थे। मगधमें बारह वर्षके पड़नेवाले दुष्कालको अपने निमित्तज्ञानसे जानकर ये संघको दचिण भारतको ओर छे गये थे और वहीं इन्होंने समाधि प्रहण को थी। अतः दिगम्बर जैन साधुओंकी स्थिति बहुत समय तक दचिण भारतमें रही । कुछ साधु उत्तर भारतमें ही रह गये, समयदोपके कारण जब उनकी चयमिं बाधा आने लगी तो उन्होंने वस धारण कर लिये तथा अपने अनुकुछ नियमोंका भी निर्माण किया । दुष्कालके समाप्त होने पर जब मुनिसंघ दचिणसे वापस छौटा, तो उसने यहाँ रहनेवाले मुनियोंकी चर्यांकी भर्त्सना की तथा उन लोगोंने अपने आचरणके अनुकूछ जिन अन्थोंकी रचना की थी, उन्हें अमान्य घोषित किया । इसी समयसे श्वेताम्वर सम्प्रदायका विकास हुआ। वे शिथिलाचारी सुनि ही वस्त्र धारण करनेके कारण श्वेताम्बर सम्प्रदायके प्रवर्तक हुए । भगवान् महावीरके समयमें जैन सम्प्रदाय एक था; किन्तु भद्रवाहुके अनन्तर यह सम्प्रदाय दो टुकड़ोंमें विभक्त हो गया। उक्त भद्रवाह अतकेवलीको ही निमित्त शासका ज्ञाता माना जाता है, क्या यही अतकेवली इस प्रन्थके रचयिता हैं ? इस प्रन्थको देखनेसे यह स्पष्ट प्रतीत होता है कि भड़वाह स्वामी इसके रचयिता नहीं हैं।</p>
+<p>यद्यपि इस ग्रन्थके आरम्भमें कहा गया है कि पाण्डुगिरि पर स्थित महात्मा, ज्ञान-विज्ञानके समुद्र, तपस्वी, कल्याणमूचिं, रोगरहित, द्वादशाङ्ग श्रुतके वेत्ता, निर्प्रन्थ, महाकान्तिसे विभूषित, शिष्य प्रशिष्योंसे युक्त और तत्त्ववेदियोंमें निपुण आचार्य भट्रवाहको सिरसे नमस्कार कर निमित्त शास्त्रके उपदेश देनेकी प्रार्थना की ।</p>
+<p>तत्रासीनं महात्मानं ज्ञानविज्ञानसागरम् ।</p>
+<p>तपोयुक्तं च श्रेयांसं भद्रवाहं निराश्रयम् ॥</p>
+<p>द्वादशाङ्गस्य वेत्तारं नैप्रन्थं च महाद्यतिम् ।</p>
+<p>वृत्तं शिष्यैः प्रशिष्यैश्च निपूणं तत्त्ववेदिनाम् ॥</p>
+<p>प्रणम्य शिरसाऽऽचार्यम् चः शिष्यास्तदा गिरम् ।</p>
+<p>सर्वेषु प्रीतमनसो दिव्यज्ञानं वुभुत्सवः ॥</p>
+<p>भ० सं० अ० १ श्लो० ४-७</p>
+<p>द्वितीय अध्यायके आरम्भमें बताया गया है कि शिष्योंके प्रश्नके पश्चात् भगवान् भद्रबाह कहने खगे-</p>
+<p>ततः प्रोवाच भगवान दिग्वासाः श्रमणोत्तमः ।</p>
+<p>यथावस्थास् विन्यासं द्वाद्शाङ्गविशारदः॥</p>
+<p>भवद्भिर्यद्यहं पृष्टो निमित्तं जिनभाषितम।</p>
+<p>समासव्यासतः सर्वे तन्निबोध यथाविधि॥</p>
+<p>इस कथनसे यह अनुमान लगाया जा सकता है, कि इसकी रचना अतकेवली भड़वाहने की होगी । परन्तु प्रन्थके आगेके हिस्सेको देखनेसे निराशा होती है । इस प्रन्थके अनेक स्थानों पर 'भटवाह- वचो यथा' (अ० ३ रलो० ६४; अ० ६ रलो० १७; अ० ७ रलो० १३, अ० १ रलो० २६; अ० १० रखो० १६, ४५, ५३; अ० ११ रखो० २६, ३०; अ० १२ रखो० ३७; अ० १३ रखो० ७४, १००, १७८. अ० १४ रलो० ५४, १३६: अ० १५ रलो० ३७, ०३, १२८ ) छिखा मिलता है । इससे सहजमें अनुमान किया जा सकता है कि यह रचना भटनाहके वचनोंके आधार पर किसी अन्य विद्वानूने लिखी है। इस ग्रन्थके पुष्पिका वाक्योंमें 'भद्रवाहके निमित्ते', 'भद्रवाहसंहितायां', 'भद्रवाहनिमित्तशाखे' लिखा मिलता है। प्रन्थकी उत्थानिकामें जो रलोक आये हैं, उनसे निम्न प्रकाश पड़ता है-</p>
+<p>१-इस ग्रन्थकी रचना मगधदेशके राजगृह नामक नगरके निकटवर्ती पाण्डुगिरि पर राजा सेन- जित्के राज्यकालमें हई होगी।</p>
+<p>२--- यह अन्थ सर्वज्ञकथित वचनोंके आधार पर भद्रवाहु स्वामीने अपने दिव्य ज्ञानके बलसे लिखा ।</p>
+<p>३--- राजा, भिषु, आवक एवं जन-साधारणके कल्याणके लिए इस प्रन्थकी रचना की गयी।</p>
+<p>४-इस प्रम्थके रचयिता भद्रबाहु स्वामी दिगम्बर आग्नायके अनुयायी थे।</p>
+<p>जिस प्रकार मनुस्मृतिको रचना स्वयं मनुने नहीं की है, बहिक मनुके वचनोंके आधारपर की गयी है; फिर भी वह मनुके नामसे प्रसिद्ध है तथा मनुके ही विचारोंका प्रतिनिधित्व करती है। इस रचनामें भी मनुके वचनोंका कथन भिलता है। इसी प्रकार भड़बाह संहिता भड़बाहके वचनोंका प्रतिनिधित्व करती है ?</p>
+<p>प्रन्थकी उत्थानिकामें आये हुए सिद्धान्तों पर विचार करनेसे ज्ञात होता है कि उत्थानिकाके कथनमें ऐतिहासिक दृष्टिसे विरोध आता है । भद्रवाह स्वामी चन्द्रगुप्त मौर्यंके समयमें हुए, जब कि मगध- की राजधानी पाटलिपुत्रमें थी । सेनजित् या प्रसेनजित् महाराज अणिक या विम्वसारके पिता थे । इनके समयमें और चन्द्रगुप्तके समयमें लगभग १५० वर्षोंका अन्तराल है, अतः अतकेवली भद्रबाहू तो इस ग्रन्थके रचयिता नहीं हो सकते हैं। हाँ, उनके वचनोंके अनुसार किसी अन्य विद्वानूने इस ग्रन्थकी रचना की होगी।</p>
+<p>"जैन साहित्यका संचिप्त इतिहास" में देसाईने इस प्रन्थका रचयिता वराइमिहिरके भाई भद्रवाह को माना है । जिस प्रकार वराइमिहिरने बृहत्संहिता या वाराही संहिताकी रचना की, उसी प्रकार भड़वाह ने भद्रवाहसंहिताकी रचना की होगी । वराहमिहिर और भद्रवाहुका सम्बन्ध राजशेखरकृत प्रबन्धकोप (चतुर्विंशति प्रबन्ध ) से भी सिद्ध होता है। यह अनुमान स्वाभाविक रूपसे संभव है कि प्रसिद्ध ज्योतियी वराइमिहिरके भाई भद्रवाह भी ज्योतिर्ज्ञांनी रहे होंगे । कहा जाता है कि वराइमिहिरके पिता भी अच्छे ज्योतिषी थे । बृहजातकमें स्वयं वराहमिहिरने बताया है कि कालपी नगरमें स्यंसे वर प्राप्त कर अपने पिता आदित्यदाससे ज्योतिपशाखकी शिचा प्राप्त की । इससे सिद्ध है कि इनके वंशमें ज्योतिपशाखके पठन-पाठनका प्रचार था और यह विद्या इनके वंशगत थी । अतः इनके भाई भद्रवाह द्वारा रचित कोई ज्योतिप ग्रन्थ हो सकता है। पर यह सत्य है कि यह भद्रवाह अतकेवली भद्रवाहुसे भिन्न हैं। इनका समय भी अतकेवली भद्रबाहसे सेकड़ों वर्ष बाद है।</p>
+<p>श्री पं० जुगलकिशोर मुख्तारने प्रन्थपरीचा द्वितीय भागमें इस प्रन्थके अनेक उद्धरण उद्धत कर तथा उन उद्धरणोंकी पारस्परिक असम्बद्धता दिखला कर यह सिद्ध किया है कि यह प्रन्थ भद्रवाह अतकेवलीका बनाया हुआ न होकर इधर-उधरके प्रकरणोंका बेढंगा संग्रह है। उन्होंने अपने वक्तव्यका निष्कर्षं निकालते हुए लिखा-“यह खण्डत्रयात्मक प्रन्थ ( भद्रवाहुसंहिता ) भद्रवाहु श्रुतकेवली का वनाया हुआ नहीं है, न उनके किसी शिष्य प्रशिष्यका बनाया हुआ है और न विकम सं० १६५७ के पहलेका बनाया हुआ है, बल्कि उक्त संवत्के पोछेका बनाया हुआ है।" मुख्तार साहबका अनुमान है कि खालियरके भट्टारक धर्मभूपणजीकी कृपाका यह एकमात्र फड है। उनका अभिमत है- “वही उस समय इस प्रन्थके सर्व सत्त्वाधिकारी थे। उन्होंने वामदेव सरीखे अपने किसी कुपापात्र या आत्मीयजनके द्वारा इसे तय्यार कराया है अथवा उसकी सहायतासे स्वयं तय्यार किया है। तय्यार हो जानेपर जब इसके दो-चार अध्याय किसीको पढ़नेके लिए दिये गये और वे किसी कारण वापस न मिल सके तव वामदेवजीको फिरसे दुवारा उनके लिए परिश्रम करना पड़ा। जिसके लिए प्रशस्तिका यह वाक्य 'यदि वामदेवजी फेर शुद्ध करि लिखी तय्यार करी' खासतौर से ध्यान देने योग्य है और इस बातको सूचित करता है कि उक्त अध्यायोंको पहले भी वामदेव जीने ही तय्यार किया था। माऌम होता है कि लेखक ज्ञानभूषणजी धर्मभूषण भट्टारकके परि- चित व्यक्तियोंमेंसे थे और आश्चर्य नहीं कि वे उनके शिष्योंमें भी थे। उनके द्वारा खास तौरसे यह प्रति लिखवायी गई है।”</p>
+<p>अद्वेय मुख्तार साहबके उपयुक्त कथनसे यह स्पष्ट है कि उनकी दृष्टिमें यह अन्ध १७ वीं शताब्दी का है तथा इसके लेखक म्वालियरके भटारक धर्मभूपण या उनके कोई शिष्य हैं । मुख्तार साहब अपने कथन की पुष्टिके लिए इस प्रन्थके जितने भी उद्धरण लिये हैं, वे सभी उद्धरण इस प्रन्थके प्रस्तुत २७ अध्यायोंके बाहरके हैं । ३० वाँ अध्याय जो परिशिष्टमें दिया गया है, इससे उस अध्यायकी रचना तिथि पर प्रकाश पड़ता है । इस अध्यायके आरम्भमें १० वें श्लोकमें बताया गया है ।</p>
+<p>पूर्वाचायेँर्यथा प्रोक्तं दुर्गाद्येलादिभिर्यथा।</p>
+<p>गृहीत्वा तदभिप्रायं तथारिष्टं वदाम्यहम् ॥</p>
+<p>इस रलोकमें दगांचार्य और एलाचार्यके कथनके अनुसार अरिष्टोंके वर्णनकी बात कही गयी है। दगांचाय का 'रिष्ट समुचय' नामक एक प्रन्थ उपलब्ध है। इस प्रन्थकी रचना लचमीनिवास राजाके राज्यमें कुम्भ नगर नामक पहाड़ी नगरके शान्तिनाथ चैत्यालयमें की गई है। इसका रचनाकाल २१ जुलाई शुकवार ईस्वी सन् १०३२ में माना गया है । इस ग्रन्थमें २६१ गाथायें हैं, जिनका भाव इस तीसवें अध्यायमें ज्यों-का-रयों दिया गया है । अन्तर इतना ही है कि रिष्टसमुचयका कथन व्यवस्थित, कमबद और प्रभावक है, किन्तु इस अध्यायकी निरूपणशैली शिथिल, अक्रमिक और अच्यवस्थित है। विषय दोनोंका समान है । इस अध्यायके अन्तमें कतिपय श्लोक वाराही संहिताके वखच्छेद नामक ७१ वें अध्यायसे ज्यों-के-स्यों उद्धत हैं। केवल श्लोकोंके क्रममें व्यतिक्रम कर दिया गया है। अतः यह सस्य है कि भद्रबाहसंहिताके सभी प्रकरण एक साथ नहीं लिखे गये।</p>
+<p>समग्र भद्रबाह संहितामें तीन खण्ड हैं । प्रथम खण्डमें दस अध्याय हैं, जिनके नाम हैं-चतुवंण नित्य किया, चत्रिय नित्यकर्म, चत्रियधर्म, कृति संग्रह, सोमानिर्णय, दण्डपारसच्य, स्तैन्यकर्म, खीसंग्रहण, दायभाग और प्रायश्चित्त । इन दशों अध्यायके विषय मनुस्मृति आदि प्रन्थोंके आधारसे लिखे गये हैं । कतिपय पद्य तो उयांके खों मिल जाते हैं और कतिपय कुछ परिवर्तन करके ले लिये गये हैं । यह समस्त खण्ड नकल किया गया-सा मालम होता है।</p>
+<p>दूसरे खण्डको ज्योतिप और तीसरेको निमित्त कहा गया है। परन्तु इन दोनों अध्यायोंके विषय आपसमें इतने अधिक सम्बद्ध हैं कि उनका यह भेद उचित प्रतीत नहीं होता है। तूसरे खण्डके २५ अध्याय, जिनमें उल्का, विद्युत्, गन्धवनगर आदि निमित्तोंका वर्णन किया गया है, निश्चयतः प्राचीन हैं। खुडबीसवें अध्यायमें स्वप्नोंका निरूपण किया गया है। इस अध्यायके आरम्भमें मंगुझावरण भी किया गया है।</p>
+<p>नमस्कृत्य महावीरं सुरासुरजनेनेतम् ।</p>
+<p>स्वप्नाध्यायं प्रवद्त्यामि शुभाशुभसमीरितम् ॥</p>
+<p>देव और दानवोंके द्वारा नमस्कार किये गये भगवान् महावीरको नमस्कार कर शुभाशुभसे युक्त स्वप्नाध्यायका वर्णन करता हैं।</p>
+<p>इससे ज्ञात होता है कि यह अध्याय पूर्वके २५ अध्यायों की रचनाके बाद लिखा गया है और इसका रचनाकाल पूर्व अध्यायके रचनाकालके बादका होगा ।</p>
+<p>मुख्तार साहबने तृतीय खण्डके रलोकोंकी समता मुहूत चिन्तामणि, पाराशरी, नीलकण्ठी आदि प्रन्थोंसे दिखलायी है और सिद्ध किया है कि इस खण्डका विषय नया नहीं है, संग्रहकर्ताने उक्त प्रन्थोंसे श्लोक लेकर तथा उन रलोकोंमें जहाँ-तहाँ शुद्ध या अशुद्ध रूपमें परिवर्तन करके अव्यवस्थित रूपमें संकलन किया है। अतः मुख्तार साहबने इस प्रन्थका रचनाकाल १० वीं शताब्दी माना है।</p>
+<p>इस ग्रन्थके रचनाकालके सम्बन्धमें मुनि जिनविजयजीने सिंधी जैन ग्रन्थमालासे प्रकाशित भड़वाह संहिताके किञ्चित प्रास्ताविकमें लिखा है-"ते विषे म्हारो अभिप्राय जरा जुदो छे हूँ एने पँदरमी सदीनी पछीनी रचना नथी समजतो ओछामाँ ओछी १२ मी सदी जेटली जूनी तो ए कृति छेज, एवो म्हारो साधार अभिमत थाय छे, म्हारा अनुमाननो आधार ए प्रमाणे छे-पाटणना वाडी पार्श्वनाथ भण्डारमाँथी जे प्रति म्हने मली छे ते जिनभद्र सुरिना समयमाँ-एटलेके वि॰ सं० १४७४---- ना अरसामाँ छखाएछी छे, एम हुँ मानुँ छुँ कारणके ए प्रतिमा आकार-प्रकार, छखाण, पत्रांक आदि वधा संकेतो जिनभद्रसूरिए छखावेळा संकडो मन्थतो तइन मळता अनेतेज स्वरूपता छे, जेम म्हें 'विइप्ति त्रिवेणि' नी म्हारी प्रस्तावनामाँ जणाव्युं छे तेम जिनभद्रसूरिए खंभात, पाटण, जैसलमेर आदि स्थानोमाँ म्होटा प्रन्थ-भण्डारो स्थापन कर्या हतां अने तेनां, तेमणे नष्ट थतां जुनां एवां सेंकडो ताडपत्रीय पुस्तकोनो प्रतिलिपिओ कागल उपर उतरात्री उतरात्रीने नूतन पुस्तकोनो संग्रह कर्यो हतो, ए भंडारमाँथी मलेली भद्रवाह संहितानी उक्त प्रति पण एज रीते कोई प्राचीन ताडपत्रनी प्रतिलिपि रूपे उतारेली छे, कारणके ए प्रतिमाँ ठेकठेकाणे एवी केटलीय पंक्तिओ दृष्टिगोचर थाय छे, जेमाँ लहियाए पोताने मललो आदर्श प्रतिमाँ उपलब्ध थता खंडितके बुटित शब्दो अने वाक्यो माटे, पाछलथी कोई तेनी पूर्त्ति करी शके ते सारूँ ... ......आ जातनी अक्षरविहीन मात्र शिरोरेखाओ दोरी मुकेली छे, एनो अर्थ ए छे के ए प्रतिना लहियाने जे ताड- पत्रीय प्रति मलीहती ते विशेष जीर्ण थऐली होवी जोईए अने तेमां ते ते स्थलना लखाणना अचरो. ताडपत्रोनो किनारो खरी पडवाथी जता रहेला के मुंसाई गएला होवा जोईए-ए उपरथी एवं अनुमान सहेजे करी शकाय के ते जूनी तडपत्रीय प्रति पण ठीक-ठीक अवस्थाए पहोंची गएली होवी जोईए, आ रोते जिनभद्रसुरिना समयमाँ जो ए प्रति ३००-४०० वर्षो जेटली जूनी होय-अने ते होवानो विशेष संभव छेज-तो सहेजे ते मूळं प्रति विक्रमना ११ मा १२ मा सैका जेटली जूनी होई शके। पाटण अने जेसलमेरना जूना भंडारोमाँ आवी जातनी जीण-शीर्ण थएली ताह- पत्रीय प्रतियो तेमज तेमना उपरथी उतारवामाँ आवेळी कागळनी सॅंकडो प्रतियो म्हारा जोवामाँ आवीछे।”</p>
+<p>इस लम्बे कथनसे आपने यह निष्कर्ष निकाला है कि भद्रवाह संहिताका रचनाकाल ११-१२। शताब्दीसे अवीचीन नहीं है । यह प्रन्थ इससे प्राचीन ही होगा । मुनिर्जाका अनुमान है कि इस प्रन्थका प्रचार जैन साधुओं और गृहस्थोंमें अधिक रहा है, इसी कारण इसके पाठान्तर अधिक मिलते हैं। इसके रचयिता कोई प्राचीन जैनाचार्य हैं, जो भद्रवाहुसे भिन्न हैं। मूलप्रन्थ प्राकृत भाषामें लिखा गया था, पर किसी कारणवश आज यह प्रन्थ उपलब्ध नहीं है। यत्र तत्र प्राप्त मौखिक या लिपिवद्ध रूपमें प्राचीन गायाओंको लेकर उनका संस्कृत रूपान्तर कर दिया गया है। जिन विषयोंके प्राचीन उद्धरण नहीं मिल सके, उन्हें वाराही संहिता, मुहर्त्त चिन्तामणि आदि प्रन्थोंसे लेकर किसी भट्टारक या यति ने संकलित कर दिया।</p>
+<p>श्री सुक्तार साहब, सुनि श्री जिनविजयजी तथा श्री प्रो॰ असृतलाल सावचंद गोवाणी आदि महा- नुभावोंके कथनों पर विचार करने तथा उपलब्ध प्रन्थके अवलोकनसे हमारा अपना मत यह है कि इस अन्थका विषय, रचनाशैली और वर्णनकम वाराही संहितासे प्राचीन है । उल्का प्रकरणमें वाराही संहिताकी अपेचा नवीनता है और यह नवीनता ही प्राचीनताका संकेत करती है। अतः इसका संकलन, कमसे कम आरम्भके २५ अध्यायोंका, किसी व्यक्तिने प्राचीन गाथाओंके आधार पर किया होगा । बहुत संभव है कि भद्रबाह स्वामीकी कोई रचना इस प्रकारकी रही होगी, जिसका प्रतिपाद्य विषय निमित्रशाख है। अतएव मनुस्युतिके समान भद्रबाह संहिताका संकलन भी किसी भाषा तथा विषयकी इष्टिसे अव्युग्पन्न व्यक्तिने किया है। निसित्त शाखके महाविद्वान् भद्रवाहकी मूल कृति आज उपलब्ध नहीं है, पर उनके वचनोंका कुछ सार अवश्य विद्यमान है । इस रचनाका संकलन म-१ वीं शतीमें अवश्य हुआ होगा ।</p>
+<p>हाँ. यह सत्य है कि इस प्रन्थमें प्रचिन्न अंश अधिक बढ़ते गये हैं । इनका प्रथम खण्ड भी पीछेसे जोडा गया है तथा इसमें उत्तरोत्तर परिवर्दन और संवर्दन किया जाता रहा है। दितीय खण्डका स्वप्ना- ध्याय भी अर्वाचीन है तथा इसमें २८,२६ और ३० वें अध्याय तो और भी अर्वाचीन हैं। अतएव यह स्वीकार करनेमें किसी भी प्रकारका संकोच नहीं है कि इस प्रन्थका प्रणयन एक समयगर नहीं हुआ है. विभिन्न समयपर विभिन्न विद्वानोंने इस ग्रन्थके कलेवरको बढ़ानेकी चेष्टा की है। "मद्रवाहवचो यथा" का प्रयोग प्रमुख रूपसे १५ वें अध्याय तक ही मिलता है। इसके आगे इस वाक्यका प्रयोग बहुत कम हुआ है, इससे भी पता चलता है कि संभवतः १५ अध्याय प्राचीन भद्रवाहु संहिताके आधारपर लिखे गये होंगे । और आगेवाले अध्याय संहिता प्रन्थांकी परम्परामें रखनेके लिए या इसे वाराही संहिताके समान उपयोगी और प्राह्य बनानेके लिए, इसका कलेवर बढ़ाया जाता रहा है। श्री मुख्तार साहबने जो अनुमान लगाया है कि खालियरके भटारक धर्मभूपण श्री कृष्णका यह फल है तथा वामदेवने या उनके अन्य किसी शिष्यने यह प्रन्थ बनाया है, वह पूर्णतया सही तो नहीं है। हाँ इस अनुमानमें इतना अंश तथ्य है कि कुछ अध्याय उन लोगोंकी कृपासे जोड़े गये होंगे या परिवर्द्धित हुए होंगे। इस ग्रन्थके १५ अध्याय तो निश्रयतः प्राचीन हैं और ये भद्रवाहके वचनोंके आधारपर ही लिखे गये हैं। शैली और कम २५ अध्यायों तक एक सा है, अतः २५ अध्यायोंको प्राचीन माना जा सकता है।</p>
+<p>भद्रबाहु संहिताका प्रचार जैन सम्प्रदायमें इतना अधिक था, जिससे यह रवेताम्वर और दिगम्बर दोनों हो सम्प्रदायोंमें समान रूपसे समाहत थो । इसकी प्रतियौं पूना, पाटण, वम्बई, हेमचन्द्राचार्य जैन ज्ञानमन्दिर पाटण, जैन सिद्धान्त भवन आरा आदि विभिन्न स्थानोंपर पायी जाती हैं। पूनाकी प्रतिमें २६ वें अध्यायके अन्तमें वि० सं० १५०४ लिखा हुआ है और समस्त उपलब्ध प्रतियोंमें यहां प्रति प्राचीन है। अतः इस सत्यसे कोई इन्कार नहीं कर सकता है कि इसकी रचना वि॰ सं॰ १५०४ से पहले हो चुकी थी। श्री मुख्तार साहबका अनुमान इस लिपिकालसे खंडित हो जाता है और इन २६ अध्यायोंकी रचना ईस्वी सन् की पन्द्रहवीं शतीके पहले हो चुको थी। इस प्रन्थके अत्यधिक प्रचारका एक सवल प्रमाण यह भी है कि इसके पाठान्तर इतने अधिक मिलते हैं, जिससे इसके निश्चित स्वरूपके सम्बन्धमें कुछ भी नहीं कहा जा सकता । जैन सिद्धान्त भान आरा की दोनों प्रतियोंमें भी पर्याप्त पाठमेद मिलता है । अतः इस ग्रन्थको सर्वथा अष्ट या कल्पित मानना अनुचित होगा। इसका प्रचार इतना अधिक रहा है. जिससे रामायण और महाभारतके समान इसमें प्रचिन्न अंशोंकों भी बहुछता है । इन्हीं प्रचिन्न अंशोंने इस ग्रन्थकी मौलिकताको तिरोहित कर दिया है । अतः यह भदवाहके वचनोंके अनुसार उनके किसी शिष्य या प्रशिष्य अथवा परम्पराके किसी अन्य दिगम्बर विद्वान् द्वारा छिखा गया ग्रन्थ है । इसके आरम्भ के २५ अध्याय और विशेषतः १५ अध्याय पर्याप्त प्राचीन हैं। यह भी सम्भव है कि इनकी रचना वराह- मिहिरके पहले भी हई हो।</p>
+<p>भाषाकी इष्टिसे यह प्रन्थ अत्यन्त सरल है। व्याकरण सम्मत भाषाके प्रयोगोंकी अवहेलना की गई है। झुन्दोभंग तो लगभग ३०० श्लोकोंमें है। प्रत्येक अध्यायमें कुछ पद्य ऐसे अवश्य हैं जिनमें झुन्दो- भंग दोप है। व्याकरण दोप लगभग १२५ पर्योंमें विद्यमान है। इन दोपोंका प्रधान कारण यह है कि ज्योतिष और वैद्यक विषयके प्रन्थोंमें प्रायः भाषा सम्बन्धी शिथिलता रह जाती है। वाराही संहिता जैसे श्रेष्ठ ग्रन्थमें व्याकरण और छन्द दोप हैं, पर भद्रवाह संहिता को अपेचा कम ।</p>
+<p>सम्पादन और अनुवाद</p>
+<p>इस प्रन्थका सम्पादन 'सिंघी जैन ग्रन्थमाला' में मुद्रित प्रति तथा जैन सिद्धान्तभवन आराकी दो इस्तलिखित प्रतियोंके आधार पर हुआ है। एक प्रति पूज्य आचार्य महावीरकीत्तिजासे भी प्राप्त हई थी। मुद्रित प्रतिम और जैन सिद्धान्तमवनकी प्रतियोंमें बहुत अन्तर था। कई रछोक भवनकी प्रतियोंमें मुद्रित प्रतिकी अपेचा अधिक निकले । भवनकी दोनों प्रतियाँ भी आपसमें भिन्न थीं तथा आचार्य महावीर- कीत्तिजीकी हस्तलिखित प्रति भवनकी प्रतियोंकी अपेचा कुछ भिन्न तथा मुद्रित प्रतिमें उन्निखित वम्बईकी प्रतिसे बहुत कुछ अंशोंमें समान थी। प्रस्तुत संस्करणमें भवनकी ख/१७४ प्रतिका पाठ ही रखा गया है। अवशेष प्रतियांके पाठाम्तरोंको पादटिव्यगामें रखा गया है। प्रस्तुत प्रतिमें मुद्रित प्रतिकी अपेचा अनेक विशेषताएँ हैं। कुछ पाठाम्तर तो इतने अच्छे हैं, जिससे प्रकरणगत अर्थ स्पष्ट होता है और विषयका विवेचन भी स्पष्ट हो जाता है। इमने मु॰ के द्वारा मुद्रित प्रतिके पाठको स्चित किया है। सु॰ A से हमारा संकेत यह है कि आचार्य महाबीरकी चिंत्रीकी प्रतिमें वह पाठ मिलता है। आचार्य महावीर- कोसिंकी प्रति उनके हाथसे स्वयं कहोंसे प्रतिलिपि की गयी थी और उसमें अनेक स्थलों पर बगलमें</p>
+<p>प्रस्तावना पाठान्तर भी दिये गये ये । यह प्रति हमें १५ अध्याय तक मिली तथा इसके आगे एक दूसरे रजिस्टरमें ३० वाँ अध्याय और एक प्रथक रजिस्टरमें कुछ फ़टकर शकन और निमित्त सम्बन्धी श्लोक लिखे थे। फुटकर रलोकोंमें अध्यायका संकेत नहीं किया गया था, अतः हमने उन रलोकोंको इस प्रन्थमें स्थान नहीं दिया। ३० वें अध्यायको परिशिष्टके रूपमें दिया गया है। उपयोगी विषय होनेके कारण इस अध्यायको भी अनुवाद सहित दिया जा रहा है।</p>
+<p>जिस प्रतिका पाठ इस ग्रन्थमें रखा गया है. उसके मात्र २७ अध्याय ही हमें उपलब्ध हए हैं। भवनकी दूसरी प्रतिमें २६ अध्याय हैं। दोनों ही प्रतियोंके देखनेसे ऐसा लगता है कि इनकी प्रतिलिपि विभिन्न प्रतियांसे की गयी है। प्रन्थ समाप्ति सुचक कोई चिह्न या पुष्पिका नहीं दी गयी है, अतः प्रतिलिपिकालकी जानकारी नहीं हो सकी।</p>
+<p>अनुवादके पश्चात् प्रत्येक अध्यायके अन्तमें विवेचन लिखा गया है। विवेचनमें वाराही संहिता, अद्भुतसागर, वसन्तराजशाकुन, मुहूर्त्तगणपति, वर्षप्रवोध, बृहत्पाराशरी, रिष्टसमुचय, केवलज्ञानप्रश्न- चुड़ामणि, नरपतिजयचर्या, भविष्यज्ञान ज्योतिष, एवरोडे एस्ट्रोलाजी, केवलज्ञानहोरा, आयज्ञानतिलक, ज्योतिपसिद्धान्तसारसंग्रह, जातककोडपत्र, चन्द्रान्मीलन प्रश्न, ज्ञानप्रदीपिका, दैवज्ञकामधेनु, ऋषिपुत्र- निमित्तशास्त्र, बृहदुज्योतिषार्णव, सुवनदीपक एवं विद्यामाधवीयका आधार लिया गया है। विवेचनमें उद्ररण कहींसे भी उद्घत नहीं किये हैं। अध्ययनके बलसे विषयको पचाकर तत् तत् प्रकरणमें विषयसे सम्बद्ध विवेचन लिखा गया है। विषयके स्पष्टीकरणकी दृष्टिसे ही यह विवेचन उपयोगी नहीं होगा. बल्कि विषयका साङ्गोपाल अध्ययन करनेके लिए उपयोगी होगा । प्रत्येक प्रकरण पर उपलब्ध ज्योतिष ग्रन्थोंके आधार पर निचोड़ रूपमें विवेचन लिखा गया है। यद्यपि इस विवेचनको ग्रन्थ वट जानेके भयसे संचिप्त करनेकी पूरी चेष्टा की गयी है; फिर भी सैकड़ों प्रन्थोंका सार एक ही जगह प्रत्येक प्रकरणके अन्तमें मिल जायगा । अन्य ज्योतिवेत्ताओंका उस प्रकरणके सम्बन्धमें जो नया विचार मिला है उसे विवेचनमें रख दिया गया है। पाठक एक ही प्रन्थमें उपलब्ध समस्त संहिता शाखका सार भाव प्राप्त कर सकेगा, ऐसा हमारा पूर्ण विश्वास है।</p>
+<p>अनुवाद तथा विवेचनमें समस्त पारिभाषिक शब्दोंको स्पष्ट कर दिया गया है । पारिभाषिक शब्दों पर विवेचन भी लिखा गया है। अतः प्रथक पारिभाषिक शब्द सूची नहीं दी जा रही है। यतः शब्द- सूची पुनरावृत्ति ही होगी।</p>
+<p>अनुवादमें शब्दार्थकी अपेदा भावको स्पष्ट करनेकी अधिक चेष्टा की है । सम्बद्ध रखोकोंका अर्थ एक साथ लिखा गया है। इस ग्रन्थका हिन्दी अनुवाद अभी तक नहीं हुआ तथा विषयको दृष्टिसे इसका अनुवाद करना आवश्यक था। ज्योतिप विषयक निमित्तोंकी जानकारीके लिए इसका हिन्दी अनुवाद अधिक उपयोगी होगा । संहिता शाखके समग्र विषयोंकी जानकारी इस एक ही प्रन्थसे हो सकती है ।</p>
+<p>आत्म-निवेदन</p>
+<p>भद्रबाह संहिताका अनुवाद करनेकी बलवती इच्छा केवलज्ञानप्रश्न-चढामणिके अनुवादके अनन्तर ही उत्पन्न हुई । सन् ११५६ में इस कार्यको हाथमें लिया । जैन सिद्धान्त भवन, आराकी दोनों हस्त- छिखित प्रतियोंका मिलान मुद्रित प्रतिसे करनेके पश्चात् यह निश्चय किया कि खा १७४ प्रतिका पाठ अधिक उपयोगी है, अतः इसे ही मूल पाठ मानकर अनुवाद कार्य किया जाय । इधर-उधरके अनेक व्यासंगोंके कारण कार्य मन्धरगतिसे चलता रहा । हाँ, सदाकी प्रवृत्तिके अनुसार प्रन्थका कार्य समाप्त करके भारतीय ज्ञानपीठके मन्त्री श्री अयोध्याप्रसाद गोयलीयकी सेवामें इसे अवलोकनार्थं भेज दिया । उन्होंने अपनी कार्य प्रणालीके अनुसार प्रन्थमालाके संपादक श्रो डा० हीरालालजी जैन, निर्देशक प्राकृतिक जैन विद्यापीठ, मुजफ्फरपुर तथा श्री डा॰ ए॰ एन॰ उपाध्ये कोल्हापुरके यहाँ इस ग्रन्थकी पाण्डलिपिको भेज दिया। कुछ समयके पश्चात् भी डा॰ हीरालालजी साहबका एक सूचना पत्र मिला और उनकी सूचनाओंके अनुसार संशोधन, परिवर्तन कर पुनः ग्रन्थको ज्ञानपीठ भेज दिया ।</p>
+<p>में प्रन्थमालाके संपादक उपयुक्त डाक्टर द्वयका अत्यन्त आभारी है, जिन्होंने इस ग्रन्थके प्रकाशन का अवसर तथा अपने बहमूल्य सुमाव दिये । श्री अयोध्याप्रसादजी गोयलीय, मन्त्री भारतीय ज्ञानपीठ, काशीका भी कृतज्ञ हैं, जिनकी उत्साह वर्धक प्रेरणाएँ सर्वदा साहित्य-सेवाके लिए मिलती रहती हैं। परामर्शं रूपमें सहायता देनेवाले विदानोंमें आचार्यं श्री राममोहनदासजी एम० ए० संस्कृत और प्राकृत विभागाध्यच हरप्रसाद जैन कालेज, आरा: श्री पं० लचमणजी त्रिपाठी व्याकरणाचार्य, राजकीय संस्कृत विद्यालय आरा. श्री प्रेमचन्द जैन साहित्याचार्य, बी० ए० ह० दा० जैन स्कूल आरा एवं श्री अमरचन्द तिवारी आगरा प्रसृति विद्वानोंका आभारी हैं । प्रफसंशोधन श्री पं० महादेवजी चतुर्वेदी व्याकरणाचार्यने किया है मैं आपका भी अत्यन्त आभारी हैं।</p>
+<p>श्री जैनसिद्धान्तभवन आराके विशाल ग्रन्थागारसे विवेचन लिखनेके लिए संकड़ों ग्रन्थोंका उपयोग किया, अतः भवनका आभार स्वीकार करना परमावश्यक है ।</p>
+<p>प्रफर्मे कई गलितयाँ छट गई हैं, विज्ञ पाठक संशोधन कर लाभ उठायेंगे । इसमें प्रफ संशोधकका दोप नहीं है; दोप मेरा है, यतः मेरी लिपि कुछ अस्पष्ट और अवाच्य होती है, जिससे प्रफ सम्बन्धी बुटियोंका रह जाना आवश्यक है । सम्पादन, अनुवाद और विवेचनमें प्रमाद एवं अज्ञानतावश अनेक ब्रुटियाँ रह गई होंगी, कृपाल पाठक उनके लिए चमा करेंगे । यह भद्रबाह संहिताका प्रथम भाग ही है। अवशेष मिल जाने पर इसका द्वितीय भाग सानुवाद और सविवेचन प्रकाशित किया जायगा। क्योंकि ज्योतिष और निमित्तशाखकी इष्टिसे यह प्रन्थ उपयोगी है। जिन कुपालु पाठकोंके पास या उनकी जानकारीमें इसके अवशेष अध्याय हों, वे सुचित करनेका कष्ट करेंगे । हरप्रसाददास जैन कालेज, आरा</p>
+<p>नेमिचन्द्र शास्त्री</p>
+<p>संस्कृत एवं प्राकृत विभाग</p>
+<p>22-20-45 we but taken ment i i it we again fagte or town we trains builts forward your then fatt marching building your the an art it.<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">2</a></sup></p>
+<p>the second of get a first and</p>
+<p>विषय-सूची प्रथम अध्याय</p>
+<p>8-88</p>
+<p>खच्ग</p>
+<p>चिह्न मंगलाचरण ग्रन्थ उत्थानिका</p>
+<p>लग्न</p>
+<p>99 V रचनाका उद्देश्य</p>
+<p>मेष स्वरूप प्रतिपाद्य विषयोंकी तालिका</p>
+<p>वृष स्वरूप</p>
+<p>मिथुन स्वरूप उल्का पस्विप</p>
+<p>ककं स्वरूप</p>
+<p>AND ADDRESS TOP विद्युत्</p>
+<p>सिंह स्वरूप ११</p>
+<p>कन्या स्वरूप अञ्ज सन्ध्या</p>
+<p>तुला स्वरूप मेघ</p>
+<p>वृश्चिक स्वरूप</p>
+<p>धनु स्वरूप वात</p>
+<p>KAR AUDIN प्रवर्षण</p>
+<p>मकर स्वरूप गन्धवनगर</p>
+<p>कुम्भ स्वरूप गर्भ</p>
+<p>मीन स्वरूप</p>
+<p>द्वितीय अध्याय</p>
+<p>82-32 यात्रा उत्पात</p>
+<p>भद्रबाहु स्वामीका उत्तर प्रहचार</p>
+<p>विकारका स्वरूप / ग्रहयुद्ध</p>
+<p>उत्पातका स्वरूप वातिक या अर्घकाण्ड</p>
+<p>उल्काओंकी उत्पत्ति रूप, प्रमाण, फल और स्वप्न</p>
+<p>आकृतिका वर्णन मुहूत्तं</p>
+<p>उल्काका स्वरूप तिथि</p>
+<p>उल्काके विकार तिथियोंकी संज्ञाएँ</p>
+<p>धिण्यका स्वरूप और फल पचरन्ध्र तिथियाँ</p>
+<p>अशनिका स्वरूप और फल मासञ्जून्य तिथियाँ</p>
+<p>शुभ और अशुभ उल्काएँ दग्ध, विष और हुताशन संज्ञक तिथियाँ</p>
+<p>उल्काओंका वैज्ञानिक विवेचन करणका स्वरूप</p>
+<p>उल्काओंके माग करणांके स्वामी</p>
+<p>उल्काओंके भेद</p>
+<p>पुण्यमयी उल्काओंका फल निमित्त</p>
+<p>अनिष्ट सूचक और भयप्रद उल्काएँ शकुन</p>
+<p>उल्काओंका विशेष फल पाक</p>
+<p>तृतीय अध्याय</p>
+<p>88-33 ज्योतिष</p>
+<p>उल्काओं द्वारा नचत्र ताडनका फल वास्तु</p>
+<p>नील वर्णकी उल्काओंका फल दिव्येन्द्र सम्पदा विखरी हुई उल्काओंका फल</p>
+<p>नचत्रयोगके अनुसार उल्काओंका फल सिंह-व्याघादिके आकारकी उल्काओंका फलादेश ३७</p>
+<p>कमल, बूच, चन्द्रादिके आकारकी उल्काओंका उल्का, अशनि और विद्युत्का फल अग्रभागादिके अनुसार उल्काओंके गिरनेका फल ३७</p>
+<p>सन्ध्याकालीन उल्काओंका विशेष फल स्नेह-युक्त और विचित्र वर्णकी उल्काओंका फल १७</p>
+<p>राष्ट्रचातक उल्कापात रयामवर्णकी उल्काओंका फल</p>
+<p>कुषिफलादेश सम्बन्धी उल्कापात अग्नि, मंजिष्ठ, नील आदि विभिन्न वर्ण और</p>
+<p>फसलकी अच्छाई-बुराई ज्ञात करनेके लिए तलवार, क्षरिका आदि विभिन्न आकृतियों की</p>
+<p>उल्का निमित्तका विचार उल्काओंका फल</p>
+<p>उल्काओंका वैयक्तिक फलादेश वाह्यणादि वणौंके लिए उल्काओंका इष्टानिष्ट फल १म</p>
+<p>ब्यापारिक फल दिशाओंके अनुसार उल्काओंका फल</p>
+<p>अन्नके भावको बतलानेवाला उल्कापात वत्साकार उल्काका फल</p>
+<p>रोग और स्वास्थ्य सम्बन्धी फलादेश हाथी, मगरके आकारकी उल्काओंका फल</p>
+<p>चतुर्थ अध्याय</p>
+<p>38-80 गड्गड़ाती उल्काओंका फल</p>
+<p>परिवेपोंके मेद वेगवाली, कठोर आदि नाना तरहकी उल्काओं</p>
+<p>परिवेपोंका स्वरूप का फल</p>
+<p>परिवेषोंके कतिपय फछादेश अष्टापद, पद्म, आंवृत्त, चन्द्र, सूर्य आदि</p>
+<p>चौंदी और कबूतरके समान चन्द्र परिवेष आकारोंकी उल्काओंका फलादेश</p>
+<p>वर्षां सुचक चन्द्रपरिवेष नचत्रोंको छोड्कर गमन करनेवाली उल्काका फल २०</p>
+<p>चन्द्रोदयकालीन परिवेषका फल आकमण करनेवाले व्यक्तिके लिए चन्द्रादि प्रहों</p>
+<p>उदयके अनन्तर होनेवाले चन्द्रपरिवेषका फल का वल</p>
+<p>स्य परिवेषका फल विद्युत् संज्ञक उल्का और उसका फल</p>
+<p>समस्त दिन रहनेवाले परिवेषका फल उल्काके गिरनेका स्थानानुसार फल</p>
+<p>धान्यनाश, ईति-भीति एवं वृत्तादिके फलसुचक राजभय सुचक उल्काएँ</p>
+<p>परिवेष चारों वर्णोंके लिए भयोखन करनेवाली उल्काएँ</p>
+<p>वर्णानुसार परिवेषोंके फल स्थायी नागरिकोंको भय सुचक उल्काएँ</p>
+<p>गाय मरण सुचक परिवेष अंस्तकालीन उल्काओंका फल</p>
+<p>महामारी सुचक परिवेष प्रतिलोम मार्गसे जानेवाली उल्काएँ</p>
+<p>नचत्र और ग्रहानुसार परिवेष भयोत्पादक, जयसूचक और वधसूचक उल्काएँ</p>
+<p>दिशाके अनुसार परिवेषोंका फल सेनाओंके लिए उल्काओंका फल</p>
+<p>तिकोने परिवेषोंका फल परिधाका स्वरूप</p>
+<p>चौकोन परिवेषोंका फल विभिन्न मागाँसे गिरनेवाली उल्काओंका सेनाके</p>
+<p>अर्धवन्द्राकार एवं अट्टालिकाके सहश परिवेप</p>
+<p>परिवेषको अन्य ग्रहोंके आच्छादित करनेका फछ ३म लिए फल</p>
+<p>पूर्व-पश्चिमकी सन्ध्याओंके अनुसार परिवेषका बिम्मरूप उल्काका फल जन्म नचत्रमें बाणसदृश गिरनेवाली उल्काका</p>
+<p>দ্দন্ত</p>
+<p>परिवेप द्वारा ग्रहोंके अवरुद करनेका फल पापरूप उल्काओंका फल</p>
+<p>परिवेपोंका साधारण फलादेश तिथि, नचत्र आदिके अनुसार शुभाशुभका कथन २५</p>
+<p>उदयास्तकाल, मध्याह्वकालके परिवेषका आकार और वर्णके अनुसार उल्काओंका फल</p>
+<p>विशेष फल</p>
+<p><em>Scan pages 18–67 of the <a href="https://www.indianculture.gov.in/rare-books/title=भद्रबाहु_संहिता/nid=2563843">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p56-1">
+<p>म वें अध्यायके द्वितीय रलोकमें बुधकी सौम्या, विमिश्रा, संचिन्ना, तीवा, घोरा, दुर्गा और पापा ये सात प्रकारकी गतियाँ बतलायी गयी हैं। वा॰ सं॰ के ७ वें अध्यायके म वें श्लोकमें बुधकी प्राकृता, विमिश्रा, संचिष्ठा, सीचगा, योगान्ता, घोरा और पापा इन गतियोंका उल्लेख किया है। तुलना करनेसे ज्ञात होता है कि भ० सं० में जिसे सौम्या कहा है, उसीको वा० सं० में प्रकृता; जिसे भ० सं० में तांवा कहा है, उसे वा० सं० में तीचगा; भ० सं० में जिसे दुर्गा कहा है, उसे वा० सं० में योगान्ता कहा है। इन गतियोंके फलादेशोंमें भी अन्तर है । वाराहमिहिरने सभी प्रकारकी गतियोंकी दिन संख्या भी बतलायी है, जब कि भ० सं० इस विपयपर मौन है। अस्त, उदय और वक्री आदिका कथन भ० सं० में कुछ अधिक है, जब कि वा॰ सं॰ में नाम मात्रको है।</p>
+<p>अंगारकचार, राहुचार, केतुचार, सूर्यचार और चन्द्रचारमें भी दोनों प्रन्थोंमें वर्णनोंकी बहुत कुछ समता है। कतिपय रलोकोंके भाव ज्यों-के-स्यों मिलते हैं।</p>
+<p>भद्रबाहुसंहिताका अंगारकचार विस्तृत है, वाराहीसंहिताका संचित । वर्णन प्रक्रियामें भी दोनोंमें अन्तर है। भद्रवाहुसंहितामें (अ० ११; रलोक ११) मंगलके वक्रीका कथन करते हुए कहा है कि मंगलके उण्ण, शोपमुख, व्याल, लोहित और लोहमुद्रर ये पाँच प्रधान वक हैं। ये वक मंगलके उदय नचुत्रोंकी अपेचासे बताये गये हैं । वाराही संहितामें ( अ० ६ श्लो० १-५ ) उष्ण, अश्रमुख, व्याल, रुधिरानन और असिमसल इन वक्रोंका उल्लेख किया है। इन वक्रोंमें पहले और तीसरे वकके नाम दोनोंमें एक हैं, शेष नाम भिन्न हैं। दूसरी बात यह है कि भ० सं० में सभी वक उदय नचत्रोंके अनुसार वर्णित हैं, किन्तु वाराही संहितामें व्याल, रुधिरानन और असिमुशलको अस्त नचत्रोंके अनुसार बताया गया है । भ० संवर्मे ( ११; २५-३४ ) कहा गया है कि क्रत्तिकादि सात नचत्रोंमें गमन करे तो कष्ट: माधादि सात नचत्रोंमें मंगल विचरण करे तो भय, अनुराधादि सात नचत्रोंमें विचरण करे तो अनीति: धनिष्ठादि सात नचत्रोंमें विचरण करे तो निन्दित फल होता है। वा॰ सं॰ ( ६: ११-१२ ) में बताया गया है कि रोहिणी, अवण, मूल, उत्तराफालगुनी, उत्तरापाढा, उत्तराभाइपद या ज्येष्टा नचत्रमें मंगलका विचरण हो तो मेघोंका नाश एवं अवण, मधा, पुनर्वसु, मूल, हस्त, पूर्वाभाइपद, अश्विनी, विशाखा और रोहिणी नचत्रमें विचरण करता है तो शुभ होता है । इस प्रकार वाराही संहितामें समस्त नचत्रों पर मंगलके विचरणका फल नहीं. जब कि भड़बाह संहितामें है । भ० सं० ( ११, १ ) में प्रतिज्ञानुसार मंगलके चार, प्रवास, वर्ण, दीक्षि, काष्टा, गति, फल, वक और अनुवकका फलादेश बताया गया है ।</p>
+<p>राहचारका निरूपण भद्रवाह संहिताके २० वें अध्यायमें और वाराही संहिताके पाँचवें अध्यायमें आया है । वाराही संहितामें यह प्रकरण खुब विस्तारके साथ दिया गया है, पर भद्रवाह संहितामें संचिन्न रूपसे आया है । भड़वाह संहिता ( २०; २, ५७ ) में राहुका श्वेत, सम, पीत और कृष्ण वर्ण क्रमशः बाहण, चत्रिय, वैश्य और छाद्रोंके लिए शुभाशुभ निमित्तक माना गया है, पर वाराही संहिता ( ५:&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>same rand true while means that there and finished to make average million to second make the</p>
+<p>of failing the may man first failing of many long of</p>
+<p>A [Skt.] </p>
+<p>[Skt.] A</p>
+<p>[Skt.] &amp; [Skt.] </p>
+<p>Step in such and there is a strength of the state of the second state of the second state of the second state of the second state of the second state of the second state of the second state of the second state of the secon</p>
+<p>the second water a second dample and a tax store the second to a</p>
+<p>frei utebentelleen fer forb fingliteit tiesteren fie fres ball- [Skt.] O station down to be an an and an annexe but the state of the second&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: भद्रबाहुसंहिता">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+भद्रबाहुसंहिता
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: विषय-सूची">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+विषय-सूची
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

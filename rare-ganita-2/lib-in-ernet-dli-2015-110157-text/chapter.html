@@ -1,0 +1,2446 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-110157-text/chapter.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="chapter-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=627264b20b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. पञ्चसिद्धान्तिका - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. पञ्चसिद्धान्तिका
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Pañcasiddhāntikā of Varāhamihira (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-panchasiddhantika.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE PAŇCHASIDDHÂNTIKÂ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. पञ्चसिद्धान्तिका
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. पञ्चसिद्धान्तिका
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 पञ्चसिद्धान्तिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. पञ्चसिद्धान्तिकाप्रकाशिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER I. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-determination-of-nakshatras-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER II. DETERMINATION OF NAKSHATRAS, ETC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-paulisa-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER III. PAULISA SIDDHÂNTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-on-the-moon-s-becoming-visible.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER V. ON THE MOON'S BECOMING VISIBLE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-lunar-eclipses-according-to-the-paulisa-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VI. LUNAR ECLIPSES (ACCORDING TO THE PAULISA SIDDHÂNTA.)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-solar-eclipses-according-to-the-paulisa-siddhant.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VII. SOLAR ECLIPSES, ACCORDING TO THE PAULISA SIDDHÂNT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-solar-eclipses-according-to-the-romaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER VIII. SOLAR ECLIPSES, ACCORDING TO THE ROMAKA SIDDHANTA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-lunar-eclipses-according-to-the-surva-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER X. LUNAR ECLIPSES, ACCORDING TO THE SURVA SIDDHANTA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-on-the-projection-of-eclipses-according-to-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XI. (On the projection of eclipses according to the Sûrya Siddhânta).
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-paitamaha-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XII. PAITÂMAHA SIDDHÂNTA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-on-the-constitution-of-the-universe.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XIII. ON THE CONSTITUTION OF THE UNIVERSE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-on-astronomical-instruments-observations-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XIV. ON ASTRONOMICAL INSTRUMENTS, OBSERVATIONS AND THE LIKE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-the-secrets-of-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XV. THE SECRETS OF ASTRONOMY,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-the-mean-motions-of-the-planets-according-to.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVI. THE MEAN MOTIONS OF THE PLANETS, ACCORDING TO THE SURVA SIDDHANTA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-the-true-motions-of-the-planets.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XVII. THE TRUE MOTIONS OF THE PLANETS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-on-the-courses-of-the-planets.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XVIII. ON THE COURSES OF THE PLANETS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 पञ्चसिद्धान्तिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: पञ्चसिद्धान्तिका<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 पञ्चसिद्धान्तिका<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>TY STENS! त्र्राय पञ्।सद्धान्तिका वराजमिहरतताऽऽरम्यते।</p>
+<p>श्रीरामचाय नमः ।</p>
+<p>श्रीरामचन्द्राय नम: । दिनकरवसिष्टपूर्वान्</p>
+<p>दिनकरवसिष्ठप्रवीन विविधमनींद्रान् प्रयाम्य भन्त्यादे। ।</p>
+<p>विविधमुनीन्द्रान् प्रणम्य भत्त्यादे। । जनकं गुरुं च शास्त्रे</p>
+<p>जनकं गुरुं च शास्त्रे</p>
+<p>येनास्मिन्न: कृते। बाध: ॥ १ ॥ येनास्मिन्न: कृतेा बाेधः ॥ १ ॥ पूर्वाचार्यमतेभ्ये।</p>
+<p>पूर्वाचार्यमतेभ्या यक्रेष्टलघुस्फुटं बीजं ।</p>
+<p>यदाच्छेष्ठं लघु स्फूटं बीजम् । तत्कृदिहावि कि लमहं</p>
+<p>तत्तदिहाविकलमहं</p>
+<p>रहस्यमभ्युदाते। वक्तुम् ॥ २ ॥ रहस्य मभ्युदाते। वतुं ॥ २ ॥ गैलिशरोमकवासि-</p>
+<p>पौलिशरोमकवासि-</p>
+<p>ष्ठसारपैतामह्तास्तु चिद्धान्ता: । ष्ट्रसारपैतामहाम्र पंच सिद्धांताः । पंचभ्ये। द्वावाद्ये।</p>
+<p>पञ्चभ्ये। द्वावाद्ये।</p>
+<p>व्याख्याते। लाटदेवेन ॥ ३ ॥ व्याख्याते। लाटदेवेन ॥ ३ ॥</p>
+<p>पोलिशकृत: स्फुटेाऽसे। पैलिगतिथि स्फटोसे।</p>
+<p>तस्यासन्नस्तु रोमकप्रोत्तः । तस्यासन्नम् रोमकः प्रोक्तः ।</p>
+<p>स्पष्टतरः सावित्रः स्पष्टतरः सावित्रः</p>
+<p>परिशेषा दुरविभ्रष्टा ॥ ४ ॥ परिशेषा दुरविभ्रष्ट्री ॥ ४ ॥</p>
+<p>यत्तन्परं रहस्यं यत्तत्परं रहस्यं</p>
+<p>भ्रमति मतियंच तन्त्रकाराणाम् । भगति मतियंच तंचकाराणां ।</p>
+<p>तदहमपहाय मत्सर- तटहमपहाय मत्सर-<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">1</a></sup> सममंडलचंटेाटय-</p>
+<p>सममग्रडलचन्दे।टय- यं बळेप्रानिता [ ड ] वळाया ।</p>
+<p>यन्त्रच्छेद्यानि शाङ्कषच्छाया । उपकरणादात्तच्या-</p>
+<p>उपकरणादात्तच्या- वलंबकापक्रमाद्यानि ॥ ० ॥</p>
+<p>वलम्बकापक्रमाद्यानि ॥ ० ॥ सप्राश्विवेटसंख्यं</p>
+<p>सप्राध्विवेदसङख्यं</p>
+<p>शककालमपास्य चेपशुकादी। शककालमपास्य चेत्रशुकादी । त्रद्वास्तमिते भाने।</p>
+<p>न्नद्वास्तमिते भाने। यवनपरे साम्यदिवसादो ॥ ८ ॥</p>
+<p>यवनप्रे सेामदिवसादो ॥ ८ ॥ मासीकृते समासे</p>
+<p>मासीकृते समासे द्विष्टे सप्राहते ष्रयमपचे ।</p>
+<p>द्रिष्ठे समाहतेऽष्ट्रयमपत्रेः ।</p>
+<p>लच्चेर्यताऽधिमासे- लब्धेयंता धिमासे-</p>
+<p>स्तिं यद्घस्तिषियुते। द्विष्ठ: ॥ ६ ॥ स्तिंशघ्रस्तिशियतो दिष्टः ॥ ६ ॥</p>
+<p>298 रुद्रघः समनुशरो</p>
+<p>रुद्रघः समनुशरो लब्धोने। गुगखसप्रभिर्द्यगगः ।</p>
+<p>लब्धोने। गुगाखसप्रभिर्दागगा: । रोमकसिद्धांते। यं</p>
+<p>रोमकसिद्धान्तेऽयं नातिचिरे पैलिशे प्येवं ॥ १० ॥</p>
+<p>नातिचिरे पैोलिशेऽप्येवम् ॥ १० ॥</p>
+<p>일종도 दिघा साष्टानवरस-</p>
+<p>दिघ्रासाष्ट्रा नवरस-</p>
+<p>दिवसा चटतुसमनबभक्ताः । दिवसा कृर्तुसमनवभक्ता: । पोलिशमते धिमासा-</p>
+<p>पैलिशमतेऽधिमासा- स्त्रिकृतदिनान्यवमधंशेषा ॥ ११ ॥</p>
+<p>स्त्रिच्हतुदिनान्यवमधंचेपः ॥ ११ ॥ ? নিছিত্রখন আঁত ব্যা-</p>
+<p>নিখিত্রম মত্রা- टधिमासाथै स्वरांत्वरैः कान्देः ।</p>
+<p>टधिमासाथै स्वराम्यरेकाच्देः । त्रवमायै पंचकृता-</p>
+<p>श्रवमार्थं पञ्चकृता द्रिकमितेस्तिथिशिवाशेश्व: ॥ १२ ॥</p>
+<p>दिनिमितेस्तिथिशिवांशेश्व ॥ १२ ॥ ? श्रधिमासकेष भयो।</p>
+<p>श्रधिमासकेषु भूये। प्येकीकत्तंखपंचकेंद्रियांशेष ।</p>
+<p>ऽप्येकोकनै स्वपञ्चकेन्द्रियांश्रेषु । देयावमेषु हेये।</p>
+<p>देये।ऽवमेष हेये। नवसप्रदिचिखयमेषु ॥ १३॥</p>
+<p>नवसप्रदिचिखयमेष् ॥ १३ ॥ ? 9. यत्र छेद्यानि सागरवछाया. उपकार° 'लम्बपक'- c. भाम्यविवसाद्यः - E. द्विस्ये. द्विस्य: - 90. 'सिछम्से या - १९ दिग्धाः १० साष्टानवरसा हरद क्तुसप्त° वमसंसेवः - १२. तिथिदग्रदयादमांग्रदींधमासाधे स्वराम्बरेः काब्देः हिर्सस्यतीस्तिचिधिवांग्रेश्च - १३. श्रधिमास्रयेषु. खपझ्वकीन्ट्रया ५५०. देयेविमेट्रुष्टेयेग्यव - वर्षायते धृतिव्रे</p>
+<p>वर्षायुत्ते धृतिव्ने नववसुगुगरसरसाः स्युरधिमासाः ।</p>
+<p>नववसुगुगरसरसाः स्यरधिमासाः । साविचे शरनवर्खे-</p>
+<p>साविचे शरनवखे दि[या] योवाशास्तिचिप्रलया: ॥ ९४ ॥</p>
+<p>न्दियागेवाशास्तिष्ठिप्रलया: ॥ १४ ॥ रेामकयुगमर्केंद्वो-</p>
+<p>रोमकयुगमर्केन्द्वेा- वर्षाग्याकाशपंचवसुपद्या: ।</p>
+<p>र्वधार्य्याकाशवज्जवस्पत्ता: । खेंद्रियदिशे। धिमासा:</p>
+<p>खेन्दियदिशेऽधिमासाः स्वकृतविषयाष्ट्रयप्रलया: ॥ ९५ ॥</p>
+<p>स्वरकृतविषयाष्ट्रय: प्रलया: ॥ ९५ ॥ यगवर्षमासपिंडं</p>
+<p>यगवर्षमासपिगडं रविमानं साधिभासकं वांदं ।</p>
+<p>रविमानं साधिमासकं चान्द्रम् । ग्रवमघिहीनं सावन-</p>
+<p>त्रवमविह्वीनं सावन- मेटवमब्दान्वितं चाचे ॥ १६ ॥</p>
+<p>मेन्दवमब्दान्वितं चार्चम् ॥ १६ ॥ मुनियमयमद्वियुक्ते</p>
+<p>मुनियमयमद्वियुक्ते</p>
+<p>द्युगयो शून्यद्विपञ्चयमभक्ते । द्यगणे ग्रन्यद्विपंचयमभक्ते ।</p>
+<p>प्रतिराशि खर्तुदहने- प्रतिराश्वखर्तुदह्तने-</p>
+<p>र्लच्धं वर्षाणि यातानि ॥ १० ॥ लब्धं वर्षाणि पातानि ॥ १९ ॥</p>
+<p>तानि प्रपन्नसहिता- तानि प्रपत्नसहिता-</p>
+<p>न्यग्निगुणान्यङघिवर्जितानि हरेतु । न्यग्निगुगान्यब्धिवर्जिता हरेत् ।</p>
+<p>सप्रभिरेत्रं शेषं सप्रमिरेवं शेषे।</p>
+<p>वर्षाधिपतिः क्रमात् सूर्यात् ॥ १८ ॥ वषाधिपति: क्रमात्स्योत् ॥ १८ ॥</p>
+<p>षिंगदुक्ते मासाः चिंशदुक्ते मासाः</p>
+<p>प्रपन्नसहिता द्विसङ्ग्राः कार्याः । प्रपन्नसंहिता द्विसंगुणा: कार्या: ।</p>
+<p>सप्रीद्धुतावशेषे समादुतावशेषे</p>
+<p>मासाधिपतिस्तचेवाकीत् ॥ १९ ॥ मासाधिपनिस्तचैवाकीत् ॥ १९ ॥</p>
+<p>सप्रोद्धते दिनेश- समादुते दिनेश-</p>
+<p>स्तिगुणे। व्येके। युत्तश्च होराभिः । स्तिगुगोध्येकश्वहोरादिः ।</p>
+<p>पञ्चन्नः सम्रहता पंचचे सप्रहते</p>
+<p>विज्ञेग्र: कालहोरेश: ॥ २० ॥ विच्चेया कालहोरेशा: ॥ २० ॥</p>
+<p>वर्षाधिपश्चत्या वर्षाधिपश्चत्रय</p>
+<p>मासाधिपतिस्तथा तृतीयेाऽन्य: । मासाधिपतिस्तथानते। योन्य: । ९४. धूतिये· विखेन्डिया ऱ्या - ९५. केन्द्रोर्द्र °दझ्वयेस्तुपत्ताः °धिमासाः स्थात्कतविषयांष्टयः - ९६. युग- वर्षयां सपिगडं ताचे - १० गतिराध्व'- १८ 'सहितान्यधिवर्जितानि हरेत्. 'पतिक' - ११. प्रमवसहिताः ·चेवार्च्चात् - २० धिजेयकायठेारेवः - होराधिपश्चषष्ट्री</p>
+<p>होराधिपश्च बब्रो निरंतरं दिव[स]नायश्च ॥ २१ ॥</p>
+<p>निरन्तरं दिवसनायश्व ॥ २१ ॥</p>
+<p>वर्षे यदास्य फलं वर्षे यदास्य फलं</p>
+<p>मासे च मुनिप्रगीतमालेक्य । मासे च मुनिप्रगीतमालाक्य ।</p>
+<p>(ततत्फलं प्र) वच्चे वस्ते</p>
+<p>होरातन्त्रे।तरविधाने: ॥ २२ ॥ होरातंचेात[र]विधानै: ॥ २२ ॥</p>
+<p>दागणे रूपाभ्यधिके द्यगणे रुपाभ्यधिके</p>
+<p>पञ्चलेगुगोद्धतेऽच मासाः स्युः । पंचर्तुगुगेधितेय मासा स्यः । चिंशद्वत्ते शेषं</p>
+<p>चिंशदुक्ते शेषं त्तेयं राश्यंशवेंद्रायां ॥ २३ ॥</p>
+<p>च्चेयं राश्यंश्वकेन्द्राणाम् ॥ २३ ॥</p>
+<p>कमलादुव: प्रजेश: कमले।द्ववाप्रजेमा स्वर्ग्ये शस्त्रंदमान्यवासांसि ।</p>
+<p>स्वर्गीशश्चन्दमान्यवासांसि । कमलानलांतरवय:</p>
+<p>कमलानलान्तरवय: श्वर्शोदगोनियतयः क्रमशः ॥ २४ ॥</p>
+<p>शशीन्द्रगोनिक्तेतयः क्रमशः ॥ २४ ॥ हरभवगृहपितृचस्या-</p>
+<p>हरभवगृह्णितृवरुणा</p>
+<p>वलदेवसमीरगो। यमश्चेव । वलदेवसमीकरगी। यमश्चेव ।</p>
+<p>वाक श्रीधनदे। गिरये। वाक्स्रीधनदेगिरये। धानी वेधा पर: पुरुष: ॥ २१ ॥</p>
+<p>धाची वेधाः परः पुरुषः ॥ २५ ॥</p>
+<p>करणावतारः ।</p>
+<p>करणावतारः ।<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">2</a></sup></p>
+<p>पञ्चसिद्धान्तिका । भादिकलाद्विगुग्रादाना</p>
+<p>भादिफलं द्विगुगवनाः र्थाशमुनिनवयमाख्वराशाद्या: ॥ २८ ॥</p>
+<p>शशिमुनिनवयमहताश्च राश्यादा: ॥ ३॥ षिषयधृतये। गतिन्ना</p>
+<p>विषयधृतये। गतिघा गततिषष्टांशीनिता कलाः प्रोक्ताः ।</p>
+<p>गतिकाष्ठांश्रीनिताः कलाः प्रोक्ताः । वेदार्का: पादसंख्या</p>
+<p>वेदार्का: पादसङ्ख्या गत्यद्धे धनमृगं परत: ॥ २९ ॥</p>
+<p>गत्यद्भं धनमृगं पदत: ॥ ४ ॥ गत्यद्धें भगणाद्धं</p>
+<p>गत्यर्द्धे भगषाद्धं देयं लिप्राश्चतुष्कसंयुत्तं ।</p>
+<p>देयं लिप्राचतुष्कसंयुक्तम् । शेषपदसमाश्वांशा-</p>
+<p>शेषपदसमाश्चांशा- स्तण्च धनगात्फलं दंत्यं ॥ ३० ॥</p>
+<p>स्तेश्च धनग्रीत्फलं देयम् ॥ ४ ॥ व्येकपदमिद्रियधं</p>
+<p>व्येकपदमिन्द्रियद्यं कृतनवदर्शसंयुतं वियुत्तं च ।</p>
+<p>कृतनवदर्शसंयुतं वियुत्तं च। मनुवेदयमेभ्यः पद-</p>
+<p>मनुषेद्यमेभ्य: पद गुयो विषष्ट्रीधृते लिमा ॥ ३१ ॥</p>
+<p>गुगो चिषष्ट्र्योद्धते लिप्राः ॥ ६ ॥ যযাবেল ৰিকূনিঘ্ৰমূ-</p>
+<p>श्वश्यद्वंदलं चिकृति- चमंगस्थिता मुहूने स्यः ।</p>
+<p>घ्रमृचमंशस्थिता मुहूर्ताः स्य: । व्यकेंदुदलं विषया-</p>
+<p>व्यकन्दुदलं विषया हतं तिण्टिस्तंट्वदेवाततः ॥ ३२ ॥</p>
+<p>हतं तिधिस्तद्वदेवोक्त: ॥ ० ॥ मकरादे। गुगगुक्ता</p>
+<p>मकरादी गुगगुको। मेखादे। तिष्टियुते। रवेदिवस: ।</p>
+<p>भूखगतितिथिमिते। रचेर्दिवर्मः । कर्कटकादिषु सन्सु</p>
+<p>कर्कटकादिषु षट्सु षयस्तिका: शर्वरीमानं ॥ ३३ ॥</p>
+<p>चयस्तिका: शर्वरीमानम् ॥ ८ ॥</p>
+<p>कर्कटकादिषु भुत्तं कर्कटकादिषु भुत्तं</p>
+<p>द्रिग्गं माध्यंदिनी भवेच्छाया । द्रिगुणं मध्यंदिनी भवेछाया ।</p>
+<p>मकरादिष चाप्येवं मकरादिषु वाप्येव</p>
+<p>किञ्चास्मिन् मण्डलाच्छेाध्यम् ॥ १ ॥ किंचस्मिन्मंडलाछोध्यं ॥ ३४ ॥</p>
+<p>मध्याहूच्छायादुँ मध्याहूळायाउँ सचिममर्केायने भवेद्याम्ये।</p>
+<p>संसिभमर्केा ऽयने भवेद्याम्ये ।</p>
+<p>डटगयने संशोध्यं उदगवने संशोध्यं</p>
+<p>पञ्चदशभ्यो रविर्भवति ॥ १० ॥ द्वार्शाभ: सळाये-</p>
+<p>द्वादशभि: सच्छाये- मध्याह्रोनैभजेद्रसजतागं ।</p>
+<p>र्माध्याह्रे।नैभेजेद्रसहुताशम् । त्रपराहे चंद्रार्द्धा- ·</p>
+<p>श्रपराहे चक्रार्द्धा द्विशेष्य सामें भवति लम्नं ॥ ३६ ॥</p>
+<p>द्विशोध्य साजें भवति लग्नम् ॥ १९ ॥</p>
+<p>व्यर्के लग्ने लिप्राः व्यर्के लग्ने लिग्रा:</p>
+<p>प्राक् पश्चाच्छेाधितास्तु चक्राद्धात् । प्रान्यश्वाद्वीधितामु चन्नार्द्धात् ।</p>
+<p>कार्यग्र्छेदः ग्रून्या- कायछेदः श्रून्यां-</p>
+<p>म्बराष्टलवग्रे।दबद्धानाम् ॥ १२ ॥ वराष्ट्रलवगोदषद्वानां ॥ ३० ॥</p>
+<p>लब्धं द्वादगहीनं लध्वं द्वादशहीनं मध्याहूछायया समायुक्तं ।</p>
+<p>मध्याहूच्छायया समायुत्तम् । सा वित्तेया छाया</p>
+<p>सा वित्तेया छाया</p>
+<p>वासिष्ठसमाससिद्धान्ते ॥ १३ ॥ वासिष्टसमाससिद्धांते ॥ ३८ ॥</p>
+<p>नत्तत्रादिछेदः ।</p>
+<p>इति नत्तत्रादिच्छेदः । खार्कघ्रीग्नह्रताशन</p>
+<p>खार्कघ्रेऽग्निह्ताशन- मथास्य रूपाग्निवसु[हु]ताशकृती: ।</p>
+<p>मपास्य रूपाग्निवसुहुतांशकृतैः । हत्वा क्रमादितेशे।</p>
+<p>हृत्वा क्रमाद् दिनेशे। मध्यः केंद्रं सविंशांशं ॥ ३६ ॥</p>
+<p>मध्यः केन्द्रं सविंशांशम् ॥ ९ ॥ रकादशाष्ट्रबद्धं</p>
+<p>एकादशाष्ट्रबद्ध रूपाेनासप्रति: खयुका च।</p>
+<p>रूपोना सप्रति: खयुका च । नवषद्भमुन्यकृतिश्च</p>
+<p>नवषद्भमचकृतिश्च धयः कलाः केंद्रराणिसमा ॥ ४० ॥</p>
+<p>चय: कला: केन्द्रराशिसमाः ॥ २ ॥ दसबद्धाष्ठकसमति:</p>
+<p>दशबद्धाष्ट्रष्टकसम्रति सप्रतिनेकाधिका च नवषद्वं ।</p>
+<p>सप्रतिरेकाधिका च नवषट्रम् । पंचकृतिश्चे।पचये।</p>
+<p>पञ्चकृतिश्चेापचये। मध्यमसूर्ये: स्फुटेा भवति ॥ ४१ ॥</p>
+<p>मध्यमसूर्यः स्फुटेा भवति ॥ ३ ॥ नगात्पदाट्टशघा-</p>
+<p>नगात्पदाट्रुशघा- त्सप्रांश: सण्विसांवरे। भुत्ति: ।</p>
+<p>त्समांश: शाश्विखाचला भुतिः । गत्यद्धांताक्वेष्यो</p>
+<p>गत्यद्वान्ताच्छाध्ये। लिप्राभ्या वसुमुनिनवभ्य: ॥ ४२ ॥</p>
+<p>लिप्राभ्यो बसुमुनिनवभ्य: ॥ ४ ॥ ?<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">3</a></sup></p>
+<p>पञ्चसिद्धान्तिका । पदमेकानं पंचा-</p>
+<p>पदमेकेानं पञ्चा-</p>
+<p>ष्ट्रकघ्रमे कर्तेपत्तविषयेभ्यः । ष्ट्रकघ्रंमेत्रंतुपचविषयेभ्य: ।</p>
+<p>प्रोह्य पदधं छिन्दा- प्रोद्य पदघं छिंदा-</p>
+<p>न्नवयममुनिभिः कला इन्दोः ॥ १ ॥ ? नवयमम्निभि: कला इंदोः ॥ ४३ ॥ खार्काधित्रं भवेदा-</p>
+<p>खार्काधिकं भवेदा-</p>
+<p>त्परिशेष्यं तत् पुनः शताद्विंशात् । त्परिशोध्यं तत्पुन: शताद्विंशात् ।</p>
+<p>যযিনি ঘন দুৰ্ষাৰ্ট্ৰ মমিনি থন যুৰ্বাৰ্ব্ৰ</p>
+<p>गत्यदुंऽन्त्ये चयः कार्यः ॥ ५ ॥ ? गत्यद्वेंतेचयः कार्यः ॥ ४४ ॥</p>
+<p>न पदं चिषष्ट्रिपरतः न पदं चिषष्टिपरतः</p>
+<p>प्रथमपदं सप्रतिं त्वतिक्रम्य । प्रथमपदं सप्रतिं त्वतिक्रम्य ।</p>
+<p>पटयुकाः षट्पञ्च- परयुक्ताः षद्वं च</p>
+<p>गुगाश्च विन्दुस्तिघनमत्ते ॥ २ ॥ ? गुगाश्च विदुस्तिघनाभक्ते ॥ ४५ ॥</p>
+<p>षष्ट्र्यधित्रं तु यदस्मिं षष्ट्राधिकं तु यदस्मि-</p>
+<p>स्तच्छे।ध्यं षष्ट्रिते।ऽवशिष्टं यत् । स्तद्वेाध्यं षष्टिते।वशिष्टं यत् ।</p>
+<p>तद्वानिः प्रथमपदे तद्धानिः प्रथमपदे</p>
+<p>गतदलपदतः शशिनि दद्यात् ॥ ८ ॥ ? गतदलपरतः शशि दद्यात् ॥ ४६ ॥</p>
+<p>विनवपदेर्भुत्यूने- विनवपदेभुत्वने-</p>
+<p>विन्दुश्चन्द्रस्तदह्नि चेात्पन्नः । विदृश्चंद्रस्तदह्ति चेात्यतेः ।</p>
+<p>तद्विश्लेषाद्धति- तद्विश्लेषाट्रति-</p>
+<p>नेवेर्राह चैवं पदैः सनवैः ॥ १ ॥ नवे चैवं पॅटे: सनवै: 1 80 1</p>
+<p>विंशतिरष्टिः साद्धा विंशतिरष्टेः सार्दुाः</p>
+<p>पादेानाः सम चाजपूर्वाणाम् । पादानाः सम चाजपूर्वाणां ।</p>
+<p>विषुवच्छायागुगिताः विषुवद्यायागुणिताः</p>
+<p>क्रमोत्क्रमाच्चरविनाड्येाऽद्धेः ॥ १० ॥ क्रोमोत्क्रमाच्चरविनाड्योर्द्वे ॥ ४८ ॥</p>
+<p>मेषादिषु तदुपचितेः मेषादिषडुपचितं</p>
+<p>कर्कटकाद्येषु च तदपंचयमितेः । कर्कटाद्येषु तदपचयमिते ।</p>
+<p>दिनवृद्धिः स्यादान दिनषृद्धिः सार्यने</p>
+<p>चयस्तुलादोषु वैषुवतात् ॥ ११ ॥ चयस्तुलाद्येषु [वैषु] वसात् ॥ ४९ ॥</p>
+<p>सागरहिमाद्रिपरिधे। सागरहिमा[द्र]परिधेा</p>
+<p>स्पृश्मदं चरविनाडिकाकर्म । स्पृष्टमिदं चरघिनाडिकाकमे ।<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">4</a></sup></p>
+<p>म्रान्यबापि यथैतत् न्नन्यबापि यथेत-</p>
+<p>स्पष्ट तच्छेदाके वच्छे॥ १२ । त्स्पष्टं तछेदाके वच्चे ॥ ५० ॥</p>
+<p>यवनान्तरजा नाड्यः यवनातरजा नाढ्य:</p>
+<p>सप्रावन्त्यां विभागसंयुक्ताः । सप्रावंत्यास्तिभागसंयुक्ताः ।</p>
+<p>वारागस्यां चिकृतिः वाराग्रास्यां चिकृति:</p>
+<p>साधनमन्य वच्यामि । १३ ॥ साध[न]मत्य वच्चामि ॥ १९ ॥</p>
+<p>चिकृतिघात् खवसुहृता- चिकृतिद्या खवसुहृता-</p>
+<p>द्याज्जनपिगडात्स्वताडिताज्जह्यात् । द्येाजनपिडात्स्वताडिता जह्यात् ।</p>
+<p>त्रचद्वयविवरकृतिं ऋत्यविवरक्रति-</p>
+<p>मूलाः बद्धोद्धृता नाखः ॥ ९४ ॥ र्मलाः बद्बोधृता नाखाः ॥ ४२ ॥</p>
+<p>देशान्तरनाडीभ्य- देशांतरनादीभ्य-</p>
+<p>श्वरनाड्यद्वं चयस्तु पूर्वार्द्धे । श्चरनाड्यद्धं धयस्तु पूर्वाद्धं ।</p>
+<p>चक्रस्यार्द्धे चान्त्ये चक्रस्यार्द्धं चांत्ये</p>
+<p>वृद्धिस्तद्वेगमपि जह्यात् ॥ १४ ॥ षृद्धिस्तद्वेगमपि जह्यात् ॥ ४३ ॥</p>
+<p>च्हतं लिप्राष्ट्रशती चत्त्वं लिप्रायती</p>
+<p>व्यकीचुन्द्रातिषिद्विषद्वांशे: । व्यकीचंद्रानिषिद्विषद्वांशे: ।</p>
+<p>भूतवनुपाताद्वेला भुत्रयनुपाताद्वेला</p>
+<p>रवीन्द्रभुत्यन्तराच्च तिथे: ॥ १६ ॥ रवींदुभुत्र्यंतराच्च तिष्टे: ॥ ५४ ॥</p>
+<p>गुगाशिखिगुगाग्नियमशशि- गुगरिखिगुगाग्नियमश्रश-</p>
+<p>वियुता सेका सहपह्रपेका । वियुता सेका सरूपरूपेका ।</p>
+<p>खेकेवियुता च भानां खेकेवियुता च भानेा:</p>
+<p>षष्टिभुक्तिः क्रमाद्वानाः ॥ १० ॥ षष्ट्रिभुंकिः क्रमादेवं ॥ ५५ ॥</p>
+<p>सितवहुलयाः चयधनं सितवज्जलधेा: चयधनं</p>
+<p>बड्डागाः शीतगोर्विरविभागात् । बड्डागा: शीलगोविरविभागान् ।</p>
+<p>लिगाः खतेहुताचे- लिप्राः खत्तुहुताशे-</p>
+<p>र्लब्धं करगं तिषिषदन्यत् ॥ ९८ ॥ लब्धं करणं तिधिवदन्यत् ॥ ५६ ॥</p>
+<p>बहुलचतुर्दश्यद्वाद् बहुलचतुर्टृ श्येर्ट्रा-</p>
+<p>ध्वाणि राकुनिश्च तुष्यदं नागः । धवाणि शकुनिश्व[नु]ष्यदं नाग: ।</p>
+<p>किंस्तुघ्रमिति चरायय- किंस्तुघ्रामितिचराण्य-</p>
+<p>द्धें करणानि प्रवर्तन्ते ॥ ९९ ॥ द्धें करणानिवत्प्रवर्तते । ५० ॥<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">5</a></sup> त्रकेंदुये।गचक्रे</p>
+<p>त्रर्केन्दुये।गषट्के वैधृतमुत्तं दद्यर्र्त्सहितेषु ।</p>
+<p>वैधृतमुक्तं दशचंमहितेषु । यदि चन्ने। व्यतिपाते।</p>
+<p>यदि चन्नो व्यतिपाते। वेला मृग्या यितेभागे: ॥ ५८ ॥</p>
+<p>वेला मृग्या गतेभागी: ॥ २० ॥ श्रश्लेषार्द्धादासी-</p>
+<p>आश्लेषाद्वादामी- दादा निवृत्तिः किलोष्णकिरणस्य ।</p>
+<p>दादा निवृत्ति: किलोष्णकिरणस्य । युक्तमथनं तदासी-</p>
+<p>युक्तमयनं तदासीत् त्सांप्रतमधनं पुनर्वसुत: ॥ १९ ॥</p>
+<p>साम्प्रतमयनं पुनर्वसुतः ॥ २१ ॥ विपरीताय[न]पाते।</p>
+<p>विपरीतायनभागा यदार्ककाष्ट्रांशशिसविचेप: ।</p>
+<p>यदार्ककाष्ठांशशशिरवित्तेपः । भवति तदा व्यतिपाते।</p>
+<p>भवति तदा व्यतिपाते। दिनक्रछश्रियोगचक्रार्द्धे ॥ ६० ॥</p>
+<p>दिनकृच्छशियोगचक्रार्द्धे ॥ २२ ॥ मेखतुलादे। विषव-</p>
+<p>मेषतुलादे। विषुवत् षडमीतिमुखं तुलादिभागेषु ।</p>
+<p>षडगीतिमुखं तुलादिभागेषु । षडशीतिमुखेषु रवे:</p>
+<p>षडशीतिमुखेषु रवे: पितृदिवसाथे विशेषाः स्यु: ॥ ६१ ।</p>
+<p>पितृदिवसा येऽवशेषाः स्यः ॥ २३ ॥ षडशीतिमुखं कन्या-</p>
+<p>षडशीतिमुखं कन्या- चतुर्दशेष्टादर्शे च मिथुनस्य ।</p>
+<p>चतुर्दशे ऽष्टादशे च मिथुनस्य । मीनस्य द्वाविंशे</p>
+<p>मीनस्य द्वाविंशे [षड्]द्विंशे कार्मुकस्यांशे ॥ द२ ॥</p>
+<p>षड्विंशे काम्कस्यांशे ॥ २४ ॥ उदगयनं मकरादी</p>
+<p>उदगयनं मकरादा- वृत्तकशिशिरादयश्च सूर्यवशात्।</p>
+<p>वृतवः शिशिरादयश्च सूर्यवशात् । द्विभवनकालसमानं</p>
+<p>द्विभवनकालसमानं दचिग्रमयनं च कर्कटकात् ॥ ६३ ॥</p>
+<p>दचिग्रामयनं च कर्कटकास् ॥ २४ ॥ षष्ट्रिया भुक्तिहृता</p>
+<p>षष्ट्रिघ्ये। मुक्तिह्रता र[वि]बिंबकला भवंति नाखस्ता: ।</p>
+<p>रविविम्बकला भवन्ति नाडास्ताः । संक्रांतीनां काल:</p>
+<p>सङ्कान्तीनां काल: पुर्ख्योतोर्द्धेन चाद्यंतात् ॥ ६४ ॥</p>
+<p>पुर्ख्याऽताऽर्द्धन चाद्यन्तात् ॥ २६ ॥ तिष्यंतं यदि सूर्य:</p>
+<p>तिष्यन्तं यदि सूर्यः स्पृश्यनुदेतेाशावासरं चापि ।</p>
+<p>स्पृश्यवदिते।ऽन्यषांसरं चापि ।<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">6</a></sup></p>
+<p>येागस्तदा चाहरमृत् येागस्तदा चाहस्यूति-</p>
+<p>तिधित्रयस्पर्शनादहः ॥ २० ॥ थिचयस्पर्शनादहः ॥ ६५ ॥ अष्टगुर्ये दिनराशी</p>
+<p>अष्टगुगे दिनराशे। ह्रपेंद्रियशीलरश्मिभिर्मते ।</p>
+<p>रूपेन्द्रियशीतरश्मिभिर्भते ।</p>
+<p>लब्धा राहोरंशा लञ्चा राहेारंशा</p>
+<p>भगणसमाश्च चिपेल्लियाः ॥ २८ ॥ भगणसमाश्च चिपेलिगाः ॥ ६६ ॥ वृष्चिकभागा राहे।:</p>
+<p>वृश्चिकभागा राहे।: षड्रिंशतिरेकलिप्रिकालुप्रा:</p>
+<p>षड्रिंगतिरेकलिप्रिकालुप्रा । त्रादिरत: प्रोह्य मुखं</p>
+<p>त्रादिरतः प्रोह्य मुखं षड्राशियुतं तु पुछाख्यं ॥ ६० ॥</p>
+<p>षड्राशियुतं तु पुच्छाख्यम् ॥ २६ ॥ वक्रादधिकश्चंदे।</p>
+<p>वक्राटधिकश्चन्द्रो</p>
+<p>हीन: पुच्छाच्च याति भगगोदक् । हीन: पुछाच याति भगगोदिक् । हीने। वदने पुछे</p>
+<p>र्हाने। वदनात्पच्छा- धिकामुराद्याति दत्तिगत: ॥ ६८ ॥</p>
+<p>धिकाऽसुराद्याति दत्तिगतः ॥ ३० ॥ भागनवत्या राह्रो-</p>
+<p>भागनवत्या राहे।-</p>
+<p>श्चन्दे। न्तरिते। तिमहति विद्येपे । श्चंद्रांतरितोतिमहति विचेषे । लिप्राशतद्वयेत्य-</p>
+<p>लिप्राशतद्वयाधिक- शीतिमनुपा[ततेा]न्य ॥ ६९ ॥</p>
+<p>समतिरनुपातते। उन्यत्र । ३१ ॥ নিছিন্দ্বৰস্ক্টি বা-</p>
+<p>নিছিনৱৰ ক্টৱা- प्रतिपत्तियदि तथा ततः साधुः ।</p>
+<p>प्रतिपत्तिर्यदि तथा ततः साधुः ।</p>
+<p>न तथा च भद्रविष्णे।- न तथा च भद्रविष्णे।- स्तया विनिवर्नते लेका: ॥ २० ॥</p>
+<p>स्तथापि विनिवर्त्तते लोक: ॥ ३२ ॥ १ न युगपदुदये। भानु-</p>
+<p>न युगपदुदयो भानेा-</p>
+<p>रस्तमये। वापि भवति सर्वेष । रस्तमये। वापि भवति सर्वेष । कस्मिन् देशेस्तमये-</p>
+<p>कस्मिन् देशेऽस्लमये पादादित्ये न मुक्तिमिदं । २१ ॥</p>
+<p>पादादित्येन भुक्तमिदम् ॥ ३३ ॥ ? मागादुपेतमेतत्</p>
+<p>मार्गादुपेतमेतत्</p>
+<p>काले लघुता न तावदतिदूरे । काले लघुता न तावदतिदूरे । षविषयभूताष्ट्ररसे:</p>
+<p>खविषयभूताष्ट्ररसे- रब्दे: पश्यास्य विनिपातं ॥ २२ ॥</p>
+<p>रब्देः प्रध्यास्य विनिपातम् ॥ ३४ ॥ ? हथ. स्पर्णेसुदेत्येथा° येगगस्तचाष्टः हह. 'व्यंती ह७ ग्राहिरतः प्रेाज्य हद चलाव' 'खे।हज् हह, 'शतद्वयेत्यणीत- मनुपातेातेन्यत्र ७० साधु. 'साथापित्रि' ७१ 'नभक्तिज्ञम्तु: ३२ नसावेदतिदूरा. विषय' रोमकमहर्गयां पा-</p>
+<p>रोमकमहर्गेयं पा- दंमर्कमिदुं च गणयतां तां ग्राह्या ।</p>
+<p>दमकीमिन्दुं च गणयता ग्राह्या । चेत्रस्य पैर्ार्णमास्यां</p>
+<p>चेत्रस्य पैर्ार्णमास्यां नवमी नत्तरमादित्यं ॥ २३ ॥</p>
+<p>नवमी नचनमादित्यम् ॥ ३४ ॥ १ कालापेचा विधय-</p>
+<p>कालापेत्ता विधयः म्रीता: स्मार्नाश्च तदपचारेग ।</p>
+<p>श्रीताः स्मानंश्च तदपचारेष । प्रायश्चित्ती भवति</p>
+<p>प्रायश्चित्ती भवति द्विचे। यते।तेाधिगम्येदं ॥ १४ ॥</p>
+<p>द्विचे। यते।ऽति।ऽधिगम्येदम् ॥ ३६ ॥ ? कुकरणविदे। द्विन्ये।-</p>
+<p>कुकरणविदादिन्या ये येकष्ययंत्यस्फुटं कुकरणकार: ।</p>
+<p>कष्टयन्त्यस्फुटं कुकरणकर: । सहते चनं नरके कृतवासा: ॥ ०५ ॥</p>
+<p>सहते नूनं नरके कृतवासा: स्फटगणितविदिह</p>
+<p>स्फटगणितविदिह लब्ध्वा लञ्या धर्मार्थयशांसि दिनकरादीनां ॥ ०५॥</p>
+<p>धर्मार्थयशांसि दिनकरादीनाम् ॥ ३० ॥ ?</p>
+<p>पेोलिश्वसिद्धांतः</p>
+<p>इति पेेालिश्वसिद्धान्तः । षष्ट्रिशतचय परिधे-</p>
+<p>षष्ट्रिशतचयपरिधे- वर्गदर्शाशात्पदं स विष्कुंभः ।</p>
+<p>र्वर्गदर्शाशात्पदं स विष्कम्भः । तदिहांशाश्वतुष्कं सं-</p>
+<p>तदिहांशचतुष्कं स- प्रकाप्रलय राश्याष्ट्रभागज्या ॥ २६ ॥</p>
+<p>म्प्रकल्प्य राश्यष्ट्रभागज्या ॥ ९ ॥ व्यासाद्वेकृते ध्वसं-</p>
+<p>व्यासाद्धंकृतिध्रुवसं- चिता कृतांशाः स्ततः स शेषस्य ।</p>
+<p>चिका कृतांशस्ततः स मेषस्य । ध्रवकरणी मेषेाना-</p>
+<p>धवकरणी मेषाना</p>
+<p>द्वयेास्तु राश्योः पदं ज्याः स्युः ॥ २ ॥ द्वयासुराश्योः पदंच्याः स्यः ॥ २० ॥ शेषेष्विष्टेषु धनु-</p>
+<p>शेषेष्ठिष्ठेषु धनु-</p>
+<p>द्विंगुणपदायाज्यशेषगुणहीना । द्विगुणपदायोज्यशेषगुणहिना तृन्यासपादार्द्धादुर्ग-</p>
+<p>चिच्या तदर्दुवर्गे। द्विगुराकारधासभायाच्यं ॥ ३ ॥</p>
+<p>द्विग्राज्याद्धेस्य संयोज्य: ॥ ३ ॥ तपदेाभिमतज्या</p>
+<p>तस्य पदोऽभिमतंज्या</p>
+<p>ध्रवा तदूनावशेषपिग्रंडस्य । धवातद्नावशेषांपंडस्य ध्रवकरणीदलमध्य-</p>
+<p>ध्वकरणीदलमध्य- द्वेषंत्रामन्ये। विधिनुतः ॥ ४ ॥</p>
+<p>दुंसंचकोऽन्ये। प विधिषतः ॥ ४ ॥<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">7</a></sup></p>
+<p>इच्छांशद्विगुग्रोन- इछांशद्रिगुर्योन</p>
+<p>षिभज्ययोना षयस्य चापज्या । चिभज्ययानाचयस्य वायज्या</p>
+<p>षष्टिगुणा सा करणी षष्टिगुणासकारणी-</p>
+<p>तया ध्रवानावशेषस्य ॥ ५ ॥ तयाध्रवाना[म]शेषस्य ॥ ५ ॥</p>
+<p>मेषज्याः स्वरतिषयः शेषज्यास्वरतिष्यय:</p>
+<p>गुगगिवधृतिभिश्व विंगतिः सहिता । ম্থায়িৰতানিমিংবাৰি থানি: মহিনা</p>
+<p>पञ्चनरकं शताद्ध पंचनरकंशताह</p>
+<p>चिसमेतं षष्ट्रिति लिमाः ॥ ६ ॥ चिसमेतंबष्टिरितिलिमा: ॥ ६ ॥</p>
+<p>सैकाऽने पञ्चाशत् सैकाजेपंचाशत्पं-</p>
+<p>पञ्चाष्ट्रकपञ्चवर्गवेदाश्च । चाष्ट्रकंपंचवर्गवेदाश्च</p>
+<p>चिंशचुत्रभिरधिका षिंशचुत्राभेरधिका-</p>
+<p>षट्पञ्चाशच्छराः शून्यम् ॥ ० ॥ षद्वंचाशकरा:शून्यं ॥ २ ॥</p>
+<p>षद्भचये।दश्वेकेा- षट्रुचयोदशैका-</p>
+<p>नविंशतिस्त्यष्टकोऽन्यतस्तिंशत् । ৰবিখনি ম্লেয় চুকান্যন মিল হালু-</p>
+<p>युक्ताम्बरपञ्चनवा- श्रकांबरपंचनवां-</p>
+<p>ग्निह्मिगुभिर्लिभिका घृषमे ॥ &lt; ॥ द्रिजागति[भी]लिग्निकावृषभे ॥ &lt; ॥</p>
+<p>चत्वारिंशदामा चत्वारिंशद्रामा-</p>
+<p>मुनये।ऽर्दुशतं च सैकमिति । मुनयोर्द्व शतंच सेकमिति</p>
+<p>द्विरतिद्वादश षष्ट्रि- গনিব্লাবযামছি-</p>
+<p>हीना मनुसागरे ३ेषे विकला: ॥ १ ॥ हीनामन्भिविषयेवृंषेविकला: ॥ १ ॥</p>
+<p>गुणरसनवकद्वादश गुगनबरसकादश</p>
+<p>विश्वे द्विस्तिभूतभूपान्तरजाः । भिष्वद्विचिमूतभूतम्तत्यंतरसा-</p>
+<p>च्यापिगडा पिगडाद्या ज्यापिंडापिंडेायं</p>
+<p>द्वितीयराष्यन्तते। विकला: ॥ १० ॥ द्वितीयराशावतीविकला: ॥ १० ॥</p>
+<p>धृतिगुग्रधृतिपरिह्रीना धृतिगुग्धृतिपरिह्वीना</p>
+<p>षष्टि: ग्रन्यं शताद्धेमनलानम् । षष्ट्रिग्रन्यंशताद्धमनले।नं</p>
+<p>वेदा व्येकाद्वंशत वेदाव्येकाद्धंशतं</p>
+<p>पञ्चेति तदन्तरच्या: स्यः ॥ ११ ॥ पंचेतितदंतरज्यास्य: ॥ ११ ॥</p>
+<p>मुनये। जे व्येकान्ते न्मनयेाच्येव्येकांते</p>
+<p>रसचयं चि: शरा: कृताब्धी गवि । रस्रयंकेाकृताच्चेगवि- u इष्टांग्रहिगुग्रो।न° काशी ह स्वस्वर° 'क्छाचितिः ७. सेकाये° थ्टक. 'तुर्भियेकाषद् पंचांग्र' ५ वट् त्रये।' "यतिम्य" "स्तियत् युत्तांव" "नवादि" "गतिभिर्त्तिामाखवृषभे १. शरंगाखमा" गतिहाद" १० सुत्तम् तर" थे हिती" "शायते। १९. बच्टि: "लान. ९२. गुनये।" "रसत्रयंके। कता-गविधिविधवर्ष"</p>
+<p>1. 17. target 1 शिखिपकृतचंद्रशृन्या</p>
+<p>शिखिपत्तचन्द्रश्रन्या द्विद्विमियुनेकलाच्या ॥ १२ ॥</p>
+<p>द्वीद्विर्मियुने कला ज्यार्द्धे ॥ १२ ॥ मेषेविकलाई शतं</p>
+<p>मेथे विकलार्द्धशतं सैकंव्येकेंद्रियस्वरं चिंशत</p>
+<p>सैंकं व्येकेन्ट्रियेश्वरं चिंशत् ।<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">8</a></sup><sup id="fnref:p82-2"><a class="footnote-ref" href="#fn:p82-2">9</a></sup></p>
+<p>ऋपरैन्द्रीदिक्सिद्धि- न्नपरैद्रीदिक्सिद्ध-</p>
+<p>ग्रंबेश्च ग्राम्योतरे कार्ये ॥ १९ ॥ यवाश्वयाम्यानरेकार्ये ॥ १६ ॥</p>
+<p>विषुवट्टिनमध्याहू- बिष्वट्रिनसममधृष्ठे।</p>
+<p>च्छायावगीत्सबेदकृतहुपात् । यावगात्र बेदकृतह शान</p>
+<p>मूलेन शतं विंशं मूलेनशतविंश-</p>
+<p>बिषुवच्छायाहतं छिन्दाम् ॥ २० ॥ दिषुवद्यायाहृतंद्विंदां ॥ २० ॥ लञ्चंविषुवज्जीवा</p>
+<p>लब्धं विषुवज्जीवा</p>
+<p>चापमतेाऽद्येा या यथेष्ट्रदिने । चापते।चोष्यवाय्येष्ट्रदिने मेषाद्यपक्रमयुत-</p>
+<p>मेषाद्यपन्नमयुत- स्तुलर्ग्रद्षुविवजितस्वाचः ॥ २१ ॥</p>
+<p>स्तुलादिषु विवर्जित: स्वाच: ॥ २१ ॥</p>
+<p>त्रपमानयुतात्त्रज्या त्रयने।नयुत्तात्तज्यां</p>
+<p>तन्त्रिज्याकृतिविशेषम्लेन । ताचि[च्या]क्रतिविशेषमूला डिंदाद्वादशगुणिता</p>
+<p>बिन्दा द्वादशगुणिता</p>
+<p>लच्धा माध्याहिकी छाया ॥ २२ ॥ लब्धामाध्याह्नकीद्यायाः । २२ । षि[षु]षद्यायामात्यार्ट्र-</p>
+<p>विषवज्ज्याऽऽयामाद्धे- वर्गविश्लेषमूलवलं[घ]लंबः</p>
+<p>वर्गविश्लेषमूलभवो लम्ब: । कांतिज्याचिज्याकां-</p>
+<p>ক্লান্সিच্যাশ্বিच্যাকূ-</p>
+<p>त्यन्तरात्पदद्विदिनन्यासः ॥ २३ ॥ त्यंगरात्पदंद्विविनव्यासः ॥ २२ ॥ त्रजृधमिशुनापक्रम-</p>
+<p>अजवृषमिष्यनापन्नम-</p>
+<p>जीवाः षड्वास्तु वेदमुनिवसवः । जीवाः षध्न्यास्वेदमुनिवसवः অন্তৰ্জনৈতি মহৰাম-</p>
+<p>च्यष्टकतिथिषद्भाष्टक- ड्रिकलाभ्याधिकापरित्तेयाः ॥ २४ ॥</p>
+<p>विकलाभ्यधिका: परिचेया: ॥ २४ ॥</p>
+<p>पञ्चचिंशत्च्यष्टक- च्यष्टक</p>
+<p>सह्तपधृतिसंयुता क्रमाद्द्रियती । सह्य वृत्तालमाहिशति- पंचाष्ट्रकलिधिविकला-</p>
+<p>पञ्चाष्ट्रकतिश्विविकला-</p>
+<p>धिको वृषान्त्ये। दिनव्यासः ॥ २५ ॥ धिकावृषात्योदिनव्यासः २४ ॥</p>
+<p>व्यासक्रान्तिच्याघ्ने व्यास: क्रांतिच्याघी</p>
+<p>विषयज्ञ्या लम्बकदादेष्णं हुता । विषुवच्यालं[ब]कदा्देर्घ्यहृता</p>
+<p>तच्चापकलाच्यंश- तच्चापकलाच्यश- रचरलंडविनाडिका: स्पष्टा: ॥ २६ ॥</p>
+<p>श्चरखग्रडविनाडिका: स्पष्टा: ॥ २६ ॥ चरखंडकध्वांश-</p>
+<p>चरखरडकपचांश-</p>
+<p>च्याघ्रमहर्व्यासमुद्धरेत्याचने: । च्याघ्रमहसमुद्ररेत्खनिनेः</p>
+<p>মুজীৰা কূন্বা ম- व्यावृद्धिकृत्त्वाततद्व-</p>
+<p>त्क्रान्तिच्याकृतियुतान्मूलम् ॥ २० ॥ त्क्रांतिच्याकृत्तियुत्तान्मुलं ॥ २० ॥</p>
+<p>तेन विभजेत्वितिज्यां तेनविभजेत्थितिज्यां-</p>
+<p>व्यासाद्धेगुगामवाप्रमचच्या । व्यासाद्वेगुणमवाप्रपत्वज्या-</p>
+<p>नवतेरचानायाः नवतेर वासेानाया-</p>
+<p>क्रमशो ज्या लम्बको भवति ॥ २८ ॥ क्रमशोज्यालंबकाभवति ॥ २८ ॥</p>
+<p>मेषाद्यपक्रमज्या- भएक्रमज्या-</p>
+<p>कृतिविश्लेषमूलगु वस्तारात् । क्रतिविधेषमूलविस्तरात्</p>
+<p>द्य्वासहूताचापं राद्रासहताचाप-</p>
+<p>दिग्घं सध्युद्गमविनाखाः ॥ २९ ॥ दिघंराश्युद्यमविनाड्य: ॥ २६ ॥</p>
+<p>वसुमुनिपचा व्येकं वसुमुनिपचाव्येकं</p>
+<p>খনম্য ৰিদ্ৰিকাগ্ন্যহ্বাজান্ । शतचयंचिद्विकाययश्वाजान्</p>
+<p>परतस्त एव वामाः परतस्तग्ववाभाः</p>
+<p>षडुत्कमाने तुलादार्द्धे ॥ ३० ॥ षङ्गन्नमास्तेनुतादार्द्धे । ३० ॥</p>
+<p>चरकालदलचीणा- चरकालदशत्वीणा-</p>
+<p>स्तयस्तयः संमुताः प्रतीषेस्तैः । स्तयस्तयः म्युनाः प्रतीपैस्ते-</p>
+<p>उदयत्तेतुल्यकाले उदयचेतुल्यकाले-</p>
+<p>न कान्ति तत्सप्रमाश्चास्तम् ॥ ३१ ॥ नयंतित्रामाश्वास्तान् ॥ ३१ ॥</p>
+<p>इष्ट्रीनरगोलाप- इंग्रेनिरगोलाप-</p>
+<p>क्रमांशक ज्यां खभास्कराभ्यस्ताम् । क्रमांशकज्याखतस्कराव्यस्तां</p>
+<p>हृत्वाऽचजीवया त- हताचजीवजात-</p>
+<p>चापादुदयेन यत्काल: ॥ ३२ ॥ च्चापादुदयेनतत्काल: ॥ ६२ ॥</p>
+<p>तस्मिन् दिनकृत्कुरुते तस्मिन्दिनकृत्कुहते-</p>
+<p>सममगडनसं प्रयं दिनादार्दुं । सममंडलसंग्रयादिनादार्दु-</p>
+<p>ताबच्छेषे परते। तावळेषेपरते।-</p>
+<p>न तुलादिषु विदाते चेतत् ॥ ३३ ॥ नमुलादिषुविद्यतेचेतन्न- ॥ ३३ ॥</p>
+<p>खजिनद्री क्रान्तिज्या बजिनद्वी [क्रांतिज्या-</p>
+<p>लम्बहुता धुत्रगुषा दुदेव्यंहृता । लंबघी भूत्रगुणादादंव्याहिता-</p>
+<p>तच्चापस्य रसांगः শ্নন্দ্রাণযমোগ:</p>
+<p>सकलः स्याद्विश्मबृद्धार्दुः ॥ ३४ ॥ सकलसदिनवृथ्यद्वेः ॥ ३४ ॥</p>
+<p>उत्तरगे।लेऽर्कज्या उत्तरगेलिर्कच्या-</p>
+<p>काष्ठात्तगुणा ध्रवज्यया भका । काष्ट्रांतरगुणाध्रवज्ययाभक्ता । ता: णंकुलिप्रिकाख्या-</p>
+<p>ता: शङ्कलिप्रिकाख्या- स्ताभि: सममंडल्काया ॥ ३५ ॥</p>
+<p>स्ताभिः सममग्र लच्छाया ॥ ३५ ॥ सममंडललेषासं-</p>
+<p>सममग्रडललेखासं- प्रवेशवेला: करोतियेंकिस्य ।</p>
+<p>प्रवेशवेलां करोति ये। किस्य । तत्प्रत्ययंचजनयति-</p>
+<p>নন্মন্যয় च जनयति चानातिसभास्करंसम्यक् ॥ ३६ ॥</p>
+<p>जानाति स भास्करं सम्यक् ॥ ९६ ॥ वर्षेग्रभगगमर्का-</p>
+<p>वर्षेग भगगमकी यदिभुंत्तेकितयायचेष्टदिने:</p>
+<p>यदि भुङ्के किं तते। यथेष्टदिने: । श्रद्वीप्येवंगग्रयति-</p>
+<p>त्रचेाऽप्येत्रं गणयति</p>
+<p>किं न रविं लेष्ट्रिखाभि: । ३० । किंनरविंलेष्ट्रिखाभि: ॥ ३० ॥ कृतदिग्रहृषेवृत्ते-</p>
+<p>कृतदिगग्रहणे वृते</p>
+<p>रेखां पूर्वापरां यदा छाया । रेखांपूर्वापरांयदाळाया- प्रविशतिसम्यक्शंकु:</p>
+<p>प्रविशति सम्यक् राङ्कीः सममंडलगतस्तदासूर्यः ॥ ३९ ॥</p>
+<p>सममग्रा स्याः ॥ ३८ ॥</p>
+<p>इष्टक्रान्तिज्याच- ৰুদ্নর্নানিস্যাঘা-</p>
+<p>व्यासशकललम्बकांशमुष्णांशु: । व्यासकललंबकांशमुष्णांशुः</p>
+<p>समपूर्वापररेखा- समपूर्वापररेखा-</p>
+<p>मतीत्य यात्यस्तमुदयं वा ॥ ३९ ॥ मतीत्पयात्यस्तमुदयंवा ॥ ३९ ॥</p>
+<p>तेन हुता खार्कघ्री तेनह्ताखार्क्षघी-</p>
+<p>क्रान्तिच्या लम्बक्रेाऽस्य यच्चापम् । क्रांतिच्यालंबकीस्य श्वापं</p>
+<p>तेन नवतिर्विह्वीना तेननवतिर्विहीना-</p>
+<p>यच्छेषं तेऽचभागाः स्यु: 1 ४० ॥ क्रयेक्रतंचभागाःस्युः ॥ ४० ॥ तत्कालचरविनाडी-</p>
+<p>तत्कालचरविनाडी-</p>
+<p>द्विदयांशं द्विष्ठमजतुलाद्येषु । सदणांशांद्विष्टमनतुलार्येषु</p>
+<p>षड्घीभ्ये। नाडीभ्ये। षघ्राभ्येानाडीभ्येा-</p>
+<p>जद्यात् संयाजयेष्ट्रापि ॥ ४१ ॥ जह्यात्संयोजयेच्चापि ॥ ४९ ॥ तज्यास्थि[ति]ज्ययासं-</p>
+<p>तज्ज्या स्थितज्यया सं- युता विषंयोजितातादोषु</p>
+<p>युता विसंयोजिताजतुलादोषु । अविशोधनेनज्ञीया-</p>
+<p>त्रविशोधनेन जीवा<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">10</a></sup></p>
+<p>* क्रिन्दात्खखाष्ट्रवस्व-</p>
+<p>श्विभिः फलं शङ्कलिप्राख्यम् ॥ ४३ ॥</p>
+<p>तत्कृतिविनाकृतानां</p>
+<p>खखवेदसमुद्रशीतरश्मीनाम् ।</p>
+<p>पदमर्कघं शङ्क-</p>
+<p>ङ्गलाख्यलिप्रोद्धनं छाया ॥ ४४ ॥</p>
+<p>छायाद्वादशकृत्या-</p>
+<p>र्यागानमलेन लम्बकघ्रेन ।</p>
+<p>खखवस्वश्विमुनीन्देा- खखवस्वश्चमुनींद्रा-</p>
+<p>र्विभज्य लब्धा प्रथमजीवा ॥ ४५ ॥ द्विभज्यलब्धाप्रथमजीवा ॥ ४५ ॥</p>
+<p>तद्द्युक्रान्तिच्याघ्री तद्यज्याक्तांत्रीज्याघ्री-</p>
+<p>विषुवज्ज्या लम्बकोद्धुता स्याप्या । विषवज्यालबकोद्धतास्याप्या</p>
+<p>प्रथमज्या विश्लेष्या प्रथमज्याविश्लेषा-</p>
+<p>मेषाद्येऽन्यच संयुक्ता ॥ ४६ ॥ सेषाद्येनाषसंयुक्ता ॥ ४६ ॥</p>
+<p>त्तत्स्यतजीवे गुणिते तस्यितिजीवेगुणिते</p>
+<p>खनिनैर्यव्यासभानिते चापे। खजिनेदाद्यामभाजितेचापे</p>
+<p>যুমৰিযুনিऽजনুলাবিषु युत्तवियुतेचतुलादिषु</p>
+<p>षडुद्धृता नाडिका लब्धा: ॥ ४० ॥ षद्रद्धतानाडिकालब्धा- ॥ ४० ॥</p>
+<p>षड्घ्रेऽघ वा द्यमाने षट्ह्येथवाद्युमाने-</p>
+<p>छिन्न सद्वादशैर्विमाध्याह्रे: । छिन्नेसद्वाद शेविमध्याह्रे छायांगुलेर्गतास्छा</p>
+<p>छायाङ्गलेगतास्ता</p>
+<p>नाड्यः प्राक् पृष्ठतः शेषाः ॥ ४८ ॥ नादाः प्राबप्रष्ठतेशिषाः ॥ ४८ ॥</p>
+<p>छायाऽऽकी नाडीभि- छायाकीनाडिभि-</p>
+<p>दिनमानं षड्घ्रमुदुरेत्य । र्दिनमानंषड्समुदुरेतच-</p>
+<p>लब्धं द्वादशहीनं लब्धंदादशहीनं</p>
+<p>मध्याहूच्छायया सहितम् ॥ ४९ ॥ मध्याहूछाययासहितं ॥ ४९ ॥</p>
+<p>दृष्टा नाड्यो दानिशे दृष्टानाद्याद्युनिशं</p>
+<p>चन्द्रोदयनाडिकायुतविहीना: । चंद्रे।दयनाडियुत्तविहिना</p>
+<p>ताभिस्तत्कालेन्देा ताभिस्तत्कालंढी-</p>
+<p>भानोरिव चिन्तयेच्ठायाम् ॥ १० ॥ भानारिवचिंतयेछायां ॥ ४० ॥<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">11</a></sup></p>
+<p>यड्यसिद्धानिषका ।</p>
+<p>चरनाडीक्रमविधिना चरनाडीक्रमविधिना-</p>
+<p>द्यव्यासापन्नमादि विचेयम् ॥ द्ध्व्यासान्य यमतिषिचे पं</p>
+<p>त्रस्तमयेऽप्यूर्ध्वविधिः त्रस्तमयोप्यध्वविधिः शेषागांगुत्तितश्चित्यं ॥ ४१ं॥</p>
+<p>घेषायां युक्तितच्चिन्त्यम् ॥ ५९ ॥</p>
+<p>छायार्कवर्ययोगास् छायार्कवर्गयागा-</p>
+<p>पदैर्विभाज्याऽकेसङ्ख्या विज्या । पदेविभाज्यार्कसंगुणाविज्या</p>
+<p>विषुवज्जीवागुणिता विषुवज्जीवागुणिता-</p>
+<p>लम्बकभका तु सूर्यागा ॥ धर ॥ लंकाभक्तातुसूयेम्या ॥ ५२ ॥ काष्ट्रेयार्कमे व्या ·</p>
+<p>काष्ठा हतार्कमीव्यं</p>
+<p>लम्बकद्रुतया विह्वीनसंयुक्ता । लंबकहृतयाबिहितसंयुत्ता-</p>
+<p>सूयोगाऽजतुलादे। सूयोगाचतुलादे। कर्राग्रीचिज्ययापहुता ॥ ५३ ॥</p>
+<p>कर्याची चिज्ययापहुता ॥ ध्३ ॥</p>
+<p>लब्धाङ्गुलानि कोटि- लब्धांगुलानिकाटि-</p>
+<p>स्तच्छायावगेविवरमूलं यत् । स्तळायावर्गविवरमूलं</p>
+<p>स च बाहुर्दिग्यहये सचवाद्गदिग्रहणे</p>
+<p>सममिति कोट्या तु देयमृजु ॥ ५४ ॥ सममितिकाद्यातुदेयमृगां ॥ ५४ ॥ छायासमरेखांतर-</p>
+<p>छायासमरेखान्तर- गुणिता चिज्यास्वकर्यभक्तास्याः</p>
+<p>गुणिता चिच्या स्वक्तर्णभक्ताऽस्याः । रकत्वेतितेष्या-</p>
+<p>एकत्वे विश्लेष्या सूर्ययासंयुतान्यत्वे- ॥ ५५ ॥</p>
+<p>सूर्याया संयुतान्यत्वे ॥ ५५ ॥ लंवगुग्रितासाज्याः</p>
+<p>लम्बकगुणिता भाज्या काष्ट्रामेव्यामनोर्कः स्यात्</p>
+<p>काष्ठामीव्या तताऽर्क: स्यात् । मूर्ये।द्ववेनविधिन।</p>
+<p>सूर्याद्ववेन बिधिना ग्रहास्वतान्येपिकर्तव्या: ॥ ५६ ॥</p>
+<p>यहास्तते। उन्ये पि कर्तव्या: ॥ ४६ ॥ इतिकर गाध्यायप्रचतुर्थः ।</p>
+<p>इति करणाध्याय चतुष्यः । त्रयनांतर्एयुत्ता-</p>
+<p>अपमान्तरसंयुक्ता-</p>
+<p>ततूनगुणिताच्छशाङ्करविविवरात् । त्तदूनयुक्ताछशांकविवरानृ- मूलेनायनविवरे</p>
+<p>मूलेनापमविवरे</p>
+<p>छित्रे विचेपसंगुणिते ॥ १ ॥ छिन्नेविचेपसंगुणिते ॥ १ ॥ फलमिध्वर्कविशेषा-</p>
+<p>फलमिन्द्वकेविशेषा- द्वाध्यंचयनानुकूलविचिप्रो</p>
+<p>च्छाध्यं त्वगमानुकूलविचिप्रे । तह्यत्यासेदेयं</p>
+<p>तज्ञात्यासे देगं विपरीतंपूर्वेषंध्यायां ॥ २ ॥</p>
+<p>विपरीतं पूर्वसन्ध्यायाम् ॥ २ ॥ दिनकृत्सप्रमभवना-</p>
+<p>दिनकृत्सप्रमभवना- त्तेनेादयानाडिकाद्वयंयदिवाः</p>
+<p>तेनेादयनाडिकाद्वयं यदि वा । वियतिविमलेतदिदे।</p>
+<p>वियति बिमले तदेन्देा- र्ले। कस्याले। कमायाति ॥ ३ ॥</p>
+<p>र्ले।कस्याले।कमायाति ॥ ३ ॥ दिग्रेगेकेतिष्यंशः</p>
+<p>द्विगुणेच्छाऽतिथ्यंश:</p>
+<p>शृङ्गमुदक्तुङ्गमुडुगयाधिपते: । शंगमुदक्तंमुडुगुगाधिपति: देयंचमुजादेत-</p>
+<p>देयं च भुजादेत- केक्रियंकर्याद्विषद्वांशः ॥ ४ ॥</p>
+<p>च्छोन्नयं कर्याद्. द्विषद्वांश: ॥ ४ ॥ ग्रनांतरवित्तेषा-</p>
+<p>अपमान्तरवित्तेपा- वैकानत्वेयाते।निताकोटि:</p>
+<p>वेकान्यत्वे युत्ते निता कोटि: । कर्यें।रवीदुविवरं</p>
+<p>कर्यें। रवीन्दुविवरं तत्क्रतिविवरात्पदंबाहो: ॥ ५ ॥</p>
+<p>तत्कृतिविवरात्पदं बाहु: ॥ ५ ॥ सवितायतः शशांकात्का-</p>
+<p>संविता यत: शशाङ्कात्</p>
+<p>कोट्या परिकल्पितस्ततः कोटि: । च्यापरिकल्पितकोटि: देयांशकांगुलसमा-</p>
+<p>देयांशकाङ्गलसमा भुजनगैंगचांगुलेरेव ॥ ६ ॥</p>
+<p>मुजकर्या चाङ्गलैरेव ॥ ६ ॥ शशमध्यात्प्राक्तर्गः</p>
+<p>शशमध्यात्याक् कर्याः कोटिरलोतोभुज: शशांकगत:</p>
+<p>कोटिरते।ऽते। भुजः शशाङ्कगत: ।</p>
+<p>परिधावत्तो नाम परिधावत्तानामः शेक्रयंमध्यासदमुमूर्च ॥ २ ॥</p>
+<p>शोक्वं मध्यादुनुस्तन ॥ ० ॥ याम्योदग्वित्तेपा-</p>
+<p>याम्योटग्वित्तेपा- द्विष्वज्याघाद्रविस्तरावांशाः</p>
+<p>द्विषुवत्याघ्राद्रविभिरवाग्रांशा: ।</p>
+<p>उदये शशिने। वृद्धिः उदयेशशिनेाषृद्धिः त्तयोविपर्यस्तमस्तमये ॥ ८ ॥</p>
+<p>त्तये। विषयस्तमस्तमये ॥ ८ ॥ एत्रंव्यक्वाच्चारो.</p>
+<p>एवं व्यकीचुन्द्रात्</p>
+<p>षट्वाना राशयः षडधिका वा । नाना राशयः षडधिकायाः।</p>
+<p>तदुदयकालेन दिवा तदुदयाकालेनदिवा-</p>
+<p>निशि च शशाङ्कोदये। वाच्य: ॥ १ ॥ निशेषशशकोढयेावाच्य: * ॥ १ ॥ क बाये। नाहिल न दिवा निधि च. कत्वेवंत्तयवृद्धि-</p>
+<p>कृत्वेवं चयषृद्धी व्यक्तेंचंद्रं विशोध्यचक्राद्वात</p>
+<p>व्यके चन्द्रं विशोध्य चक्रार्द्वात् । मेखेादयकालसमे-</p>
+<p>शेषे।टयकालसमे र्शाशदिवसार्द्धेशशीमध्ये * ॥ १० ॥</p>
+<p>निशि दिवसेऽस्तं शशी याति ॥ १० ॥</p>
+<p>॥ प्राधित र्यानं ॥</p>
+<p>इति प्राग्निदर्शनः । नेष्यास्तिष्टिनाड्ये।-</p>
+<p>यातेष्यास्तिष्टिनाड्या- र्केंादयाश्चंद्रंसमेदर-</p>
+<p>र्कोदयतस्तत्कला विधेाः शोध्याः । विवरानृवशुद्रवाच्चशोध्या ।</p>
+<p>म भवति तत्कालशशी सभवतितत्कालग्रशि-</p>
+<p>दिवसैष्ये लिग्रिकायुक्त: ॥ १ ॥ ? दिवसार्द्धेग्रागिलिग्र: ॥ ९ ॥ राहो: सषट्कृतिकलां-</p>
+<p>राहोः सषट्कृतिकलां हित्वां शंतकृ शांकविवरां शे:</p>
+<p>हित्वांगं तच्छशाङ्कविवरांशे: । ग्रहणंचयोदशांत:</p>
+<p>ग्रहणं चयोदशान्तः पंचदर्शात:स्तमस्तस्य ॥ २ ॥</p>
+<p>पञ्चदशान्तस्तमस्तस्य ॥ २ ॥ चित्रेपकलाक्रतिव-</p>
+<p>वित्तेपकलाकृतिव- जितस्यपंचानषष्टिवर्गस्य</p>
+<p>र्जितस्य पञ्जानषष्ट्रिवर्गस्य । मूलोद्विगुर्णतिथिव-</p>
+<p>मूलं द्विगुगं तिथिव- द्रिभज्यकालस्थितेभेवति ॥ ३ ॥</p>
+<p>द्रिभज्य काल: स्थितेमवति ॥ ३ ॥ ขโขโกโนเลืองมาที-</p>
+<p>श्रशितिमिरविवरभागे- स्तयोटशोनाः शराहताः चेप्याः</p>
+<p>स्त्रयादशानाः शराहताः चेप्याः । स्थित्याविनाडिकास्ता-</p>
+<p>स्थित्या विनाडिकास्ता राहावधिकेन्ययाहानि: ॥ ४ ॥</p>
+<p>राहावधिकेऽन्यया हानि: ॥ ४ ॥ किर्त्वतरांशहीने:</p>
+<p>किन्त्वन्तरांशहीने: पंचभिद्धनाहताटराक्रतघा-</p>
+<p>पञ्चभिद्धनाह्तता दशकृतद्याः । स्तत्पटमेकाश्विद्यं-</p>
+<p>तत्पटमेकाश्विद्यं पंचाश्रीस्माद्रिमर्दकला: ॥ ४ ॥</p>
+<p>पञ्चांश्रीऽस्माद्विमदेकला: ॥ १ ॥ स्थिदलविमर्ददलये।-</p>
+<p>स्थितिदलषिमर्ददलयो- विशेषकोमेसकलीमतीतींदु</p>
+<p>विशेषके तमः सकलमतीन्दुम् । प्रयह्नमोत्तराशिरा-</p>
+<p>प्रयहमोत्ते शशिरा- हविवरभागेश्चदिग्वाच्या ॥ ६ ॥</p>
+<p>हविवरभागेश्व दिग बाच्या ॥ ६ ॥<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">12</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">13</a></sup> वित्तेपविषयासां-</p>
+<p>वित्तेपविषय्स्ता तरीयभागेक्रतेचयादशघा-</p>
+<p>तुरीयभागे कृते बयादयधा । 'परिध्मेप्राबग्रभृतींदेा-</p>
+<p>परिधे। प्राक्तप्रभृतीन्देा- र्यष्ठगास्तांशेषदेत्यर्व ॥ २ ॥</p>
+<p>यहणाशांशे वटेत्पर्व ॥ ० ॥ यशिपरिधिदलाद्विधे-</p>
+<p>शश्विपरिधिदलाईंघ्रे खेंद्वंतरभागसंग्रोवाचे-</p>
+<p>खेन्द्रन्तरभागसङ्ख्ये चाचे । खखरूपाष्ट्रहतेवा-</p>
+<p>खखरूपाष्ट्रहते प्राग- षलनावामंयतेषव्यं ॥ &lt; ॥</p>
+<p>वलनं वामं परे सव्यम् ॥ ८ ॥ सर्वयासिन्येवं</p>
+<p>ਸ਼ਬੰਧਾਸ਼ੇ ਧੀਨਾਂ वर्षविशेषंषटेचिशानाथे</p>
+<p>वर्णविशेषं वदेनिशानाष्टे । उदयास्तगांसधमं-</p>
+<p>उदयास्तयासध्रम</p>
+<p>खगडगहगे च सलिलाभम् ॥ ९ ॥ खंडग्रहणेचसलिलामं ॥ १ ॥</p>
+<p>पञ्चसिद्धान्तिका । भागनुग्रहेर्कामंदा:</p>
+<p>भानगढेऽर्कमिन्दाः प्राक्प्रयहणंरचेनीतः ॥ १४ ॥</p>
+<p>प्राक्तप्रयहणं रवेनीतः ॥ ९४ ॥</p>
+<p>इति चन्द्रयाणं नाम षष्ठा- ॥ चंद्रग्र गंषष्टीध्यायः ॥</p>
+<p>ऽध्यायः ।</p>
+<p>दिनमध्यमसंप्राप्रा टिनमध्यमसंप्राप्रा-</p>
+<p>यावत्ये। नाडिका व्यतीता वा। यावत्यानाहिकाव्यतीतावत- ताभ्यः षड्गुणिताभ्ये।</p>
+<p>ताभ्य: षडुणिताभ्ये। च्यास्त्रिंशांशस्तिश्चिनाम ॥ १ ॥</p>
+<p>च्याविंशांशस्तिधेनीम ॥ १ ॥</p>
+<p>पञ्चद्यस्त्रिचनामा- पंचछस्तिघनागा-</p>
+<p>दचान्मुखपुच्छयेार्धनर्थे तत् । दत्तान्मखपुरुये।द्वेनर्यंतन्न राशिचरणायनगुगं</p>
+<p>राशिचरणायनगुयं धनम्यानाड्योदिकविभक्ता: ॥ २ ॥</p>
+<p>धनमृणनाड्यो द्विकविभक्ताः । २ ॥ ? डदगयनेपूर्वार्द्धे-</p>
+<p>उदगयने प्रवाद्धें धनंच्रगंटिगोपाच्यां</p>
+<p>धनम् ऋगं दत्तिगे प्राच्याम् । पश्चाद्धनंतुयाम्ये</p>
+<p>पश्चाद्धनं तु याम्ये दगृगंवामत:पुछे । ३ ॥</p>
+<p>उदक चरगं वामतः पुच्छे । ३ ॥ ? दिनयातश्चेषनाड्य-</p>
+<p>दिनयातशोषनाद्ध-</p>
+<p>श्वन्द्रायनसङ्ख्यास्त्वशीतिहृता: । रचंद्रायनमंगुणास्त्रशीतिहृताः शेषतुलादिऋणधनं</p>
+<p>मेषतुलादि च्हणधनं विपरीतंवामतः पुर्छे ॥ ४ ॥</p>
+<p>विपरीतं वामत: पुच्छे ॥ ४ ॥ ? राहो: सषट्कृतिकिलां</p>
+<p>राहाः सषट्कृतिकलां हित्वासंतस्त्र शांकविवरांशे:</p>
+<p>हित्वांशं तच्छशाडुविवरांशे: ।</p>
+<p>ग्रहणं पये।दशान्तः ग्रहणंषयोदयांत: शशिनेाभानेास्तराष्ट्रांत: ॥ ५ ॥</p>
+<p>र्थायने। भाने।स्तयाष्ट्रान्त: ॥ १ ॥ तद्वर्गसमासेंदे।</p>
+<p>तद्वर्गमपास्येन्दो- न्नवर्त्रहणन्नचेष्टतरसाय-</p>
+<p>मेवर्नुहरणद्वे: मतिरसाच । तन्म्लंपादान</p>
+<p>तन्मलं पादानं स्थितिकालश्चंद्रभानेश्च ॥ ६ ॥</p>
+<p>स्थितिकालस्वन्द्रभान्वास्व ॥ ६ ॥</p>
+<p>इति पानिग्वासेद्वान्ते रावेय ज्य ॥ पालिभास, तिरवियहग</p>
+<p>नाम सप्रमाज्ध्यायः ।</p>
+<p>स्टाध्यायः ।<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">14</a></sup> रामसूयादागणात्ख-</p>
+<p>रोमकसूर्ये। दागणात् तिण्यिद्यात्यं वक्तनेपरि.</p>
+<p>खतिथिघात् पञ्चकर्तपरिष्ठीयात् । हीगान्नसम्राष्ट्रकसम्रकृते</p>
+<p>सप्राष्ट्रकसप्रकृते- द्रियोद्धतान्मध्यमाः क्रमशः ॥ १ ॥</p>
+<p>न्द्रियोद्धुतान्मध्यमः क्रमशः ॥ १ ॥ रविशशिनाः स्पटकरगं</p>
+<p>रविश्वशिनो: स्फटकरणं स्वनेंदुभवनार्द्ध संमिते: खंडे:</p>
+<p>स्वकेन्द्रभवनार्दुपंमितेः खरडेः ।</p>
+<p>तत्क्रमशश्च पुनस्ते- तत्क्रमशश्चपुनस्ते- मिषुनदलशे।ध्यतेर्कस्य ॥ २ ॥</p>
+<p>र्मिष्युनदलाच्छेाध्यतेऽर्कस्य ॥ २ ॥ तिषिमनुदशकृतसहिता</p>
+<p>तिषिमनुदशकृतसहिता रसमनुष्टीनाभविंशतिर्हीना</p>
+<p>रसमनुभिविंशतिहीना । धृतविषयेानाद्विदया-</p>
+<p>धृतिविषयाना द्विदशा- ष्ट्रिधृतिषुवृद्धिः कलाद्विरकिला ॥ ३ ॥</p>
+<p>ष्ट्रिपृतिषु वृद्धिः कला विकलाः ॥ ३ ॥ खखद्धपाष्ट्रगुणाष्ट्रघा</p>
+<p>खखरूपाष्ट्रगणघात् त्क्रताष्ट्रनवकेकवर्जितादागणात्</p>
+<p>कृताष्ट्रनवकेकवर्जिताद् युगगात् । ৰিষিষয়বজুনাযা-</p>
+<p>ৰিবিষয়নবন্তুকুনাযা- परिशुद्धान्मध्यशीताशा: ॥ ४ ॥</p>
+<p>परिशुद्धान्मध्यशीतांशु: ॥ ४ ॥ ग्रन्येकेकान्यस्ता-</p>
+<p>श्रन्येकेकाभ्यस्ता- न्नवश्रन्यरमान्विताट्टिनसमूहात्</p>
+<p>न्नवश्रन्यरपान्विताट्टिनसमूहात् । रूपचिखगुणभक्ता-</p>
+<p>रूपचिखगुग्राभकाल् त्केंद्रंश्रशिनेस्तगमवद्यां ॥ ५ ॥</p>
+<p>केन्द्रं र्याशनेाऽस्तगमवन्त्याम् ॥ ५ ॥ मनुभवयमसहितांशी</p>
+<p>मनुभवयमसहितीऽंशो</p>
+<p>वसुहोषा वर्जिते। धृतिकृतश्च । वसुहे।तार्वार्जते।धृतिकृते।च</p>
+<p>विषयच्छतुरष्ट्रषट्वो- विषयक्रतिरष्टवषट्कं नवतिर्हिते।नचंद्रेना ॥ ६ ॥</p>
+<p>ना षष्ट्रिस्ते। च चन्द्रोने। ॥ ६ ॥</p>
+<p>खनवनगाः शशम्तिः खनवनगाशशिभुक्तिः</p>
+<p>कृतवसुमुनयः शशाङ्ककेन्द्रस्य । क्रतवसुमुनय: शशांककेंद्रस्य</p>
+<p>याता स्फटान्तरे दिव- यातः स्फुटांतरेदिव-</p>
+<p>समुक्तिरागामिकी नेशी ॥ ० ॥ सभुत्ति आगामिकीनेेेेेेेेेे । २ । चष्टकगुणिते ददा-</p>
+<p>च्यष्टकगुणिते दद्या-</p>
+<p>द्रसत्यमण्द्रपञ्चकान् राहाः । द्रसत्तेयमषद्वपंचकात्वाहो:<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">15</a></sup></p>
+<p>भवरूपाग्न्यषिहते भवरूपान्यषिहते</p>
+<p>जमात् भवान्तोत्जनाटक्रम् ॥ ८ ॥ क्रमाभखांतीव्यतेवकां ॥ ८ ॥</p>
+<p>दिनमध्यमसंप्राप्रा टिनमध्यमसंप्राप्रा</p>
+<p>यावन्ये। नाडिका व्यतीता वा। यावत्योदिनादिनाव्यर्भतावी-</p>
+<p>ताभ्य: बङ्गणिताभ्ये। ताभ्य:षद्गणितायाच्या</p>
+<p>च्याचिंशांशस्तिष्टेनीम ॥ १ ॥ चित्रांशस्तिश्चिमाम ॥ ६ ॥</p>
+<p>उदयात् प्रभृति च नाड्यो उदयात्रभृतिवनाड्यो</p>
+<p>याः स्युः प्राग्लग्नमानयेताभिः । याः स्यः प्राम्लग्नमानयेताभिः</p>
+<p>तस्मान नवसमेता- तस्माननवममेता-</p>
+<p>टपक्रमांशा विनिश्चित्त्या: ॥ १० ॥ दपन्नमांशाविनि श्वित्या ॥ १० ॥</p>
+<p>लग्नचगुविवरज्यां वगासुरविरज्यां</p>
+<p>द्विग्यां खरसांश्रसंमितामपमात् । दिग्यांसवसांसमंयुत्यममरान्</p>
+<p>जह्याद्रिगव्यत्याचे जह्यादिम्ब्यत्यासे।</p>
+<p>विचेपेक्ये तयोगेंगः ॥ १९ ॥ विचेयेकेतयार्यांगः ॥ ११ ॥</p>
+<p>उत्तरमबाच्छुदु उत्तरमचाछुद्धं</p>
+<p>याम्यं सार्वं च दत्तियं बिन्दात् । याम्यंसाचं चदत्तिगंविद्यात</p>
+<p>उत्तरमत्तादाटधिक- उत्तरमचाटाटधिक</p>
+<p>मृत्तरमेवं विजानीयात् ॥ १२ ॥ मृत्तरमेवं विजानीयात् ॥ १२ ॥ নত্যাঘ্রীয়যিমূর্নি</p>
+<p>तञ्चाद्रीं शश्मतिं</p>
+<p>हत्वा धृतिभिः शतेः स्मृतावनतिः । इत्वाधृतिभिः श्रतेःस्मृतानवभिः</p>
+<p>मध्यममानं चिंश- मध्यममानंषिंश-</p>
+<p>द्वानाः शश्मिभष्चतुस्तिंशत् ॥ १३ ॥ द्वानाः य चनस्वतास्तंशन्न । १३ । समलिप्राद्गविवर-</p>
+<p>समलिप्रराहुविवर-</p>
+<p>च्याभ्यस्ता मूर्छना नवहुताश्व । च्यान्यस्ता मूळेनानव तारच न्ननवद्यायुतविश्ले</p>
+<p>ग्रवनत्या युतविश्ले- षिताश्च दिक्साम्येवेलाम्ये ॥ १४ ॥</p>
+<p>षिताश्च दिक्साम्यवैलेग्म्ये ॥ ९४ ॥ मध्यमभानान्यस्ता</p>
+<p>मध्यममानाभ्यस्ता</p>
+<p>स्फुटभुत्तिमेध्यभुत्तिभक्ता च्। स्पटभुक्तिमध्यमभुक्तिभत्ताच भवतिकलापपरिमागं</p>
+<p>भवति कलापरिमाणं तत्कालीनंरविडिमांच्वा: ॥ ५५ ॥</p>
+<p>तत्कालीनं रविष्टिमांच्वा: ॥ ९४ ॥ &lt; ज्यष्टगुशिभेद° जमातुखान्ता. वक्तम् - १ "मध्यसमंप्राप्रायायत्या नाहिका - १० "भूति च "शाहिनिश्चित्य - १९. सम्मासुरविरन्यां दिगुणां यावांस रंपुतयममरात् - १२ सार्षं, यत् - १३ जित्रत्वालेः - १४ समझित्रात्रवि भवनद्या. - ९५ 'स्तास्फुटमध्यम' 'हिमांग्री: - พอากิลม์จียา</p>
+<p>श्रवनतिवर्गे जह्या- द्रविदुपरिमाणयोगदलवगेत्</p>
+<p>द्वीन्दुपरिमाणयेगगदलवगात् । तन्मुलात्तद्विगुणा</p>
+<p>तन्मूलातु द्विगुणात् निष्ठिभुक्तवदादिशेत्कालं ॥ १६ ॥</p>
+<p>तिषिभुक्तवदादिशेत्कालम् ॥ १६ ॥ रविशशिमानयुतिदत्ता</p>
+<p>रविशशमानयुत्तिदला- दवनतिह्वीनाद्ववतियालिमाः</p>
+<p>दवनतिष्ठीनादुवन्ति या लिग्रा: । तान्यंगुलानिविद्या</p>
+<p>तान्यङ्गुलानि विन्दा- द्वाने। छन्नानिचंद्रममसा ॥ १० ॥</p>
+<p>द्वानेष्ठव्रानि चन्द्रमसा ॥ १० ॥ ग्रुंदुनालिष्ट्यर्रावं</p>
+<p>श्रद्धेंनालिख्य र्रावं दत्वानवतिंयचादि शंमध्यात्</p>
+<p>दत्वावनतिं यथादिशं मध्यात् । त्रवनत्यांतश्चंद्रं</p>
+<p>त्रवनत्यन्ताच्चन्द्रं षिलिखेद्वासार्थमर्द्धेन ॥ १८ ॥</p>
+<p>विलिखेद्वासार्थमर्द्धेन ॥ १८ ॥</p>
+<p>इति रामकसि;ान्तेऽकेय या रेामफसिद्धांतेर्कग्रहणमष्ट-</p>
+<p>नामाष्टमाऽध्यायः ।</p>
+<p>मण्टना गायः॥</p>
+<p>द्यगणेऽकेंाऽष्ठशतन्ने दागुयोर्केष्ट्रयतघे</p>
+<p>विपचवेदार्यवेऽर्कसिद्धान्ते । विपचवेदार्गवेर्कसिद्धांते स्वरखाद्विधिनवयमे।</p>
+<p>स्वरखद्विद्रिनवयमे।- द्वतेक्रमाट्टिनदलेषत्यां ॥ १ ॥</p>
+<p>दुते क्रमाट्टिनदलेऽवन्त्याम् ॥ १ ॥ नवशतसहस्रगुयिते</p>
+<p>नवशतसहस्रगुणिते स्वरेकपद्मावरस्वरर्तने</p>
+<p>स्वरेकपत्ताम्बरस्वरर्तने ।</p>
+<p>षट्गून्येन्द्रियनववसु- बहूनेंद्रियनववसु</p>
+<p>विषयजिनेभोजिते चन्द्र: ॥ २ ॥ विषयजिनेभोजितेचंद्र: ॥ २ ॥ नवशतगुषितंददा</p>
+<p>नवशतगुणिते दद्या-</p>
+<p>द्रसविषयगुणाम्बरतुंयमपचान् । द्रसविषयगुणावरन्यमपत्रान्</p>
+<p>नववसुसप्राष्टाम्बर- नववसुसप्राष्टास्वंर</p>
+<p>नवाश्विभक्ते शशाङ्कोच्चम् ॥ ३ ॥ नवाध्वित्तेग्रगांकाच्चं ॥ ३ ॥</p>
+<p>शशविषयघानीन्देः शशिविषयद्यानींदेा:</p>
+<p>खाकीग्निहतानि मण्डलानि चरणम् । यकीग्निह्तानिमंडलानिस्टयं</p>
+<p>स्वे।चे दिग्घानि धनं स्वेच्चेदिघानिधनं</p>
+<p>स्वरनन्दयमाद्भृते विजला: ॥ ४ ॥ स्वरदम्रगमाद्वतेविवता: ॥ ४ ॥<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">16</a></sup></p>
+<p>पञ्चसिद्धान्तिका ।</p>
+<p>चिचनदराचे नवके- द्विधनगजघ्रेनवके-</p>
+<p>कपच्यामेंदुंदहणब्दाः ।? कपचरामेंदुदहृणब्दा:</p>
+<p>चहिते यमवसुभूता- सहितेचरयमवसुधृता- र्यवगुधृतिमक्तमादाहो: ॥ १ ।</p>
+<p>र्यवग्राप्यृतिभिः क्रमाद्राहोः ॥ ५ ॥</p>
+<p>चक्रात्पतितं वक्तं चक्रात्पतितंचक्रं</p>
+<p>बड्राशियुतं च पुच्छाख्यम् । षड्राशियुतंवयुद्धाख्यं</p>
+<p>सहितविवरस्य लिप्रा सहतिविवरस्यलिप्रा</p>
+<p>विचेपः सप्रतिर्ह्यक्ति । ६ । विचेप: सप्रताद्विशती ॥ ६ ॥ শ्रंशाशीत्येद्विने।</p>
+<p>ग्रंशाशीत्या हीने।</p>
+<p>ऽर्क: केन्द्रं स्वोच्चवर्जितश्चन्द्र: । र्कः केंद्रचः स्वाच्चर्वार्जतरचंद्रः</p>
+<p>तञ्चार्कस्य मनुघ्री तज्यार्कस्यमनुद्री-</p>
+<p>रूपाग्निगुणा शशाङ्कस्य ॥ ० ॥ क्रुपाग्निगुणिताश्वशांकस्य ॥ २ ॥ व्यामरसानलभक्ते</p>
+<p>व्यामरसानलभक्ते तचापद्धिस्थितंशशांकवशात्</p>
+<p>तच्चापं द्विः स्थितं श्वशाङ्कवशास् । प्रथमेचक्रस्यार्द्धे</p>
+<p>प्रथमे चन्नस्यार्द्धे</p>
+<p>चयश्चय: पश्चिमे भागे ॥ ८ ॥ चयरचय:पश्चिमेभागे ॥ ८ ॥ सैयिस्यापितचापं</p>
+<p>सीयं स्थापितचापं</p>
+<p>तद्वृतिघं खखाष्ट्रियमभत्तम् । तद्भतिघंखखाध्वियमभत्तं</p>
+<p>प्रश्नमंबटकें कार्ये प्रयमवटर्केकायँ चंद्रेचदिवाकरवरोन ॥ १ ॥</p>
+<p>चन्द्रे च दिवाकरवशेन ॥ १ ॥</p>
+<p>पञ्चाशता विभिस्तयं- यंचांशतास्तिभिस्त्यं- रासंयुत्तेयांजनेश्चनाद्येका-</p>
+<p>शतंयुत्रेयांजनेश्च नाड्येका । सम्पूर्वपश्चिः स्य</p>
+<p>समपूर्वपश्चिमस्ये- नित्यंशोध्याचढेयाच । १० ।</p>
+<p>नित्यं शेष्या च देया च । १० । नचतुसम्रस्तींदेा:</p>
+<p>नवतिः सप्रशतीन्देाः सचतुस्तिंशद्विलिप्रिकाभुक्ति:</p>
+<p>सचतुस्त्रिंशद्विलिप्रिका भुतिः । षष्ट्रिव्येकाचिकला-</p>
+<p>षष्ट्रिव्येका विकला- ष्ट्रकंचमध्यासइस्टांचा: ॥ १९ ॥</p>
+<p>ष्ठकं च मध्या सहस्रांची: ॥ १९ ॥ सप्रकलाविचांशा-</p>
+<p>सप्रकला विच्यंशा- श्चंद्रोच्चस्येदुभुक्तिरतयाना</p>
+<p>रचन्द्रोच्चस्येन्द्रभुक्तिरनयोना । ५. °गजग्रेग्स्वके° 'उष्ठनश्रस्ताः. प्रषितेः वर° 'वसुभूतार्थवगुणार्थातभूतामाद्राष्ट्राः ह. 'युतं तु पु' यइति " . त्रयाधास्त्रे। 'यायिगुणाध' &lt; 'वधात् चक' ११. नवतुस्रप्त' 'कासुभुक्तिः</p>
+<p>पञ्चसिद्धान्तिका । बेदस्यपरिचेया</p>
+<p>केन्द्रस्य परिज्ञेया स्फुटभुकिश्चातयाकार्या ॥ १२ ॥</p>
+<p>स्फुटभुकिश्चानया कार्या ॥ १२ ॥ बेंद्रांतरच्यागुणिता</p>
+<p>केन्द्र ज्यान्तर ग्यिता तिथिवर्गेषोद्धताचपरिषाम्य</p>
+<p>तिथिवर्गेयोद्धृता च परिगाम्य । तत्कार्मुकंचयचये।</p>
+<p>तत्कार्म्तं चयचये।</p>
+<p>भुत्तो मृगकर्कटाद्येषु ॥ १३ ॥ भुत्तेम्गिकर्कटारोषु ॥ १३ ॥</p>
+<p>तत्कालभुक्तिरेषा तत्कालभुक्तिरेषा त्तेयाहे। भंद्र की शशिविशेषात्</p>
+<p>चेयाहोराचिकी यणिविशेषात् । व्यासार्द्वहताभुक्ति:</p>
+<p>व्यासाद्वंहता भुक्ति:</p>
+<p>स्फुटभुकिहृता स्फुटः कर्याः ॥ ९४ ॥ स्फुटभुतिह्रताः स्फुट: कर्या: ॥ ९४ ॥ मुनिकृतगुर्योद्रियघः</p>
+<p>मुनिकृतगुग्रेन्द्रियघ्रः स्पटकर्ण: खक्तभाजितार्कस्य</p>
+<p>स्फटकर्गा: खार्कभाजितोऽर्कस्य ।</p>
+<p>कचेति चन्द्रकर्या- कचेतिचंद्रकरणें</p>
+<p>ऽग्निघ्नः कत्ता शशाङ्कस्य । ११ । दिघ्रः कद्याश्रशांकस्य ॥ ९४ ॥</p>
+<p>खवसुखमुनीन्द्रविषया खखवसुखमुनींद्रविषया भानाः खकृतत्ते सुगुणाः शशिनः</p>
+<p>भानाः खकृतन्धुरगुणाः शशिनः । त्तात्कालिकमानाथै</p>
+<p>तात्कालिकमानायै</p>
+<p>स्फटकचाभ्यां पृष्यगविभजेत् ॥ १६ ॥ स्फुटकचाभ्यांपृष्यग्विभजेत् ॥ ९६ ॥ मध्याकेलंबिततिथे-</p>
+<p>मध्याकेलम्बिततिथे- रनराश्युद्गमेः प्रतीपांशाः</p>
+<p>निरचराश्युद्वमेः प्रतीपांशाः ।</p>
+<p>प्राक्समलिप्राहानिः प्राक्समलिप्राहानिः</p>
+<p>क्रमेग पश्चादुनं कार्यम् ॥ १२ ॥ कमेगापश्चाधनकार्यः ॥ १० ॥</p>
+<p>तन्मध्यविलग्नाख्यं तन्मध्यविलग्नाख्यं</p>
+<p>तस्माच्चापक्रमांशका: क्रमश: । तस्माच्चापक्रमांशकाः क्रमशः</p>
+<p>तेरचवियुत्तयुक्ते- तेरचवियुतयुत्ते-</p>
+<p>ये। ज्या मध्याभिधाना सा ॥ १८ ॥ याज्याकृतिंसद्याभिधानासा ॥ १८ ॥</p>
+<p>মিষ্যান হি লग্পতথ। तिष्यंत्रविलग्नाज्या</p>
+<p>काष्ठान्तच्याहता स्वलम्बहुता । काष्ट्रांतच्याहतास्वलंबहुता । मध्यच्याघ्रीव्यासा-</p>
+<p>मध्यज्याची व्यासा-</p>
+<p>र्धभाजिता वर्गिता सा च ॥ १९ ॥ र्धभाजितावगितामाच ॥ १९ ॥ १२. विविज्य' 'रतयोगा' 'भक्तिण्चात् या' ९३. भुक्ती ९४. ज्ञेवाहोर्भ' ९५. खखतभा' चन्द्रकर्यान्द्र' ६६. खततर्ह्त'<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">17</a></sup> मध्यज्याकृतिविश्ले-</p>
+<p>मध्यच्याकृतिषिश्ले-</p>
+<p>षिता पृथक्स्याऽपि मूलमेकस्या: । षितां चक्स्याप्या मूलमेकस्या सवितुर्द्रेचेपाख्यं</p>
+<p>सवित्दुंक्त्वेपाख्यं</p>
+<p>संस्मृत्यये पृचक्स्याप्यम् ॥ २० ॥ संस्मृत्यद्वे हिंदुत्त्याप्यं ॥ २० ॥</p>
+<p>दृक्चेपकृतिं जद्यात् दृत्रेपकृतिंजह्या- विज्यावगान्नतास्यवत्मलं</p>
+<p>विज्यावगातताऽस्य यन्मूलम् । लग्नार्कविवरमीव्या</p>
+<p>लग्नार्कविवरमीव्या</p>
+<p>गुणितं बिच्योद्धृतं शङ्कः ॥ २१ ॥ गुणितंत्रिच्याद्वतंशंकु: ॥ २१ ॥ যান্ধান্ত্বান্থ্যবিষ্যানি</p>
+<p>যত্ত্বাললাম্য্যবিযদি- शतकृशीनंतरेगविश्लेषात् ।</p>
+<p>शतकृत्यारन्तरेण विश्लेषात् ।</p>
+<p>स्थितवगान्मूलं द्विन- स्थितिवर्गानम् लंदिन</p>
+<p>वकाहतं तद्विभज्य कद्याभ्याम् ॥ २२ ॥ वकाइतंसद्विमाज्यकत्त्याभ्यां ॥ २२ ॥</p>
+<p>भागविशेषास्तिथिव- भागविशेषास्त्रिशिव</p>
+<p>तिष्यन्तान्नामतः पुनस्तत्स्यात् । निष्यधोन्नामतः पुनः पुनस्तत्स्यात् र्ष्वमृग्य: काल</p>
+<p>ग्वं मृग्य: कॉल- स्तत्पन्नेगावदविशेष: ॥ २३ ॥</p>
+<p>स्तृत्पन्ने यादद्वविश्वयः । २३ ॥ त्रविधोषाट्टत्तेपं</p>
+<p>त्रविशेषाद् टृक्तेपं वस्वेकद्यंचिभज्यकचाभ्यां</p>
+<p>वस्वेकघ्रं विभन्ध कवाभ्याम् । लब्धांतरचापांशा</p>
+<p>लब्धान्तरचापांशा मध्यज्यादिग्वश्रेननति: ॥ २४ ॥</p>
+<p>मध्यच्यादिग्वशेन नति: ॥ २४ ॥</p>
+<p>च्याविधिना विचेपं ज्याविधिनावित्रेपं तत्कालंप्राथतेनचडितीना</p>
+<p>तत्कालं प्राप्य तेन सहिताना स्पष्टनतिः प्रमागेः</p>
+<p>स्पष्टा नति: प्रमाये: स्वेस्वेग्रेसंस्थितंचवदेत् । २५ ।</p>
+<p>स्वे; स्वेगांचं स्थितं च वदेल् ॥ २४ ॥ श्वनतिवगैजद्मात्</p>
+<p>भवनतिवगे जह्यात् रवींदुपरिमागयोगदलवर्गात्</p>
+<p>रवीन्दुपरिमाखयेागदलवर्गात् । तन्मूलात्तद्रिगुया-</p>
+<p>तन्मूलात् द्विगुवा- तिष्टिभुत्तिवद्वादिश्वत्कालं ॥ २६ ॥</p>
+<p>निष्मिम् मवदादि छे ए कालम् ॥ २६ ॥ तिष्यवनामग्रहणा</p>
+<p>तिच्यवनामे। यहरा- दिनाचविश्लेषितस्थित्यां</p>
+<p>दिना च विश्लेषितः स्थित्या । २९. 'स्वयम्मूलं २२. शक्वंगुलाख्यं 'शततश्रीनत्तरं' ४३. 'ध्यदातासनः २५. प्राप्यते. स्वर्धामं २६. गुणानिधि' गोलान्यत्वेदेय</p>
+<p>गालान्यत्वे हेय- स्त्वनामोत्तिकोस्येवं ॥ २० ॥</p>
+<p>स्त्ववनामे। माैचिकस्येवम् ॥ २० ॥ ॥ इतिसूर्यसिधांतेक्य ज</p>
+<p>इति सूर्यसिद्धान्ते सूर्यग्रहणं</p>
+<p>नाम नवमेाऽध्यायः ।</p>
+<p>नवमाध्यायः ॥ रविकच्यानवतिगुणा</p>
+<p>रविकचा नवतिगुखा षडष्ट्रदस्रोट्टतेंदुकच्यायाः</p>
+<p>षडश्वदम्रोद्धतेन्दुकचाया: ।</p>
+<p>छेदः षट्चिंघाया केद: षड्विद्याया लद्योनेानश्चषड्र्ग: ॥ १ ॥</p>
+<p>लब्धेनेानश्च षड्वर्ग: ॥ १ ॥ वियदर्कगुग्रोशशिक-</p>
+<p>वियदर्कगुर्ये शशिक- च्यायाहृतेकार्मुकंतयोर्व्यास:</p>
+<p>क्तया हते कार्मकं तमाव्यास: । चंद्रतमाव्यासयुति-</p>
+<p>चन्द्रतमोव्यासयुतिं द्वाभ्यांह्रत्वाततावगात् ॥ २ ॥</p>
+<p>द्वाभ्यां हृत्वा तते। वर्गात् ॥ २ ॥ विद्योपधर्गहीनाः</p>
+<p>विक्षेपवर्गहीना-</p>
+<p>दासन्नपदे वियद्द्विचन्द्रघ्ने । दासन्नपटेवियदिचंद्रघ्ने मूर्यंदुभुत्तिविवरे।</p>
+<p>मूर्येन्दुभुक्तिविवरो-</p>
+<p>दुते स्थिते नाडिका लब्धा: ॥ ३ ॥ धतेस्थितेनाडिकालच्या ॥ ३ ॥ प्रग्रहणेंदु:कृत्वा</p>
+<p>प्रयहृग्रेन्दोः कृत्वा वित्तेपतानयास्थितेभवति</p>
+<p>विद्वेषमतोऽनया स्थितिभवति । ग्वंभूयोभूय:</p>
+<p>ग्रं भूये। भूय:</p>
+<p>स्यित्यविशेष: कृतेा यावत् ॥ ४ ॥ स्थित्यवशेष: कृतीयावत् ॥ ४ ॥</p>
+<p>त्रकेंन्दुभुतिविवरं न्नर्केंदुभुक्तिविषरं</p>
+<p>वाञ्चितनाडीहतं तु षष्टिहतम् । वांकितनाडीहतंतुषष्टिहतं</p>
+<p>तत्स्थतिलिप्राविवरात् स्थितिलिग्रास्ताभ्यस्ता</p>
+<p>तत्कालेन्देाश्च वित्तेपात् ॥ ५ ॥ न्तत्कालेंदेाश्चविधेषात् ॥ ५ ॥</p>
+<p>कृतियोगपदं शोध्यं कृतिये।गपदंशोध्यं</p>
+<p>शशिराहुकलाद्यमानयेागदलात् । शशिराहु[कलादा]माखयागदलात्</p>
+<p>यच्छेषं तद्वस्तं यद्वेषंतत्रुस्तं</p>
+<p>त्त्रेयं तत्कालमर्केन्द्रोः ॥ ६ ॥ चेयंतत्कालमकेंद्री: ॥ ६ ॥</p>
+<p>ग्रन्त्यादायोर्विशेषा- भंत्पादाये।विशेषा-</p>
+<p>ट्रलनतिविचेपवर्गविषरपटम् । ववनतिविचेपवर्गविवरपदं १. बट्रियाया लधोनासभ्य. २. सयार्थ्याचाः ३. लख्याः ६ °सनयाग° 'कॅन्दोः ७ ग्रसाट्ययाविंग्रेववन'</p>
+<p>ব্রিয়ায় নিছিম্বন্দুন্বা द्रिग्गंतिणिषत्कृत्वा</p>
+<p>षिमर्दकालेा किंचन्द्रमसेा: । २ । विमर्दकालोर्कचंद्रमसाः । २ !</p>
+<p>इति चन्द्रग्रहणं नाम दश- चंद्रग्रहणंदशमाध्यायः ॥</p>
+<p>माऽध्यायः । षष्ट्राविधिच्यंगुलया-</p>
+<p>यष्ट्रा विध्यङ्गलया वृत्तंपरिलिख्यसंप्रसायंदिशं</p>
+<p>वत्तं परिलिख्य संप्रसाम दिश: ।</p>
+<p>म्रन्त्यादादलेक्येना- त्रंताद्यदलेक्याना- द्यदएरमर्धेनचादास्य ॥ १ ॥</p>
+<p>दामपरमधन चादास्य ॥ १ ॥</p>
+<p>चन्द्राम्बरान्तरांशो. चंदांवरानरांशे- त्क्रमज्ययाज्यांविहृत्यवेषुवर्ती</p>
+<p>त्क्रमज्यया ज्यां निहृत्य वेषुवतीम् ।</p>
+<p>खाकींशांशानुदया- खार्कांशांशावुदया- दस्तमये।तुदग्याम्यते।दद्यात् ॥ २ ॥</p>
+<p>स्तमयोदग्याम्यते। दद्यात् । २ । सविगृहस्यहिमांशे-</p>
+<p>संबगृहस्य हिमांशो- रपक्रमांशान्यशादिशंकुर्यात्</p>
+<p>रपन्नमांशान्यशादिशं कुर्यात् । प्रागपरसिधिरेवं-</p>
+<p>प्रागपरसिद्धिरेवं</p>
+<p>मत्स्याद्याम्यातरे चेये । ३ । वकादाम्योत्तरेचे । ३ । বিস্ত্রন্যয় যি না</p>
+<p>टिग्व्यत्ययेन शशिने।</p>
+<p>विचेपं तट्टिंगन्तकं सूरम् । विचेगंतद्रिगंतकंपूर्य</p>
+<p>स्रगट्वितीये वृत्ते स्पृशद्वितीयवृत्ते</p>
+<p>तस्मादन्यं सृशेन् मध्यम् ॥ ४ ॥ तस्मादन्यश्येन्मध्यं । ४ ।</p>
+<p>तत्संपाते स्पर्धे। तत्संपातेस्पर्शे। मेकिप्यिवंविषयययात्साध्य:</p>
+<p>मेचिडियेवं विषयेयात्साध्य: । तात्कालिकात्स्वकृष्या</p>
+<p>तात्कालिकात् स्वयुद्धा माचत्वादिक्रवंविधातव्या ॥ ५ ॥</p>
+<p>मेाचत्वाद् दिक् विधातव्या ॥ १ ॥</p>
+<p>लिप्राट्टयेन इरिजे लिप्राद्वयेनहरिने</p>
+<p>बयेग मेवरगेऽज्ञलं भवति । त्रयेषस् राग्रेलंगवति</p>
+<p>त्रनुपाताऽन्तर संस्थे त्रनुपातेांतर: स्वे- कर्त्तव्योदृष्टियुक्तार्थे । ६ ।</p>
+<p>कर्तव्यो दृष्टियुत्तार्थम् ॥ ६ ॥</p>
+<p>इत्यनुवर्गनं नामैकादग्री- ग्रवर्णनात्येका गांध्यायः ॥</p>
+<p>ऽध्यायः ।<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">18</a></sup></p>
+<p>रविर्याशनाः पञ्च युगं रविशशिनाः पंचयुगं</p>
+<p>वर्षाणि पितामहे।पदिष्टानि । वर्षां विपितामहोप दिष्टानि</p>
+<p>श्रधिमासास्तिंगदि- अधिमासास्तिंशद्वि-</p>
+<p>मीसैरवमे। द्विषष्ट्या तु ॥ ९ ॥ मीसेरवमस्तिषदाणं ॥ १ ॥</p>
+<p>ह्यनं शकेन्द्रकालं दानंशकेंद्रकालं</p>
+<p>पञ्चभिरुद्धृत्य शेववषीणाम् । पंचबिगुधृत्यशेषवर्षाखां</p>
+<p>द्यगगं माघमितादां द्यगगंमाद्यसिताद्यं</p>
+<p>कुर्याद् द्युगगं तदह्न्युदयात् ॥ २ ॥ कुर्याद्गगणंतदइन्युदयात् ॥ २ ॥</p>
+<p>सैकषष्ट्रांशे गये चांशत्वंचेरागगे</p>
+<p>तिष्टिभंमाकं नवाहते उत्त्वकेः । तिशिर्भमार्कनचाहस्रेष्टकेः</p>
+<p>दिग्रसभागे: सप्रभि- दिम्पहभागे:सप्रभि-</p>
+<p>हनं शशिमं धनिष्ठाद्यम् ॥ ३ ॥ नूनंशशिभंधनिष्टादां । ३ ।</p>
+<p>प्रागर्द्धे पर्व यदा णगर्थेपर्वयदा</p>
+<p>तदातराऽतेाऽन्यथा तिथिः पूर्वा । तदानरात्रान्यणतिथिः पूर्वा-</p>
+<p>त्रकेच्ने व्यतिपाता न्नर्कचेच्यापिपाला-</p>
+<p>द्युगते पञ्चाम्बरहुताशे: ॥ ४ ॥ द्यगगो पंचावरहुताशे: ॥ ४ ॥</p>
+<p>ह्यग्निनगेषतरतः धतिरनयादानरये।</p>
+<p>स्वमितमेष्यदिनमपि याम्यायनस्य । स्वमृणंतदामपिचयाम्यास्य</p>
+<p>द्विन्नं शशिरसभत्तं द्रिग्नं शशिरसभक्तं</p>
+<p>द्वादशहीनं दिवसमानम् ॥ १ ॥ टादगहीनंदिवसमानं । १ ।</p>
+<p>इति वत्तामरूचिद्धान्ते नाम यैतामहतिधांते नद्भाष्यायः।</p>
+<p>ादशाउध्यायः ।</p>
+<p>रञ्चमहाभूतमय- पंचमहामूतमय</p>
+<p>स्तारागवपञ्जरे महीगाल: । स्तारागगपंजरेमहीगोल:</p>
+<p>खेऽयस्कान्तान्त:स्यो खेयस्कांतेांतम्यो</p>
+<p>लाह इवावस्थिता वृत्त: ॥ १ ॥ ले। हर्यावस्थितावृत्त: । १ ।</p>
+<p>तहनगनगराराम- तहनगरनराम</p>
+<p>सरित्समुद्रादिभिष्चित: सर्व: । रसरित्समुद्रादिभिश्चित: सर्व:</p>
+<p>विवुधनिलय: सुमेर- विष्युधनिलय: सुमेर</p>
+<p>स्तन्मध्येऽधःस्थिता देत्याः ॥ २ ॥ स्तन्मध्येधस्वितादेत्याः ॥ २ ॥ १. "मांशिरवमास्तिवच्याकी. च. हाने 'विगुह्त्य' सुर्वाक्रमुद्युगर्यं सडक्रीवान् ३. 'स्तेष्टकेः. व्यप्रभिडनं ४. तदालव-</p>
+<p>१. खेवस्कातांतस्या. २. 'गरननरा' ान्यचा. यञ्चाम्बरं ५. सूमयं गलदामपि सलिलतजासंताना</p>
+<p>सलिलतटसङ्गताना- मवाङमुखीद्र्रायतेयचाळाया</p>
+<p>मवाङमुखी दृश्यते यथा छाया । तद्वगतिरसुराणां</p>
+<p>तट्टद्गतिरसुराणां तद्वदेवांधः ॥ ३ ॥</p>
+<p>मन्यन्ते तेऽप्यधे। विवुधान् ॥ ३ ॥</p>
+<p>गगनमुपैति शिखिशिखा</p>
+<p>चिममपि चितिमुपेति मुरु किञ्चित् ।</p>
+<p>यद्वदिह्न मानवाना-</p>
+<p>मसराणां तद्वदेवाधः ॥ ४ ॥</p>
+<p>मेरो: सममुपरि विय- मेरा:सममुपरिविय</p>
+<p>त्यचे। व्योमस्थिते। ध्रवे।ऽधे।ऽन्य: । त्पत्तीव्यामस्थिते।धवे।धन्य:</p>
+<p>तत्र निवद्धो मरुता तचनिबधामतुला-</p>
+<p>प्रवहेण भ्राम्यते भगणः ॥ भ् ॥ प्रवहेनभाम्यतेभगया: ॥ ५ ॥</p>
+<p>भ्रमति भ्रमस्थितेव भ्रमतिभ्रमस्थितेव सितिरित्यपरेवदंतिनेाड्गयाः</p>
+<p>चितिरित्यपरे वदन्ति नेडुगणः ।</p>
+<p>यद्येवं श्येनाद्या यरोवंश्वेनारा नखात्पन: स्वनिलयमुपेयु: ॥ ६ ॥</p>
+<p>न खात्पनः स्वनिलयमुपेयुः ॥ ६ ॥</p>
+<p>त्रन्यच्च भवेट्रमे∙ त्रन्यच्चभवेद्भमे</p>
+<p>रहा भ्रमगंडरा ध्वचादीनाम् । रहाद्भमखाद्भमाध्वजादीनां</p>
+<p>नित्यं पश्चात्रेरण- नित्यंपश्चात्रारण</p>
+<p>मचाल्पगा स्यात्कधं भ्रमति ॥ २ ॥ मधाल्पगास्यात्कर्यं भ्रमति ॥ ९ ॥</p>
+<p>त्रहत्रोत्तेकेंन्द श्रहेत्रे।लेकेंदु</p>
+<p>द्वे। द्वावेकान्तरोदयो किल ते। । द्वाद्वावेकांतरोदये।किलते</p>
+<p>यद्येवमर्कसूचा- यदोवमर्कस्चा</p>
+<p>त्विं ध्रवचिन्हं भ्रमत्यद्वा ॥ ८ ॥ त्किंधवचिह्नंभवत्पहा ॥ = ॥ प्रोद्यद्विरमरायां</p>
+<p>प्रोद्यद्विरमराखां</p>
+<p>भमत्यजादे। बुधृतगः सव्यम् । भ्रमत्पनागानृवृत्तगः सव्यं ।</p>
+<p>उपरिष्टालङ्कायां उपरिष्टालंकायां</p>
+<p>प्रतिलेामश्चामरारीयाम् ॥ ६ ॥ प्रतिलोमश्वामरारीणां ॥ ६ ॥ मियुनांतेचक्रवृता</p>
+<p>मियुनान्ते च कुवृत्ता- दंशचत्र्थिरातिहायाचे:</p>
+<p>दंशचलविंशति विद्यायान्ने: । 3. 8. सहचंत्रति° °राखां प्रम्यंते लेखधे। विद्युधानां गगनमुपेति जिग्विजीयम्बा खितिमुपेलि गुड किंकित् म हविष्ठ मानवानामसुराणां तद्वदेवाधः ५. समुपविव° क्षे महतादूाइवेन ६. 'स्थिते च ०. भवेव्यूमेरम्बद्धव्यूमणाद्भमाध्वन्ना' पण्वाकोरणा' द. यद्येवमर्कसात्र कि ध्वविद्धद्वां भवावन्द्वाद्भाष्ठा. १ 'में। दूभूवृत्तमः संवाम् 'मरारायाम् १०. 'वसु वि- श्वतिष्ठापेखिः. समे।परिष्टातदावत्वम भ्रमतिहिरविरमरागां</p>
+<p>भ्रमति हि रविरमराखां समापष्टानदावंत्यां ॥ १० ॥</p>
+<p>समापरिष्ठात्तदाऽवन्त्याम् ॥ १० ॥ नष्ट्रह्यायाप्येवं</p>
+<p>नष्टच्छायाऽप्येवं छायोदक्षम्भृत्यस्थाना</p>
+<p>हायोदक् तत्रभृत्युदक्स्थानाम् । तदत्तिगाढेनां</p>
+<p>तट्रविगदेशानां मध्याहदचिगाछाया ॥ ११ ॥</p>
+<p>मध्याहे दचिया छाया ॥ १९ ॥ मेषवृषमियुनसंस्ये</p>
+<p>मेववृषमियनसंस्ये दिवसेार्केकर्कटाटिगेराचि:</p>
+<p>दिवसे। जे कर्कटादिगे राषिः । येरुका विवुधानां</p>
+<p>য় বিষ্ণুয়ানা मेरुस्यानांनमस्तेभ्य: ॥ १२ ॥</p>
+<p>मेहस्यानां नमस्तेभ्य: ॥ ९२ ॥ येष्वेवेादड्वेषा</p>
+<p>येष्वेवोदङमेषा. द्यादिस्थानेषुसंनिष्टृतेऽपि</p>
+<p>द्याति स्थानेष् संनिवृत्ते।ऽपि । तेष्वेवकषंदश्य:</p>
+<p>तेष्वेव कषं दृश्य: पुनर्नदुश्यश्चतत्रस्य: ॥ १३ ॥</p>
+<p>पुनर्न दुश्यश्व तपस्य: ॥ १३ ॥ द्रश्येचन्नस्यार्धे</p>
+<p>दृश्ये चन्नस्यार्द्धे चयखमध्यातराशयस्तेशाः ॥</p>
+<p>चय: खमध्यात राशयस्तेरंशा: । नवतिस्तानिचखडंगा</p>
+<p>নৰ্বনিম্নানি च खराडा- निउदयात्परिकल्पनीयानि ॥ १४ ॥</p>
+<p>न्युदयात्परिकल्पनीयानि ॥ १४ ॥ गकेकोंशानवति-</p>
+<p>एकेकाऽंशा नवभि- र्नबभागानेश्वयोजनेर्याति</p>
+<p>नेवभागानेश्च योजनेभवति । समंदत्तिगोत्तरायगं</p>
+<p>समदत्तिगोनरागां प्रत्यचेच्येषयंमध्यात् ॥ ११ ॥</p>
+<p>प्रत्यत्वः खेऽप्ययं मध्यात् ॥ ९५ ॥ र्यंवनवृत्यांशे-</p>
+<p>ग्रवं च नवत्यंशे- रष्ट्रीदृष्टानियोजनगतानिसहि</p>
+<p>रष्टे। दृष्टानि योजनशतानि । तत्रमागढेरो</p>
+<p>तत्यामार्ग्याहेशे</p>
+<p>मध्याह्ना द्रष्ट्रहदये। य: ॥ १६ ॥ मध्याह्रेद्रष्ट्रहत्योगः । १६ ॥</p>
+<p>उज्जयिनी लङ्काया: जज्जयिनी लंकाया</p>
+<p>संनिहिता यातरेख समसूचे । सन्निहतायातरेणसमस्व</p>
+<p>तन्मध्याह्रे। युगप- तन्मध्याहेयुगप-</p>
+<p>द्विषमा दिवसे विषुवतीऽन्य: ॥ १० ॥ द्रिपमोदिवसेविषुवतीन्य: ॥ १० ॥ १९. इधिाद्वव्यस्त्युतत्यामाम् १९-९२ 'तहविणावेनां' इत्याव्यस्य 'मेक्स्यानां' इत्यन्तस्य वाक्यस्य वृटिरस्ति . १३. सांबद्द्यीय. १४. "त्रयसमध्यतराशयस्तेषाः "स्तानि च वडड्रान्युदयात्तपरि" १५. 'रापर्या "ध्येव्ययं. १९. एवं नव- वत्त्यांश्रेरद्दीवद्दीवृद्धानि १७ जनीयिनी' सतिष्ठिता 'समस्तत्र.</p>
+<p>येाजनचतानि भूमेः ये।जनचतानिभूमेः</p>
+<p>परिमाणं षाडण दिगुणितानि । परिमार्गवेडिशद्विग्यितानि</p>
+<p>तद्भमति मेरुमध्या- तायपतिमेत्तमध्य</p>
+<p>दिषुवस्योऽर्क: चितेरेवम् । १८ ॥ दिषवस्योर्के चितिरेवं । १८ ।</p>
+<p>बडगीतिं पञ्चगतीं যন্তমীনিব্বমনীৰি।</p>
+<p>चिभागद्वीनं च योजनं गत्वा । भागद्वीनंचयोजनंगत्वा</p>
+<p>चितिमध्यमुदगवन्त्या चितिमध्यमुदगवंत्या लंकायांयेाजनाष्ट्रशतीं । १९ ।</p>
+<p>लङ्काया योखनाष्ट्रश्वतीम् ॥ ९६ ॥</p>
+<p>प्रतिषिषयमुदक् तुङ्गो प्रतिविषयमुदतुंगे। इरियाद्याद्याधवः खमध्यात ।</p>
+<p>हरिचाद्यावद् ध्रुव: खमध्यात् । दिनकृदपिनमतिविषयवि</p>
+<p>दिनकृदपि नमति विषुवति</p>
+<p>दत्तिगतस्तावदेवांशे: ॥ २० ॥ दत्तिगतस्नावदेवांशे: ॥ २० ॥</p>
+<p>ৰিমনা বিষয়নিয়না चिंगतिंचिम्प्रतियतां</p>
+<p>गत्वादग्ये।जनत्रिभागं च। गत्वेाटम्येाजनविभागंच ॥ उज्जयिनीते।विरमति</p>
+<p>उज्जयिनीते। बिरमति ण्यस्तेग्यंभगणगोल: । २१ ।</p>
+<p>पर्यस्ताऽयं भगवगोलः ॥ २१ ॥ षष्ट्रीनेडितस्मिन्स-</p>
+<p>षष्टिं नाडीस्तस्मिन कृदुदितोदुश्यः दिवचनाषः ।</p>
+<p>सकृदुदिते। दृश्यते दिवसनाष्टः । परतः परतीवद्गतर-</p>
+<p>परत: परते। बहुतर- माषगमासादितिसुमेरे। ॥ २२ ॥</p>
+<p>माषयमासादिति सुमेरे। ॥ २२ ॥ ग्रे।जनपंचनवांशा:</p>
+<p>ये।जनपञ्चनषांशां- स्त्र्याधिक्यंसवतुः सतिमुदगवंत्याः</p>
+<p>स्त्र्याधित्रां चतुः शतमुदगवन्त्या: । गत्वानधनुर्मकरं ।</p>
+<p>गत्वा न धनुर्मकरे। कदाचिदपिदर्शनंत्रजत: । २३ ।</p>
+<p>कदाचिदपि दर्शनं व्रजन: । २३ । ACH REALESSIES</p>
+<p>तस्मादेष स्थाना- ह्यगीतियुक्तांचतुः गतींसाग्रं</p>
+<p>ह्यशीतियुक्तां चतुःशतीं सायास् । नेाद्यमदयांर्त्पलिमृग</p>
+<p>नेादयमिह यान्त्यंलिमृग- घटचापधराः कदाचिदपि ॥ २४ ॥</p>
+<p>घटचापधरा: कटाचिदपि । २४ । षडगीतांबडगतीं</p>
+<p>ৰন্তমানি বল্পমনা चंशोनंयोजनंचततगढ</p>
+<p>चंग्रीनं योजनं च तत एव ।<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">19</a></sup></p>
+<p>पञ्चसित्रान्तिका । গম্বান্যবক্লাখঁ</p>
+<p>गत्वान्त्यं चक्राद्धं नात्पादांनयात्पस्तं ॥ २४ ।</p>
+<p>नेदित्यादां न यात्यस्तम् ॥ २५ ॥ लंकास्थाभूलग्नानभसे।</p>
+<p>लङ्कास्या भूलग्नां मध्यांस्थितांचमेहगता ।</p>
+<p>नभरे। मध्यस्थितां च मेरुगता: । धुवतारामीचंतेतदं</p>
+<p>धुवतारामीचन्ते तरालेंतरेपगता: । २६ ।</p>
+<p>तदन्तरालेऽन्तरोपगता: । २६ । सकृदुदितः षगमासा</p>
+<p>सकृदुदित: षग्मासान्</p>
+<p>दृश्योऽर्को मेरुपृष्ठसंस्यानाम् । न्दृश्योकेंमिरुष्ट्रषंस्या नांमेषादिषुषट्सु</p>
+<p>मेषादिषु बट्षु चरन् चरन्गरते। दृश्य: सदैत्यानां । २० ।</p>
+<p>परतेा दृश्य: स दैत्यानाम् । २० । मेषस्तेषांनित्यंलग्ने</p>
+<p>मेषस्तेषां नित्यं त्यंशश्चभूमिषुषस्य ।</p>
+<p>लग्नं च्यंशश्व भूमिपुतस्य ।</p>
+<p>चिंशद्वागनवांश- षिंशद्वागनवांशद्वादग</p>
+<p>द्वादशभागाश्च तस्येव ॥ २८ ॥ भागाश्चतस्येव । २८ । विषुवल्लेखाधस्ताल्लंकातस्यां</p>
+<p>विषुवल्लेखाऽधस्ता-</p>
+<p>ल्लङ्का तस्यां समा भगवगोल: । समाभगगगोल: । षिंशन्नाड्योद्विवसपिं</p>
+<p>षिंगनाखो दिवस- गतस्यांचसहानिगा । २१ ।</p>
+<p>स्त्रिं शतस्यां च सदा निशा ॥ २६ ॥ सलिलेनसमंकृत्वा</p>
+<p>र्सलिलेन समं कृत्वा लुंगंफलकंयषादिशं</p>
+<p>लुङ्गं फलकं यद्यादिशं दृष्ट्या ।</p>
+<p>दवियकोट्यां शङ्कं दृषद्वा । दत्तियकोद्यां र्श्रमुंफलकप्रंतिः व्यवस्वायः । ३० ।</p>
+<p>फलकप्रमितं व्यवस्थाप्य ॥ ३० ॥</p>
+<p>ऋजुशङ्खुध्रविन्य- चरच् शंकु बुध्यविन्य स्तलाचनानामयेतथा धंकुं</p>
+<p>स्तले।चने। नामयेतथा शङ्कम् । भवतियचार्णक्रयं</p>
+<p>भवति यथा शङ्क्रयं</p>
+<p>ध्रुवतारादृष्टिमध्यस्यम् ॥ ३१ ॥ ध्वतारादृष्टिमध्यस्यं । ३१ । पतितेनभवतिवेधे।</p>
+<p>पतितेन भवति वेधे।</p>
+<p>लङ्कायामूर्ध्वगेन तु सुमेरे। । लंकायामूर्थगेनतुषुमेरा ।</p>
+<p>विनतेन चान्तराले विनतेनचांतराल</p>
+<p>फलकच्छेटार्धयूषसमे । ३२ । फलकेक्रीद्यार्थयूपसमे । ३२ । यह नमछे।मध्यायमेड° २० वळभुतरम्प्रस्ता. २८ 'युत्रस्यात् ३० 'सन समलतापालमप्रसिमव्ययं व्यय' ३१. ब्यु- भंबुषु' ३२. सम्बसधायूर्जगेन 'बलकेकोध्यक्षे</p>
+<p>पञ्चसिद्धान्तिकाः।</p>
+<p>तवावलम्बको यः त्रवावलंबोकोय</p>
+<p>से।ऽचच्या तस्य शङ्कविवरं यत् । सेामज्यातस्य शंकुविवरं यत् ।</p>
+<p>विष्वदवलम्बका ऽसे। विष्वद्वलं ब]कासी</p>
+<p>याम्योत्तरदिक्प्रसिद्धिकर: ॥ ३३ ॥ याम्योत्तरदिक्रप्रसिद्धिकर: ॥ ३३ ॥</p>
+<p>स्वप्रत्ययेन सन्ते। स्वप्रत्ययेनसंते।</p>
+<p>विद्यायेवं वदन्ति भूमध्यम् । विद्याग्रेवंवदंतिभूमध्यं ।</p>
+<p>सकलमहीमानं वा सकलमहीमानं वा</p>
+<p>रसमिव लवगाम्भसाऽल्पेन ॥ ३४ ॥ रममि-लंबगास्वसोल्पेन ॥ ३४ ॥</p>
+<p>नित्यमधःस्यस्येन्देा- नित्यमधस्यस्पेढो</p>
+<p>भाभिभीनोः सितं भवत्यद्वेस् । भेवतिभानेा: सितंभवत्यर्धे ।</p>
+<p>स्वच्छाययाऽन्यदसितं स्वक्रायान्पटसितं</p>
+<p>क्रम्भस्येवातपस्यस्य ॥ ३४ ॥ कंभस्येवालपस्यस्य ॥ ॥ ३४ ॥</p>
+<p>सलिलमये शशिनि रवे- सलिलमये चर्यार्थानरवे-</p>
+<p>र्दीधितया मूर्कितास्तमा नैशम् । र्वीधये। मूर्कितास्तमोनेगं ।</p>
+<p>त्तपयन्ति दर्पणोटर- त्तपयंतिदर्पगीदर-</p>
+<p>निहिता इव मन्दिरस्यानत: ॥ ३६ ॥ निहिताइवमंदिरस्यांतः ॥ ३६ ॥</p>
+<p>प्रतिदिवसमेवमकीत प्रतिदिवसमेवमर्कात्</p>
+<p>स्यानविशेषेग श्रीझ्यपरिवृद्धिः । स्यानविशेषेगरीक्षयपरिवृधिः ।</p>
+<p>भवति शशिने।ऽपराहे भवतिशशिनेापराहे</p>
+<p>पश्चाद्वागे घटस्येव ॥ ३० ॥ पश्चाद्वागेघटस्येव ॥ ३० ॥</p>
+<p>त्रसितात्सिताच्च पत्ता- असितात्सिताच्चपचा-</p>
+<p>दसितं पत्तार्द्धमर्कमीत्रन्ते । दस्तिंपचार्थमर्कमीचंते ।</p>
+<p>राशिषयादुभयते। राशिषयादुभयता-</p>
+<p>न भा यतः शीतकरसंस्याः ॥ ३८ ॥ मभोयत: शीतकरसंस्था: ॥ ३५ ॥</p>
+<p>चन्द्रादुष्वे बुधसित- चंद्रादूर्थेबुधसित</p>
+<p>रविकुञजीवार्कजास्तते। भानि । रविकुजजीवाकेजास्तताभानि ।</p>
+<p>प्रामतयस्तुल्यजवा प्राग्गतयस्नल्पजवा</p>
+<p>यहास्तु सबे स्वमग्रेलगाः ॥ ३६ ॥ गहाःस्तुसवेस्वमंडलगाः ॥ ३६ ॥</p>
+<p>तेलिकचक्रस्य यथा तेलिकचक्रस्ययथा</p>
+<p>विवरमराणां घनं भवति नाभ्यास् । विवरमराखांचनंभवतिनाभ्यां ।<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">20</a></sup> नेम्यांस्यान्महृदेवं</p>
+<p>मेम्यां स्यान्महृदेवं</p>
+<p>स्थितानि राष्यन्तराख्यर्ध्वम् ॥ ४० ॥ स्थितानिराष्यंतराख्य थे ॥ ४० ॥ นนี้โกขขโข้ย</p>
+<p>นนี้โก บบปี ที่ไอ่ स्वल्पंनत्तरमंडलमधः स्थः ।</p>
+<p>स्वल्पं नत्तवमग्रहलाधःस्यः । अर्थस्थम्लजवे।</p>
+<p>जर्ध्वस्यस्तुल्यजवो विचरतिनमहदर्कसुतः ॥ ४९ ॥</p>
+<p>विचरति तथा महदर्कसुत: ॥ ४९ ॥ मासाधिषोयथोधा</p>
+<p>मासाधिषो यथोर्थ्व चंदात्सीरादधश्वहोरेशा: ।</p>
+<p>चन्दात्सीरादधश्च होरेशा: । अधॅक्रमेगटिनग</p>
+<p>जध्वे क्रमेग टिनपा- चर्यचमास्या: वर्षेया: स्पष्टा: ॥ ४२ ॥</p>
+<p>श्च पञ्चमा वर्षपाः स्पष्टाः ॥ ४२ ॥ ॥ त्रेलेक्चसंस्थानंत्रयेा-</p>
+<p>॥ इति त्रेलेाक्यसंस्थानं नाम</p>
+<p>दशोध्यायः ॥</p>
+<p>त्रयोदशोऽध्यायः ॥ साशीतिकांगुलश्त</p>
+<p>माशीतिकाङ्गलशतं विस्तीर्गवृत्तमविषमंधरिच्यां</p>
+<p>विस्तीर्यवृत्तमविषमं धरिष्याम् ।</p>
+<p>समराश्यङ्कं चिन्हं समराश्यंकचिह</p>
+<p>परिधे। सापक्रमं कुर्यात् ॥ १ ॥ परिधीमापक्रमंकुर्यात् ॥ १ ॥</p>
+<p>याम्योदक्षममूचा- याम्योदक्समसूत्रा</p>
+<p>दपक्रमांशावगाहिभिः मुचैः । दपन्नमांशावगाहिभिः सुवेः । प्रथमवदंकाचिप्रं</p>
+<p>ग्रथमवदं शचिप्रं</p>
+<p>वृतत्रयमालिखेन्मध्यात् ॥ २ ॥ वृत्तषयमालिखेन्मध्यात् ॥ २ ॥</p>
+<p>त्रचे चिप्रां लेखां त्रचेचिमांलेखां</p>
+<p>क्यांच भगगचिन्हपर्यन्ताम् । क्र्याक्वभगगपर्यतात् ।</p>
+<p>त्रत्तीतरलेखान्तर- त्रद्योत्तरलेखांतर-</p>
+<p>मपक्रमांशोत्यमादाय ॥ ३ ॥ मपन्नमांशाच्छमादाय ॥ ३ ॥</p>
+<p>द्विगुणं प्रसायं वृत्ते द्विग्रांप्रसार्यवृत्ते</p>
+<p>स्वे दिक् तच्चापांशदलाभ्यस्ता: । स्वेतच्चापांशदलाभ्यस्ता: ।</p>
+<p>प्रथमचे चरविनाड्यो प्रथमत्त्वरविनाड्ये</p>
+<p>न्नेया: परिशेषयीर्मित्रा: ॥ ४ ॥ चेया: परिशेषयी: मिश्रा: ॥ ४ ॥</p>
+<p>नाडाः षड्श्न्ये। भागा- नाडाः बड्याभागा-</p>
+<p>स्तञ्चा व्यासार्दुशोधिता छाया । स्तज्याव्यासार्धशोधिताद्याया । ४९. श्रीग्रंनस्वत्रमयहत्वमध्यस्यः ऊर्एस्यस्तुम्वजवा ४२. °धिया ययोर्ष्टाः च' उर्छक्रमेयाप्मया च<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">21</a></sup></p>
+<p>मार्थ्यान्दनी समेता साध्यंदिनीसमेता</p>
+<p>नाड्यर्थे सा तया हीना ॥ ४ ॥ नाड्यर्येसात्तयाहीना ॥ १ ॥</p>
+<p>ळायाहरिजाभ्यन्तर- क्वायाह्लरिज्याभ्यंतर</p>
+<p>जीवाचापांशपष्ठभागा य: । जीवाचापांशबष्टभागीय: ।</p>
+<p>ता नाद्धः प्राग याताः तानाड्य: प्राग्यत:</p>
+<p>पश्चाच्छेषास्तु या प्राची ॥ ६ ॥ वश्चाळेषात्वयाप्राप्रा ॥ ६ ॥</p>
+<p>तियंग्रेखासमद- तिर्यग्रेखासमद-</p>
+<p>चियोत्तरापक्रमांशरेखायाः । चिग्रोत्तरावक्रमांशरेखायाः ।</p>
+<p>মন্ত্রায়ায়া বিগল্পা तत्रापांशाटिघाः</p>
+<p>राश्यदयचिनाडिका: क्रमश: ॥ २ ॥ राष्य्दयविनाडिकान्नमंश: ॥ ० ॥</p>
+<p>मध्ये बिन्यस्य तथा मध्यानांग्रांतचा</p>
+<p>छायाऽभाषे स्वते। गते शङ्का: । ळायायामस्वतागतेततः शंकाः । शंक्षययातंत्सचा</p>
+<p>रव्यग्रान्तं सुचं</p>
+<p>विष्वान्तरभांशका उदिता: ॥ &lt; ॥ षिषुवांतरयाश्चकांद्वदिता: ॥ &lt; ॥ विन्यश्योदक्कायां</p>
+<p>विन्यस्यादक् छायां द्यायाखंकुरपरतः पात्पः ।</p>
+<p>द्वायायाच्छङ्करपरतः पात्यः ।</p>
+<p>तत्कर्यासमं मध्या- तत्कर्रासमंमध्या त्प्रसारयेत्सनमापरिधे: ॥ ६ ॥</p>
+<p>त्यसारयेत्सनमापरिधे: ॥ १ ॥ सद्भिष्वंतरमचे।</p>
+<p>सदिषवान्तरमचाऽ- ताचान्नेवंप्रकल्पयेखायां ।</p>
+<p>तेाऽचान्नेवं प्रकल्पयेच्छायाम् ।</p>
+<p>इष्ट्रेडिनि बुद्धाऽपम- इष्टेहनिबुध्यायन मचादधिकंयदूनंचा । १० ।</p>
+<p>मचादधिकं यदूनं वा ॥ १० ॥</p>
+<p>तञ्चा तिग्रंग्रेखा- নন্যানিয়যুদ্ধা विषवद्रेखास्थितास्य शतियस्मिन् ।</p>
+<p>बिष्वद्रेखास्थिता स्पृशति यसिन् ।</p>
+<p>तञ्चापांश्वसमाने। तन्नापांश्वमान</p>
+<p>न्नेये। की गोलभागेन 1 99 1 न्नेयोर्कोगोलभागेन ॥ ११ ॥ ক্তিব্রর্থযুদ্বিত্থা-</p>
+<p>केन्द्राधंयष्ट्रिवेधा- दर्केन्द्वे।रंतरांशकार्काश: ।</p>
+<p>दर्केन्द्वीरन्तरांधकाकाँधः । ম্দ্রুতনচুনিছিন্সীযা</p>
+<p>स्फुटनष्टतिथिर्चेया तस्मात्कायात्तवाचान्या ॥ १२ ॥</p>
+<p>तस्मात्कायां तथा जान्या ॥ १९ ॥ ह. इरिजा° 'तरका कीवा नाद्यः प्राध्युता 'सत्वाप्राप्र. ७. 'रावकंमाधारे' ६. मध्यान्यां चातवाकायायामन्यतेाग- तेततः प्रकी यंज्ञव्या तत्पुत्राविषुवान्तरवात्रवज्ञान्विः (तु १)विताः ८. विष्टभ्यत्र्ये।हन्द्वायास्ययायासंकृत्यरतः याताः<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">22</a></sup></p>
+<p>पञ्चसिद्धान्तिका । दत्वांशकेषुतेष्वे</p>
+<p>दत्वांग्रकेषु नेष्वे- वभास्करंछेराकेनविज्ञातं ।</p>
+<p>व भास्करं छेदाकेन विद्यातम् । सभवतिहितस्मिन्काले</p>
+<p>स भवति तस्मिन् काले निशाकरात्छिदाकेनेव ॥ १३ ॥</p>
+<p>निशाकरष्छेदाकेनेव ॥ १३ ॥ नाभ्यासंनळाटा</p>
+<p>नाभ्या: शङ्कुच्छाया- यमंकयेचिस्ततोलिखेन्मत्स्यौ ।</p>
+<p>यमङ्खयेत्रिस्तते। लिखेन्मतस्ये। । तन्मत्स्यबदननि:सृत</p>
+<p>तन्मत्स्यवदननिः सृत- सूचद्वयपाततुल्येन ॥ १४ ॥</p>
+<p>सूचद्वयपाततुल्येन ॥ १४ ॥</p>
+<p>मूचेग विन्दुकचय- सूर्येगविंदुकचय- संस्पर्शेसमेनमंडलंयत्स्यात् ।</p>
+<p>संस्पर्शसमेन मगडलं यत्स्यात् । तेनतदह्तिक्वाया</p>
+<p>तेन तदाहिच्छाया शंकागेछत्यमुंचंती ॥ १५ ॥</p>
+<p>शङ्कागच्छत्यमुञ्चन्ती ॥ १५ ॥ तन्मंडलमध्या</p>
+<p>तन्मग्रंडलमध्यं ग- छंकुतः भ्वद्िणोतरंभवति ।</p>
+<p>च्छङ्कुतश्च दत्तिग्रोत्तरं भवति । तळंकुविवरमुदगा</p>
+<p>तच्छङ्कुविवरमुदगाः स्थितंचमाध्यंदिनीकाया ॥ १६ ॥</p>
+<p>स्थितं च माध्यन्दिनी छाया ॥ १६ ॥ हरियमिलिगमनमवने।</p>
+<p>हरिजमिति गगनमवने। प्रसक्तमिवयत्प्रदृश्यंतेतेषु ।</p>
+<p>प्रसत्तमिव यत्यदृश्यतेऽन्तेषु । सममिलिपूर्वापरते।</p>
+<p>सममिति पूर्वापरते।</p>
+<p>द्येवमते। दत्तिगोत्तरत: ॥ १२ ॥ द्येवमृणंदचिणेतरत: ॥ १० ॥</p>
+<p>भ्रवहरिजविवरमचेाऽ ध्रवह्ररिजविवरमत्तः</p>
+<p>त्तनवतिविवरं च लम्बकाऽभिह्नितः । नितिरवटिविवरंचलंबकोभिह्नित्त: ।</p>
+<p>लग्ने। नमति खमध्याद् लग्नानमितिखमध्य</p>
+<p>द्युव्यासेाऽस्ते।दयमध्ये च ॥ १८ ॥ दाव्यासेक्तीदय ॥ १८ ॥ छेदाबदधेकपालं</p>
+<p>ळेटावटधकपालं</p>
+<p>सचिन्हमचोन्नतं सदिक्चक्रम् । सचिन्हमचान्नतंसदिक्चन्नं ।</p>
+<p>सुसमावनिविन्यस्तं ससमावटविन्यस्तं</p>
+<p>कुयेाद्व्यस्तं सनाभ्यङ्कम् ॥ ९९ ॥ क्योदिकः सनाभ्यंकं ॥ १६ ॥</p>
+<p>स्रद्रयसम्पात- स्बद्ध्यसंपात.</p>
+<p>च्छायामुत्तांशका रवे। देया: । छायामुलायकारबादेया: । ९३. उर्धत्रकेषु प्रंसंकेषु तेष्वेवः निधाकर टाकेनैव. १४. न छायाग्रंनकये° °लुन्गनस्तार्येग १६. °ग्रोसरे भवति त्रक्रजवाविवर' १३. 'गमतेमवना. यसादृण्यन्तेषु. 'ग्रानरगत. १८. मग्रानमिति. 'व्यास्रोस्ते !- सेवा ११. 'विदुमर्यास- वसदिक्वक्रम् सुयमावढविम्पसं २०. 'राशिर्दिनाड्यश्व</p>
+<p>पञ्चसिद्धान्तिका ।</p>
+<p>स भवति उटये। राशि- सभवतिउटयेाराशि-</p>
+<p>दिनस्य नाज्यश्व ता याता: ॥ २० ॥ दिनस्यनाड्यश्चतायाताः ॥ २० ॥</p>
+<p>समभगणाङ्कचन्न- समभगणांककचक्र</p>
+<p>मधे। इलवहलमायतं हस्तम् । मधौगुलबहलमायतंहस्तं ।</p>
+<p>विस्तारमध्यभागे बिस्तारमध्यभागे</p>
+<p>बिद्रं सद्गामि तियंक् च । २१ ॥ किदंतनुामितियेका ॥ २१ ॥</p>
+<p>मध्याह्लाकेमयुखं मध्याहार्कमयूषं</p>
+<p>प्रवेश्य सूदमेख परिधिविवरेण । प्रवेश्य मूच्मेग्रापरिधिविषरेग ।</p>
+<p>मध्यावलम्बिस्वा- मध्यावलंबिसूत्रां</p>
+<p>तलान्तरांशास्तदन्यात्र: ॥ २९ ॥ तलांतरांशास्तवन्पत्त: ॥ २२ ॥</p>
+<p>समयृतपृष्ठमानं समयृतपृष्ठमान</p>
+<p>सदमं गोलं प्रसाध्य धातुमयम् । स्तमंगोलंग्रसाध्य धातुमयं ।</p>
+<p>स्यगितार्कसमाड्रितका- म्ण्रगितार्कमंकितका-</p>
+<p>लभागरेखाद्वये परिधे। ॥ २३ ॥ लभागरेखाद्वये परिधे। # २३ ॥</p>
+<p>ग्राम्यादगेखाया याम्योटगेखाया-</p>
+<p>मत्राजसन्ध्यभयता न्यसेट्रेधान् । जवाजसंध्यभयतान्यसेट्रेधात् । त्रयनांशकांकतुल्या</p>
+<p>श्रपमांशकाङ्कतुल्यां-</p>
+<p>स्तियंग्वेधप्रकाशकरान् ॥ २४ ॥ स्तियंग्वेधप्रकाशकरात् ॥ २४ ॥</p>
+<p>त्रवीत्विप्रस्योदक् त्रचोचिमस्योदक्</p>
+<p>तियंगवेधप्रकाशहरिजस्याः । तियेग्वेध्यकाशहरिजास्या: ।</p>
+<p>या नाड्यस्ता याता यान्याद्यस्तावाताः षडंशकसमन्विताः मध्ये ॥ २५ ॥</p>
+<p>षडंशकसमन्विता मध्ये ॥ २१ ॥</p>
+<p>यदुदयति कालचत्रे यदुदयतिकालचक्रे भागादिकमुदयतेद्युवृद्धिः सा ।</p>
+<p>प्रागादिकमुदयते दुवृद्धिः स्यात् । व्यत्यासेतद्धाति</p>
+<p>व्यत्याचे तद्धानि- व्याख्याताळेषमितिम्यं ॥ २६ ॥</p>
+<p>व्याख्याताच्छेषमिति गम्यम् ॥ २६ ॥ गुगांसलिलपांश्मिया-</p>
+<p>गुणसलिलपांश्मिया- जितानिवीजानिसर्वयं शाणां</p>
+<p>जितानि बीजानि सर्वयन्त्रायाम् । ते:फलकेकूर्ममानव-</p>
+<p>ते: फलके कुमेमानव-</p>
+<p>यर्थप्रद्रपाणि कार्याणि । २० । यधेष्ठहरपाणि कार्याणि ॥ २० ॥<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">23</a></sup> गुहरचपालायदद्या</p>
+<p>गुरुरचपलाय ददा- ळिष्यायेतान्यवाप्यशिष्योषि ।</p>
+<p>च्छिष्यायेतान्यवाय्य शिष्ये।ऽपि । प्चेगाप्यत्तानं</p>
+<p>पुत्रेगाऽप्यज्ञातं बीजंसंयाजयेदांचे ॥ २८ ॥</p>
+<p>बीजं मंग्राजयेदान्त्रे ॥ २८ ॥ त्रभिमतदेशाचवशात्</p>
+<p>त्रभिमतदेशाचवशास् कृतवधेने।डुपूर्यमानमं</p>
+<p>कृतवेधेनेन्दुर्पूार्णमाकर्म । दुष्टिघटिकेादयांसं</p>
+<p>दृष्ट्रिघटिकान्तरांशा दुत्पान्यत्वेषियुत्तयुत्तं ॥ २६ ॥</p>
+<p>नधिकाल्पत्वे वियुतयुक्तम् ॥ २९ ॥</p>
+<p>तिषिवद्विभज्य लब्धं तिषिषद्विभज्यलब्धं चकालादिनान्वितंक्रियादोषु ।</p>
+<p>चरकालेनान्वितं क्रियादोषु ।</p>
+<p>जूकादिष्वपि हीनं जुकादिषुपतिहोनं</p>
+<p>विषुवति देशान्तरं स्पष्टम् ॥ ३० ॥ विषुव्यतिदेशांतरंस्पष्टं ॥ ३० ॥</p>
+<p>दानिशविनिः स्ततोया- द्यनिशिविनिस्तितोय</p>
+<p>दिष्टच्छिद्रेग षष्टिभागे। य: । दिष्टळिद्रेगवष्ट्रिभागोय: ।</p>
+<p>सा नाडी स्वमते। वा सानाडीस्वमतीदा</p>
+<p>श्वासाशीति: शतं पुंस: ॥ ३१ ॥ स्वासाशीतसतं पुंस: ॥ ३१ ॥</p>
+<p>कुम्भार्धाकारं ताम्रं पान्नं कार्ये मूले छिद्रं कुंभार्थाकारंताम्रंपाचंकार्यमूलेहिद्रं</p>
+<p>स्वच्छे तीये कुण्डे न्यस्तं तस्मिन् पूर्णे नाडी स्यात् । स्वद्वेते।येकुगडेन्दस्तं तस्मिन्पूर्णे नाडीस्गत्।</p>
+<p>मूलाल्पत्वाद्वेधे। वा षष्टिर्येाच्या चाहूा राच्या मूलाल्पत्वाद्वेधोवा षष्टिनाज्यामहाराज्या</p>
+<p>वर्णा: षष्टिवेका: श्लोको यनत्षष्ट्या वा सा स्यात् ३२ वग्रेष्ट्रिष्ठिवताः श्लोकोयनतेषष्ट्याबासाम्यात् ३२</p>
+<p>बुद्धा शशिविचेपं बुध्वार्याशवित्तेपं दृष्ट्रातारागरांकविवरं च।</p>
+<p>दृष्ट्रा ताराशशङ्खविवरं च ।</p>
+<p>संसाध्येवं वाच्य: संसाध्येववाच्य:</p>
+<p>पश्चातारासमायाग: ॥ ३३ ॥ पश्चानारासमायोग: ॥ ३३ ॥</p>
+<p>बहुलाषष्ठांशान्ते वहूलाषष्ट्रांशाने</p>
+<p>साद्धें हस्तचये च भगगोदिक् ।</p>
+<p>सार्थेहस्तचयेचभगगोदक ।</p>
+<p>रोहिष्यष्टदलान्त</p>
+<p>रोहिण्यष्ठटलाने</p>
+<p>दत्तिगतरचाद्वेषहेषु ॥ ३४ ॥</p>
+<p>दत्तिवास्ताश्चस्वाधेषष्ठेषु ॥ ३४ ॥</p>
+<p>हस्तेऽष्ट्रमेऽष्ट्रमेशे</p>
+<p>हस्तेष्ट्रमेष्ट्रमेशे</p>
+<p>पुनर्वसोर्दचियोनरे तारे।</p>
+<p>पुनर्वमेदिचिणेनरेतारे ।</p>
+<p>घट गुनुरव्यपत्त ववा° संवालये ना. २८. °वे शासवशासतपधेनातुप्रामिकर्मावेष्टिघटिकावयांसंतुल्यान्यत्वे विद्यु तयुक्तम्. ३०. तिधिवधिभाग्यं ३२. ताये कुडे 'ज्यामद्भाराज्या वर्याः वाध्यवकाः. वा छा स्यात्. ३३. राशिविचेपं. 'वर च सताध्येव. ३४ वन्ट्रलाव°</p>
+<p>न्नर्दुचतुर्थं हस्ते त्रद्वंचतुर्थेहस्ते पुष्यस्पोदक्षत्रत्रे ॥ ३५ ॥</p>
+<p>पुष्यस्योदक् चतुर्चें रंशे ॥ ३५ ॥ दविग्रताराह्नस्ते</p>
+<p>टत्तिगतारा हस्ते मार्पस्यांसेनचीतरात्तारा ।</p>
+<p>सार्पस्यांशे तथातरात्रारा । पिच्यस्यस्वकेषे</p>
+<p>णिचास्य स्वत्नेषे</p>
+<p>षष्रे चांशे समायागः ॥ ३६ ॥ षष्ट्रेवांशेसमायेगाः ॥ ३६ ॥ चিৰার্থাম্মমমায</p>
+<p>चिराईष्ट्रमभागे</p>
+<p>दचियत: संस्थिते चिभिईस्तै: । दविगतः संस्थितेविभिईस्तेः । वित्तेपकलाताटं</p>
+<p>वित्तेपकलान्ताट- गलानिमध्याख्यांकस्य । ३० ।</p>
+<p>ङ्गलानि मध्याच्छशाङ्कस्य ॥ ३० ॥ वित्तेपात्सप्रदर्शा-</p>
+<p>वित्तेपात्सप्रदया- पनीयतिषिसंगुणाकृताग्न्यंश: ।</p>
+<p>पनीय तिथिसङ्ख्यात्कृताग्न्यंशः । विद्यादंगुलमागं</p>
+<p>विद्यादङ्गलमानं</p>
+<p>कालं दिनभागविवरेग ॥ ३८ ॥ कालंदिनभोगेविरेग ॥ ३८ ॥ विष्वद्यायार्थग्या</p>
+<p>विषवच्छायाद्वग्या</p>
+<p>पञ्चकृतिस्तिषियुतं ततश्चापम् । पंचकृतेस्तत्कलास्ततरचापं ।</p>
+<p>छायाचिसप्रकयुतं छायानृसप्रकयुतं</p>
+<p>दर्शाभर्गुणितं विनाख्यस्ता: ॥ ३६ ॥ दशभिगुंगिताविनाखस्ता: ॥ ३६ ॥</p>
+<p>ताभि: कर्कटकाद्या- ताभिः कर्कटकाद्या-</p>
+<p>दाल्लग्नं तादृशे सहस्रांशे। यलग्नंताद्रशेसहस्रांशी । याम्यास्तावनिताम्रख-</p>
+<p>याम्याशावनितामुख-</p>
+<p>विशेषतिलको मुनिरगस्त्य: ॥ ४० ॥ विशेषतिलकीमुनिगस्त्य: ॥ ४० ॥</p>
+<p>গমিম বিষয়ী যল জ্ঞা- गणितविषयोपलब्ध-</p>
+<p>च्छेदाकयन्त्रे: प्रकाशतां याति । ळेटाकयंचेः प्रकाशतां यातं ।</p>
+<p>सुखयति मनांसि पुंसां मुखयतिमनांसिपुंसां</p>
+<p>दिव्यं कालाश्रयं ज्ञानम् ॥ ४१ ॥ दिव्यंकालाम्प्रयंत्वानं ॥ ४९ ॥</p>
+<p>इति छेद्यकयन्त्रामे नाम ॥ छेन्कयंत्रार्गेच्द्दे-</p>
+<p>चतुर्दशोऽध्यायः॥</p>
+<p>शोध्यायः ॥</p>
+<p>सूर्येन्द्रभगयाधारी- মুটাঁবুমগৰাখাখা</p>
+<p>संस्थानविदेाऽधिकृत्य षाचयामि । संस्थानविदेधिकृत्यकचर्याः ।<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">24</a></sup></p>
+<p>पञ्चसिद्धान्तिका । ग्रहाणांसटैवभानाः</p>
+<p>ग्रहणं सदेव भानेा:</p>
+<p>स्यानविशेषात् क्वचिद् दृश्यम् ॥ १ ॥ स्यानविशेषात्मकचिद्रश्यं ॥ १ ॥</p>
+<p>श्रविटितसंस्थानानां श्वविदितसस्यानानां</p>
+<p>बोधोऽपि हि जायते यथा धान्यम् । बोधोपिह्निनायतेयष्टाधा-</p>
+<p>चीरं शङ्खापहितं न्यांत्तीरं शंखापहितं</p>
+<p>दशनविनाशत्तमं भवति ॥ २ ॥ বেয়ানবিনায়त्तमं भवति ॥ २ ॥ संचेपस्चावशशाना</p>
+<p>संचेपसूचवशत:</p>
+<p>शशिना ध्रियते दिवाकरे। येषाम् । चियतेदिवाकरेायेषां ।</p>
+<p>तेषां सूर्यग्रहणं तेषांसूयेयहगां</p>
+<p>स च देश: प्रतिदिनं कापि ॥ ३ ॥ सवदेश:प्रतिदिनंकापि ॥ ३ ॥</p>
+<p>सकटेब रविं ग्रस्तं सकुदेवर्रावंग्रस्तं</p>
+<p>पत्तं पश्यन्ति शशिगताः पितरः । पत्तप्रयति शशिगताः पितरः ।</p>
+<p>त्रायस्तमपि च पत्तं ग्रमस्यमपिचपसं</p>
+<p>ग्रहमध्यं पैर्गिमास्यां तु ॥ ४ ॥ गहमध्यपेशियमास्यांतु ॥ ४ ॥</p>
+<p>न कदाचिदपि ग्रहणं नकदाचिदपिग्रहणं</p>
+<p>मेरुगता मेरुसंनिकृष्टा वा । मेरुगतामेरुपनिकृष्ठावा ।</p>
+<p>पश्यन्ति तिभारश्मे. पश्यंतितिमार श्मे</p>
+<p>रन्चभावाद्रविह्निमांश्वो: ॥ ५ ॥ रन्चुभागद्विहिमांथ्वाः ॥ १ ॥</p>
+<p>त्रर्केन्ट्रदृष्ट्रिवेधं ન્ન્સિંદ્દ્રદ્રષ્ટ્રિવેધો</p>
+<p>न मेरुगा: कटाचिदपि पार्श्वस्या: । नमेरुगाकदाचिदपिपार्थ्वस्था</p>
+<p>ते सर्वे खल विषरं स्तेविवरं</p>
+<p>पश्यन्ति सदेव सूर्येन्द्राः ॥ ६ ॥ पर्श्यातसदेवस्येंद्वा: ॥ ६ ॥</p>
+<p>ग्राचे ह्युदयेऽस्ते वा यदादादयेस्तेवा</p>
+<p>नीचस्थे।ऽस्माकमंशुमान् भवति । निषस्थे।स्माकमंशुमाभवति</p>
+<p>चन्द्र: परमोच्चस्थे। चंदेापरमवस्ये।</p>
+<p>घनवद्वानेार्भवति हेतु: ॥ ० ॥ घनदानाभवतिहेतुः ॥ २ ॥</p>
+<p>त्रस्माकमुदयसमये त्रस्माकमुदयसमये</p>
+<p>येषामल्पास्तगे। दिवसनाथ: ( येषामल्पास्तगे।दिवसनाथः ।</p>
+<p>मध्याहो वा येषां मध्याह्रोवायेषां</p>
+<p>तेषामपि न युगपद्यहराम् ॥ ८ ॥ तेषामपिनयुगपदुहर्णं ॥ ८ ॥ १. °धासीं 'श्रोषात धुचिट्रण्यम् २. श्राग्रविठित्तसस्तानानां वेद्योपि ययाध्यान्याम्. ठशाननवि' ३. येषां सूर्य'४ श्वयस्तमवि श्व यत्तं यस्तं मध्या पा' ५ '१ धर्मरनुष्ठचभाट्रवि' ७ यद्यद्युदयेस्ते निचस्वे।' 'परमवस्वेाधनहाताभवि. ['तिहेतुः' इति मणमण्लोकस्यान्तिमेा भागस्तटन तरं ८-२३ प्रतेकाप्रव हेठ्यक्षयन्त्राध्यायस्य ३२-३३ प्रतेकियेर्मध्ये ब्रमावता सि विताः सन्ति]. ८ तेवां विनमुवापतवहणम्. तदतीतमुदयगानां</p>
+<p>तदतीतमुदयगानां ज्यद्रयदेषदस्तदेषानां</p>
+<p>चणद्वयेनेव्यदस्तदेशानाम् । मध्याहृदेशेगाना</p>
+<p>मध्याहृदेशगाना- मनवरतं वर्त्तमानेन ॥ ६ ॥</p>
+<p>मनवरनं वर्त्तमानेन ॥ ६ ॥ उत्तंचसंद्रितायां</p>
+<p>उत्तरच संहितायां मयाप्रपंचेास्मराहुचारादेै।</p>
+<p>मया प्रपञ्चाऽस्य राह्रचारादे। । यह्नगस्य यचिमित्तं</p>
+<p>ग्रहणस्य यचिमित्तं विनेराहुरविहिमांख्वाः ॥ १० ॥</p>
+<p>विनेव राहुं रविहिमांख्वेा: ॥ २० ॥ मेरोर्नटिग्विभागे।</p>
+<p>मेरोर्न दिग्विभागे।</p>
+<p>यस्मात्प्राची न भास्करात्तस्मिन् । यस्मात्प्राचीनभास्करात्तस्मिन् । उदयतियाबद्विवं</p>
+<p>उदर्यात याबट्टिनप:</p>
+<p>पर्येति वसुन्धरां तावत् ॥ ११ ॥ पर्यतीवसंदरीतावत् ॥ ११ ॥</p>
+<p>त्रगुमावदर्शनात्प्राग- भनुमादर्शनात्प्रा ग्विभागद्दतिचेत्समार्थमिचान्</p>
+<p>विभाग इति चेत्समार्थमित्वा तु । तस्मिचेषास्तमये</p>
+<p>तस्मिवेषास्तमये किंवाप्राचीभवेत्वपरा ॥ १२ ॥</p>
+<p>किं वा प्राची भवेत्त्वपरा ॥ १२ ॥ तेषामप्रजंमवशा</p>
+<p>तेषामपक्रमवशा- ट्टिवसेानखलुभ्रमादाषास्माकं ।</p>
+<p>दिवसे। न खलु भ्रमादाथाऽस्माकम् । षष्ट्रिनीड्यास्माकं</p>
+<p>षष्ट्रिनाद्योऽस्माकं वर्षमहोराषममराणां ॥ १३ ॥</p>
+<p>वर्षमहोराषममराणाम् ॥ १३ ॥ वर्षेवर्षेदानिशं</p>
+<p>वर्षेवर्षे दानिशं</p>
+<p>सुरासुराणां विषययेगाहः । सुरासुराणांविपर्ययेणाहु: । मासंतुत्तत्पितृणां</p>
+<p>मासं तु तत्पितृयां</p>
+<p>मनुजानां नाडिकाषष्टि: ॥ १४ ॥ मनुजानांनाडिकाषष्टि: ॥ ९४ ॥ यनमार्चभूवृत्तात्</p>
+<p>यनमार्च भूखतात् चगट्रयेनेान्नतिंत्रजत्यर्क: ।</p>
+<p>चयद्वयेनेान्नतिं व्रजत्यर्कः । तन्मात्रांतरवारिय</p>
+<p>तन्मात्रान्तरत्वारिग-</p>
+<p>ममरा: पश्यन्ति नेर्ध्वमधः ॥ १४ ॥ ममरा: पश्यंतिनोर्धमध: ॥ १४ ॥ होराधिपनिदिनेश्वर</p>
+<p>होराधिएतिटिनेश्वर- परंपरानदात्रेयशास्माकं ।</p>
+<p>परम्परा लब ने। यथाऽस्माकम् । €. तदानोतमु यचंगानां चण्डद्वे °देवगानामनपरसवर्तमान. १० नक्तं च संतायामवाप्रपंचेा स्य. चिनेराक्तंपर- पित्रमांत्रच १९ आस्तरामस्मिन् नदवति यात्रद्विपर्यतीव° १२ इति चेत्समाखंमित्वालु तस्मिन्वा° ९४ मासतु ९४ वन्मात्रं भमवत्ताचा" १६ °परा मद ते यथा°</p>
+<p>पञ्चसितानिका । षष्टिनेाड्यस्तस्मि</p>
+<p>षष्ट्रिनाड्यस्तस्मि- नाहोराचेभिवतियस्मात् ॥ १६ ॥</p>
+<p>चाहोराचे। भवति यस्मात् ॥ १६ ॥ ত্রিনবায়েমিদনি</p>
+<p>दिनबारप्रतिपति-</p>
+<p>ने समा सर्वेत्र कारगं कथितम् । नसमासवेषकारगं कणितं । नेहापिभवतियस्मा</p>
+<p>नेहापि भवति यस्मा- द्रिप्रवदंतेषद्वेवच्चा: ॥ १० ॥</p>
+<p>द्रिप्रवदन्तेऽच देवचाः ॥ १० ॥ द्गगणद्विनवाराग्नि</p>
+<p>द्यगयाद्विनवाराप्रि द्विगुयोपिहिदेशकालसंबधा ।</p>
+<p>दोगयोऽपि हि देशकालसंबन्धात् । लाजाचार्येग्रीको</p>
+<p>लाटाचार्येग्रीको यवनपुरेवास्तगेमूर्ये ॥ १८ ॥</p>
+<p>यवनपुरेऽर्द्धास्तगे सूर्ये ॥ १८ ॥</p>
+<p>रव्यदये लङ्कायां रव्यदयेलंकायां सिंहावार्येगदिनगगोाभिहित: ।</p>
+<p>निहावार्येग दिनगगो।(भिहित: ) যষনানানিযিত্রযমি</p>
+<p>যুৰনানা নিছি তথামি- गेतेमेंहुनेश्च तद्गरुगा ॥ १६ ॥</p>
+<p>गतमेहूतेंश्च लद्गरुया ॥ १८ ॥</p>
+<p>लङ्कादुराषसमये लंकाधराचसमये दिनप्रवृत्तिंजगादचायेभट्टः ।</p>
+<p>दिनप्रवृत्तिं जगाद चार्यभदः । भूगः सरवसूर्ये।</p>
+<p>भूयः स एव सूर्ये।-</p>
+<p>दयात्राभृत्याह लङ्कायाम् ॥ २० ॥ दयात्प्रभृत्याहलंकायां ॥ २० ॥</p>
+<p>देशान्तरमंशुद्धिं देशांतरसंश्रुद्धिं</p>
+<p>कृत्वा चेन्न घटते तथा तस्मिन्। कृत्वाचेन्नघटतेतथातस्मिन् ।</p>
+<p>कालस्यास्मिन् साम्यं कालस्यास्मिन्साम्यं</p>
+<p>तेरेवेत्तं यथाशास्त्रय ॥ २१ ॥ नेरेवेात्तंयण्राग्तं । २१ ।</p>
+<p>मध्याहं भदाश्वे. मध्याहूंभद्रे</p>
+<p>ष्वस्तमयं कुरुषु केतुमालानाम्। ष्वस्तमयंकुरुषुतरेषुकेतुमालानां ।</p>
+<p>कुरुतेऽद्भराचमुदान् कुरुतेर्धराचमुदा</p>
+<p>भारतवर्षे युगपदर्कः ॥ २२ ॥. द्वारतवर्षेयुगपदर्कः । २२ ।</p>
+<p>उदया या लङ्कायां उदयोलंकायां</p>
+<p>सेाऽस्तमयः सवितुरेव विद्वुपुरे । मेक्तमय: सवितुरेवसिद्धपुरे ।</p>
+<p>मध्याहो यमकेाट्यां मध्याद्वोयमकोद्यां</p>
+<p>रामकविषये ऽदुराष: स: ॥ २३ ॥ रामकविषयेद्वेराष सः । २३ ।<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">25</a></sup> श्रधिमासकोनराष</p>
+<p>ग्रधिमासकेानराष- यहदिनतिधिदिवसमेषंचंदाकाः ।</p>
+<p>यहविनसिधिदिवसमेषचन्द्राकाः ।</p>
+<p>षयनन्त्रीर्चगतिनिशाः भयन जगतिनिशाः समंग्रहनायुगस्पादी । २४ ।</p>
+<p>समं प्रवृत्ता युगस्यादी ॥ २४ ॥ न्मन्यदे।मकविषया</p>
+<p>न्रन्यदेामकविषया- द्रेशांतरमन्यदेवयवनपुरात् ।</p>
+<p>ट्रेशान्तरमन्बदेव यवनप्रात् ।</p>
+<p>लङ्कार्दुराषसमया- लंकाधेराषसमया दन्यपूर्यादयाच्चेव । २४ ॥</p>
+<p>दन्यत्सयाद्वयाच्चेव ॥ २५ ॥</p>
+<p>सूर्यस्याद्वास्तमया- सूर्यस्याथोस्तमया त्रतिदिवसंयदिदिनाधिपंत्रम: ।</p>
+<p>त्प्रतिदिवसं यदि दिनाधिपं सम: ।</p>
+<p>त्रवापि नाग्रवाक्यं तत्रापि नाप्रवाक्यं नवयुक्तिः काचिदन्यास्ति । २६ ।</p>
+<p>न च युक्तिः काचिदन्यास्ति ॥ २६ ॥</p>
+<p>सन्ध्या क्वचित्कचिदहः संध्याक्रचित्क्वविदहः</p>
+<p>क्रचिन्निशा दिवसपतेः क्वचित् क्रचित् । क्वचिनिधादिनपति; क्वचिक्वचित् । म्बल्पेस्वल्पेस्यानं</p>
+<p>म्वल्पेस्वल्पे स्थाने</p>
+<p>व्याकुलमेवं दिनपतित्वम् ॥ २० ॥ व्याकलमेवंदिनपतित्वं ॥ २१ ॥</p>
+<p>होरावात्ते।ऽप्येवं होरावानीष्येवं</p>
+<p>यस्माद्धोरा दिनाधिपस्याद्या । यस्माद्धारादिनाधिषस्यादा ।</p>
+<p>तस्याऽपरिनिष्ठामे तस्यार्पारमिष्वाने</p>
+<p>होराधिपति: कर्ष भवति ॥ २८ ॥ होराधिपति: कयंभवति ॥ २५ ॥</p>
+<p>त्रविचार्येवं प्राये। जविचयिवं प्राये।</p>
+<p>दिनषारे जनपद: प्रष्टेती ज्यस् । दिनबारीजनपदः प्रवृत्तीयं ।</p>
+<p>स्फटतिणिविच्छेदसमं स्फटतिथिविद्येदसमं</p>
+<p>युक्तमिदं प्राहराचार्याः ॥ २६ ॥ युक्तमिदंग्राहुराचार्याः ॥ २६ ॥</p>
+<p>इति ज्यातिबापानेब ाम ॥ ज्यातिषापनिषत्यंच-</p>
+<p>दशोध्यायः॥</p>
+<p>पः दशाऽध्यायः ।</p>
+<p>যৰ নিয়ান্ত্ৰ্যিপ্পন্নযা ขตโคขายี่ลกบ่</p>
+<p>ताराण्डनिर्खयाऽकेचिद्धान्ते । तारायहनियोकेसिधांते । तर्षे न्दु पुष शुक्री।</p>
+<p>तत्रेन्दुपुत्रशुक्रो ्रांच्याला महमावीय 1 9 1</p>
+<p>हार्यात्। मध्यमाचेष । १ । 28: "दिवसमयूवचान्ट्रा" वयगत्वर्क्ता" २४"नवाद्वव्य: कुर्येदिया" २६. दिलाण्यिवस्यं २८ होरावसाव्ये 'दिलाधिव- त्रवाद्याः सस्यापरिनिष्टाने हैा' बर दिनवारे</p>
+<p>. तारायहर्ण्याविद्धालाः अभ्यसम्बद्धा</p>
+<p>यज्वसिद्धान्तिका । जीवस्य शताभ्यस्तं</p>
+<p>जीवस्य शताभ्यस्तं दिषियमाग्नित्रिमागरैविभजेत ।</p>
+<p>दिचियमाण्निचिरागरैविभनेत । दागगंकुजस्यचदा</p>
+<p>द्यगणं कुजस्य चन्द्रा- हतंत्रसप्राष्ट्रदत्तं ॥ २ ॥</p>
+<p>ह्वतं तु सप्राष्ट्रबडुकम् ॥ २ ॥ सेरस्यसहस्रग्णा</p>
+<p>सेारस्य सहस्रग्णा- दतुरसमून्धर्नुबद्भुनिखेके: ।</p>
+<p>टृतुरमञ्जन्यर्त्तेषट्कमुनिखेके: । यल्लब्धंतेभगणाः</p>
+<p>यत्नब्धं ते भगणाः शेषामध्यायहाः क्रमेग्रेव ॥ ३ ॥</p>
+<p>शेषान्मध्यग्रहा: क्रमेगेव ॥ ३ ॥ टश्रटशभगयेभगये</p>
+<p>दघटरा भगगोभगगो संशोध्यास्तत्पगः सुरेज्यस्य ।</p>
+<p>षंशोध्यास्तत्पराः सुरेज्यस्य । मनवःकुजस्यदेयाः</p>
+<p>मनवः कुजस्य देयाः शनेश्चबागाविशोध्यास्त् ॥ ४ ॥</p>
+<p>शनेश्च वाणा विशोध्यास्तू ॥ ४ ॥ राशिचतुष्ट्रयमंश</p>
+<p>राशिचतुष्ट्रयमंश- द्वयंकलाविंशतिवेसुसमेता:</p>
+<p>द्वयं कर्लाविंशतिर्वसुसमेता । नववेदाश्चविलिप्रा:</p>
+<p>नववेटाश्च विलिग्राः शनेर्धनेमध्यमास्येव ॥ ५ ॥</p>
+<p>शनेर्धनं मध्यमस्येव ॥ ४ ॥ अष्ट्रीभामालिप्र</p>
+<p>अष्ट। भागा लिप्र- र्तव: खमचे।गुरै।विलिप्राच्च ।</p>
+<p>र्त्तव: खमचो गुरे। विलिप्राश्च । ? चेप: कुजस्थजमतिथि</p>
+<p>चेपः कुजस्य यमतिथि-</p>
+<p>पञ्चविंशञ्च राश्याद्याः ॥ ६ ॥ पंचर्षिंशचुराश्याद्याः ॥ ६ ॥</p>
+<p>शतगुगिते बुधशीघं ขกบุโขกิลูยฆโฆ</p>
+<p>स्वरनवसप्राष्ट्रभाजिते क्रमशः । स्वरनवसप्राष्ट्रभाजितेक्रमश: ।</p>
+<p>ग्रवादुंपञ्चमास्त- त्रवाधंपंचमास्त</p>
+<p>त्पराश्च भगगाहता: चेप्या: ॥ ० ॥ त्पराश्चभगगाहत: चप: 11 9 11</p>
+<p>सित्तशीघ्रं दशगुणिते सितशीघंदशग्णिते</p>
+<p>दागगे भक्ते स्वराग्वेवाश्वियमेः ! दिगुगोभक्तेस्वरार्गवाश्चियमे: ।</p>
+<p>म्रद्धेकादश देया त्रते काद शदेया</p>
+<p>विलिग्निका भगगासंगुणिताः ॥ &lt; ॥ विलिग्राभगग्रासंगुणिता: ॥ ८ ॥</p>
+<p>सिंहस्य वस्यमांशाः सिंहस्पबस्यमांशाः</p>
+<p>स्वरेन्दवे। लिग्निका चर्णाघ्रधनम् । स्वरोदवोलिप्रिकाच्च श्रीघ्रधनं । क समाग्टवस्तास् के सीम्यस्य सताभ्यसं द्वित्रियमान्तिसागरैः सहस्रायान्तुरस् "सुनिखेखेः ४ दर्थायभगखे<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">26</a></sup></p>
+<p>शोध्याः सितस्य विकलाः जोसितस्यविकला:</p>
+<p>शशिरसनवपचगुरादहनाः ॥ ६ ॥ शशिरसनवपद्यानुगादहताः ॥ ६ ॥</p>
+<p>चेप्याः स्वरेन्दुविकलाः चेप्यास्वरेंदुषिकला:</p>
+<p>ग्रतिवर्षे मध्यमचितिने । प्रतिवर्षमाध्यमनितिने।</p>
+<p>दशदश गुरोविशाध्याः दगदगगुरोविंशोध्या:</p>
+<p>शनैश्चरे सार्दुसम्र युताः ॥ १० ॥ श्वनेश्वरेसार्धसप्रयुताः ॥ १० ॥</p>
+<p>यञ्चाञ्चयो विशेष्याः पंचाद्वयोविशोध्याः</p>
+<p>सिते बुधे खाध्विचन्द्रयुता: । सितेष्धेस्ताश्विचंद्रयुताः ।</p>
+<p>खखवेदेन्दुविकलिकाः खखवेदेद्विकालिकाः</p>
+<p>शोध्याः सुर्पूजितस्य मध्यात्स्युः ॥ १९ ॥? शोध्या: सुरप्रजितस्यमध्यात्स्यः ॥ १९ ॥</p>
+<p>इति सूर्यसिद्धान्ते मरूगाते- ॥ सूर्यसिधांतेमध्यगतिः ॥</p>
+<p>नीम षाडशोऽध्यायः ।</p>
+<p>शीघाख्यार्क्तारन्येषां श्रीघाख्योकींन्येषां</p>
+<p>मे।मादीनां तु परिधये। द्विगुणाः । भोमादीनांतुपरिधये।द्विगुषा: ।</p>
+<p>पञ्चांचं शन्मनवे। ऽ- पंचर्चिशत्सनवाष्ट्रयः</p>
+<p>ष्ट्रय: शरा: षड्युतास्त्रिंशा: ॥ १ ॥ सुरास्त्रिंशाः ॥ १ ॥</p>
+<p>रसभववसुवेदाकी रसभववसुवेदार्काविंशति</p>
+<p>विंगतिगुणिताः कुजस्य दशकोनाः । गुगिताः जुजस्यदशकोगाः ।</p>
+<p>मन्दगतिनामभागाः मंटगतिनामभागा:</p>
+<p>कुजबुधगुरुशुक्रसेारायाम् ॥ २ ॥ कुजकुधगुरुशुक्रधेारायां ॥ २ ॥</p>
+<p>शीचपरिधावष्यांशाः शीघपरिधावणांशा:</p>
+<p>कृतगुग्रापचा द्विवह्रिशोतकरा: । कृतगुगपत्ताद्विवहि्गीतकरा: । पत्तस्वराः ऽऽऽऽखंबदा</p>
+<p>पत्तस्वराः खषडा-</p>
+<p>माः खकृताः स्यः कुवादीनाम् ॥ ३ ॥ माखकृताः कुजादीनां ॥ ३ ॥</p>
+<p>शीधान्मध्यमहीना- गीचान्मध्यमहीना</p>
+<p>दार्शिचितये गतेष्यदंशच्ये । द्वागित्रितयेगतेषादंशेच्ये ।</p>
+<p>भुजकोटी तत्परत: भुजकोटीतत्परत: बद्धाः पततेसरवविधिः ॥ ४ ॥</p>
+<p>षड्भ्य: पतिते स यव विधि: ॥ ४ ॥</p>
+<p>स्वपरिधिगुणिते भाज्ये स्वर्पारधिगुणितेभाज्ये</p>
+<p>खर्त्ग्रेविपरियते ते तद्य । खतूग्रेविभगततः ।<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">27</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">28</a></sup> कोटिफलंव्यासार्थे</p>
+<p>कोटिफलं व्यासार्दु मृगकक्यादाचयापचया: ॥ १ ॥</p>
+<p>मृगकर्क्यादे। चयापचयम् ॥ ४ ॥ तद्भचकृतियेागपदै</p>
+<p>तद्भजकृतियागपदे- भाजयेवनभूजखंसूर्यद्यं ।</p>
+<p>विभनेटुननं फलं खमूर्यघ्रम् । तत्तापार्थमंटे</p>
+<p>तच्चापाद्धं मन्दे हानिधनंशीघ्रकेंद्रवशास् ॥ ६ ॥</p>
+<p>हानिधनं शीव्रकेन्द्रवशास् ॥ ६ ॥ स्फटयिन्वेवंमंद</p>
+<p>स्फटयित्वेत्रं मन्दं मध्याच्चविशोध्यतस्यभुजं ॥</p>
+<p>मध्याच्च विशोधितस्य भुजम् । परिणाम्यकाम कार्थ</p>
+<p>परिणाम्य कामुंकाधे तन्मंदेनेवधनहानी ॥ ० ॥</p>
+<p>तन्मन्देनेव धनहानि ॥ ० ॥ मध्यात्पुरोविशोध्य</p>
+<p>मध्यात्पुनर्विश्वाध्य- स्तस्माद्वाहुंनतस्ययच्चापं</p>
+<p>स्तस्माद्वाहुं नतम्य यच्चापम् । तन्म व्यमेत्वयधनं</p>
+<p>तन्मध्यमे चयधनं कर्त्तव्यंमंदकेंद्रवशास् ॥ ८ ॥</p>
+<p>कर्त्तव्यं मन्दकेन्द्रवशात् ॥ &lt; ॥ गवंस्फटमध्याख्यां</p>
+<p>रवं स्फुटमध्याख्यान्</p>
+<p>शीघ्रात्संशाध्य पूर्वविधिनेव । शीघात्संशाध्यपूर्वविधिनेव । त्रादिवदाप्रेचापं</p>
+<p>त्रादिवदाग्रं चापं स्फटमध्याख्ये।पचयापचय: ॥ ६ ॥</p>
+<p>स्फुटमध्याख्ये चयापचयम् ॥ ९ ॥ सर्वेस्फटाःस्परेवं</p>
+<p>सर्वे स्फुटा: स्युरेवं</p>
+<p>चस्य तु शीघाद्विहाय रविमन्दम् । न्नस्यतुशीघ्राद्विह्नायरविमंदं । रविपरिधिनतं बाहं</p>
+<p>रविपरिधिनतं बाहं बुधवचयधनेक्यात् ॥ १० ॥</p>
+<p>बुधफलवत् चयधनं कुर्यात् ॥ १० ॥ शुक्रस्य सप्रव्यष्टि</p>
+<p>शुक्रस्य सप्रबष्टि-</p>
+<p>र्लिप्रा: शोध्या: स्फुटीकृत्तस्येव । र्लिप्राः शोध्याः स्फुटिकृतस्पेव । वत्तानुवक्रकाले।</p>
+<p>षक्रानुवक्रकाले। भुक्तिविशेषेयविश्वेय: ॥ १९ ॥</p>
+<p>भुक्तिविशेषेग वित्तेय: ॥ ११ ॥ स्फटदिनकरांतरांतरांया</p>
+<p>स्फुटदिनकरान्तरांश।-</p>
+<p>श्वन्द्रादीनां च दर्शने चेया: । श्चंदादीनांचदर्शनीचेयाः ।</p>
+<p>বিঁযনিদ্ধনা বন্যযি- ৰিখনিহনাৰমুযযি</p>
+<p>शिखिमुनिनवकेन्द्रियैः क्रमशः ॥ १२ ॥ शिखिमुनिनषस्द्रेदिये: क्रमश: ॥ १२ ॥ ह. तद्भुजयोग' तज्ञायार्थ ७. धनहानिः ८. मध्यासुरो १. मध्याख्यं १०. सर्वेकारेवंच्चेक्यंघुग्री 'वाग्वंतुध'१९ स्कुटितस्येव वक्रानु' १२. 'दिनकरांतसंतराग्रा' 'दर्श्वचेयाः विग्रतिहना. मंटग्रहांतरज्या</p>
+<p>मन्दगहान्तरच्या स्वाष्ट्रांधयुतार्किजीवयुक्तायां ।</p>
+<p>स्वाष्ट्रांशयुता कुलेक्यसेारायाम् । सैाम्यान्थया: पढोनां</p>
+<p>सैाम्यान्यया: यह्वानाद् विषेपोन्परच शौघविधे। ॥ १३ ॥</p>
+<p>वित्तेपेाऽन्यश्व शीघविधे। ॥ १३ ॥ गुरुभूतनयास्फ्रजितां</p>
+<p>गुरुभूतनयास्कृजितां पादेानाचयममयोमुशांषाः</p>
+<p>पादाना चयमयाश्व साष्टांशा । चिज्याद्यीकर्णाण</p>
+<p>विज्याघी कर्णाप्रा नियोगयोशसविचेप: ॥ १४ ॥</p>
+<p>वियोगजाशः स वित्तेपः ॥ १४ ॥</p>
+<p>इति ताराग्रह्तस्पूटीकरखं नाम ॥ ताराग्रहस्पुटाकराषेहर-</p>
+<p>सप्तदशोाऽध्यायः ।</p>
+<p>षोष्यायः ॥</p>
+<p>हित्वा मुनिजलचन्द्रान् हित्वामुनिजलचंद्रा</p>
+<p>दागणाद्वेदाष्ट्रभुतहृतलब्धाः । दागणाद्वेदाष्ठ्रभूतहृतलच्धाः । श्रकेदयगुराग्रे:</p>
+<p>श्रकोदया गुगांशे: साद्वींपंचालिनेा:भागाः ॥ १ ॥</p>
+<p>सार्द्धा: पञ्चालिनेा भागा: ॥ ९ ॥</p>
+<p>कालांशे: षड्रिंशति- कन्यांशा:षड्विंशति मित्वाशुक्रोपरेगयात्फदयं।</p>
+<p>मित्वा शुक्रोऽपरेग यात्यदयम् ।</p>
+<p>उदयेकादशमागं डटयेकाटणभागा</p>
+<p>दिनेष दत्वा ततरचाराः ॥ २ ॥ न्दिनेषदत्वात्तरस्ताराः ॥ २ ॥ षष्ट्रिपयेगवेदा</p>
+<p>षष्टिषयेग वेदा- ग्नियमयतामंश्रम्प्रतिभुक्ते ।</p>
+<p>ग्नियमयतामंशमप्रति भुइते । अर्धाष्ट्र किन विंशतिं</p>
+<p>अर्थाष्ट्रकेन सम विंशत्येस्तिभिः सपादांशं ॥ ३ ॥</p>
+<p>स्रात्यंशांस्तिभिः सपादांशम् ॥ ३ ॥ बक्रमतस्तिथिभिद्रा</p>
+<p>बन्नमतस्तिणिभिद्रा पंचमिरेवंततीपरास्तमितः ।</p>
+<p>पञ्चभिरेवं तते। उपरास्त मत: ।</p>
+<p>दर्शाभः प्रागुदितः स्या- दर्शभः प्रागुदितः स्या चखेरचलक्षीन्मितागत्वा ॥ ४ ॥</p>
+<p>न्नखेश्च जलधीन् मितान् गत्वा ॥ ४ । अनुवकीपरिग का</p>
+<p>त्रनुवक्री दन्तकरे: विपरीतमस्तमन्येचां</p>
+<p>खशरयमानस्तमेत्येन्द्राम् । ? ब्राग्रांचसप्रति</p>
+<p>षष्ट्रांशपञ्चसप्रति- मिन्दापरताभृगुई थ्य: ॥ ४॥ बासिष्टसिद्धांतेशुक्र:</p>
+<p>मित्वाऽपरता भुगुदेश्य: ॥ ५ ॥<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">29</a></sup> विषतुस्तिंगद्विगुणं</p>
+<p>विचतुस्तिं शद् युगगं</p>
+<p>नाडीभिस्तावतीभिरपि च गुरो: । नाडीभिस्तावलीभिरपिचगुरु: ।</p>
+<p>हृत्वा नवनवदह्वनेः हत्वानवनवदहने</p>
+<p>ह्दया लब्धा: स्थिता दिवसा: # ६ ॥ त्तदयालव्यास्थिद्रिवयाः ॥ ६ ॥</p>
+<p>उदयनवांशान् दत्त्वा उदयरघांशदत्वा</p>
+<p>हिलेषु षडुर्गसङ्ख्यो स्युदये। दिनेषुषद्वर्ग मंगुयीस्टय: ।</p>
+<p>एकनवाग्निच्छिन्ने एकनचाग्रिकिन्ने</p>
+<p>पदमिति साष्ट्राद शं शेषम् ॥ २ ॥ वदमितिसाष्ट्रादर्घाषेषं ॥ २ ॥</p>
+<p>द्विः क्रमशो मध्यस्पृट- द्विन्नम शे पव्यस्मट</p>
+<p>खगडेस्तयेग्रच विश्लेषास् । श्चखंडेस्तथीश्चविशेषात् ।</p>
+<p>स्फुटहाने। दाषु ददा- स्फटहानेद्युषुदद्या</p>
+<p>न्मध्यात्सेरिज्यथा हानिः ॥ ८ ॥? तध्यत्सोरेन्ययाहानिः ॥ ८ ॥</p>
+<p>रसविषयकृत्रणंशाङ्काः रसाविषयकृतणाणांका:</p>
+<p>चयखण्डे खघृतयः पदं याचत् । चयखंडेविधृतय: पदंयावत् ।</p>
+<p>विषयरसेना घुद्धा बिषयरसेानावृद्धा</p>
+<p>जीव: स्यात्पञ्चनवतिशतात् ॥ ६ ॥? जीव: स्यात्यंवनवतिगतात् ॥ १ ॥</p>
+<p>षड्वसुमनवे। हाने। षड्रसमनवाहाने।</p>
+<p>नृतीयखण्डे गुरास्तु बाडणके । नृतीयखंडेगुरुस्तुषोड्शके ।</p>
+<p>पञ्चविगुणितेऽष्टकभा- पंचग्णितेच्यष्टकमा</p>
+<p>जिते कला: पूर्वते। अयुद्धिते ॥ १० ॥? जिते कला: पूर्वतीभ्युदिते ॥ १० ॥</p>
+<p>नव साद्धाः कन्यांशाः नवसाधाः कन्यांशाः</p>
+<p>प्रथमे खण्डे द्वितीयखण्डे स्यु: । प्रथमेखंडेद्वितीयखंडेस्फ: ।</p>
+<p>चक्राद्धं च गुणाणाः चक्राधेवगुगागा-</p>
+<p>परशकले देवपूक्यस्य ॥ १९ ॥? दशराकला देवपूर्व्यस्य ॥ ११ »</p>
+<p>दिनषष्ट्र्याऽणा द्वादश दिनषष्ट्रांशाद्वादश-</p>
+<p>खकृतेर्वेदाः कृताचिकमिट्टा आ खकूतेवेंदा: कृताचिक्षमिद्धा च ।</p>
+<p>सप्राष्ट्रकेन घक्री सप्राष्ट्रकेनचक्री</p>
+<p>बङ्गागाः बहितः बट् न । १२ । ब्रहुगाः बहितः ब्रह्म ॥ १२ ॥</p>
+<p>अनुवन्नोऽ शीत्याऽकीन् चनुवक्रीशीत्यकी-</p>
+<p>ध्यमार्थशतेन नय सतीऽस्तवितः । द्वीनार्धमतेननव ततास्तमितः । ह-७ गुवः इस्वा मतदमितिः साष्टादशं श्रेवं. ८ जमशी मध्यस्पुटश्च खंहैस्तयोश्व द्युष्ठ द्यासत्सीरे १, श्रशांकाः वययंहे. [बावण्डिस्य १ प्रसेशकभागस्य बुटिरस्ति] १० ['बहुसुमनवेश्वानी स्तोष्छंहे' इत्यन्तस्य प्रसेश्वभागस्य बुटिरस्ति १९. बामार्थ ९२-१३ वस्तर्गाः बोट्टवह्यनुवको स्थित्वासेकं मासं</p>
+<p>स्थित्वा सैकं मार्च स्फुटेादयाष्ट्रात्तरं मारं ॥ १३ ॥ वृहस्पति: ।</p>
+<p>स्फटोदयोऽस्योत्तरे मासे । १३ ।</p>
+<p>श्वध्यद्वंशतं सच्चं- প্রধ্যথ্যমার্যন্থা-</p>
+<p>शमपनयेत् सूर्यजस्य दिवसेभ्यः । रामपनयेत्सर्यजस्यदिवरेभ्य: ।</p>
+<p>बसुमुनिगुग्रोद्धतेभ्य: वसुमुनिगुगो।धृतेभ्य:</p>
+<p>स्थिता दिनादाः समभ्यदयात् ॥ १४ ॥ स्थितं दिनाद्यास्तमभ्यदयात् ॥ १४ ॥</p>
+<p>जह्यादुदयद शां शं जह्यादादयद शांशं</p>
+<p>द्मिये। नवसङ्गणादु चेदुदयात् । द्मेगे नवसंगुणादु जेदुदयात् ।</p>
+<p>षड्रिषययमेः शेषं षड्रिषययमे: शेषं</p>
+<p>पदं युनं तत्तवाशीत्या ॥ ९५ ॥ पढेर्युतंतन्तवाशीत्या ॥ १४ ॥</p>
+<p>षड्हपवेदपद्याद् षड्रपवेदपत्तादू-</p>
+<p>वृद्धिस्तिंशत्पदानि सेारस्य । षृद्धिस्तिंशत्पदानिसेारस्य ।</p>
+<p>नवरूपविषययमला नबरूपविषययमला-</p>
+<p>हास: स्वग्भास्करपदाख्य: ॥ १६ । हास: स्वरभास्करपदाख्य: ॥ १६ ॥</p>
+<p>प्रचय: स्वराग्निखयमा प्रचय: स्वराग्निखयमा-</p>
+<p>नवनवतिस्तिघनभागलिप्रानाम् । नवनवतस्त्रिधनभागलिग्रानां ।</p>
+<p>चयवृद्धिद्रिगुणहरत- धयषृद्धिद्विग्णयदे</p>
+<p>रचेकगुणग्र: शनेस्टय: । १० । रेकगुग्राघ्नः शनेस्ट्रदयः ॥ १० ॥</p>
+<p>बेडिशवृषभस्यांशा षोडशवूषभस्यांशा-</p>
+<p>नवलिग्रावर्जिताः प्रथमखग्छे । नवलिप्रावर्जिताः प्रथमखंडाः । विषयास्ति घनस्तिंग-</p>
+<p>विषयास्तिघनस्तिंग-</p>
+<p>चतुर्युता मध्यमे खरडे । १८ । चतुयुंता मध्यमेखंडे । १८ । बट्हतास्त्रीयांशा-</p>
+<p>खरबेइन्त्ये सिंहांशा न्मनुमिलिमाश्चतुर्गेगाः सम् ।</p>
+<p>मनयो लिप्राश्चतुर्गुणाः सम् । ৰাভযমিহ্বায়ীনি</p>
+<p>बेडिशमिश्चांशाग्नीन्</p>
+<p>कृतानषष्ट्रा दिग्रापचान् ॥ १६ ॥ कृतेनम्प्र्याद्वगुयापचात् । १९ । वक्रीविभूतषष्ट्या-</p>
+<p>वक्री विभूतवष्ट्रग</p>
+<p>ऽष्ठरसेस्त्रीन् बष्टितः कृतान् सारः । विनंशान्बष्टितः कृतात्सेरः । बनुगोर्कशतेर्नाष्ट्री-</p>
+<p>बनगे। र्धयतेनाष्ट्री</p>
+<p>षट्कृत्या चास्तगा दहनम् ॥ २० ॥ षट्कृत्याचास्तगेदहनं । २० । शनेइचर: ॥<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">30</a></sup> द्युगुग्रेषद्भंवयमा-</p>
+<p>द्यगणात्षट्पञ्चयमान् न्विहायपंचाष्ट्रकं च नाडीनां।</p>
+<p>विद्वाय पञ्चाष्टकं च नाडीनाम् । गगनाष्ट्रमुनिभिरुदया</p>
+<p>गगनाष्ट्रमुनिभिरुदया लभ्यंतेप्राङ्घहीजस्य ॥ २१ ॥</p>
+<p>लभ्यन्ते प्राङ्महीजस्य ॥ २९ ॥ उदयगु गिताविनाखः</p>
+<p>ठदयगुणिता विनाद्धः म्वरतिषयोाब्धान्वितादिनचेष: ।</p>
+<p>स्वरतियये। अध्यन्विता दिनचेषः । धृतिगुणितास्त्यामीदुभि</p>
+<p>धृतिगुणितान् वाग्वेन्द्रभि- र्दयान्हत्वास्थितोतोस्माः । २२ ।</p>
+<p>रुदयान् हृत्वा स्थिते। तो। स्मात् ॥ २२॥ पंचाशीति कृत्वा</p>
+<p>पञ्चांशीनं कृत्वा प्रतिराश्य मध्यमः क्रमश ।</p>
+<p>प्रतिराश्यं मध्यमः क्रमशः । राश्रिप्रमायतास</p>
+<p>राशिव्रमायते।ऽस्य स्फुटताचारक्रमंकुर्यत् । २३ ।</p>
+<p>स्फुटताचारक्रमं कुयात् ॥ २३ ॥ स्फटमध्यमविचेषां</p>
+<p>स्फटमध्यमविश्लेषां- शन्चिपेनमध्यमेदाभ्य: ।</p>
+<p>शकान् चिपेन्मध्यमे द्युभ्य: ।. मध्यमहाने।जह्या-</p>
+<p>मध्यमहाने। जह्यात् द्गतिते। या चारामभिधास्ये । २४ ।</p>
+<p>गतिते। हो। चारमभिधास्ये । २४ । प्रागुदयेषट्चप्रस्तेक</p>
+<p>प्रागुदये षट्सप्रक- मष्ट्रादशमस्तगस्ततोषक्तं ।</p>
+<p>मष्टादश्वमासगस्तते। वक्रम् । พกันย์สุกก: ขโยเ-</p>
+<p>न्नत्यर्धं च ततः शीघ्रा- द्यनाषष्टिस्ततेस्तमितः । २४ ।</p>
+<p>द्यना षष्टिस्तते।ऽस्तमितः ॥ २४ ॥ ? समतीत्यदर्शाचयुता</p>
+<p>समतीत्य दर्शाचयुता</p>
+<p>निरंशते। विंशतिं व्यतीत्य कुल: । निरंगतेविंगतिव्यतीत्यकुचः ।</p>
+<p>उदयमुपयाति बच्चे उदयमुपयातिवत्त्वे</p>
+<p>गतिचारदिनक्रमं चात: ॥ २६ ॥ गतिचारदिनाक्रमंचातः । २६ ।</p>
+<p>चत्वारिं शशिनम- धत्वारिं शशिनम-</p>
+<p>ध्यष्ट्रयमान्विता विपत्ता च। ध्यष्ट्रयमान्विताविपचाच ।</p>
+<p>प्रथमगते। कुर्याद् दिव- प्रथममतीकुर्यादिव-</p>
+<p>सा मीनाद्राशिट्टयसमाना: । २० ॥ ? सामीनाद्राशिद्वयसमानाः । २० ।</p>
+<p>विषयस्वरसप्रत्- विषयस्वरसप्रतु-</p>
+<p>पञ्चेकादणगुणान्द्रिययता । पंचकादशगुणान्द्विकाता ।<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">31</a></sup> सहितास्वरेकपत्त-</p>
+<p>सहिता: स्वरेकपत्त- तुंचंद्रशीतांशुभि:क्रमश: ॥ २८ ॥</p>
+<p>त्रेचन्द्रशीतांशुभिः क्रमशः ॥ २८ ॥? द्यषवृश्चिकालवापे-</p>
+<p>भषवृष्टिचकाजचापे</p>
+<p>वक्रे षट्सप्रकेन नवभागान् । ष्वक्रेषु षङ्सप्रकेनवचभागं । विकृतेनदिनगतिवक्री-</p>
+<p>द्विकृतेन नगान बक्रो दिनषष्ट्र्याषोडणानुगति; ॥ २९ ॥</p>
+<p>दिनषष्ट्रा बेडिशानुगति: ॥ २९ ॥ गोमिष्यनतीलिकन्या-</p>
+<p>गोमियुनतेोलिकन्या- नुवासने: स्तरानांशान् ।</p>
+<p>स्वन्धिसमुद्रे: स्वरानंशान् । खकृतेर्देशविषष्ठी-</p>
+<p>खकुतेर्देश चिष्ट्र्या स्प्रदर्शययाक्रमंबक्राशा ॥ ३० ॥</p>
+<p>सप्रदेश यथाक्रमं वक्रात् ॥ ३० ॥ कर्कटसिंहरयेवि-</p>
+<p>क्रकटसिंहकयोर्घे- दसागरै:सम्रस्प्रखार्यावेश्चदिवसान् ।</p>
+<p>दसागरे: सा खार्यवेदिवसे: । षट्षाष्ट्र्याष्ट्रादश च</p>
+<p>षट् षष्ट्र्याष्ट्रादश च कामाकु जावक्र प्रवास् ॥ ३१ ॥</p>
+<p>क्रमात् कुने। वक्रपूर्वासु ॥ ३१ ॥</p>
+<p>घटमगयेार्यमदहने: घटमगयोर्यमदहनेः</p>
+<p>षड् भागान् नवहुताशनेश्व नव । षड्भागानषवद्गताशनेरेवव मनिषिषयेः पंचदर्शा</p>
+<p>मुनिविषयेः पञ्चदशां-</p>
+<p>शकांश्च तट्वत्त्रयेऽप्यार: ॥ ३२ ॥ शकांश्चतद्वषयेप्यार: ॥ ३२ ॥</p>
+<p>वके दिनचिभागे- वक्रेटिनचिभागे.</p>
+<p>नेवांशयुगतुल्यजिनेमुंतते: । र्मबांशयुततुल्यजिनेर्भुत्ते: । श्रतिचले विपरीतं</p>
+<p>ग्रातिवके विपरीतं वक्रमनुबक्रगस्त्र्यं ॥ ३३ ॥</p>
+<p>वन्नमन्वन्नगस्त्र्यंशम् ॥ ३३ ॥ ? र्थ्वेद्रियवस्णिवमन्-</p>
+<p>एकेन्द्रियवस्शिवमनु- भवविवर्गत्पत्रारांयुतां</p>
+<p>भवत्रियमं तु पत्रसंयुक्तम् । शीघ्रगतीपंचाष्ट्रक-</p>
+<p>शीघगती पञ्चाष्ट्रक- मूर्णचर्ण्याजाकृतचेदि; । ३४ ॥</p>
+<p>मूनं च राशाङ्कृतवेदे; ॥ ३४ ॥ षड्विंशस्तंयुका</p>
+<p>बर्दांचग्रत्संयुक्ता</p>
+<p>ह्यमलाङ्काकेविवर्गगुराष्ट्रान्ये: । द्विकलाङ्वाकांचिवगेगयाधून्ये: । दिवसाः सप्रमगत्यां</p>
+<p>दिवसा: सप्रमगत्यां चावायपट्टदष्टम्यां । ३५ । भाम: ।</p>
+<p>वारी यस्तद्वदृष्टम्याम् ॥ ३५ ॥ &gt; ह नवद्रित्वकालपात्रेषु, बस्टयात्रेन, नवभाना, ३०. सीलिक, क्रमबलात् ३५. सपायर्थविषक बद्यव्याष्टादय च कमानसुस्रो ३६. "नवयुद्धताधनेरेवचमुनि" ३३ तुल्पविद्येर्भुतो "रीसंत-हुसतुगख्यंत्र, ३४. भवत्रियं मुपससंयुक्त. प्रशंक त त° ३५. 'दिपालाहाकी 'चारीयतहदष्ट्रम्यां.</p>
+<p>पञ्चसिद्धान्तिका । दद्यासम्बतुष्कान् '</p>
+<p>दद्यात् समचतुष्कान् द्यगगोच्यशश्चवसुगुगोभाग: ।</p>
+<p>द्यगणे चंगं च वसुगुणे। भाग: । मुनि[यम]नचकेरपिरेा-</p>
+<p>मुनियमनवकेरपि रो- चितस्यमेद्यादिनाष्ट्रांशा: ॥ २६ ॥</p>
+<p>हिणस्य वेद्या दिनाष्टांशा: ॥ ३६ ॥ कृत्वाचतुर्भिरुदयान्नाद्य:</p>
+<p>हूत्वा चतुर्भिष्ठदयान् शोध्यादुधस्यदिवसेभ्य: ।</p>
+<p>नाड्य: शोध्या बुधस्य दिवसेभ्य: । चिद्रशयमद्मानुदयात्रा</p>
+<p>चिदिवसपद्वानुदयान् मार्गाववर्जितांछिद्यात् ॥ ३० ॥</p>
+<p>रामार्यवर्वजितान् छिंद्यात् । ३० ॥ नववसुयममध्यमधाः</p>
+<p>नववसुरामेर्मध्यं साक्रमांनुदशेश्व-</p>
+<p>शेषेरष्टांशकान् क्रमाद्रसेश्च । पंचयुत्तेस्त्रिंशद्वि</p>
+<p>पञ्चयुत्तेस्त्रिंगद्वि- स्तिंशद्वत्त स्फुटानंशान् ॥ ३८ ॥</p>
+<p>स्तिं शद् सुङ्के स्फुटानंशान् ॥ ३८ ॥ नवकृत्यात् षष्टिर्वसु</p>
+<p>नवकृत्या षष्टिं वसु-</p>
+<p>युतयाऽशीत्या शतं स तीत्त्यांशून् । युतावशीत्याशतं सतीत्त्णांशाः ।</p>
+<p>श्वैस्तिभिरभ्यधिके- सर्वेस्त्रिभिर भ्फाधिके</p>
+<p>स्तिं शद्धिस्तिं शदेवां शान् ॥ ३६ ॥ स्तिंगद्विस्तिंगदेवाकीत् ॥ ३१ ॥</p>
+<p>चतुरधिकेन शतेन चतुरधिकेन्शतेन</p>
+<p>बिभिद्धनं शतमतोऽर्धसंयुतया । विभिन्त्नंशतमतीर्थेषंयुतया ।</p>
+<p>षड्रिंशत्या चाधिकां মন্ত্ৰিয়ান্যাস্বথিকা</p>
+<p>विंशतिमेनं स्फुट: सेम्य: 🛚 ४० 🛚 विंशतिमेवंस्फट:साम्य: ॥ ४० ॥</p>
+<p>त्रनयोविंश्लेषांशान् मनयोविंश्लेषांशादिवसेभ्य:शोधयेस्फुटाभ्यधिके</p>
+<p>दिवसेभ्य: शोधयेत् स्फुटाभ्यधिके च । वत्रधिकेपंचगतेन चिह्नं गतमतीार्दु मंयुतया । बड्विंशत्यात्रधिकां धिशतिरेवंस्फुट:सेम्य:</p>
+<p>श्रधिके तु मध्यमेंऽशान्</p>
+<p>ददाचारः स्फटबुधाच ॥ ४१ ॥ त्रधिकेतमध्यमेस्याद धाः रिस्मुटबुधाद्य ॥ ४१ ॥</p>
+<p>मेषे दिनषट्कृत्या मेषेदिनषड्कृत्यांशंभव</p>
+<p>सभुवा स्वरसम्हीनया भागान् । स्वरसप्रहीनयाभाग: ।</p>
+<p>মন্ত্রশিঁযার্ ব্রিকৃলি- पंचविंशद्विकृतिवि</p>
+<p>विस्तामं बद्धाः विकुर्वविद्यः ॥ ४२ ॥ स्राकंषद्वगेवगणितं ॥ ४२ ॥</p>
+<p>गवि वेदयमद्विकृते- गाव वेदेयमद्विकृतो-</p>
+<p>दिग्ग्रेविषयाग्निगुणनवाभ्यधिकेः । द्विधेविषयग्निगणनवाभ्य थिके: । १९. वद्यास्थप्रमुद्धान 'गुख- भानः ३७. 'प्राब्दणांधमाणव' ३८ नवश्रमुमध्ययममध्यमधेाः धालमाहव' इस्ति- श्रात्वा ४९ श्रोधयेत स्पुं ४२. विनवड्रसाशं 'अप्तकं पहुपर्गाणतमाव. ४३. वेवयमहि तता' 'विरसंग्रता' 'व्यकां.</p>
+<p>विरसं शताद्धममरे विरसंग्रतार्धममला-</p>
+<p>रुद्रेरच समभिर्हीनम् । ४३ । स्द्रावधस्यमिर्व्यंका ॥ ४३ ॥</p>
+<p>द्विदर्श सपञ्चवमे द्विदशंसपंचवग</p>
+<p>खरसंचिवनान्वितं च मिथूने च । खरसंचिवनान्वितंचमिद्नंच ।</p>
+<p>भागादुंशतं ह्यनं भागाधेशतं ह्यन-</p>
+<p>मुनयस्त्रिचनं च पञ्चवसु ॥ ४४ ॥ मुनयस्तिघनंपवस्तश्च ॥ ४४ ॥</p>
+<p>कर्किणि दिग्देः कृत्रश्रशिः कर्किनिदिद्ये: कृतशशि.</p>
+<p>गुणवेदैः सद्विकाष्ट्रगुन्यरसैः । गुगावेदे: सद्विकाष्ट्रमून्यरमेः ।</p>
+<p>मेकान् दलितान् मेन्टन् सैकांदलितांसेंदु-</p>
+<p>पञ्चलवर्गेमितांश्चांशान् ॥ ४५ ॥ पंच कि वगान्वितांश्वांशान् ॥ ४५ ॥ सिंहेगुर्गे दुरामा·</p>
+<p>सिंहे गुगोन्दरामा</p>
+<p>र्यवदिगुद्धेः सार्यवन्तेयमविषये: । गेवेदिग्धेस्तथासाग्रेवर्तुयमविषया: ।</p>
+<p>तुल्यां सप्रविष्टीनां तुल्यासप्रविह्वीनां</p>
+<p>सटुशां च्यधिकां विषयकृत्या ॥ ४६ ॥ सद्रशांमधिकांविषयकृत्या ॥ ४६ ॥</p>
+<p>कन्यायामुत्कृत्या- कन्यायामुकृत्या</p>
+<p>ष्ट्रविंशता तथा तयाऽव भय: । ष्ट्रविंशत्तयातयानम्यः । चिचननवपंचसमा-</p>
+<p>चिचननवपञ्चसमा-</p>
+<p>ष्ट्रकं शताद्धे च रवियुक्तम् । ४० । ष्ट्रकदयग्रताचेचरवियुत्तां । ४० ।</p>
+<p>विंशतिरेकेन युता विंशतिरेकेणयुता-</p>
+<p>हीना खाशाग्निभिद्विंसङ्गुणाश्च । व्यनखांसांतिचिद्विसंग्रेगेश्च ।</p>
+<p>भंशास्त्रियसुविष्ठीना भंशास्त्रिवसुविहीना</p>
+<p>द्येकांचिंगयुताश्चेव ॥ ४८ ॥ दोकणिंगदाताश्चेव । ४८ ।</p>
+<p>দ্মলিনি ব্যান্না: যাযিকুম- শলিলিত্র আরী যযিকুল-</p>
+<p>दहनयुगा वसुगरार्यवाष्ट्रयुताः । दहना: षडुस्वधर्यवाष्ट्रयुता: । तेशायममुनीशाना</p>
+<p>तेऽशा यममुनीशेन</p>
+<p>षड्रिंशत्या समेताश्च । ४९ । र्षाडुंगत्यासमेनाव । ४९ ।</p>
+<p>धन्विनि दिवसार्थाष्ट्री धन्वि[नि]दिचसाराष्ट्री</p>
+<p>षोडण षट्सप्रकं दणोनं च। बोडसबङ्गप्रकंदशोनंव ।</p>
+<p>ते स्यः शशिविषयोनाः तेस्म: राशिविषयोने:</p>
+<p>सेकास्त्र्यंशान्विता भागाः । ५० । सेकाचंग्रान्वितामागा: ॥ ४० ॥<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">32</a></sup> मकरेदादर्शंखयुतं</p>
+<p>मकरे द्विदर्थ खयुतं मुनिहीनं धृतिदिवाकराभ्यधिकं ।</p>
+<p>मुनिह्नीनं धृतिदिवाकराभ्यधिकम् । व्यधारुपेयो।नाः</p>
+<p>श्रंशा रूपेग्रीना: सैकेकाश्चोत्कृतियुताश्च ॥ ५१ ॥</p>
+<p>सैकेकाश्चात्कृतियुताश्च ॥ ५१ ॥ कुंभेहूाचिंगत्या-</p>
+<p>कुम्भेऽहां विंशत्या युत्तयाद्गतमुग्दिवेददिननाथै: ।</p>
+<p>युतया हुतभुग्द्विवेददिननाचे: । द्वाविंशतिरंशा: पं-</p>
+<p>द्राविंशतिरंशा: प- चवर्गमयाधिकाषष्टि: ॥ ५२ ॥</p>
+<p>ञ्चवर्गमर्थाञ्चिका: षष्टि: ॥ ५२ ॥ मीनेच्यष्टकमहूां</p>
+<p>मीने चप्रुकमहां शशिविषययुतंद्गताश्वस्थरं ।</p>
+<p>शशिविषययुतं हुताशसंयुक्तम् । च्यष्टककृतिविंशत्या-</p>
+<p>च्यष्टककृतिविंशत्या शतार्थमेकानमष्टां स्यु: ॥ ५३ ॥</p>
+<p>शतार्द्धमेकानमंशा: स्यु: ॥ ५३ ॥ त्रष्टेादयांतरांशान्</p>
+<p>त्रकेंादयान्तरांशान् वुधस्यकलांशकास्तिगन्युनात् ।</p>
+<p>बुधस्य कालांशकांस्तिगत्यूनान् । दिवसाश्चत्रधेगत्या</p>
+<p>दिवसाश्चतुर्थगत्या भनुवक्रमजमीनयान्दं ॥ ५४ ॥</p>
+<p>न्ननुवक्रमजमीनयेार्मन्दम् ॥ ५४ ॥ १ गतिविश्लेषकृतिद्ये-</p>
+<p>गतिविश्लेषकृतिष्ठे रंशेर्गतवर्गभाजितेलब्धं ।</p>
+<p>रं शैर्गतवर्गभाजितेर्लब्धम् । हित्वाराशिभ्ये।मु-</p>
+<p>हित्वा राशिभ्ये। भु- त्तं प्रथमगातीवक्रवश्चाश्चा ॥ ५५ ॥</p>
+<p>त्तं प्रथमगता वक्रपश्चाद्य ॥ ११ ॥ ? वर्गेक्रगते। प्रवार्धे-</p>
+<p>बक्रगते। पूर्वार्द्धे</p>
+<p>तृतीयगत्या च यत्कृतं गुणितम् । तृतीयगत्याचयात्कृतं गुणिते: । भागेर्गतिकृतिभत्ते:</p>
+<p>भागेर्गतकृतिभत्तेः फलमनुपाताश्चतुर्थभागागने। ॥ १६ ॥</p>
+<p>फलमनुपाताञ्चतुर्थगते। ॥ ५६ ॥ ? ज्याविधिवित्तेपद्या-</p>
+<p>ज्याविधिवित्तेपद्मा- चरकालादंवराष्ट्रवेढांगं</p>
+<p>चरकालादम्बराष्ट्रवेदांशम् । जह्याचिपेचयान्मा-</p>
+<p>नह्यात् विपेच्च याम्ये। तरंग्रहेस्वंययाकचं । १० ॥</p>
+<p>तरे यहे स्वे यथाकचम् ॥ ५० ॥ र्यवंकृत्रेयडाकीं</p>
+<p>रवं कृते राहाकी- तरांशकेरस्तदर्शनंतेषां ।</p>
+<p>नारांधकेरस्तदर्धनं तेषाम् ।<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">33</a></sup><sup id="fnref:p126-2"><a class="footnote-ref" href="#fn:p126-2">34</a></sup><sup id="fnref:p126-3"><a class="footnote-ref" href="#fn:p126-3">35</a></sup></p>
+<p>चन्द्राधीनां द्वादश- चंद्रादीनांद्वादग- मनुरवितिष्यष्टतिषिषंत्रे: ॥ ५८ ॥</p>
+<p>मनुरवितिष्यष्ठतिथिषंत्रे: ॥ ५८ ॥</p>
+<p>चिरातविनाडीग्यिते- ৰিখনবিনাভীন্যিনী</p>
+<p>स्दयविनाडीप्रमाणहूते: । घदरानाडीप्रमागहते: ।</p>
+<p>लञ्चांशकप्रमाणा लञ्चांशकप्रमाणा</p>
+<p>दुदयेाऽस्तं वा स्फुटं वाच्यम् ॥ ४१ ॥ दुढये।स्तं वा स्फुटं वाच्यं ॥ ५९ ॥</p>
+<p>च्चसितारेच्याकें।ना: न्नसितारेज्यार्कें।ना-</p>
+<p>शशिन: प्रत्युत्तरं खगांशेन । र्शाशनः प्रत्युत्तरं स्वरांशाना ।</p>
+<p>चात्वेवं विचेपा- चात्वेवं विचवा-</p>
+<p>दादेशमनागतं क्योत् ॥ ६० ॥ दादेशमनागतं कुर्यात् ॥ ६० ॥</p>
+<p>श्रावन्त्यकः समासा- श्रावंत्यकः समासा-</p>
+<p>च्छिष्यहितायँ तत: स्फटाङ्क्षमम् । हिष्पहितायैतमद्भस्पुटांकसमं ।</p>
+<p>चक्रे वराहमिहर- चत्रेवराइमिहर-</p>
+<p>स्ताराग्रहकारिकातन्त्रम् ॥ ६१ ॥ स्ताराग्रहकारिकालंचं ॥ ६९ ॥</p>
+<p>प्रदास्त्रभूमितनये प्रदाम्रभूमितनये- जीवे शोरयवावीजयनंदिकृते ।</p>
+<p>जीवे सेरिज्य विजयनन्दिकृते ।</p>
+<p>बुधे च भग्नोत्साहः बुधेवनग्ना-</p>
+<p>प्रस्फुटमिदं करणं भजतात् ॥ ६२ ॥ स्फुटमिदं करणं भजतां ॥ ६२ ॥</p>
+<p>दुष्टं वराहमिहरेण सुखप्रबाधं दृष्टं वराइमिहरेणसुखप्रवाधं</p>
+<p>प्रस्तावेऽपि न देाषान् प्रस्तावेपिनदोषा</p>
+<p>जानन्नपि बत्ति यः परोषस्य । जाननापिनवत्तियः पटेाचस्य ।</p>
+<p>प्रचयति गुणांश्च तस्मे प्रथयतिगुगाश्चतस्मे</p>
+<p>सुजनाय नम: परहिताय ॥ ६४ ॥ स्जनयानमपरहिताय ॥ ६४ ॥</p>
+<p>শ্বষ্থাবেখমিষ্ঠব্রা- श्रष्टादशभिर्बद्धा-</p>
+<p>न्यातारायहतन्त्रमेतदायेभिः ।? न्यातारायहतंत्रमेतदायोभि: ।</p>
+<p>वरमिलि वराइमिइरे। वराहमिहवराहमिहिरो</p>
+<p>वदाति निमेत्सर: करणम् । ६४ ॥ ददातिनिमेत्सर: करणं ॥ ६५ ॥<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">36</a></sup> त्राकरणाद्रविभागा</p>
+<p>त्राकरणादविभागा दिवसाथवारांशकारवेकाण्याः ।</p>
+<p>दिवसारचारांशका रवे। कार्या: । ग्रधिकार्यदादितेभ्ये-</p>
+<p>त्रधिका यदा दिनेभ्ये भागात्रयास्तदावक्रात् ॥ ६६ ॥</p>
+<p>भागा चेयास्तदा चन्नात् ॥ ६६ ॥ नषयमगृगार्नुहीना</p>
+<p>नवयमगुरार्त्हीने</p>
+<p>कताहते विषयसप्रखाग्निहते । कृताहृतेविषयसम्प्रखाग्निहृते ।</p>
+<p>भये। इते चतुर्भि- भयोहताचतुर्भ-</p>
+<p>निरंगटिवसा महीजस्य ॥ ६० ॥ विरंसदिवसामहीजस्य ॥ ६० ॥</p>
+<p>बडुगैंस्तिष्यने। र्षाडुंत्सवेस्तिष्यने। दुष्ट्रावसुधृतिरं शकाच्छष्टि: ।</p>
+<p>दुष्टे। वसुधृतिभिरंशका: षष्टि: ।</p>
+<p>अष्ट्रशतेन च षष्टिः अष्ट्रशतेनवषष्टिः</p>
+<p>सप्रत्या द्वाधिकया मचति: ॥ ६८ ॥ सप्रत्याद्वाधिकया नवति: ॥ ६८ ॥ षष्ट्रीष्ट्रयुक्तयासंत-</p>
+<p>षष्ट्र्याष्ट्रयुक्तया शत- दलंचखाब्धिद्विकैः स्वरादिघाः ।</p>
+<p>दलं च खाब्धिद्विके: स्वरा दिग्धा: ।</p>
+<p>त्रस्तमितोऽतः सप्रा- न्मस्तमितोत: सप्रा-</p>
+<p>ष्रकेन तिषयो निरंशगति: ॥ ६९ ॥ ष्ट्रकेनतिथयोनिरंगणनि: ॥ ६६ ॥ कुज: ॥</p>
+<p>विशशिवसुरसेन्द्रे विंशशिवसुरसेदा</p>
+<p>नवयमगुणितेऽर्करामगुणभत्ते । नवनवगुणितेर्करागुणभक्ते ।</p>
+<p>गुगकारहते लब्धा- गुग्राकारहततेलच्छा-</p>
+<p>न्यहानि शीतांशुपुत्तस्य ॥ ०० ॥ न्यहानिशीतांशुप्षस्य ॥ २० ॥</p>
+<p>दर्शामद्वादशहीनः दर्शभिद्वादशहीनाः</p>
+<p>प्रागुदिते। मनुभिद्धनिताश्चाशा: । प्रागुदिते।मनिभीहनभश्चांशा: ।</p>
+<p>धतिभिः सनवोऽस्तमित- े धतिभि: शनबोस्तमित:</p>
+<p>स्तिंशद्विरुदेति सरसांश: ॥ २१ ॥ चिंशद्विरुदेतिसरसाश्च: ॥ २१ ॥</p>
+<p>त्रष्टादशभिः सनवः त्रष्टादभिः नव-</p>
+<p>बेडिशमिश्चाष्ट्रवर्जितेाऽस्तमितः । बाडरि रचाष्ट्रवजितास्तमितः ।</p>
+<p>परचाद्वसुभिनेवव- पश्चात् वसुभिनेवव</p>
+<p>किता निरंगं बुधेा याति ॥ २२ ॥ जितानिरंसबुधोपियाति ॥ २२ ॥ बुध: ॥</p>
+<p>रहितेऽष्ट्रदियमधराष्ट्रभि-? रहितेष्टद्वियमधराष्ट्रिभि-</p>
+<p>नगाइते द्विविषयस्वराश्विहते । नागहतेद्विषयश्चराश्विहते । इह. 'वसायवांडका' ह. तमयमगुगार्तुही' 'तुर्मिांय्वर हट, वक्तिवीक्षण्यते। तुष्टा. 'का वांड्: ' सप्रध्यधि- बाया. हर बच्टाच्टयुक्तया समूदलं च खाड्यिधिकी: "मितात: साध्यकेन तिथये। निरङ्गानिकुज्ञ: ७० विर्धाधवसु" भाषधाम्य तांशु ७९ वर्शभर्द्रा' 'दिते।मैनाभो' श्वतिभिः नयो, ७२ बाद्धादयभिः नववाडयभि निरंग्र' ७३. 'विषयम्इच' दिवसा निरंशगम्याः समहतदेवग्री-</p>
+<p>सप्रहुते देवगुरो- भवंति दिवसातिरांसंगम्या: ॥ २३ ॥</p>
+<p>भेवन्ति दिवसा निरंशेभ्यः । २३ ।</p>
+<p>सर्वे कीत् संशेष्याः सर्वेकात्संशोध्या:</p>
+<p>बेडिशमिईादशोदित: प्राच्याम् । बोड्यभिद्वादरोदित: प्राक्र कृतविषयेः कृतवेदाः</p>
+<p>कृतविषये: कृतवेदा:</p>
+<p>सप्रत्या सार्यवा पष्टिः । २४ ॥ सप्रत्यासार्यावा: षष्ट्रि: । २४ । नवदिग्भि: शून्याकी-</p>
+<p>नवदिग्भि: शून्याकी- ष्ट्राशीत्यारसस्वराद्याभि: ।</p>
+<p>ऽष्ट्राशीत्या रसस्वराऽऽद्याभिः । যুন্যকৃনির্রাখিয-</p>
+<p>ग्रन्यकृतेर्द्वाविश∙ तेत्मस्तगाषेडिशभिरकीत्। ०४। जीव: ।</p>
+<p>तताऽस्तग: बेाडशभिरकान् । २१ । नयनार्कमितिदुने-</p>
+<p>नयनार्कमहीन्दने</p>
+<p>दिगुणे रूपेन्द्रियेश्वरेभते । दिगुणेहपेंद्रिये: स्वरेभेते ।</p>
+<p>शेषं यत्तदृलितं शेष: यत्तदलितं भृगुतनयनिरं शविवसाः स्यु: ॥ २६ ॥</p>
+<p>भृगुतनयनिरंशदिषसाः स्यु: । व्ह । विषयेर्नवकविहीनः</p>
+<p>विषयीर्नवकविष्ठीनः</p>
+<p>प्रागुदितस्तिथिभिरेकयमहीन: । प्रागुदितस्तिथिरेकपमहीनः । वसुकृत्पातिष्यन ।</p>
+<p>वसुकृत्या तिष्यनः कृताष्ट्रिभि: स । २० ।</p>
+<p>कृताष्ट्रभि: सेषुरस्तगतः । २० । षष्टा[ष्ट]केनसदश</p>
+<p>षष्ठाष्ट्रकेन सदय निरंसते।ति।विलेामगः परवात् ।</p>
+<p>निरं श्रगोऽते। विले।मग: परवात् । उदयतितिण्रिनिरंशकाला.</p>
+<p>उदयति निरंशकाले-</p>
+<p>न याति चास्तं विलोमगति: । 🛩 । नयतिषास्तंबिनाथगति: ॥ ९८ ॥ शुक्र: ॥ विधृतिशरर उपद्वन्य राषांके-</p>
+<p>विधृतिशररस (बद्भवर्क) शशाङ्क ? षिग्रेथतिहद्रभाजितेग्निहते ।</p>
+<p>षिष्ठं धृतिहद्रभाजितेऽग्निहते । सेरस्पधृति[भि]रष्टाभि-</p>
+<p>सैारस्य धृतिभिरष्टिः</p>
+<p>सार्द्धार्कहानिहदित: प्राम् । 👟 । साधार्कहानिहदित: प्राक् । २६ । भग्ननवति च्यानवति*</p>
+<p>প্রচূন্বনিমিন্বিনি</p>
+<p>र्दलं च मनुमिस्त्रयादयविद्वीन: । र्दलंचमन्भिस्त्रयादर्शविहीन: । गुग्रहदेः शून्याकी-</p>
+<p>गुणहद्रेः भून्याकी द्व्युनेन शतेनशाशिन कं । ८० ।</p>
+<p>हानेन शतेन शर्यद्वत्ताः । ८० । अध ीवतः पास्त्रत्वेवाः अध 'हमसगात् अद प्रेवं यसदस्तितं अ 'नतताद्यांत्रिः अद सन्दान्दवेन सृत्र्य निरंष्ट- ताता वि' अद. "यवाले। भवति वास्तं अट. सार्धार्क श्रतिजग -- रकी</p>
+<p>श्रतिजगतिभिरद्वांकी- रस्तमेत्यंतानवतिभिविरंगं।</p>
+<p>नस्तमेत्यतेाऽतिधृतिभिनिरंशम् । बोड्यसाधीत्सीर</p>
+<p>षेडिश सार्द्धान् सेंार- श्चरतिरचे: सर्वदाहीन: ॥८९॥ शनेश्चर:।</p>
+<p>श्चरति रवे: सर्वदा होनः ॥ ८१ ॥ पेतिताराग्रहाः</p>
+<p>इति पेोलिश्वसिद्धान्ते तारा- इत्याचार्यवराहमिहरकृता पंचसिद्धांति-</p>
+<p>यहा नामाष्टादशोऽध्यायः ॥ कासमाधा । संवत् १६०३ वर्षे शाके १५३८ प्रव-</p>
+<p>इति श्रीवराइमिहराचार्यकृता पञ्चमि- र्तमाने द्वितीयाश्विनशुदि २ बुधे त्रदोहस्तं-</p>
+<p>द्धान्तिका समाप्रा ॥ भतीर्थे वास्तव्यं । पंडितग्रीपीतांवरतत्पुनु: श्रीश्रीरंगतत्पुषः पंडितनानातत्तनये। पंडि- तगोविंदः तस्यात्मचेन शंकरेग्रेयं पञ्च- सिद्धांन्तिका लिखिता। ज्रात्मपढनायँ तथा [परेा]पकृतये च ॥ शुभं भवतु ॥ co अतिजगतिभिक्तारस्तेमेत्यन्ते। नवतिभिर्निरंग्रम् बाडग्रसार्था सैा°-- धनैभ्वरः पीलिश्रमिद्धान्ते तारायहाः यवम् इत्या°</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0131.jpg" alt="Page 131 of the scan: a picture, a plate or a page with little text." loading="lazy" width="745" height="1079">
+<figcaption><strong>Scan page 131.</strong> Page 131 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 70–131 of the <a href="https://archive.org/details/in.ernet.dli.2015.110157">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p70-1">
+<p>मस्मिन् बच्चे ग्रहं भानेाः ॥ ५ ॥</p>
+<p>मस्मिन्वचे गहं भाना: ॥ ५ ॥</p>
+<p>दिकस्थितिविमर्दकर्या-</p>
+<p>टिक्स्श्रितिविमर्दकर्ग-</p>
+<p>प्रमागवेला ग्रहाग्रहाविन्दो: ।</p>
+<p>प्रमागवेला यहायहाविंदी: ।</p>
+<p>ताराग्रहसंयोगं</p>
+<p>तारायहर्षयोगं</p>
+<p>देशान्तरसाधनं चास्मिन् ॥ ६ ॥</p>
+<p>देशांतरसावनं चास्मिन् । ६ ॥</p>
+<p>१. वशिष्ठ मुनिन्छा - २. तर्तादहाखिलमहे. - ३. शामयुत्राधि°. - ४. प्रैालिशतियः रामकप्रोत्तः स्पष्ट- गडा° - 4. यसत्यरं सद्यरमस्मिन्वदये - ह दिष् संस्थि° -&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>कृतगुगाँषमृतुयुतमे कर्चुम</p>
+<p>कृतगुराषडूच्छतुयुतमेकर्त्तम नुहूतं बडामेंदुभिविभनेत् ।</p>
+<p>नुहुतं षड्यमेन्दुभिविभजेत्। যযিত্তজ্জপ্রথমন্দ্রেরেন</p>
+<p>খিয়িজজে আ দি আ দি আ দি আ দি আ দি আ দি আ দি আ দ नवनववसुषट्वविषयानेः ॥ २६ ॥</p>
+<p>नवनववसुषट्वविषये।ने: ॥ १ ॥ ? रसगुगनवेंदुयुत्त</p>
+<p>रसगुणनवेन्द्रयुक्ते शशिगुषाखगुषोद्धतेदाता द्युगरो ।</p>
+<p>र्धाशगुराखगुर्याद्धते घना दागये। शेषे नवभिगुणिते</p>
+<p>शेषे नवभिगुंगिते गतयाष्ट्रजिने: पदं शेषं ॥ २० ॥</p>
+<p>गतयाऽष्ट्रजिने: पदं शेषम् ॥ २ ॥ दान[बाडग] हूतं शेषं</p>
+<p>चनषोडशहृतशेषं प्रोज्ज्यादास्त्रिगुणितं चतुर्भतां ।</p>
+<p>प्रीद्याधस्त्रिगुणितं चतुभेतम् । 29. तता यान्यः द्वाराधिपतित्रच - 22. वर्षे यस्य क° वद्ये - 22 - 23 'विधानैकगत्रो 23. 'गुग्रो 384 ध्वजे- यमा" - २४ खमलेग्वभवं प्रजेश: खर्ग: शस्त्रं वार्षासि इट्रभान्य - २४. हरप्रवगुरुविद्युवरुगुत्रलदेवसमारग्री। प्राक् ฆ่าधनवेा· वेधाः २६. 'गुणपद्झतु 'स्वरकत' २७. 'युक्तं· चनोळुगणे· प्रदं २८. प्रेाड्याध' 'कलहिगुणयना' 'राज्यात्याः पंचदर्शभ्या रविर्भवति ॥ ३५ ॥ इर 'यनतिमा प्रष्ठा' 'संख्याभगत्य' ३०. धनगात्मिलंदत्य ३९ द्वियुक्तं ३२ ग्रायस्वदमन्त्रिक' 'मद्य' ३४ मक्तं बिवासिन "लास्सेध्या ३५ द्वादर्श्वाभः "हानैर्भजेदसहूतांशाः धन्द्रार्छादि"&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>चत्राखतिः ३८ समायुक्ता ३६ 'वास्य 'दिनंग्रे। चेंग्रं ४०, 'मुप्रक' 'कतत्रव ४९. 'ध्यकस्पूर्तिने' ४२, दग्रत्रा' थे। भुवतितिः गत्यर्छता&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>भोकानं, प्रेाध्या ४४. ° श्रीध्या ४५ सप्तति सिक्त° पठयुं ४६. षष्ठ्यांधकं तु यटवण्रिष्टं यतत्वानिः पय षुरतः प्राधनिदवद्यात् ४७ थ्वदेभुत्सु चात्यमपदे गतवलः परतु तेः तद्विधिवः अनिताचे चैवं ४८ शिद्धः पादेर्भिनाः स् 'अपूर्धरियाम् गुांग्रताक्षमे।इरायनाज्याद्धं ४९ 'अपमिति 'नायोद्ध&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>'मन्येच ४२ पियडाप्रतरा' जद्मात. 'मूंच्या: ४३ पूर्वाखेंम् विकस्या' ५४ इसं लिप्राधनी 'खत्झ्तिथि हि- पटकांशे: भुम्यनुपा° ५५ वियुक्ता. खेक' ५६ सितवज्ञनधेः ° विरविवेगगत् 'शेर्स' ५७ सनुसयत् दृश्यं दाधिवाचित्रम् किंसुधासितचरययाद्धें&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>ठशर्च° सम्यापि ५६ युक्तमय° थनं ह० विपरि° पदार्क दिनज्ञच्छां ६५ 'धुवरण्डशी' दिवसार्ख sa 'रावे। वृद्धसमयाथि' हथ भुचिहता. पुरायतार्खेन वार्चता कतिः&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>'यायतां या' अप द्वित्योयेकंय सत्यं. सहते नरके कतावा' 'करादीनामिति पीलिश्वासिखान्तः ॥ अह तदि- ष्ठाश्चा° 'क्षप्रकल्पं श्रश्या' ७० 'रगीयेये। 'या सुरा' ३. 'पदाक्ये।' 'शेषगुणा श्रीनान्धन्यासप' 'कारये। समाप्रोझ्यन्त. ४. लहुना°&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>द्विविंशतिस्तिवर्ग: ॥ १३ ॥</p>
+<p>द्राविंशतिस्तिवर्गः&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-2">
+<p>93 1</p>
+<p>खगुणकृतार्यावयमनव खगुगजुरुतार्गवयमनव- कसमुद्राशिखिवर्गे ॥ १४ ॥</p>
+<p>सकसमुदा शिखिवर्गे: ॥ १४ ॥ ? मनुविषयति थिरसा [स्य]</p>
+<p>मनुविषयतिथिरसा: स्य- स्तिगुणा: पंचाष्ठकंस्वरोपेतं</p>
+<p>स्तिगुणाः पञ्चाष्ट्रकं स्वरोपेतम् ।</p>
+<p>सप्रदश नवपञ्चकं सप्रदशनवपंचकं षाडगचेतिक्रमान्मि[यु]ने ॥ ९४ ॥</p>
+<p>षोडग चेति क्रमान्मियने ॥ १५ ॥ जीवाध्यार्द्वशतांशा:</p>
+<p>जीवाब्ध्यर्दुशतांशा:</p>
+<p>सैका षष्ट्रिदिनेशकाष्ठान्त: । सेका: षष्ट्रिदिनेशकाष्ट्रांत: चंद्रस्यसविचेष-</p>
+<p>चन्टस्य स विचेप-</p>
+<p>स्तदपन्नमराशिषादेऽन्य: ॥ १६ ॥ १ स्तदपन्नमराशिपादेन्य: ॥ १६ ॥ लिप्राशतमासीत-</p>
+<p>लिप्राितमासीत दशस्त्रिषयुक्तमिंद्रियमनूनां</p>
+<p>दम्त्रिषयुक्तमिन्द्रियमनूनाम् । गविसेमनुभवमुनि-</p>
+<p>गविसेमनुभवमुनि-</p>
+<p>रूपेश्च गुर्ये: संयुतं च शतं ॥ १० ॥ ? रूपेश्चगुगी; संयुतंचरातं ॥ १० ॥.</p>
+<p>नवतिस्तियुता षष्टि- नवतिस्तियुताषष्टि- श्चत्वारिंशविवाश्च याम्योनरेकार्ये</p>
+<p>श्वत्वारिं शच्छिवाश्व याम्ग्रोतरे कार्ग्रे</p>
+<p>विषु बदिवसमध्यमिषुनान्तरे । विष्वदिनसमध्यमिष्यनांतरे</p>
+<p>मेषाद्वतागतमुद- मेषाद्गतागतमुद-</p>
+<p>ग्दचिगताऽदस्तुलादिषद्वेषु ॥ १८ ॥ ? ग्दचिगतोदस्तूलादिषु ॥ १८ ॥ चमंकुरचतुविस्तारे</p>
+<p>शङ्क्तङ्ग्लविस्तारे</p>
+<p>वृत्ते छायाप्रवेशनिर्गमनात् । वृत्तेळायाप्रवेशनिगमना- १३. सेवां 'केंद्रियखरं, १४ वर्गे १५ मुर्निवि' 'रसाः स्यु'स्त्रगुगापञ्चाष्ट्रक' 'दश्रन्वपंचत्रक' १६ जीवा व्या-हंसि- ताजा. 'पादेभ्य: १७ 'श्वस्तिशयुक्तामि' 'मनुनांग' संयुतवश. पण्टिच' "वाम्योत्तरे कार्य" इति वाक्याननारं प्रया नास्ति न दिवा निशिषेति वाक्यपर्यनां, प्रलेकानां पुटिरसांति&#160;<a class="footnote-backref" href="#fnref:p82-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>षद्यांनामेकर्त्तव्या ॥ ४२ ॥</p>
+<p>षड्द्रीनामेव कर्त्तव्या ॥ ४२ ॥</p>
+<p>षवंकृचाहन्या-</p>
+<p>र्श्वं कृत्वा ह्वन्याद्</p>
+<p>दाव्यासेनावलंबकघ्रेन- ॥ ४३ ॥</p>
+<p>द्यव्यासेनावलम्बकघ्रेन ।&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>श्रासाभिः ४३ वत्ते।कस्येत्तराई ४४वत्ते।कः समयः ४५वत्तेकस्य पूर्वभागव्वेतत्त्रयं भुद्वात्यत्तकतवृहत्संहिता- दीकायामुपलब्धम् ।&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>नैव्यास्तिचिनाडां के देवाक्वन्ट्र्यमेन्दुरविवरात् स्व_क्षत्रा&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>तच्चेवं ग्रांगमध्ये इति ग्रांगदर्शनं ग्रोध्याः. तत्कालग्रांग्रलिप्तः - २ सपटतति. दिवार्गतन्द्रगां समस्तत्य. - ५ किं चेतराग्र' पञ्चाभीक' 'इतादकत' "सेकाश्चि" प° - ६ स्थितिद° 'मतीन्दुः, प्रयष्ठग्रमाच' - राह्मखानंचक्रं राहुमुखानं चक्रं चियमद्विग्रांशशांकसंयुकन- चियमद्विगुणं शशाङ्कसंयुक्तम् । रणिक्रेशोयमुख्व- र्शभः क्रेशोयमुच्चं क्रियादिकन्यांतगानीच: ॥ १० ॥ क्रियादिकन्यान्तगा नीच: ॥ १० ॥ ? समदर्शाष्ट्रविंश- ষমবযায়াৰিয়- त्तद्वयलिप्रामतेन्युचेय तद्दुयलिप्रामितेन सुचेया। যযিনাবছুন্থিিবিনৃনা- र्याधराहस्थितिवृत्ता- निग्रकछनेानिवालेख्य ॥ ११ ॥ न्येकस्यानानि चालिख्य । १९ । प्रीत्तार्थाश्वकलङ्का- प्रेकायांसकलंका- पूर्वापरयाश्च पार्श्वयाश्चापि । पूर्वापयेाश्चपार्श्वयाश्चापि- श्रायामिन्ये। रेखा- श्रायामिन्ये।रेखा- स्त्रयोदग समान्तराः कार्याः ॥ १२ ॥ स्त्रयोदयसमाताराःकार्याः ॥ १२ ॥ चन्दच्छेदाकमेत- चंदछेदकमेत- ह्याख्यागम्यं समासताऽभिहितम् । ड्याख्यागम्यंसमासताभिह्नितं- ग्रासविमर्टस्थितय: यासचिमर्टस्थितय: संस्थानेनाच द्रश्यन्ते ॥ १३ ॥ संस्थानेनाषद्रायंते ॥ ९३ । स्वे भूछायामिन्दुः स्वेभूछायामिंदू- स्पृर्धात तथा स्पृर्धात दृश्यते पश्चात् । स्पृशत: सृश्यतेनपश्चार्द्र- @ भागे तते. °वावचांत्री - c. "वाच्टकाते 'टामंच्युते - १ पर्वग्रेमिव्यवं 'वेदवि' 'धूम' - १० 'शांकसंयुत्तम् "माणीयः - १२ 'लिप्तामितेन. बहुस्थिति' एकछचोनि वासलेखा. - १२ प्रोक्तायोंसयूनं" 'मूर्वापरया' - १२-१३ इमां गाराः कार्यवच्छाद्वेद° - १४ स्वे मुण्डाधामिष्यु अव्यक्तः स्प्रवसेन पत्रवार्द्धः ।&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>°तीतावत्ताभ्यः - २ °पुष्टयेखिंगर्गतत् 'ग्राताद्वी. - १ 'म्रणं दक्तियं प्राच्याम् यश्वाधनं तु याम्ये दृगुप्रवं वा° - ४. °यातघेवं 'प्रचन्ट्रानयनसंगुणाप्रधाधीति. वियरितं - ५. तिकलाधिषासते 'स्तपाष्ठीतः - ६ 'रम्पुनतन्य'&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>रेामकसू° 'व्हकयाप्रतलेन्द्रि' - २ स्कुरठकर' 'कस्य - ३. एतिष्ठ' - ४ वर्जियुगयात् - ५ ढपं 'स्तगमवद-गम् - ६ चन्द्रेन - ७ 'भुक्तिः तत्तव' यातस्कु' -&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>रवीम्तु 'तन्यूला' - १७ 'द्वानाम्हदा' - १८ 'वनत्यात'१. वत्या - २. 'यद्याम्बरस्वरर्त्तुनेवदा - ३. 'गुणिते 'गुणाम्बर' 'यदात्. 'स्माष्टाम्बरनदाणित्रभत्ते. - ४ 'भीनी' स्वेल्बी -&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>'ततीचरतत्राच्याहुव्यः ग्रीतियाधाः 'धनकार्थं ११ मध्यमव्या'&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>"क्वोनात् पर्व" २ चन्द्रायसरांग्रे" "सक्या धाव्यां. सर्कांग्रांग्राम्युरदयादस्त" ३. "मांशात्यवा ३. "तिहातकां. स्वर्ध हिं तस्मादन्यस्वेन्यध्यान्तसंपात ५ विषयंग्रहीध्यसा' स्वकतवृध्या इ 'पासांतर: 'युकाधिः&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>तांपर्वति मेडमध्याहि° २०. प्रतिविषमुठलां गे। हिरिवाद्यान्वधुवः ख° ममति रिपुवति द° २१. गचेाद 'जिसाम २२. वर्ष्टी नाहि तस्मिन्वसतु' २३. 'बाःस्व्यधिकास' 'मेवरा २४. 'धतीत्वागाम् नेाढवसुढवां खांसम्रग' भ्य. गत्वात्यम् सक्षाप्र्रेने। सार्धन.&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>"वर्रयत्तं 38. 'वमितत्तवग्रास्वधे।' ३५. स्व्रहाययाम्बद'' ३६ 'मये प्रशिति रवे-'धतये। 'शिता सूमेवमेहरि- स्वान्तः ३०. 'वत्रमेवमर्वाष् स्वा' ३८. प्रशिप्रवाहुभयतानभायतगतीतत्वार' ४०. तेवक' भवति नाधुभ्यामेम्यं स्वा' राययूर्छम्&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>समराश्वर्यग्रकावि मायलमः २ प्रयम दे ह. लेखांप्रकर्यार्थलंगयपर्यन्तान् ४. सार्यवर्थनवापांशकावनाभस्ताः 4. माद्यः वसरध्यासागास्त्रा सा&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>तटिष्ठंत° १२ छेठाटायीष्ट° 'दे।रंत्वग्रम्रअप्राग्न: 'तिधिर्मया.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>°गुलवदजम तहस्ता विस्तारमध्यभागे ब्रिट्रं - तिर्ये २२ 'सूत्रान्तम्पानारांश्वास्तवन्यवम् २३ समवृत्तवष्ट' गेलं प्रसाधदाहमर्य स्वगिषावमिकितकाल' २४. 'रेखायाच्चकाजसंध्याभ्यते। म्यनेत्रेधम् 'र्यम्वैद्यप्रका' २५. प्रचे।चिर्व्रमोहक्. या नार्यस्ता याता २४. यदुपेतिका° 'यतेषु दुद्धिः 'इमिति गुराम्&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>पित्रस्य स्वच्छेवचेवच्छे ३७ विवाधीव्दभागे. प्रित्रसीः 'क्रमाताहगुनानि ३८. 'संगुणावताम्यंग्र: 'ममानं. चिरेता ३६ वियुवसायाहिगुवा सावात्मन ४०. लग्नं तदचे सहसांची. सुनिरगस्त्यः, ४९ "पलच्धः सेटालं वग्नैः छना- श्वता यातम.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>संबन्धः साताचा ११ 'नानांशिनिशिभिगते' २१. 'शुद्धिकवच्य' २१-२२ सालस्यात् साम्य तेरेवात्तं तरेषुवालेतुनानां कुडसेर्खेरात्रमुखन् भारत° २३. वनग्रे।ये।ल° राक्यप्रियेर्खशकः सः&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>विश्वाच्याः सुः ४ मवदेवाश्वांल्याः ग्रने मध्यमस्त्वेयं इ. लिप्ततवः ग्रेषसे। गुरुविः सुलस्य यमसितिथि ७ ग्रतगुखितं. "ष्ठतविषा c. विनिधित्रा र. "दया विनिधि"&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>चेया घरेग्दु°् अप्रयुक्ताः ११, प्रसहयेा. सुधे खान्निवसन्द्रयुक्ताः खखवेदवि मध्याः सुः १. 'निंधम्मनवेा. 'रससंवत्युवेटा' २. दत्रकायास्यणाः 'गतिनामलादार्व कुक' ३. 'चाशासनद्वयय.' 'शीतकराः खबद्यमाप्तकताः जुत्रा'&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>° कर्सगुर्खे विद्युगत भव&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>'स्वर्फा असुनिजा' 'पदनां १४. 'स्रयमये।मुद्धां प्रांत्रिया'</p>
+<p>२. 'अलाच' शुक्रोटया. पंचलिनेा. २. बॉक्सति मित्वा. उदैकादय २ "त्रयेग सेवागिन" त्रर्थाष्टके विंग्रतां विंग्रत्येस्तिभिः ४ जनधान्मितायुक्त. ५ क्लेकस्य कृटिरसित-&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>°वयाव्यातारं मासमी ब्हस्यतिः १४ "यतंग्रमपानये" १५ "वयवष्टांय" 'युतं मनवायात्या १६ वस्यूयव वमलाष्ट्रा' १७ स्वराग्निखयमानवननवतस्तिधन' शनेस्तवः १८ वृत्तमांशा. 'स्तिंशच्यतु' १९ 'गुणपद्याशः २० विभुतव- ख्यात्रिवद्या° "तत्ष्वेरः. बलुगे।क्वंधतेनाव्हेंबद्धत्या वा स्तमेद"&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>माडित्यंगग. २२. 'तिषयीख्दान्विताः. ख्यात्रीदुष्ठया' २३. मध्यतः चारझकुर्यात् २४ विद्येपांशकान्. गति- ताण्या २४. तता चलं घोषाधनाव २६ समर्तत्यः गतिचारादिना झमं. २७ चत्यारिप्रचिनुमण्डयमा प्रथमगता. 'भोन- द्राणि २६ 'गुरान्द्रियसमेग&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>"धनपचसु. ४५.४६ प्रसाकवे।स्तृटिरास्त तथा ४७ प्रमाकस्य, 'अप्ताष्ट्रबदयश्रमार्थरवियुक्तं' इति वास्त विष्ठाय. ४८ "तिचिहिंगुग्रीच्च. विद्यीनायल. ४१. द्रध्याश्रीयस्टहनाः बद् स्वरार्थवा" समेनाच. ४० दिवसायाच्टी बे। राध्य रुपल के दशाने च. सेकानि शान्ति "&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>भाषावरे "श्वीत्कृति" ४२. कुंभेष्ट्रां ४३. 'युतं हुताधघीरं ४४ 'तरांघा. 'धकांस्विगम्यूनान् 'मीन्योर्मद&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-2">
+<p>प्रयमगती वलप्रवासाः ४४. चक्रगता 'गत्याचयाचतत्रतमु' भागेर्गतिकृतिभत्येफनमनुर्याध्यचतुर्थभागगता.&#160;<a class="footnote-backref" href="#fnref:p126-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-3">
+<p>गाउरताहे. चराष्ट्र जहात विपेश्व याम्योतरे&#160;<a class="footnote-backref" href="#fnref:p126-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>"र्राक्रतिष्ठतिषिधंचेः ५६ गुश्चितेषह ह० व्यक्तिरे० भसनामसतत्पुर्धात् ह९ प्रार्थतणः समसाः विशंबं हव प्रयु- त्रभुमितनये चीवे सेरिववाविवयनॉन्डमुताङ्कृधेचभग्या स्मुट° 62. 'प्रबेश्धाम् ६४ देवाजानानापि. गुवासासने सुझ- नवातमः पर°&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="chapter-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. पञ्चसिद्धान्तिकाप्रकाशिका">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. पञ्चसिद्धान्तिकाप्रकाशिका
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
